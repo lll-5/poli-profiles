@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# 运行产物
+app.log
+*.log
+*.err
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 画像数据不入库（只提交 data/profiles/README.md 里的格式说明）
+data/profiles/*.json
+
+# 抓来的头像也不入库（肖像权/版权不明），代码会自动回退首字母圆
+static/avatars/

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>poli-profiles · 政要画像驾驶舱</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"/>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <b>POLI·PROFILES</b><span class="sub">政要画像驾驶舱</span>
+  </div>
+  <div class="hright">
+    <input id="q" placeholder="搜索人物 / 职务"/>
+    <span id="clock"></span>
+  </div>
+</header>
+
+<div class="app">
+  <aside id="list"></aside>
+  <main>
+    <section class="card hero" id="hero"></section>
+
+    <section class="card idcard" id="idCard">
+      <div class="hd"><h3>身份档案</h3></div>
+      <div class="idbody" id="idbody"></div>
+    </section>
+
+    <div class="card" id="famCard">
+      <div class="hd"><h3>家庭与私人关系</h3><span class="tagl" id="famlab"></span></div>
+      <div class="body"><div class="famstage" id="fam"></div></div>
+    </div>
+
+    <div class="row c">
+      <div class="card" id="tlCard">
+        <div class="hd"><h3>活动时间线</h3><span class="tagl" id="tllab"></span></div>
+        <div class="body"><div class="tlwrap" id="tl"></div></div>
+      </div>
+      <div class="card" id="stCard">
+        <div class="hd"><h3>舆情立场</h3><span class="tagl" id="stlab"></span></div>
+        <div class="body"><div class="stwrap" id="stance"></div></div>
+      </div>
+    </div>
+
+    <div class="row two">
+      <section class="card auto" id="occCard">
+        <div class="hd"><h3>任职履历</h3><span class="tagl" id="occN"></span></div>
+        <div class="pbody" id="occBody"></div>
+      </section>
+      <section class="card auto" id="eduCard">
+        <div class="hd"><h3>教育经历</h3><span class="tagl" id="eduN"></span></div>
+        <div class="pbody" id="eduBody"></div>
+      </section>
+    </div>
+
+    <section class="card auto" id="awdCard">
+      <div class="hd"><h3>获奖</h3><span class="tagl" id="awdN"></span></div>
+      <div class="pbody" id="awdBody"></div>
+    </section>
+
+    <section class="card auto" id="wrkCard">
+      <div class="hd"><h3>作品</h3><span class="tagl" id="wrkN"></span></div>
+      <div class="pbody" id="wrkBody"></div>
+    </section>
+
+    <section class="card auto" id="ideoCard">
+      <div class="hd"><h3>意识形态</h3><span class="tagl" id="ideoN"></span></div>
+      <div class="pbody" id="ideoBody"></div>
+    </section>
+
+    <section class="card auto" id="viewCard">
+      <div class="hd"><h3>主要观点</h3><span class="tagl" id="viewN"></span></div>
+      <div class="pbody" id="viewBody"></div>
+    </section>
+
+  </main>
+</div>
+
+<script>window.PAYLOAD={{ data|safe }};</script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
