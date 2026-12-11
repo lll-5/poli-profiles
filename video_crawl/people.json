@@ -1,0 +1,104 @@
+[
+  {
+    "official_name": "Donald Trump",
+    "position": "President of the United States",
+    "country": "US",
+    "slug": "donald_trump"
+  },
+  {
+    "official_name": "Xi Jinping",
+    "position": " President of the People's Republic of China",
+    "country": "China",
+    "slug": "Xi_Jinping"
+  },
+  {
+    "official_name": "Vladimir Putin",
+    "position": "President of the Russian Federation",
+    "country": "RU",
+    "slug": "putin"
+  },
+  {
+    "official_name": "Lee Jae-myung",
+    "position": "President of the Republic of Korea",
+    "country": "KR",
+    "slug": "lee_jae_myung"
+  },
+  {
+    "official_name": "Takaichi Sanae",
+    "position": "Prime Minister of Japan",
+    "country": "JP",
+    "slug": "takaichi_sanae"
+  },
+  {
+    "official_name": "Anthony Albanese",
+    "position": "Prime Minister of Australia",
+    "country": "AU",
+    "slug": "albanese"
+  },
+  {
+    "official_name": "Mark Carney",
+    "position": "Prime Minister of Canada",
+    "country": "CA",
+    "slug": "carney"
+  },
+  {
+    "official_name": "Prabowo Subianto",
+    "position": "President of Indonesia",
+    "country": "ID",
+    "slug": "prabowo"
+  },
+  {
+    "official_name": "Anwar Ibrahim",
+    "position": "Prime Minister of Malaysia",
+    "country": "MY",
+    "slug": "anwar_ibrahim"
+  },
+  {
+    "official_name": "Claudia Sheinbaum",
+    "position": "President of Mexico",
+    "country": "MX",
+    "slug": "sheinbaum"
+  },
+  {
+    "official_name": "Gabriel Boric",
+    "position": "President of Chile",
+    "country": "CL",
+    "slug": "boric"
+  },
+  {
+    "official_name": "Keiko Fujimori",
+    "position": "President of Peru",
+    "country": "PE",
+    "slug": "fujimori"
+  },
+  {
+    "official_name": "Tô Lâm",
+    "position": "President of the Socialist Republic of Vietnam",
+    "country": "VN",
+    "slug": "to_lam"
+  },
+  {
+    "official_name": "Anutin Charnvirakul",
+    "position": "Prime Minister of Thailand",
+    "country": "TH",
+    "slug": "anutin"
+  },
+  {
+    "official_name": "Hassanal Bolkiah",
+    "position": "Sultan of Brunei Darussalam",
+    "country": "BN",
+    "slug": "bolkiah"
+  },
+  {
+    "official_name": "James Marape",
+    "position": "Prime Minister of Papua New Guinea",
+    "country": "PG",
+    "slug": "marape"
+  },
+  {
+    "official_name": "John Lee Ka-chiu",
+    "position": "Chief Executive of the Hong Kong Special Administrative Region of China",
+    "country": "HK",
+    "slug": "john_lee"
+  }
+]

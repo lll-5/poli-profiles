@@ -1,0 +1,12 @@
+[
+  {
+    "video_id": "y_OQYbnjsDI",
+    "keyword": "President of the Socialist Republic of Vietnam Tô Lâm speech",
+    "error": "\u001b[0;31mERROR:\u001b[0m [youtube] y_OQYbnjsDI: Unable to download API page: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018) (caused by SSLError('[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')); please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
+  },
+  {
+    "video_id": "AAA0mIeUsfY",
+    "keyword": "President of the Socialist Republic of Vietnam Tô Lâm speech",
+    "error": "\u001b[0;31mERROR:\u001b[0m [youtube] AAA0mIeUsfY: Unable to download API page: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018) (caused by SSLError('[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')); please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
+  }
+]

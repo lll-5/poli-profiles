@@ -23,3 +23,9 @@ data/profiles/*.json
 
 # 抓来的头像也不入库（肖像权/版权不明），代码会自动回退首字母圆
 static/avatars/
+
+# video_crawl 运行产物
+video_crawl/media/
+video_crawl/logs/
+video_crawl/**/*.part
+video_crawl/**/*.live_chat.json
