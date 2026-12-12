@@ -1,0 +1,197 @@
+{
+ "video_id": "t63D2lrgYHw",
+ "title": "Trump speech at ASEAN Summit praises trade and defense deals in Asia, US 'super intelligence'",
+ "url": "https://www.youtube.com/watch?v=t63D2lrgYHw",
+ "elapsed_sec": 238.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:00",
+   "end": "00:03:00",
+   "mid_clock": "00:02:30",
+   "topic": "历史性和平协议",
+   "viewpoint": "特朗普谈到去年在马来西亚斡旋的历史性和平协议，称其为保存数千条生命的伟大成就。",
+   "category": "军事",
+   "frame": "vlm/frames/t63D2lrgYHw/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be Donald Trump, who was the 45th President of the United States of America. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:40",
+   "end": "00:04:20",
+   "mid_clock": "00:04:00",
+   "topic": "贸易协议",
+   "viewpoint": "特朗普宣布与泰国总理签署新贸易协议，并提到与其他国家的贸易合作。",
+   "category": "经济",
+   "frame": "vlm/frames/t63D2lrgYHw/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the \"USA TODAY\" logo in the top right corner. There is a podium in the image, and there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:04:20",
+   "end": "00:05:00",
+   "mid_clock": "00:04:40",
+   "topic": "能源出口",
+   "viewpoint": "特朗普提到美国在阿拉斯加的液化天然气管道项目，以出口记录量的能源到太平洋地区。",
+   "category": "经济",
+   "frame": "vlm/frames/t63D2lrgYHw/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be Donald Trump, who served as the 45th President of the United States of America. He is now giving a speech at a podium.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:05:00",
+   "end": "00:06:00",
+   "mid_clock": "00:05:30",
+   "topic": "超级智能",
+   "viewpoint": "特朗普强调美国在超级智能领域的领导地位，并期待与各国合作。",
+   "category": "经济",
+   "frame": "vlm/frames/t63D2lrgYHw/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political event, as indicated by the \"USA Today\" logo in the image. There is a podium in the image, and there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:06:20",
+   "end": "00:07:20",
+   "mid_clock": "00:06:50",
+   "topic": "经济表现",
+   "viewpoint": "特朗普提到美国的经济记录，包括出口、能源生产和就业。",
+   "category": "经济",
+   "frame": "vlm/frames/t63D2lrgYHw/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:07:20",
+   "end": "00:08:00",
+   "mid_clock": "00:07:40",
+   "topic": "军事实力",
+   "viewpoint": "特朗普强调美国军事的强大和与盟友的防务合作。",
+   "category": "军事",
+   "frame": "vlm/frames/t63D2lrgYHw/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political event, as indicated by the \"USA TODAY\" logo in the image. There is a podium in the image, and there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is standing at a podium with a microphone, suggesting he is giving a speech or a speech.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:08:00",
+   "end": "00:08:40",
+   "mid_clock": "00:08:20",
+   "topic": "防务合作",
+   "viewpoint": "特朗普宣布与印尼的防务合作，扩大联合特种部队训练。",
+   "category": "军事",
+   "frame": "vlm/frames/t63D2lrgYHw/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be Donald Trump, who was the 45th President of the United States of America from 2017 2017",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:08:40",
+   "end": "00:09:00",
+   "mid_clock": "00:08:50",
+   "topic": "盟友支持",
+   "viewpoint": "特朗普提到与菲律宾的防务合作，强调支持盟友。",
+   "category": "军事",
+   "frame": "vlm/frames/t63D2lrgYHw/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political event, possibly a speech or a public event. 2. There is 1 person visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is standing at a podium, likely delivering a speech or making a public address.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:09:20",
+   "end": "00:09:40",
+   "mid_clock": "00:09:30",
+   "topic": "贸易记录",
+   "viewpoint": "特朗普提到贸易记录，包括每年在菲律宾和东南亚的贸易。",
+   "category": "经济",
+   "frame": "vlm/frames/t63D2lrgYHw/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there are no people visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

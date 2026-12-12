@@ -1,0 +1,122 @@
+{
+ "video_id": "P54AmAFhtcI",
+ "title": "WATCH: Trump addresses world leaders at China's APEC summit",
+ "url": "https://www.youtube.com/watch?v=P54AmAFhtcI",
+ "elapsed_sec": 48.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:20",
+   "end": "00:03:00",
+   "mid_clock": "00:01:40",
+   "topic": "经济成就",
+   "viewpoint": "特朗普强调美国经济的显著增长和历史性成就，包括低通胀、快速增长和创纪录的投资。",
+   "category": "经济",
+   "frame": "vlm/frames/P54AmAFhtcI/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.5,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or diplomatic event, possibly a summit or conference. 2. There are two people visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently speaking at the 2015: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018: 2018:",
+    "others": "Other people visible: 1."
+   },
+   "text": {
+    "backdrop": [
+     "UNITEDSTATESOFAMERICA"
+    ],
+    "caption": [
+     "TRUMPADDRESSESWORLDLEADERSATAPECSUMMITIN CHINA",
+     "LIVENOWFROMFOX",
+     "PHOENIXFAIR66°",
+     "CURRENTTEMPS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:00",
+   "end": "00:04:00",
+   "mid_clock": "00:03:30",
+   "topic": "超级智能技术",
+   "viewpoint": "特朗普讨论了超级智能技术的潜力和需要谨慎管理，反对全球监管。",
+   "category": "其他",
+   "frame": "vlm/frames/P54AmAFhtcI/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.6,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a political event.\n2. There is a podium in the image, indicating a podium.\n3. There is an audience, as indicated by the text \"TOK NOW\" in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at the 2015: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019: 2019:",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [
+     "UNITEDSTATESOFAMERICA"
+    ],
+    "caption": [
+     "CANADA'S PRIME MINISTER,TRUMP HOLD UNSCHEDULED TRADI",
+     "TRUMPADDRESSESWORLDLEADERSATAPECSUMMITIN CHINA",
+     "LIVENOWFROMFOX",
+     "6:45PMPT"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:04:00",
+   "end": "00:04:40",
+   "mid_clock": "00:04:20",
+   "topic": "能源合作",
+   "viewpoint": "特朗普提到美国作为全球主要能源供应国，并扩大与亚洲的能源合作。",
+   "category": "经济",
+   "frame": "vlm/frames/P54AmAFhtcI/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there are no visible people in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently speaking at the 2015: 2015: 2015",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [
+     "UNITEDSTATESOFAMERICA",
+     "MOMENTSAGO"
+    ],
+    "caption": [
+     "TRUMPADDRESSESWORLDLEADERSATAPECSUMMITINCHINA",
+     "HEAVY RAIN IN SOUTH FLCAUSES FLOODING,SYNA",
+     "LIVENOWFROMFOX",
+     "RATNOMINATION"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:04:40",
+   "end": "00:05:20",
+   "mid_clock": "00:05:00",
+   "topic": "地区稳定",
+   "viewpoint": "特朗普提到美国促成的历史性协议和即将举行的三边会谈。",
+   "category": "外交",
+   "frame": "vlm/frames/P54AmAFhtcI/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a political event.\n2. There are no visible cameras in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently speaking at the moment. He is addressing the World Leaders at the APEC Summit in China.",
+    "others": "2"
+   },
+   "text": {
+    "backdrop": [
+     "UNTED STATES OF ANERICA",
+     "MOMENTSAGO"
+    ],
+    "caption": [
+     "TRUMPADDRESSESWORLDLEADERSATAPECSUMMITINCHINA",
+     "LIVENOWFROMFOX",
+     "PARTLYCLOUDY55",
+     "AUSTINFAIR55°"
+    ]
+   }
+  }
+ ]
+}

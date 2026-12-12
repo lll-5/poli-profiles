@@ -1,0 +1,231 @@
+{
+ "video_id": "aYz7cR8zan8",
+ "title": "Presidenta Keiko Fujimori inaugura proyecto de irrigación que beneficiará a 243 familias en Cusco",
+ "url": "https://www.youtube.com/watch?v=aYz7cR8zan8",
+ "elapsed_sec": 99.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:44:04",
+   "end": "00:44:44",
+   "mid_clock": "00:44:24",
+   "topic": "农业经济改善",
+   "viewpoint": "通过Andean Development Corporation和灌溉项目改善经济",
+   "category": "经济",
+   "frame": "vlm/frames/aYz7cR8zan8/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is wearing a colorful scarf and standing behind a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-CUSCO",
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI INAUGURA PROYECTO DE IRRIGACION MARCAHUASI - MOLLEPATA",
+     "NOTICIASMANANA",
+     "10:29"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:44:44",
+   "end": "00:45:04",
+   "mid_clock": "00:44:54",
+   "topic": "农产品出口",
+   "viewpoint": "荷兰政府将购买农产品五年",
+   "category": "外交",
+   "frame": "vlm/frames/aYz7cR8zan8/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is an audience visible in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-CUSCO",
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTAFUJIMORIINAUGURAPROYECTODEIRRIGACIONMARCAHUASI-MOLLEPATA",
+     "NOTICIASMANANA",
+     "10:29"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:47:04",
+   "end": "00:47:44",
+   "mid_clock": "00:47:24",
+   "topic": "家庭气费用减少",
+   "viewpoint": "家庭气费用从80 soles降至20 soles",
+   "category": "经济",
+   "frame": "vlm/frames/aYz7cR8zan8/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is a podium visible in the image.",
+    "person": "The main person in the image is not identifiable in this image. The person appears to be giving a speech or presentation, as indicated by the podium and the presence of a microphone. The person is likely addressing an audience or participating in a public event.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-CUSCO",
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI INAUGURA PROYECTO DE IRRIGACION MARCAHUASI - MOLLEPATA",
+     "NOTICIASMANANA",
+     "10:32"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:47:44",
+   "end": "00:48:04",
+   "mid_clock": "00:47:54",
+   "topic": "南部天然气管道",
+   "viewpoint": "美国大使愿意合作建设南部天然气管道",
+   "category": "外交",
+   "frame": "vlm/frames/aYz7cR8zan8/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no visible podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is not clearly identifiable in the image. The image does not provide enough detail to identify the person.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-CUSCO",
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI INAUGURA PROYECTO DE IRRIGACION MARCAHUASI - MOLLEPATA",
+     "NOTICIASMANANA",
+     "10:32"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:48:04",
+   "end": "00:48:24",
+   "mid_clock": "00:48:14",
+   "topic": "医疗设施建设",
+   "viewpoint": "提供救护车和健康中心",
+   "category": "国内政治",
+   "frame": "vlm/frames/aYz7cR8zan8/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone in front of him.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-CUSCO"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI INAUGURA PROYECTO DE IRRIGACION MARCAHUASI - MOLLEPATA",
+     "NOTICIASMANANA",
+     "10:32"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:48:44",
+   "end": "00:49:04",
+   "mid_clock": "00:48:54",
+   "topic": "领导与团结",
+   "viewpoint": "呼吁当局跟进和团结",
+   "category": "国内政治",
+   "frame": "vlm/frames/aYz7cR8zan8/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is wearing a colorful scarf and standing behind a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-CUSCO",
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI INAUGURA PROYECTO DE IRRIGACION MARCAHUASI - MOLLEPATA",
+     "NOTICIASMANANA",
+     "10:33"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:49:24",
+   "end": "00:49:44",
+   "mid_clock": "00:49:34",
+   "topic": "应对气候变化",
+   "viewpoint": "应对自然灾害和气候变化",
+   "category": "安全",
+   "frame": "vlm/frames/aYz7cR8zan8/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The scene appears to be a news broadcast, as indicated by the \"Noticias\" logo in the top right corner.\n2. There is a podium visible in the image.\n3. There is an audience, as indicated by the presence of an audience in the background.",
+    "person": "The main person in the image is not clearly identifiable in the image. The person appears to be giving a speech at a podium.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-CUSCO",
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI INAUGURA PROYECTO DE IRRIGACION MARCAHUASI - MOLLEPATA",
+     "NOTICIASMANANA",
+     "10:34"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:49:44",
+   "end": "00:50:04",
+   "mid_clock": "00:49:54",
+   "topic": "灌溉项目完成",
+   "viewpoint": "庆祝灌溉项目完成",
+   "category": "经济",
+   "frame": "vlm/frames/aYz7cR8zan8/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there are 4 people visible.",
+    "person": "The main person in the image is not clearly identifiable in the image. The image does not provide any identifiable features to identify the person.",
+    "others": "1. The main speaker at the podium.\n2. Other people visible include reporters, officials, or audience members."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDAD OFICIAL-CUSCO",
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI INAUGURA PROYECTO DE IRRIGACION MARCAHUASI - MOLLEPATA",
+     "NOTICIASMANANA",
+     "10:34"
+    ]
+   }
+  }
+ ]
+}

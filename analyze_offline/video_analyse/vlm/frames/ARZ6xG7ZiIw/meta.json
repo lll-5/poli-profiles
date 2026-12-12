@@ -1,0 +1,75 @@
+{
+ "video_id": "ARZ6xG7ZiIw",
+ "title": "Final episode for 2026, prime minister interviewed | Insiders | ABC NEWS",
+ "url": "https://www.youtube.com/watch?v=ARZ6xG7ZiIw",
+ "elapsed_sec": 36.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:22",
+   "end": "00:02:22",
+   "mid_clock": "00:01:52",
+   "topic": "反恐和社区安全",
+   "viewpoint": "强调恐怖袭击对澳大利亚价值的威胁，表示将继续支持受影响社区。",
+   "category": "安全",
+   "frame": "vlm/frames/ARZ6xG7ZiIw/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.1,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the",
+    "person": "The main person in the image is wearing a suit and standing in an indoor setting with a blurred background. The person appears to be giving an interview or giving a speech.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "W insiders"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:42",
+   "end": "00:04:42",
+   "mid_clock": "00:03:42",
+   "topic": "反犹太主义应对措施",
+   "viewpoint": "承认需要更多努力，政府已采取措施应对反犹太主义。",
+   "category": "国内政治",
+   "frame": "vlm/frames/ARZ6xG7ZiIw/02.jpg",
+   "ok": true,
+   "vlm_sec": 3.1,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the presence of an audience, as the image does not provide enough information about the",
+    "person": "The main person in the image is wearing a suit and standing in an indoor setting. The person appears to be giving an interview or participating in a television program.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "W insiders"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:14:22",
+   "end": "00:16:42",
+   "mid_clock": "00:15:32",
+   "topic": "税收改革",
+   "viewpoint": "坚持税改原则，解决住房问题",
+   "category": "经济",
+   "frame": "vlm/frames/ARZ6xG7ZiIw/03.jpg",
+   "ok": true,
+   "vlm_sec": 3.7,
+   "desc": {
+    "scene": "1. The image depicts an interview setting with two individuals engaged in conversation.\n2. There is an audience visible in the background of the interview setting.",
+    "person": "The main person in the image is the man in the foreground. He is wearing a suit and is seated. He is speaking and gesturing with his hands.",
+    "others": "Other people are not clearly visible in the image. The image focuses on the main speaker, and there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

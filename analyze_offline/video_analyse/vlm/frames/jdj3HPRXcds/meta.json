@@ -1,0 +1,73 @@
+{
+ "video_id": "jdj3HPRXcds",
+ "title": "President Trump Gaggles with Press Upon Departure from the White House Dec. 4, 2026",
+ "url": "https://www.youtube.com/watch?v=jdj3HPRXcds",
+ "elapsed_sec": 55.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:05",
+   "end": "00:00:25",
+   "mid_clock": "00:00:15",
+   "topic": "许可证法案",
+   "viewpoint": "签署了具有重大经济发展意义的许可证法案，这是25年来最重要的法案之一。",
+   "category": "经济",
+   "frame": "vlm/frames/jdj3HPRXcds/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a person in a suit with a flag pin, suggesting a formal event. 2. There are 4 people visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:05",
+   "end": "00:01:45",
+   "mid_clock": "00:01:25",
+   "topic": "TSMC投资",
+   "viewpoint": "TSMC将在亚利桑那州建造世界最大的芯片工厂，进一步推动美国芯片制造。",
+   "category": "经济",
+   "frame": "vlm/frames/jdj3HPRXcds/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a scene with a podium, and there are 2 people visible.",
+    "person": "The main person in the image is Donald Trump. He is standing in the foreground of the image.",
+    "others": "Yes, there are other people visible in the image. They appear as part of the audience behind the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "BAY CRANE"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:25",
+   "end": "00:03:45",
+   "mid_clock": "00:03:05",
+   "topic": "Jensen Huang的领导",
+   "viewpoint": "支持Jensen Huang继续领导Nvidia，认为他对公司和国家安全至关重要。",
+   "category": "安全",
+   "frame": "vlm/frames/jdj3HPRXcds/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium, and there are 2 people visible.",
+    "person": "The main person in the image is Donald Trump. He is standing in the image.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

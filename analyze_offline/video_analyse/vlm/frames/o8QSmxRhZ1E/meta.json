@@ -1,0 +1,134 @@
+{
+ "video_id": "o8QSmxRhZ1E",
+ "title": "Prime Minister Mark Carney talks first visit to the Yukon",
+ "url": "https://www.youtube.com/watch?v=o8QSmxRhZ1E",
+ "elapsed_sec": 123.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:22",
+   "end": "00:01:42",
+   "mid_clock": "00:01:02",
+   "topic": "Quebec世俗法裁决",
+   "viewpoint": "尊重司法独立，认为使用不惜例条款适当，确保所有立法机构尊重少数群体权利。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:42",
+   "end": "00:03:22",
+   "mid_clock": "00:02:32",
+   "topic": "Whitehorse Power Centers项目",
+   "viewpoint": "项目旨在提供可靠、负担得起的电力，支持增长，涉及可再生能源和远程社区。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:22",
+   "end": "00:07:22",
+   "mid_clock": "00:05:22",
+   "topic": "Bill C-39项目",
+   "viewpoint": "法案促进经济和解，项目在合作中进行，确保原住民权利。",
+   "category": "经济",
+   "frame": "vlm/frames/o8QSmxRhZ1E/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. There is a podium in the scene, but no, there are no people visible in the image.",
+    "person": "The main person in the image is a man who appears to be a politician or a public figure. He is seated at a desk in a radio studio, likely in a radio studio. He is gesturing with his right hand while speaking into a microphone.",
+    "others": "No other people are visibly present in the image. The main speaker is the only person visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:07:22",
+   "end": "00:09:42",
+   "mid_clock": "00:08:32",
+   "topic": "Parks Canada职位调整",
+   "viewpoint": "区分可能调整和实际决定，承诺保护和投资，尊重原住民参与。",
+   "category": "国内政治",
+   "frame": "vlm/frames/o8QSmxRhZ1E/04.jpg",
+   "ok": true,
+   "vlm_sec": 3.7,
+   "desc": {
+    "scene": "1. There is 1 person visible in the image.",
+    "person": "The main person in the image is a man who appears to be a politician or a public figure. He is sitting at a desk in a radio studio, likely a radio host or a radio host.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:09:42",
+   "end": "00:11:42",
+   "mid_clock": "00:10:42",
+   "topic": "毒药危机应对",
+   "viewpoint": "采取立法、治疗、国际合作等措施应对危机。",
+   "category": "国内政治",
+   "frame": "vlm/frames/o8QSmxRhZ1E/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1 person is visible in the image, and there is no podium or audience in the image.",
+    "person": "The main person in the image is a man who appears to be a politician or a public figure. He is seated at a desk in a radio studio, likely a radio host or a radio host.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:11:42",
+   "end": "00:13:02",
+   "mid_clock": "00:12:22",
+   "topic": "机场安全",
+   "viewpoint": "实施安全措施，改善区域机场，降低飞行成本。",
+   "category": "安全",
+   "frame": "vlm/frames/o8QSmxRhZ1E/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a person sitting at a desk with a microphone in front of them. There is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be a politician or a public speaker. He is wearing a suit and tie and is speaking into a microphone. He is likely giving a speech or participating in a radio broadcast.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

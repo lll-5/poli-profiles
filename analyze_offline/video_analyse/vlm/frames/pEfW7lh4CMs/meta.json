@@ -1,0 +1,155 @@
+{
+ "video_id": "pEfW7lh4CMs",
+ "title": "LIVE: Trump speaks at the US-ASEAN summit and dinner in the Philippines",
+ "url": "https://www.youtube.com/watch?v=pEfW7lh4CMs",
+ "elapsed_sec": 124.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:12:19",
+   "end": "00:14:19",
+   "mid_clock": "00:13:19",
+   "topic": "与东南亚国家的关系",
+   "viewpoint": "强调了美国与东南亚国家的长期友好关系，并赞扬了各国领导人的表现。",
+   "category": "外交",
+   "frame": "vlm/frames/pEfW7lh4CMs/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a formal event, possibly a conference or a formal event. 2. There are 1.",
+    "person": "The main person in the image is Donald Trump, and he is speaking at a podium.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:14:39",
+   "end": "00:15:19",
+   "mid_clock": "00:14:59",
+   "topic": "历史性的和平协议",
+   "viewpoint": "提到了美国斡旋的历史性和平协议，确保停火并稳定该地区。",
+   "category": "军事",
+   "frame": "vlm/frames/pEfW7lh4CMs/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the speaker's attire. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is standing at a podium, likely delivering a speech or making a public address.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:15:39",
+   "end": "00:16:19",
+   "mid_clock": "00:15:59",
+   "topic": "贸易协议",
+   "viewpoint": "签署了多项重大贸易协议，包括与泰国的新协议。",
+   "category": "经济",
+   "frame": "vlm/frames/pEfW7lh4CMs/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the speaker's attire. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is now giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:16:39",
+   "end": "00:17:19",
+   "mid_clock": "00:16:59",
+   "topic": "能源优势",
+   "viewpoint": "强调了美国在能源生产和出口方面的领导地位。",
+   "category": "经济",
+   "frame": "vlm/frames/pEfW7lh4CMs/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political event, as indicated by the podium and the speaker's attire. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who was the 45th President of the United States of America. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:17:19",
+   "end": "00:17:59",
+   "mid_clock": "00:17:39",
+   "topic": "超级智能技术",
+   "viewpoint": "讨论了超级智能技术的发展及其对经济和安全的重要性。",
+   "category": "经济",
+   "frame": "vlm/frames/pEfW7lh4CMs/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the formal attire of the speaker. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:19:39",
+   "end": "00:20:19",
+   "mid_clock": "00:19:59",
+   "topic": "军事力量",
+   "viewpoint": "强调了美国军事力量的优势和装备的全球领先地位。",
+   "category": "军事",
+   "frame": "vlm/frames/pEfW7lh4CMs/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the speaker's attire. There is only 1 person visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is now giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:20:19",
+   "end": "00:21:19",
+   "mid_clock": "00:20:49",
+   "topic": "与印尼的防务合作",
+   "viewpoint": "扩大了与印尼的联合特种部队训练和防务现代化合作。",
+   "category": "军事",
+   "frame": "vlm/frames/pEfW7lh4CMs/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political event, possibly a political event. 2. There is 1 person visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

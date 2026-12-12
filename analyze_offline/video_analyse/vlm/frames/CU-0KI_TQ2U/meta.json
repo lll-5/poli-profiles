@@ -1,0 +1,103 @@
+{
+ "video_id": "CU-0KI_TQ2U",
+ "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự và phát biểu tại Hội nghị Cấp cao APEC lần thứ 33 | VTV4",
+ "url": "https://www.youtube.com/watch?v=CU-0KI_TQ2U",
+ "elapsed_sec": 99.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:43",
+   "end": "00:01:23",
+   "mid_clock": "00:01:03",
+   "topic": "全球合作与经济一体化",
+   "viewpoint": "强调加强经济合作与一体化的必要性，利用科技与创新资源。",
+   "category": "外交",
+   "frame": "vlm/frames/CU-0KI_TQ2U/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium, but there is no visible audience in the image. The answer is: 1.",
+    "person": "The main person in the image is not identifiable, but the person in the image is speaking at a podium. The person is likely delivering a speech or presentation at a formal event or conference.",
+    "others": "Other people visible: Reporters, officials, or audience."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PEOPLE'SREPUBLICOFCHINA"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:23",
+   "end": "00:02:03",
+   "mid_clock": "00:01:43",
+   "topic": "开放贸易与投资环境",
+   "viewpoint": "提出促进开放贸易和投资环境，确保供应链稳定。",
+   "category": "经济",
+   "frame": "vlm/frames/CU-0KI_TQ2U/02.jpg",
+   "ok": true,
+   "vlm_sec": 4.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or diplomatic event, possibly a diplomatic or political event. 2. The image shows a podium, indicating a podium. 3. The image does not provide enough information to determine if there is an audience, but the image does not provide enough information to determine if there is an audience. 4. The image does not provide enough information to determine if there is an audience, but the image does not provide enough information to determine if there is an audience. 5. The image does not provide enough information to determine if there is an audience, but the image does not provide enough information to determine if there is an audience, but the image does not provide enough information to determine if there is an audience, but the image does not provide enough information to determine if there is an audience, but the image does not provide enough information",
+    "person": "The main person in the image is Donald Trump, and he is sitting at a desk with his hands clasped in front of him. He is sitting at a desk in a suit and tie, sitting at a desk in a suit and tie, with his hands clasped in front of him. He is wearing a suit and tie, with his hands clasped in front of him. He is wearing a suit and tie, with his hands clasped in front of him. He is wearing a suit and tie, with his hands clasped in front of him. He is wearing a suit and tie, with his hands clasped in front of him. He is wearing a suit and tie, with his hands clasped in front of him. He is wearing a suit and tie, with his hands clasped in front of him. He is wearing a suit and tie, with his hands clasped",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [
+     "UNITEDSTATESOF"
+    ],
+    "caption": [
+     "21:03 Hanoi"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:03",
+   "end": "00:02:43",
+   "mid_clock": "00:02:23",
+   "topic": "新经济模式与增长驱动力",
+   "viewpoint": "推动数字经济等新模式，释放区域增长潜力。",
+   "category": "经济",
+   "frame": "vlm/frames/CU-0KI_TQ2U/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "2 people are visible in the image, and there are no cameras or an audience in the image.",
+    "person": "The main person in the image is the man on the right. He is sitting at a desk, appearing to be seated at a desk, possibly in a formal setting, possibly a press conference or a formal event.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "21:04 Hanoi"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:43",
+   "end": "00:03:03",
+   "mid_clock": "00:02:53",
+   "topic": "对话与合作",
+   "viewpoint": "APEC应成为建设信任与稳定的对话与合作渠道。",
+   "category": "外交",
+   "frame": "vlm/frames/CU-0KI_TQ2U/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The image shows a podium, and there are no visible cameras or an audience.",
+    "person": "The main person in the image is the main subject of the image. The main subject is speaking into a microphone, suggesting that the person is likely delivering a speech or participating in a formal event or conference.",
+    "others": "1. The main speaker is the main speaker of the main speaker.\n2. The other people visible in the image are not clearly identifiable due to the blurring the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "21:04Hanoi",
+     "VIETNAM"
+    ]
+   }
+  }
+ ]
+}

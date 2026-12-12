@@ -1,0 +1,98 @@
+{
+ "video_id": "N3D8jpXr5EM",
+ "title": "37th Annual Ethnic Business Awards 2026 - Prime Minister Anthony Albanese Speech",
+ "url": "https://www.youtube.com/watch?v=N3D8jpXr5EM",
+ "elapsed_sec": 174.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:06:02",
+   "end": "00:06:42",
+   "mid_clock": "00:06:22",
+   "topic": "支持小企业",
+   "viewpoint": "政府致力于帮助小企业应对挑战和抓住机会。",
+   "category": "经济",
+   "frame": "vlm/frames/N3D8jpXr5EM/01.jpg",
+   "ok": true,
+   "vlm_sec": 4.3,
+   "desc": {
+    "scene": "1. The image shows a podium with the logo \"cicero\" on the podium.\n2. There is a podium with the logo \"cicero\" on the podium.\n3. The podium has the logo \"cicero\" on the podium.\n4. The podium has the logo \"cicero\" on the podium.\n5. The podium has the logo \"cicero\" on the podium.\n6. The podium has the logo \"cicero\" on the podium.\n7. The podium has the logo \"cicero\" on the podium.\n8. The podium has the logo \"cicero\" on the podium.\n9. The podium has the logo \"cicero\" on the podium.\n10. The podium has the logo \"cicero\" on the podium.\n11. The podium has the logo \"cicero\" on the podium.\n12. The podium has the logo \"cicero",
+    "person": "The main person in the image is a man wearing a black suit and bow tie. He is standing behind a podium with the logo \"cicero\" on the podium. He appears to be giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cicero"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:06:42",
+   "end": "00:07:02",
+   "mid_clock": "00:06:52",
+   "topic": "国际市场连接",
+   "viewpoint": "强调侨胞在连接全球市场和促进经济的作用。",
+   "category": "外交",
+   "frame": "vlm/frames/N3D8jpXr5EM/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with the logo \"c Cicero\" on the podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Cicero. The man is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cicero"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:07:02",
+   "end": "00:07:42",
+   "mid_clock": "00:07:22",
+   "topic": "税收减免措施",
+   "viewpoint": "政府通过降低税收和其他措施支持小企业和初创企业。",
+   "category": "经济",
+   "frame": "vlm/frames/N3D8jpXr5EM/03.jpg",
+   "ok": true,
+   "vlm_sec": 3.9,
+   "desc": {
+    "scene": "1. The image shows a podium with the logo \"cicero\" on the podium.\n2. There is a podium with the logo \"cicero\" on the podium.\n3. The podium has the logo \"cicero\" on the podium.\n4. The podium has the logo \"cicero\" on the podium.\n5. The podium has the logo \"cicero\" on the podium.\n6. The podium has the logo \"cicero\" on the podium.\n7. The podium has the logo \"cicero\" on the podium.\n8. The podium has the logo \"cicero\" on the podium.\n9. The podium has the logo \"cicero\" on the podium.\n10. The podium has the logo \"cicero\" on the podium.\n11. The podium has the logo \"cicero\" on the podium.\n12. The podium has the logo \"cicero",
+    "person": "The main person in the image is Cicero. The man is giving a speech at an event.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cicero"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:07:42",
+   "end": "00:08:02",
+   "mid_clock": "00:07:52",
+   "topic": "资本利得税变化",
+   "viewpoint": "调整资本利得税以支持年轻一代购房。",
+   "category": "经济",
+   "frame": "vlm/frames/N3D8jpXr5EM/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The scene appears to be an event, likely a formal event or gala. There is a podium, and there are people visible.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a formal event. He is standing at a podium with a microphone, suggesting he is delivering a speech or presentation at the event.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

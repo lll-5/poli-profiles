@@ -1,0 +1,135 @@
+{
+ "video_id": "sLe35hPXXno",
+ "title": "[LIVE] Singapore PM Wong, Malaysia PM Anwar on maritime boundaries, enhanced fare deal for airlines",
+ "url": "https://www.youtube.com/watch?v=sLe35hPXXno",
+ "elapsed_sec": 131.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:05:52",
+   "end": "00:06:52",
+   "mid_clock": "00:06:22",
+   "topic": "空域安全",
+   "viewpoint": "积极看待FIR问题，确保机场功能和双方利益。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:06:52",
+   "end": "00:07:32",
+   "mid_clock": "00:07:12",
+   "topic": "经济合作区",
+   "viewpoint": "计划在明年初启动Johor-Singapore经济区和RTS链接。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:07:32",
+   "end": "00:08:12",
+   "mid_clock": "00:07:52",
+   "topic": "东盟合作",
+   "viewpoint": "支持新加坡作为东盟轮值主席国，确保其有效性。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:08:52",
+   "end": "00:09:32",
+   "mid_clock": "00:09:12",
+   "topic": "能源合作",
+   "viewpoint": "进展显著，包括Linggi Dam项目和东盟能源网络。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:09:32",
+   "end": "00:10:12",
+   "mid_clock": "00:09:52",
+   "topic": "双边关系",
+   "viewpoint": "通过合作解决未决问题，促进双边关系。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:19:12",
+   "end": "00:20:12",
+   "mid_clock": "00:19:42",
+   "topic": "海事边界谈判",
+   "viewpoint": "承认边界问题的复杂性，并强调已取得的进展。",
+   "category": "外交",
+   "frame": "vlm/frames/sLe35hPXXno/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a patterned shirt. He is standing at a podium and appears to be giving a speech.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:22:32",
+   "end": "00:24:52",
+   "mid_clock": "00:23:42",
+   "topic": "应对美国贸易政策",
+   "viewpoint": "强调与新加坡合作，制定联合策略以应对美国的贸易和技术政策。",
+   "category": "经济",
+   "frame": "vlm/frames/sLe35hPXXno/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium, and there is a podium visible in the image. There is no audience visible in the image.",
+    "person": "The main person in the image is a man wearing a patterned shirt. He is standing behind a podium, suggesting he is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

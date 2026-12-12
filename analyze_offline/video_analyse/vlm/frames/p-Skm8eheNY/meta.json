@@ -1,0 +1,136 @@
+{
+ "video_id": "p-Skm8eheNY",
+ "title": "[FULL] Keynote speech by Chinese President Xi Jinping at the APEC CEO Summit 2026",
+ "url": "https://www.youtube.com/watch?v=p-Skm8eheNY",
+ "elapsed_sec": 167.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:14:20",
+   "end": "00:15:00",
+   "mid_clock": "00:14:40",
+   "topic": "中国入世承诺",
+   "viewpoint": "中国全面履行入世承诺，促进全球发展。",
+   "category": "经济",
+   "frame": "vlm/frames/p-Skm8eheNY/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with flowers in the foreground, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Xi Jinping, the President of China. He is giving a speech at the 18th November 2026",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "18November,2026",
+     "SHENZHEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:15:00",
+   "end": "00:15:40",
+   "mid_clock": "00:15:20",
+   "topic": "多边主义",
+   "viewpoint": "中国坚持多边主义，维护全球贸易规则。",
+   "category": "外交",
+   "frame": "vlm/frames/p-Skm8eheNY/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with flowers in the foreground, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is Xi Jinping, the President of China. He is giving a speech at a podium.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "18November,2026",
+     "SHENZHEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:15:40",
+   "end": "00:16:00",
+   "mid_clock": "00:15:50",
+   "topic": "一带一路发展",
+   "viewpoint": "中国推动一带一路高质量发展，欢迎企业参与。",
+   "category": "经济",
+   "frame": "vlm/frames/p-Skm8eheNY/03.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The event appears to be the 2026th 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026",
+    "person": "2026",
+    "others": "1. **Reporter**: 1."
+   },
+   "text": {
+    "backdrop": [
+     "2026年亚太经合组织工商领导人峰会",
+     "18 November,2026",
+     "APECCEOSUMN2026",
+     "SHENZHEN,CHINA",
+     "APECCHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:16:00",
+   "end": "00:16:40",
+   "mid_clock": "00:16:20",
+   "topic": "市场开放",
+   "viewpoint": "中国将进一步降低关税，扩大市场准入。",
+   "category": "经济",
+   "frame": "vlm/frames/p-Skm8eheNY/04.jpg",
+   "ok": true,
+   "vlm_sec": 3.5,
+   "desc": {
+    "scene": "1. The event appears to be the 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026",
+    "person": "The main person in the image is not clearly identifiable in this image. The main focus is on the event taking place at the event.",
+    "others": "Other people visible include reporters and officials."
+   },
+   "text": {
+    "backdrop": [
+     "2026年亚太经合组织工商领导人峰会",
+     "18November,2026",
+     "APECCEOSUMN2026",
+     "SHENZHEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:17:20",
+   "end": "00:18:00",
+   "mid_clock": "00:17:40",
+   "topic": "改革开放",
+   "viewpoint": "中国继续改革开放，共享发展机遇。",
+   "category": "国内政治",
+   "frame": "vlm/frames/p-Skm8eheNY/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.9,
+   "desc": {
+    "scene": "1. The event appears to be the 2026th 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026",
+    "person": "2026 2026",
+    "others": "Other people visible include reporters and officials."
+   },
+   "text": {
+    "backdrop": [
+     "2026年亚太经合组织工商领导人峰会",
+     "18 November,2026",
+     "APECCEOSUMN2026",
+     "SHENZHEN,CHINA",
+     "SlANGHAiEyE"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

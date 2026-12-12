@@ -1,0 +1,72 @@
+{
+ "video_id": "o97Wb_W58wc",
+ "title": "Presiden Prabowo: Sampah Menjadi Masalah Nasional | Breaking News",
+ "url": "https://www.youtube.com/watch?v=o97Wb_W58wc",
+ "elapsed_sec": 56.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:03:08",
+   "end": "00:04:08",
+   "mid_clock": "00:03:38",
+   "topic": "领导层责任",
+   "viewpoint": "强调各级领导和机构对垃圾管理的责任",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:04:08",
+   "end": "00:04:28",
+   "mid_clock": "00:04:18",
+   "topic": "军队环境管理",
+   "viewpoint": "指示军队和警察负责清理办公场所",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:05:48",
+   "end": "00:06:48",
+   "mid_clock": "00:06:18",
+   "topic": "ASR运动",
+   "viewpoint": "宣布启动ASR运动，推动清洁和健康环境",
+   "category": "国内政治",
+   "frame": "vlm/frames/o97Wb_W58wc/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is the main subject of this image. The person is currently speaking at a podium.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "PERESMIANPABRIKPENGELOLAANSAMPAH",
+     "TERKINIPALEMBANG,SUMATRASELATAN",
+     "MENJADIENERGILISTRIK(PSEL)"
+    ],
+    "caption": [
+     "PRESIDENRESMIKANPABRIKPSELPALEMBANG",
+     "dia,danInformasiSekretariatPresiden",
+     "BREAKING",
+     "2026Bir"
+    ]
+   }
+  }
+ ]
+}

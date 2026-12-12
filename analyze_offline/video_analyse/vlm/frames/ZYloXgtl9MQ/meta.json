@@ -1,0 +1,56 @@
+{
+ "video_id": "ZYloXgtl9MQ",
+ "title": "President Trump meets with Thailand's Prime Minister Anutin Charnvirakul",
+ "url": "https://www.youtube.com/watch?v=ZYloXgtl9MQ",
+ "elapsed_sec": 72.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:42",
+   "end": "00:03:22",
+   "mid_clock": "00:03:02",
+   "topic": "贸易协议",
+   "viewpoint": "赞扬与美国达成的贸易协议，认为将促进双边贸易关系。",
+   "category": "经济",
+   "frame": "vlm/frames/ZYloXgtl9MQ/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.7,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a diplomatic or political event, possibly a diplomatic meeting or a press conference.\n2. There are two people visible in the image, seated at a table with a podium.\n3. The podium is present in the image, indicating the presence of a podium.\n4. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at a podium.",
+    "others": "1. The person on the left is wearing a dark suit and has a flag of Thailand.\n2. The person on the right is wearing a dark suit and has a red tie.\n3. The person on the left is wearing a dark suit and has a flag of Thailand.\n4. The person on the right is wearing a dark suit and has a red tie.\n5. The person on the left is wearing a dark suit and has a flag of Thailand.\n6. The person on the left is wearing a dark suit and has a flag of Thailand.\n7. The person on the left is wearing a dark suit and has a flag of Thailand.\n8. The person on the left is wearing a dark suit and has a flag of Thailand.\n9. The person on the left is wearing a dark suit and has a flag of Thailand.\n10. The person on the left is wearing a dark"
+   },
+   "text": {
+    "backdrop": [
+     "UNITEDSTATES",
+     "THAILAND"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:42",
+   "end": "00:04:02",
+   "mid_clock": "00:03:52",
+   "topic": "双边关系",
+   "viewpoint": "强调泰国与美国的长期合作关系，超越贸易和投资。",
+   "category": "外交",
+   "frame": "vlm/frames/ZYloXgtl9MQ/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "2 people are visible in the image, and there are cameras present.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at a podium.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "UNITEDSTATES",
+     "THAILAND"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

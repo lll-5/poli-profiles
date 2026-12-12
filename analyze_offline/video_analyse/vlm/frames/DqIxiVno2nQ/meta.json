@@ -1,0 +1,29 @@
+{
+ "video_id": "DqIxiVno2nQ",
+ "title": "WATCH: Hong Kong leader speaks at Apec CEO summit",
+ "url": "https://www.youtube.com/watch?v=DqIxiVno2nQ",
+ "elapsed_sec": 10.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:59:40",
+   "end": "01:14:40",
+   "mid_clock": "01:07:10",
+   "topic": "大湾区经济一体化",
+   "viewpoint": "李嘉诚提出要通过大湾区的标准和政策，推动区域经济一体化，促进与APEC地区的合作与发展。",
+   "category": "经济",
+   "frame": "vlm/frames/DqIxiVno2nQ/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that this is likely a formal event, possibly a conference or seminar.\n2. There is no visible audience in the image, so it's unclear if there is an audience.",
+    "person": "董明珠 (Dong Mingzhuang)",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

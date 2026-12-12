@@ -1,0 +1,80 @@
+{
+ "video_id": "MtTnGlv_aMg",
+ "title": "John Lee outlines five key takeaways from Hong Kong SAR's APEC participation",
+ "url": "https://www.youtube.com/watch?v=MtTnGlv_aMg",
+ "elapsed_sec": 52.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:00",
+   "end": "00:00:40",
+   "mid_clock": "00:00:20",
+   "topic": "支持国家举办APEC会议",
+   "viewpoint": "Hong Kong actively participated in and supported the country's successful hosting of the APEC meeting.",
+   "category": "外交",
+   "frame": "vlm/frames/MtTnGlv_aMg/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a man in a formal suit, suggesting a formal event.\n2. The image does not provide enough information to determine if there is a podium or if there is an audience.",
+    "person": "The main person in the image is a man in a suit. He appears to be giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:00:40",
+   "end": "00:01:00",
+   "mid_clock": "00:00:50",
+   "topic": "会晤东盟领导人",
+   "viewpoint": "Met with five ASEAN leaders to consolidate relations.",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:01:00",
+   "end": "00:01:20",
+   "mid_clock": "00:01:10",
+   "topic": "探索新兴市场",
+   "viewpoint": "Hong Kong is expanding its economic and trade network, focusing on emerging markets.",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:01:20",
+   "end": "00:01:36",
+   "mid_clock": "00:01:28",
+   "topic": "大湾区故事",
+   "viewpoint": "Showcased the strengths of the Greater Bay Area through successful APEC hosting.",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

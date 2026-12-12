@@ -1,0 +1,122 @@
+{
+ "video_id": "UkopMe4-PVM",
+ "title": "Keiko Fujimori brinda entrevista exclusiva a la televisión china CCTV tras participar en APEC 2026",
+ "url": "https://www.youtube.com/watch?v=UkopMe4-PVM",
+ "elapsed_sec": 57.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:42",
+   "end": "00:01:22",
+   "mid_clock": "00:01:02",
+   "topic": "APEC的重要性",
+   "viewpoint": "强调APEC对秘鲁的经济机会",
+   "category": "经济",
+   "frame": "vlm/frames/UkopMe4-PVM/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: \n2. The answer is: \n3. The answer is: \n4. The answer is: \n5. The answer is: \n6. The answer is: \n7. The answer is: \n8. The answer is: \n9. The answer is: \n10. The answer is: \n11. The answer is: \n12. The answer is: \n13. The answer is: \n14. The answer is: \n15. The answer is: \n16. The answer is: \n17. The answer is: \n18. The answer is: \n19. The answer is: \n20. The answer is: \n21. The answer is: \n22. The answer is: \n23. The answer is: \n24.",
+    "person": "藤原 康子",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "KEIKO FUJIMORI-PRESIDENTADELA REPUBLICA",
+     "Noticias"
+    ],
+    "caption": [
+     "MANDATARIADESTACOPARTICIPACIONENAPEC2026",
+     "CENTRAL",
+     "19:11",
+     "HORA"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:22",
+   "end": "00:02:02",
+   "mid_clock": "00:01:42",
+   "topic": "秘鲁-中国关系",
+   "viewpoint": "强调秘鲁与中国的双边关系和FTA优化",
+   "category": "外交",
+   "frame": "vlm/frames/UkopMe4-PVM/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.5,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is an audience visible in the image.",
+    "person": "The main person in the image is Xi Jinping, the President of China. He is currently speaking at a press conference.",
+    "others": "Other people visible: 1. [Name] 2. [Name] 3. [Name] 4. [Name] 5. [Name] 6. [Name] 7. [Name] 8. [Name] 9. [Name] 10. [Name] 11. [Name] 12. [Name] 13. [Name] 14. [Name] 15. [Name] 16. [Name] 17. [Name] 18. [Name] 19. [Name] 20. [Name] 21. [Name] 22. [Name] 23. [Name] 24. [Name] 25. [Name] 25. [Name] 26. [Name] 27. [Name] 28. [Name] 29"
+   },
+   "text": {
+    "backdrop": [
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTAFUJIMORI ENENTREVISTAPARACCTV",
+     "CENTRAL",
+     "19:12",
+     "HORA"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:42",
+   "end": "00:04:22",
+   "mid_clock": "00:04:02",
+   "topic": "深圳的发展",
+   "viewpoint": "赞赏深圳的技术和规划",
+   "category": "经济",
+   "frame": "vlm/frames/UkopMe4-PVM/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is the woman in the foreground. She is currently seated and facing the camera.",
+    "others": "Other people are not visibly present in the image. The image focuses solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTAFUJIMORI EN ENTREVISTAPARACCTV",
+     "CENTRAL",
+     "19:14",
+     "HORA"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:04:22",
+   "end": "00:04:36",
+   "mid_clock": "00:04:29",
+   "topic": "秘鲁的合作承诺",
+   "viewpoint": "重申秘鲁与中国的合作",
+   "category": "外交",
+   "frame": "vlm/frames/UkopMe4-PVM/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is an audience.\n3. The image does not provide enough information to determine the presence of an audience.",
+    "person": "The main person in the image is not clearly identifiable in the image. The image does not provide enough detail to identify the person.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "COSCO SHIPPING",
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTAFUJIMORIENENTREVISTAPARACCTV",
+     "CENTRAL",
+     "19:15",
+     "HORA"
+    ]
+   }
+  }
+ ]
+}

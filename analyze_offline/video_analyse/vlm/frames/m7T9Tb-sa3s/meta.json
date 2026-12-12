@@ -1,0 +1,242 @@
+{
+ "video_id": "m7T9Tb-sa3s",
+ "title": "Trump speaks at ASEAN summit dinner, touts AI accomplishments",
+ "url": "https://www.youtube.com/watch?v=m7T9Tb-sa3s",
+ "elapsed_sec": 174.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:20",
+   "end": "00:01:40",
+   "mid_clock": "00:01:30",
+   "topic": "美国对东南亚承诺",
+   "viewpoint": "美国对东南亚的成功、主权和繁荣承诺",
+   "category": "外交",
+   "frame": "vlm/frames/m7T9Tb-sa3s/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live news broadcast, as indicated by the \"Live\" text in the top left corner. There is a podium in the image, and there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the ASEAN Summit Dinner.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PRESIDENTTRUMPATTENDSASEANSUMMITDINNER",
+     "TRUMP TRAVELSTOAS",
+     "VANCOUVER3UTAH2F",
+     "LIVENOWFROMFOX"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:40",
+   "end": "00:02:20",
+   "mid_clock": "00:02:00",
+   "topic": "历史性的和平协议",
+   "viewpoint": "推动柬埔寨和泰国之间的和平协议，实现停火",
+   "category": "军事",
+   "frame": "vlm/frames/m7T9Tb-sa3s/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a press conference or a press conference.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the ASEAN Summit Dinner.",
+    "others": "1. No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PRESIDENTTRUMPATTENDSASEANSUMMITDINNER",
+     "HUGEAIRPASSENGERBACKLOGS ACROSS",
+     "LETEAIRTRAFFICOVERHAUL",
+     "LIVENOWFROMFOX"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:20",
+   "end": "00:02:40",
+   "mid_clock": "00:02:30",
+   "topic": "维持停火协议",
+   "viewpoint": "致力于维护和平协议的停火",
+   "category": "安全",
+   "frame": "vlm/frames/m7T9Tb-sa3s/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a press conference or a press conference.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the ASEAN Summit Dinner.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NATIONWIDEOUTAGE AFFECTS MAJORUS BANKS,CAUSES",
+     "PRESIDENTTRUMPATTENDSASEANSUMMITDINNER",
+     "LIVENOWFROMFOX",
+     "7:50AIMET"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:40",
+   "end": "00:03:20",
+   "mid_clock": "00:03:00",
+   "topic": "经济关系加强",
+   "viewpoint": "加强与东南亚国家的经济关系",
+   "category": "经济",
+   "frame": "vlm/frames/m7T9Tb-sa3s/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live news broadcast, as indicated by the \"NOW\" logo in the bottom left corner of the image.\n2. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at the ASEAN Summit.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "TOFACENEWMURDERTRIALINMARCH2027AFTERHUNGJURY",
+     "PRESIDENTTRUMPATTENDSASEANSUMMITDINNER",
+     "LIVENOWFROMFOX",
+     "4:56AMPT"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:03:20",
+   "end": "00:04:00",
+   "mid_clock": "00:03:40",
+   "topic": "贸易协议",
+   "viewpoint": "与东南亚国家签订新的贸易协议",
+   "category": "经济",
+   "frame": "vlm/frames/m7T9Tb-sa3s/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a dinner or a formal event, as indicated by the presence of a podium and a podium with a microphone, suggesting a speech or presentation. The presence of a podium suggests a podium.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the ASEAN Summit Dinner.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PRESIDENTTRUMPATTENDSASEANSUMMITDINNER",
+     "PARTLYCLOUDY35°",
+     "LIVENOWFROMFOX",
+     "CURRENTTEMPS"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:04:00",
+   "end": "00:04:40",
+   "mid_clock": "00:04:20",
+   "topic": "能源出口",
+   "viewpoint": "出口大量美国能源以确保区域安全",
+   "category": "经济",
+   "frame": "vlm/frames/m7T9Tb-sa3s/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a press conference or a press conference.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the ASEAN Summit Dinner.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PRESIDENTTRUMPATTENDSASEANSUMMITDINNER",
+     "PARTLYCLOUDY53°",
+     "LIVENOWFROMFOX",
+     "NEW YORKCITY"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:04:40",
+   "end": "00:05:40",
+   "mid_clock": "00:05:10",
+   "topic": "超级智能发展",
+   "viewpoint": "领导世界超级智能技术发展",
+   "category": "经济",
+   "frame": "vlm/frames/m7T9Tb-sa3s/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a live news broadcast, as indicated by the \"NOW\" logo in the bottom left corner of the image.\n2. There is a podium visible in the image, indicating the podium.\n3. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the ASEAN Summit Dinner.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PRESIDENTTRUMPATTENDSASEANSUMMITDINNER",
+     "NFL:LA CHARGERS",
+     "LIVENOWFROMFOX",
+     "BALTIMORE 20F"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:07:00",
+   "end": "00:08:00",
+   "mid_clock": "00:07:30",
+   "topic": "军事实力",
+   "viewpoint": "美国拥有世界上最强大的军事力量",
+   "category": "军事",
+   "frame": "vlm/frames/m7T9Tb-sa3s/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a press conference or a press conference.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at the ASEAN Summit Dinner.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PRESIDENTTRUMPATTENDSASEANSUMMITDINNER",
+     "LIVENOWFROMFOX",
+     "CURRENTTEMPS",
+     "OVERCAST57°"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:08:00",
+   "end": "00:08:40",
+   "mid_clock": "00:08:20",
+   "topic": "防务合作",
+   "viewpoint": "加强与印尼和菲律宾的防务合作",
+   "category": "军事",
+   "frame": "vlm/frames/m7T9Tb-sa3s/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live news broadcast, as indicated by the \"NOW\" logo in the bottom left corner of the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the ASEAN Summit Dinner.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PRESIDENTTRUMPATTENDSASEANSUMMITDINNER",
+     "PARTLYCLOUDY46°",
+     "LIVENOWFROMFOX",
+     "SAN FRANCISCO"
+    ]
+   }
+  }
+ ]
+}

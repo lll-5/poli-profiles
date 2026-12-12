@@ -1,0 +1,239 @@
+{
+ "video_id": "Qj6hC6KUX-M",
+ "title": "Prime Minister Hon. Anthony Albanese MP | Press Conference | 10/11/2026",
+ "url": "https://www.youtube.com/watch?v=Qj6hC6KUX-M",
+ "elapsed_sec": 114.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:29",
+   "end": "00:02:29",
+   "mid_clock": "00:01:59",
+   "topic": "AI安全保护",
+   "viewpoint": "推出强制性AI安全保护措施，包括风险管理和报告要求。",
+   "category": "安全",
+   "frame": "vlm/frames/Qj6hC6KUX-M/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, suggesting a formal event or speech. There is a podium visible in the image, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing in front of the Australian flag. He is standing in front of the Australian flag.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:09",
+   "end": "00:04:09",
+   "mid_clock": "00:03:39",
+   "topic": "快速审查报告",
+   "viewpoint": "接受所有快速审查报告的建议，以提高AI安全和问责。",
+   "category": "安全",
+   "frame": "vlm/frames/Qj6hC6KUX-M/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, suggesting a podium. 2. There is no visible audience in the image. 3. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing in front of the Australian flag. He is standing in front of the Australian flag.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:07:09",
+   "end": "00:07:49",
+   "mid_clock": "00:07:29",
+   "topic": "政府机构协调",
+   "viewpoint": "加强政府机构之间的协调以应对AI事件。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Qj6hC6KUX-M/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows two men standing side by side.\n2. There is no podium visible in the image.\n3. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is the man in the foreground. He appears to be giving a speech or presentation, as he is standing at a podium with a microphone in hand.",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:12:09",
+   "end": "00:13:09",
+   "mid_clock": "00:12:39",
+   "topic": "中国AI公司限制",
+   "viewpoint": "将对中国AI公司在澳大利亚的运营实施限制。",
+   "category": "外交",
+   "frame": "vlm/frames/Qj6hC6KUX-M/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is gesturing with his right hand.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:14:29",
+   "end": "00:15:09",
+   "mid_clock": "00:14:49",
+   "topic": "国家安全报告发布",
+   "viewpoint": "确保国家安全利益得到保护，并发布相关报告。",
+   "category": "安全",
+   "frame": "vlm/frames/Qj6hC6KUX-M/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.6,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is speaking into a microphone.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:16:49",
+   "end": "00:17:49",
+   "mid_clock": "00:17:19",
+   "topic": "NVIDIA事件回应",
+   "viewpoint": "认真对待严重指控，进行适当调查。",
+   "category": "安全",
+   "frame": "vlm/frames/Qj6hC6KUX-M/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing in front of the Australian flag. He is standing in front of the Australian flag.",
+    "others": "No, there are no other people visible in the image. The focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:21:09",
+   "end": "00:21:49",
+   "mid_clock": "00:21:29",
+   "topic": "政府关注生活成本",
+   "viewpoint": "政府每天关注如何改善民众生活成本。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Qj6hC6KUX-M/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, suggesting a podium. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing in front of the Australian flag. He is speaking into a microphone.",
+    "others": "There are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:22:49",
+   "end": "00:23:09",
+   "mid_clock": "00:22:59",
+   "topic": "技术使用决策",
+   "viewpoint": "澳大利亚率先对政府设备使用深度求取技术做出决策。",
+   "category": "安全",
+   "frame": "vlm/frames/Qj6hC6KUX-M/08.jpg",
+   "ok": true,
+   "vlm_sec": 3.4,
+   "desc": {
+    "scene": "1. The image shows a formal event, likely a political or governmental event, as indicated by the presence of the Australian flag. There are two people visible in the image, with one person in the foreground and another person in the background. There is no podium visible, and no audience is visible in the image.",
+    "person": "The main person in the image is the man in the foreground. He appears to be giving a speech or presentation, as he is gesturing with his right hand.",
+    "others": "1. The person visible in the image is the main speaker.\n2. The other person visible is the man standing next to the main speaker.\n3. The other person visible is the man standing next to the main speaker.\n4. The other person visible is the man standing next to the main speaker.\n5. The other person visible is the man standing next to the main speaker.\n6. The other person visible is the man standing next to the main speaker.\n7. The other person visible is the man standing next to the main speaker.\n8. The other person visible is the man standing next to the main speaker.\n9. The other person visible is the man standing next to the main speaker.\n10. The other person visible is the man standing next to the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:25:09",
+   "end": "00:25:49",
+   "mid_clock": "00:25:29",
+   "topic": "投资防务和关键矿物",
+   "viewpoint": "讨论投资于防务和关键矿物事业。",
+   "category": "军事",
+   "frame": "vlm/frames/Qj6hC6KUX-M/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a microphone, suggesting a formal event or speech. There is a podium visible in the image, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing in front of the Australian flag. He is standing in front of the Australian flag.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:26:09",
+   "end": "00:26:29",
+   "mid_clock": "00:26:19",
+   "topic": "霍尔木兹海峡的关闭",
+   "viewpoint": "强调了霍尔木兹海峡关闭对经济、环境和国家安全的影响。",
+   "category": "安全",
+   "frame": "vlm/frames/Qj6hC6KUX-M/10.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is giving a thumbs up.",
+    "others": "No, there are no other people visible in the image. The focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:26:29",
+   "end": "00:28:09",
+   "mid_clock": "00:27:19",
+   "topic": "区域合作与安全",
+   "viewpoint": "通过与ASEAN和Quad的合作促进区域安全。",
+   "category": "外交",
+   "frame": "vlm/frames/Qj6hC6KUX-M/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is speaking and gesturing with his hand.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

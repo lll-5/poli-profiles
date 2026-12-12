@@ -1,0 +1,32 @@
+{
+ "video_id": "Iyzm4l8CE4A",
+ "title": "A Message from Mark Carney – 2027 Charlemagne Prize Laureate",
+ "url": "https://www.youtube.com/watch?v=Iyzm4l8CE4A",
+ "elapsed_sec": 22.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:22",
+   "end": "00:01:42",
+   "mid_clock": "00:01:32",
+   "topic": "加拿大-欧盟合作",
+   "viewpoint": "加拿大选择与欧盟合作以增强主权和能力。",
+   "category": "外交",
+   "frame": "vlm/frames/Iyzm4l8CE4A/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image depicts a person sitting at a desk, but there is no podium visible. The person is not visibly interacting with an audience, and there is no podium visible. The answer is: 1.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a desk in a formal setting, possibly in a professional setting, possibly in a home office setting. The man appears to be giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "with whom we share histories, values, and interests.",
+     "and we look first to Europe,"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "video_id": "JJ2dBpIthng",
+ "title": "LIVE | Putin Holds Press Conference After Trump-Xi-Putin Trilateral Talks at APEC Summit in China",
+ "url": "https://www.youtube.com/watch?v=JJ2dBpIthng",
+ "elapsed_sec": 154.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:03:36",
+   "end": "00:04:16",
+   "mid_clock": "00:03:56",
+   "topic": "联合国改革",
+   "viewpoint": "讨论了联合国改革的可能性，涉及联合国安理会常任理事国的角色。",
+   "category": "外交",
+   "frame": "vlm/frames/JJ2dBpIthng/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing behind a podium with a microphone, indicating that he is likely delivering a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:04:16",
+   "end": "00:04:56",
+   "mid_clock": "00:04:36",
+   "topic": "核武器不扩散",
+   "viewpoint": "讨论了防止核武器扩散和销毁的问题。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:04:56",
+   "end": "00:05:16",
+   "mid_clock": "00:05:06",
+   "topic": "国际刑事法院批评",
+   "viewpoint": "指出国际刑事法院超越了其职权，做出政治决策。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:24:56",
+   "end": "00:25:56",
+   "mid_clock": "00:25:26",
+   "topic": "克里米亚大桥攻击",
+   "viewpoint": "强调克里米亚大桥是和平目标，反对其被用于军事用途。",
+   "category": "安全",
+   "frame": "vlm/frames/JJ2dBpIthng/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a political or official event, as indicated by the Russian flag in the background. There are 1.",
+    "person": "The main person in the image is a man who is standing at a podium, likely delivering a speech or presentation. He is standing behind a podium, suggesting that he is giving a speech or presentation.",
+    "others": "2"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:25:56",
+   "end": "00:26:36",
+   "mid_clock": "00:26:16",
+   "topic": "回应攻击",
+   "viewpoint": "俄罗斯的回应行动对对方造成更大伤害。",
+   "category": "军事",
+   "frame": "vlm/frames/JJ2dBpIthng/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image, so the audience is not visible in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium with a microphone, suggesting he is giving a speech or a presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:29:16",
+   "end": "00:29:56",
+   "mid_clock": "00:29:36",
+   "topic": "国际制裁",
+   "viewpoint": "制裁违反国际法，影响加剧。",
+   "category": "经济",
+   "frame": "vlm/frames/JJ2dBpIthng/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or official event, as indicated by the presence of national flags and the formal attire of the person in the image. There is only one person visible in the image, and no audience is visible in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium with a microphone, suggesting he is giving a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:31:36",
+   "end": "00:31:56",
+   "mid_clock": "00:31:46",
+   "topic": "领土问题",
+   "viewpoint": "俄罗斯不会在领土问题上妥协。",
+   "category": "安全",
+   "frame": "vlm/frames/JJ2dBpIthng/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing behind a podium with a microphone, indicating that he is likely delivering a speech or addressing an audience.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:33:36",
+   "end": "00:34:36",
+   "mid_clock": "00:34:06",
+   "topic": "欧洲关系",
+   "viewpoint": "俄罗斯未破坏与欧洲关系，希望通过对话解决问题。",
+   "category": "外交",
+   "frame": "vlm/frames/JJ2dBpIthng/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the presence of national flags and the formal attire of the person in the image. There is only one person visible in the image, and there are no other people or objects in the image.",
+    "person": "The main person in the image is a political figure who is currently giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:40:56",
+   "end": "00:43:16",
+   "mid_clock": "00:42:06",
+   "topic": "乌克兰冲突",
+   "viewpoint": "中国希望结束冲突，讨论妥协方案。",
+   "category": "外交",
+   "frame": "vlm/frames/JJ2dBpIthng/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a press conference or official event. There is a podium in the image, and there is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing at a podium with a microphone, suggesting that he is delivering a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:48:56",
+   "end": "00:50:16",
+   "mid_clock": "00:49:36",
+   "topic": "WTO规则",
+   "viewpoint": "国际贸易规则已被忽视，需改革",
+   "category": "经济",
+   "frame": "vlm/frames/JJ2dBpIthng/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the presence of national flags and the podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing behind a podium with microphones, indicating a formal event or speech.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

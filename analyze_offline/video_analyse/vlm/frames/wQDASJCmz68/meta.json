@@ -1,0 +1,60 @@
+{
+ "video_id": "wQDASJCmz68",
+ "title": "FULL PRESSER: Thailand, Malaysia PMs Discuss Border Security, Energy Deals & ASEAN Cooperation |AC1B",
+ "url": "https://www.youtube.com/watch?v=wQDASJCmz68",
+ "elapsed_sec": 27.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:03",
+   "end": "00:01:43",
+   "mid_clock": "00:01:23",
+   "topic": "泰国-柬埔寨关系",
+   "viewpoint": "感谢马来西亚主持会议，泰国愿与柬埔寨直接解决问题。",
+   "category": "外交",
+   "frame": "vlm/frames/wQDASJCmz68/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "Anwar Ibrahim",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Malaysia's Anwar Ibrahim Meets Thailand's DRM"
+    ],
+    "caption": [
+     "Anutin for Bilateral Talks in Bangkok",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:43",
+   "end": "00:02:03",
+   "mid_clock": "00:01:53",
+   "topic": "区域和平与繁荣",
+   "viewpoint": "将继续为人民带来实实在在的好处，促进地区和平与繁荣。",
+   "category": "外交",
+   "frame": "vlm/frames/wQDASJCmz68/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "Anwar Ibrahim",
+    "others": "There are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Malaysia's Anwar Ibrahim Meets Thailand's DRM"
+    ],
+    "caption": [
+     "Anutin for Bilateral Talks in Bangkok",
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

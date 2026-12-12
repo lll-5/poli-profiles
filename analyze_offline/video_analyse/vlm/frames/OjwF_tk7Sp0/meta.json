@@ -1,0 +1,31 @@
+{
+ "video_id": "OjwF_tk7Sp0",
+ "title": "It's appropriate to share stage with PM Modi? Watch! Canadian Prime Minister Mark Carney’s reply",
+ "url": "https://www.youtube.com/watch?v=OjwF_tk7Sp0",
+ "elapsed_sec": 18.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:41",
+   "end": "00:01:21",
+   "mid_clock": "00:01:01",
+   "topic": "加拿大-印度贸易关系",
+   "viewpoint": "加拿大和印度正在通过贸易和技术合作建设关系，以增强加拿大的主权和实力。",
+   "category": "外交",
+   "frame": "vlm/frames/OjwF_tk7Sp0/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that the person is likely giving a speech or presentation at a podium. There is one person visible in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing behind a podium, gesturing with his hands.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:CBCVIAREUTERS"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

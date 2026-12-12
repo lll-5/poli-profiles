@@ -1,0 +1,302 @@
+{
+ "video_id": "AtrRQ0cvA0Q",
+ "title": "Conferencia de prensa matutina en vivo. Viernes 04 de diciembre 2026 | Presidenta Claudia Sheinbaum",
+ "url": "https://www.youtube.com/watch?v=AtrRQ0cvA0Q",
+ "elapsed_sec": 178.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:22:08",
+   "end": "00:24:08",
+   "mid_clock": "00:23:08",
+   "topic": "文化遗产回收",
+   "viewpoint": "墨西哥政府致力于通过外交途径回收文化遗产，强调不谈判直接回收。",
+   "category": "外交",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or cameras.",
+    "person": "The main person in the image is a woman who is standing at a podium. She is speaking at a podium.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Margarita"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:24:08",
+   "end": "00:25:28",
+   "mid_clock": "00:24:48",
+   "topic": "与哥伦比亚关系",
+   "viewpoint": "墨西哥政府确认接受哥伦比亚和秘鲁大使的证书，维持正常外交关系。",
+   "category": "外交",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/02.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is an audience.",
+    "person": "The main person in the image is a woman. She is standing in the center of the image, facing away from the camera, and she appears to be giving a speech or presentation.",
+    "others": "Other people visible: 1. Reporter: 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39. 40. 40. 41. 41. 42. 42. 43. 43. 44. 44. 45. 45. 46. 46. 47. 47. 48. 48. 49."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:26:28",
+   "end": "00:29:48",
+   "mid_clock": "00:28:08",
+   "topic": "透明度机制",
+   "viewpoint": "政府通过法律机构和透明度机制帮助公民了解官员不当行为，确保公正选举。",
+   "category": "国内政治",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/03.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with the Mexican coat of arms, indicating a governmental or official event. There is one person visible in the image, and there is no audience.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image provided."
+   },
+   "text": {
+    "backdrop": [
+     "Margarita"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:30:28",
+   "end": "00:34:28",
+   "mid_clock": "00:32:28",
+   "topic": "外国投资分布",
+   "viewpoint": "解释外国投资集中于特定州是由于历史、基础设施和生产链，而非政府影响。",
+   "category": "经济",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican coat of arms, indicating a governmental or official event. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with the Mexican coat of arms.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:34:48",
+   "end": "00:42:48",
+   "mid_clock": "00:38:48",
+   "topic": "反腐调查与逮捕",
+   "viewpoint": "说明反腐行动基于投诉和司法程序，强调公正调查和透明度。",
+   "category": "安全",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press conference-like event. 2. There is a podium in the image. 3. There is an audience.",
+    "person": "The main person in the image is a woman who is standing at a podium. She is speaking at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Conferencia",
+     "del Pueblo"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:46:28",
+   "end": "00:49:48",
+   "mid_clock": "00:48:08",
+   "topic": "USMCA续签与关税谈判",
+   "viewpoint": "Mexico is negotiating a bilateral agreement on tariffs with the US, separate from USMCA which is up for review.",
+   "category": "外交",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/06.jpg",
+   "ok": true,
+   "vlm_sec": 2.3,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican coat of arms, indicating a governmental or governmental event. There is one person visible in the image, and there is no audience.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "1. The main speaker is the main speaker of the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "Margarita"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:53:48",
+   "end": "00:55:48",
+   "mid_clock": "00:54:48",
+   "topic": "文化认同与民族自豪感",
+   "viewpoint": "强调墨西哥文化的伟大和历史上的抵抗，提升民族自豪感。",
+   "category": "国内政治",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican coat of arms, indicating a governmental or official event. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a podium.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "01:04:28",
+   "end": "01:07:48",
+   "mid_clock": "01:06:08",
+   "topic": "文化遗产保护",
+   "viewpoint": "提出了改革法律，强化文化遗产保护机构的权力，禁止历史遗物的永久出口。",
+   "category": "国内政治",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with the Mexican flag in the background, indicating a formal event, likely a political or governmental event. There is one person visible in the image, and no audience is visible in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting that he is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "01:07:48",
+   "end": "01:09:48",
+   "mid_clock": "01:08:48",
+   "topic": "文化遗产回收",
+   "viewpoint": "墨西哥通过法律手段成功阻止了在法国和美国的拍卖，并得到了DEA的支持。",
+   "category": "外交",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "1. The main speaker at the podium.\n2. The inset image shows another person who appears in the inset image."
+   },
+   "text": {
+    "backdrop": [
+     "Conferencia",
+     "del Pueblo",
+     "ciudad de"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "01:17:48",
+   "end": "01:19:08",
+   "mid_clock": "01:18:28",
+   "topic": "经济增长与减贫",
+   "viewpoint": "政府的政策导致了经济增长和贫困减少，OECD预测墨西哥经济增长2%。",
+   "category": "经济",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press conference-like event, as indicated by the podium and the presence of a podium.",
+    "person": "The main person in the image is a woman who is standing at a podium. She is speaking at a podium.",
+    "others": "Other people are not visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Conferencia",
+     "delPueblo",
+     "Ciudad de"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "01:19:48",
+   "end": "01:22:48",
+   "mid_clock": "01:21:18",
+   "topic": "动物保护法制定",
+   "viewpoint": "政府与社会组织合作，推进动物保护法的制定，强调立法进程和成就。",
+   "category": "国内政治",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the scene. There is an audience visible in the image.",
+    "person": "The main person in the image is the person in the foreground of the image. The person is currently signing.",
+    "others": "Other people are visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "01:28:28",
+   "end": "01:31:48",
+   "mid_clock": "01:30:08",
+   "topic": "经济增长预测",
+   "viewpoint": "墨西哥经济增长预计为2%，得益于公共工程和电子产品出口。",
+   "category": "经济",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican coat of arms, indicating a formal event. There is one person visible in the image.",
+    "person": "2026",
+    "others": "1. The main speaker is the main speaker in the image.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Margarita"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "01:34:08",
+   "end": "01:34:28",
+   "mid_clock": "01:34:18",
+   "topic": "支持本地工匠",
+   "viewpoint": "Claudia Sheinbaum强调了支持本地工匠和文化传承的重要性，认为这有助于展示墨西哥的文化和身份。",
+   "category": "国内政治",
+   "frame": "vlm/frames/AtrRQ0cvA0Q/13.jpg",
+   "ok": true,
+   "vlm_sec": 2.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No.",
+    "person": "The main person in the image is a man who appears to be sitting down. He is sitting on a bench in a garden setting. He is wearing a white shirt and black pants.",
+    "others": "1. The main speaker is the main speaker of the image, who is the main speaker of the image.\n2. The other people are not visible in the image, so there are no other people visible in the image.\n3. The main speaker of the image, the main speaker of the image.\n4. The other people are not visible in the image, so there are no other people visible in the image, so there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "Pues yo creo que el beneficio, primero,"
+    ]
+   }
+  }
+ ]
+}

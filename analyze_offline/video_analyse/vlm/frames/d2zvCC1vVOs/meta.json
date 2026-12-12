@@ -1,0 +1,31 @@
+{
+ "video_id": "d2zvCC1vVOs",
+ "title": "Keiko Fujimori dió un Mensaje a la Nación al cumplir sus primeros 100 días de Gobierno ",
+ "url": "https://www.youtube.com/watch?v=d2zvCC1vVOs",
+ "elapsed_sec": 13.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:42",
+   "end": "00:03:22",
+   "mid_clock": "00:03:02",
+   "topic": "政府承诺",
+   "viewpoint": "重申了对国家的承诺，强调政府的工作方式和责任。",
+   "category": "国内政治",
+   "frame": "vlm/frames/d2zvCC1vVOs/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium.\n2. There is an audience visible in the background, suggesting the presence of an audience.",
+    "person": "The main person in the image is the woman on the left side of the image. She appears to be giving a speech or presentation, as she is standing behind a podium with a microphone.",
+    "others": "Other people are not visible in the image. The image focuses solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "K.FUJIMR"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "video_id": "Kr9hH0wASU4",
+ "title": "🔴  LIVE | Republic of Korea President Lee Jae-myung Addresses APEC CEO Summit 2026 in Shenzhen",
+ "url": "https://www.youtube.com/watch?v=Kr9hH0wASU4",
+ "elapsed_sec": 31.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:03:23",
+   "end": "00:04:23",
+   "mid_clock": "00:03:53",
+   "topic": "APEC合作优先事项",
+   "viewpoint": "强调开放性、创新和合作以应对挑战。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:05:03",
+   "end": "00:06:03",
+   "mid_clock": "00:05:33",
+   "topic": "AI技术合作",
+   "viewpoint": "推动AI技术在制造业的应用，促进经济增长。",
+   "category": "经济",
+   "frame": "vlm/frames/Kr9hH0wASU4/02.jpg",
+   "ok": true,
+   "vlm_sec": 3.5,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is wearing a suit and tie and is standing behind a podium.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:07:43",
+   "end": "00:08:23",
+   "mid_clock": "00:08:03",
+   "topic": "供应链合作",
+   "viewpoint": "加强供应链风险管理和关键资源的稳定供应。",
+   "category": "安全",
+   "frame": "vlm/frames/Kr9hH0wASU4/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "2022",
+    "person": "The main person in the image is a man who appears to be giving a speech at an event. The man is standing at a podium with a microphone, suggesting he is delivering a speech at an event. The man appears to be addressing an audience at an event.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "APECCEOSUMMIT2026",
+     "2026年亚太经合组织",
+     "APECCHINA",
+     "工商领导人峰会"
+    ]
+   }
+  }
+ ]
+}

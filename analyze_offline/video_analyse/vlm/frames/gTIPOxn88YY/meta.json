@@ -1,0 +1,33 @@
+{
+ "video_id": "gTIPOxn88YY",
+ "title": "South Korea's Lee Jae Myung Pushes $300 Billion Trade, AI Alliance With ASEAN At Manila Summit",
+ "url": "https://www.youtube.com/watch?v=gTIPOxn88YY",
+ "elapsed_sec": 12.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:03",
+   "end": "00:00:53",
+   "mid_clock": "00:00:28",
+   "topic": "支持ASEAN中心地位",
+   "viewpoint": "Lee Jae Myung重申韩国对ASEAN中心地位的支持，并将继续推动开放区域合作。",
+   "category": "外交",
+   "frame": "vlm/frames/gTIPOxn88YY/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with the text \"REPUBLIC OF KOREAST",
+    "person": "The main person in the image is a man wearing a suit and tie, seated at a podium with a microphone in front of him. He appears to be giving a speech or presentation.",
+    "others": "1. Yes, there are other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOUTH KOREA EYES S300",
+     "BILLIONASEANDEAL",
+     "REPUBLICOFKOREA"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

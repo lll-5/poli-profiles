@@ -1,0 +1,866 @@
+{
+ "video_id": "nlHIdAK7tfM",
+ "title": "President Trump addresses the Reagan National Defense Forum",
+ "url": "https://www.youtube.com/watch?v=nlHIdAK7tfM",
+ "elapsed_sec": 660.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:05:07",
+   "end": "00:05:47",
+   "mid_clock": "00:05:27",
+   "topic": "部署美国力量",
+   "viewpoint": "特朗普表示将在必要领域部署美国力量。",
+   "category": "军事",
+   "frame": "vlm/frames/nlHIdAK7tfM/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or seminar, as indicated by the podium and the presence of a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATIONLCRRG",
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAI",
+     "REAGAN NATIONAL",
+     "PEAGANNATIONAL"
+    ],
+    "caption": [
+     "TRUMP: AMERICA NOT A NATION IN DECLINE ANY LONGER",
+     "THEINGRAHAM",
+     "ONLORE",
+     "4:35PT"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:06:27",
+   "end": "00:06:47",
+   "mid_clock": "00:06:37",
+   "topic": "威胁应对政策",
+   "viewpoint": "特朗普表示对威胁采取强硬立场。",
+   "category": "安全",
+   "frame": "vlm/frames/nlHIdAK7tfM/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating the presence of a podium.\n2. There is no visible audience in the image.",
+    "person": "Donald Trump is the main person in this image. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUMDATIONLOR",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "NOW: TRUMP SPEAKS AT THE REAGAN NATL DEFENSE FORUM",
+     "THEINGRAHAM",
+     "channel",
+     "ONLORG"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:07:07",
+   "end": "00:07:47",
+   "mid_clock": "00:07:27",
+   "topic": "伊朗核问题",
+   "viewpoint": "特朗普誓言防止伊朗拥有核武器。",
+   "category": "安全",
+   "frame": "vlm/frames/nlHIdAK7tfM/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press event, as indicated by the text \"REAGANATIONAL DEFENSE FORUM\" in the background. There is a podium, but no audience is visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGAMFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "SIMIVALLEY,CA",
+     "LIVEI4:37PMPT"
+    ],
+    "caption": [
+     "TRUMP: WE WIN, THEY LOSE... THEY WILL NEVER WIN",
+     "THEINGRAHAM",
+     "channel",
+     "ANGLE"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:08:27",
+   "end": "00:08:47",
+   "mid_clock": "00:08:37",
+   "topic": "军事行动",
+   "viewpoint": "特朗普下令摧毁伊朗核能力。",
+   "category": "军事",
+   "frame": "vlm/frames/nlHIdAK7tfM/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press event, as indicated by the text \"REAGANATIONAL DEFENSE FORUM\" in the background. There is a podium, but no audience is visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORC",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "TRUMP: IRAN WILL NEVER HAVE A NUCLEAR WEAPON",
+     "THEINGRAHAM",
+     "channel",
+     "ONLCR"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:11:07",
+   "end": "00:11:27",
+   "mid_clock": "00:11:17",
+   "topic": "经济制裁",
+   "viewpoint": "特朗普实施了严厉的经济制裁。",
+   "category": "经济",
+   "frame": "vlm/frames/nlHIdAK7tfM/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a seminar. There is a podium, and there is an audience.",
+    "person": "The main person in the image is Donald Trump, who is now giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLCRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAI",
+     "REAGAVNATIOVAI",
+     "REAGANNATIONAL"
+    ],
+    "caption": [
+     "TRUMP: MY DUTY IS TO DEFEND AMERICA",
+     "FOXNEWSALERT",
+     "LONLORE",
+     "5:41MT"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:13:47",
+   "end": "00:14:07",
+   "mid_clock": "00:13:57",
+   "topic": "伊朗冲突",
+   "viewpoint": "美国回应伊朗行动，经济和军事胜利",
+   "category": "军事",
+   "frame": "vlm/frames/nlHIdAK7tfM/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the scene. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATIONLOREG",
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "SIMIVALLEY,CA",
+     "DEFENSE FORUM"
+    ],
+    "caption": [
+     "TRUMP: IRAN'S ECONOMY IS IN SHAMBLES",
+     "THEINGRAHAM",
+     "channel",
+     "IONQRO"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:14:47",
+   "end": "00:15:07",
+   "mid_clock": "00:14:57",
+   "topic": "边境安全",
+   "viewpoint": "特朗普声称边境安全达历史最佳。",
+   "category": "国内政治",
+   "frame": "vlm/frames/nlHIdAK7tfM/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a live event, likely a speech or presentation, as indicated by the podium and the speaker's posture. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now speaking at the Reagan National Defense Forum. He is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "SIMIVALLEY,CA",
+     "LIVE14:44PMPT"
+    ],
+    "caption": [
+     "TRUMP: OUR COUNTRY IS WINNING AGAIN",
+     "THEINGRAHAM",
+     "ONLORC",
+     "4:44PT"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:15:47",
+   "end": "00:16:27",
+   "mid_clock": "00:16:07",
+   "topic": "反卡特尔行动",
+   "viewpoint": "指定卡特尔为恐怖组织，打击犯罪",
+   "category": "安全",
+   "frame": "vlm/frames/nlHIdAK7tfM/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The scene appears to be a live event, likely a press conference or a public speaking event. There is a podium, but no audience is visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAI",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "TRUMP: IF I WASN'T ELECTED, OUR COUNTRY WAS GONE",
+     "THEINGRAHAMANGLE",
+     "channel",
+     "ONLORO"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:16:27",
+   "end": "00:17:27",
+   "mid_clock": "00:16:57",
+   "topic": "委内瑞拉行动",
+   "viewpoint": "军事行动控制委内瑞拉，获取石油",
+   "category": "军事",
+   "frame": "vlm/frames/nlHIdAK7tfM/09.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. The scene appears to be a live event, likely a news broadcast, and there is a podium.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATIONLQRRC",
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "EAGAN NATIONAL",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "TRUMP: IF I WASN'T ELECTED, OUR COUNTRY WAS GONE",
+     "THEINGRAHAM",
+     "7:46ET",
+     "CNORO"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:17:27",
+   "end": "00:18:27",
+   "mid_clock": "00:17:57",
+   "topic": "打击毒贩",
+   "viewpoint": "打击卡特尔，减少毒品进入",
+   "category": "安全",
+   "frame": "vlm/frames/nlHIdAK7tfM/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now a former president of the United States of America. He is now the 45th president of the United States of America.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "NOW: TRUMP SPEAKS AT THE REAGAN NATL DEFENSE FORUM",
+     "THEINGRAHAM",
+     "ONLORIC",
+     "6:47CT"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:18:27",
+   "end": "00:19:07",
+   "mid_clock": "00:18:47",
+   "topic": "引渡毒枭",
+   "viewpoint": "将毒枭引渡到美国受审",
+   "category": "其他",
+   "frame": "vlm/frames/nlHIdAK7tfM/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or a formal event, as indicated by the podium and the presence of a podium.\n2. There is no visible audience in the image.",
+    "person": "Donald Trump is the main person in this image and he is speaking at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAI",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "NOW: TRUMP SPEAKS AT THE REAGAN NATL DEFENSE FORUM",
+     "FOXNEWSALERT",
+     "ONLORAC",
+     "channel"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:19:47",
+   "end": "00:20:27",
+   "mid_clock": "00:20:07",
+   "topic": "古巴自由",
+   "viewpoint": "期待古巴自由",
+   "category": "外交",
+   "frame": "vlm/frames/nlHIdAK7tfM/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or a press conference.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGANNATIONAL",
+     "SIMIVALLEY,CA",
+     "LIVEI4:50PMPT"
+    ],
+    "caption": [
+     "TRUMP: CARTEL ALMOSTTOTALLY ELIMINATED",
+     "VFOXNEWSALERT",
+     "TONLORG",
+     "4:50PT"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:20:27",
+   "end": "00:21:07",
+   "mid_clock": "00:20:47",
+   "topic": "格陵兰控制",
+   "viewpoint": "控制格陵兰，增强国家安全",
+   "category": "军事",
+   "frame": "vlm/frames/nlHIdAK7tfM/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press event, as indicated by the \"FOX NEWS ALERT\" in the bottom left corner of the image. There is a podium, but no audience is visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATICNLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIONAI",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "TRUMP: LOOK FORWARD TO WHEN CUBA WILL BE FREE",
+     "FOXNEWSALERT",
+     "5:50MT",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:21:07",
+   "end": "00:21:27",
+   "mid_clock": "00:21:17",
+   "topic": "石油储备",
+   "viewpoint": "行动增加美国石油储备",
+   "category": "经济",
+   "frame": "vlm/frames/nlHIdAK7tfM/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a defense forum, with a podium and an audience.",
+    "person": "The main person in the image is Donald Trump, who is now a former president of the United States of America. He is now the 45th president of the United States of America.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "DEEENCE CODIIN"
+    ],
+    "caption": [
+     "NOW: TRUMP SPEAKS AT THE REAGAN NATL DEFENSE FORUM",
+     "FOXNEWSALERT",
+     "7:51ET",
+     "DNLCI"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:21:47",
+   "end": "00:22:27",
+   "mid_clock": "00:22:07",
+   "topic": "稀土资源",
+   "viewpoint": "通过乌克兰获得稀土",
+   "category": "经济",
+   "frame": "vlm/frames/nlHIdAK7tfM/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or a formal event, as indicated by the podium and the podium with the presidential seal.\n2. There is no visible audience in the image, as the image focuses on the speaker and the podium.",
+    "person": "The main person in the image is Donald Trump, who is now a former president of the United States of America. He is now the former president of the United States of America.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "NOW: TRUMP SPEAKS AT THE REAGAN NATL DEFENSE FORUM",
+     "FOXNEWSALERT",
+     "7:52ET",
+     "ONORD"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:22:47",
+   "end": "00:24:07",
+   "mid_clock": "00:23:27",
+   "topic": "关税政策",
+   "viewpoint": "使用关税恢复经济主导",
+   "category": "经济",
+   "frame": "vlm/frames/nlHIdAK7tfM/16.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or a formal event, as indicated by the podium and the podium with the presidential seal.\n2. There is no visible audience in the image, as the image focuses on the speaker and the podium.",
+    "person": "Donald Trump is the main person in the image. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "RFAGAN NATIONAL",
+     "REAGAVNATIOVAL"
+    ],
+    "caption": [
+     "NOW: TRUMP SPEAKS AT THE REAGAN NATL DEFENSE FORUM",
+     "THEINGRAHAM",
+     "ONLORO",
+     "5:53MT"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:24:07",
+   "end": "00:25:07",
+   "mid_clock": "00:24:37",
+   "topic": "产业回流",
+   "viewpoint": "产业回流，创造就业",
+   "category": "经济",
+   "frame": "vlm/frames/nlHIdAK7tfM/17.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press event, as indicated by the text \"REAGANATIONAL DEFENSE FORUM\" in the image. There is a podium, but no audience is visible in the image.",
+    "person": "Donald Trump is the main person in this image. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAII",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "NOW: TRUMP SPEAKS AT THE REAGAN NATL DEFENSE FORUM",
+     "FOXNEWSALERT",
+     "channel",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "start": "00:25:07",
+   "end": "00:25:47",
+   "mid_clock": "00:25:27",
+   "topic": "贸易平衡",
+   "viewpoint": "不再被剥削，实现贸易平衡",
+   "category": "经济",
+   "frame": "vlm/frames/nlHIdAK7tfM/18.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no visible podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONCRG",
+     "REAGAN NATIONAL",
+     "DEAGAN NATIONAL",
+     "REAGAVNATIOVAI"
+    ],
+    "caption": [
+     "TRUMP: LEADING IN SUPER INTELLIGENCE BY A LOT",
+     "THEINGRAHAM",
+     "channel",
+     "IONORO"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "start": "00:25:47",
+   "end": "00:26:27",
+   "mid_clock": "00:26:07",
+   "topic": "家具产业",
+   "viewpoint": "家具产业回流美国",
+   "category": "经济",
+   "frame": "vlm/frames/nlHIdAK7tfM/19.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no visible podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATICNORG",
+     "REAGAN NATIONAL",
+     "SIMIVALLEY,CA",
+     "LIVEI4:56PMPT"
+    ],
+    "caption": [
+     "TRUMP: WE'RE LOSING S90B A YEAR WITH CANADA",
+     "FOXNEWSALERT",
+     "IONLORO",
+     "channel"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "start": "00:26:27",
+   "end": "00:26:47",
+   "mid_clock": "00:26:37",
+   "topic": "经济数据",
+   "viewpoint": "最佳金融和就业数据",
+   "category": "经济",
+   "frame": "vlm/frames/nlHIdAK7tfM/20.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a public speaking event, likely a speech or a formal event. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAI",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "TRUMP: THE WHOLE WORLD WAS KILLING US WITH TARIFFS",
+     "FOXNEWSALERT",
+     "ONLORG",
+     "6:56CT"
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "start": "00:27:07",
+   "end": "00:27:47",
+   "mid_clock": "00:27:27",
+   "topic": "芯片产业",
+   "viewpoint": "重建芯片产业",
+   "category": "经济",
+   "frame": "vlm/frames/nlHIdAK7tfM/21.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live news broadcast, as indicated by the \"FOX NEWS\" logo in the bottom left corner of the image.\n2. There is no visible audience in the image, as the image focuses on the person at the podium.",
+    "person": "The main person in the image is Donald Trump, who is now giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATICNLORC",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAL",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "NOW:TRUMP SPEAKSATTHE REAGAN NATL DEFENSE FORUM",
+     "THEINGRAHAM",
+     "channel",
+     "ONLORC"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "start": "00:27:47",
+   "end": "00:28:27",
+   "mid_clock": "00:28:07",
+   "topic": "印巴冲突干预",
+   "viewpoint": "通过关税威胁和外交压力成功阻止了印巴冲突，避免了核战争。",
+   "category": "外交",
+   "frame": "vlm/frames/nlHIdAK7tfM/22.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no visible podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONKORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "CAGAN NATIONAL",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "NOW: TRUMP SPEAKS AT THE REAGAN NATL DEFENSE FORUM",
+     "FOXNEWSALERT",
+     "ONLORD",
+     "7:58ET"
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "start": "00:33:47",
+   "end": "00:35:07",
+   "mid_clock": "00:34:27",
+   "topic": "军事预算增加",
+   "viewpoint": "呼吁国会通过1.5万亿美元的国防投资，以应对中国的快速军事建设。",
+   "category": "军事",
+   "frame": "vlm/frames/nlHIdAK7tfM/23.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no visible podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "SIMIVALLEY,CA",
+     "LIVE15:04PMPT"
+    ],
+    "caption": [
+     "TRUMP: WE HAVE THE BEST GENIUSES",
+     "FOXNEWSALERT",
+     "7:04CT",
+     "ONORG"
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "start": "00:35:07",
+   "end": "00:36:07",
+   "mid_clock": "00:35:37",
+   "topic": "超越中国",
+   "viewpoint": "强调美国必须在军事和超级智能领域领先中国，确保国家安全。",
+   "category": "军事",
+   "frame": "vlm/frames/nlHIdAK7tfM/24.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a seminar. 2. There is a podium visible in the image. 3. There is no visible audience in the image.",
+    "person": "Donald Trump is the main person in this image. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUMDATICNLORRC",
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "SIMIVALLEY,CA",
+     "DEFENSE FORUM"
+    ],
+    "caption": [
+     "TRUMP ASKS FOR S1.5 TRILLION MILITARY BUDGET",
+     "FOXNEWSALERT",
+     "channel",
+     "ONORO"
+    ]
+   }
+  },
+  {
+   "id": 25,
+   "start": "00:39:27",
+   "end": "00:40:07",
+   "mid_clock": "00:39:47",
+   "topic": "死刑改革",
+   "viewpoint": "宣布历史性改革以加强联邦死刑，确保严惩极恶罪犯。",
+   "category": "国内政治",
+   "frame": "vlm/frames/nlHIdAK7tfM/25.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now. He is speaking at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONKORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "NOW: TRUMP OPENS REAGAN FORUM",
+     "FOXNEWSALERT",
+     "channel",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "start": "00:41:27",
+   "end": "00:43:27",
+   "mid_clock": "00:42:27",
+   "topic": "国家复兴",
+   "viewpoint": "声称过去22个月是美国历史上最大的复兴，并预测美国将成为世界上最伟大的国家。",
+   "category": "国内政治",
+   "frame": "vlm/frames/nlHIdAK7tfM/26.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or seminar, as indicated by the podium and the podium with the Reagan National Defense Forum logo in the background. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now. He is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANLIBRARY&MUSEUM",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "NOW: KEYNOTE ADDRESS BY PRESIDENT TRUMP",
+     "FOXNEWSALERT",
+     "channel",
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

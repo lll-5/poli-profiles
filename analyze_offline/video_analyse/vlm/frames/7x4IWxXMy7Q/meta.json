@@ -1,0 +1,146 @@
+{
+ "video_id": "7x4IWxXMy7Q",
+ "title": "Carney holds news conference in Montreal",
+ "url": "https://www.youtube.com/watch?v=7x4IWxXMy7Q",
+ "elapsed_sec": 101.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:22:12",
+   "end": "00:24:12",
+   "mid_clock": "00:23:12",
+   "topic": "中加关系与安全问题",
+   "viewpoint": "强调在与中国的会晤中将直接讨论安全和经济问题，重申反对干涉内政。",
+   "category": "外交",
+   "frame": "vlm/frames/7x4IWxXMy7Q/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium, and the podium has a microphone attached to it. There is an audience in the background.",
+    "person": "The main person in the image is a man in a black suit. He is standing at a podium and appears to be giving a speech.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:24:52",
+   "end": "00:25:32",
+   "mid_clock": "00:25:12",
+   "topic": "以色列新政府",
+   "viewpoint": "对以色列新政府持开放态度，期待通过对话促进和平解决方案。",
+   "category": "外交",
+   "frame": "vlm/frames/7x4IWxXMy7Q/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium, and there are 2 people visible.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing behind a podium and appears to be giving a speech or making a public address.",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:25:32",
+   "end": "00:27:32",
+   "mid_clock": "00:26:32",
+   "topic": "北极钻井管理",
+   "viewpoint": "尊重现有协议，支持自政府和环境保护。",
+   "category": "国内政治",
+   "frame": "vlm/frames/7x4IWxXMy7Q/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium, and there are 2 people visible.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing behind a podium. He is speaking into a microphone.",
+    "others": "Other people are present in the image, but their identities are not specified."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:29:52",
+   "end": "00:31:52",
+   "mid_clock": "00:30:52",
+   "topic": "魁北克与美国谈判",
+   "viewpoint": "联邦政府负责贸易谈判，单一谈判者更有效。",
+   "category": "外交",
+   "frame": "vlm/frames/7x4IWxXMy7Q/04.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a microphone attached to the podium.\n2. There is an audience visible in the background.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing behind a podium, suggesting he is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:32:52",
+   "end": "00:37:12",
+   "mid_clock": "00:35:02",
+   "topic": "艺术家支持",
+   "viewpoint": "通过税收抵免和资金支持艺术家，鼓励创造力。",
+   "category": "国内政治",
+   "frame": "vlm/frames/7x4IWxXMy7Q/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a microphone attached to the podium.\n2. There is a visible podium with a microphone attached to the podium.\n3. There is an audience visible in the background.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium and speaking into a microphone.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:39:12",
+   "end": "00:40:29",
+   "mid_clock": "00:39:50",
+   "topic": "文化保护",
+   "viewpoint": "保护法语和加拿大文化，维护红线因素。",
+   "category": "外交",
+   "frame": "vlm/frames/7x4IWxXMy7Q/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing behind a podium, suggesting he is giving a speech or making a public address.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "video_id": "MDKUCcyQq-M",
+ "title": "🔴LIVE: Thailand and Malaysia Hold Bilateral Talks as Anwar Ibrahim Visits Bangkok | AC1W",
+ "url": "https://www.youtube.com/watch?v=MDKUCcyQq-M",
+ "elapsed_sec": 122.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:14:13",
+   "end": "00:14:53",
+   "mid_clock": "00:14:33",
+   "topic": "南部边境安全",
+   "viewpoint": "支持通过对话和军事合作确保南部边境地区的和平与安全。",
+   "category": "军事",
+   "frame": "vlm/frames/MDKUCcyQq-M/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a man standing at a podium, suggesting a formal event, likely a political or official event. There is a podium, and there is an audience.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing at a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:17:13",
+   "end": "00:18:13",
+   "mid_clock": "00:17:43",
+   "topic": "马来西亚-泰国经济合作",
+   "viewpoint": "Anwar Ibrahim欢迎马来西亚和泰国在联合开发、能源和国际领域的合作，并强调了泰国投资在马来西亚的重要性。",
+   "category": "经济",
+   "frame": "vlm/frames/MDKUCcyQq-M/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, suggesting a formal event, likely a speech or a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:18:13",
+   "end": "00:19:13",
+   "mid_clock": "00:18:43",
+   "topic": "边境执法与情报合作",
+   "viewpoint": "Anwar Ibrahim强调了马来西亚和泰国在边境执法、情报和防务合作的重要性，以应对走私和毒品问题。",
+   "category": "安全",
+   "frame": "vlm/frames/MDKUCcyQq-M/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:19:33",
+   "end": "00:19:53",
+   "mid_clock": "00:19:43",
+   "topic": "缅甸问题",
+   "viewpoint": "Anwar Ibrahim表示马来西亚和泰国在缅甸问题上立场一致，尽管对某些安全问题表示担忧。",
+   "category": "外交",
+   "frame": "vlm/frames/MDKUCcyQq-M/04.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, suggesting a formal event, likely a formal event such as a conference, ceremony, or official event. The person is wearing a suit and tie, suggesting a formal event. The podium is visible, indicating a podium. The image does not provide enough information to determine the exact nature of the event, but it is likely a formal event.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing behind a podium, suggesting he is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:20:13",
+   "end": "00:21:03",
+   "mid_clock": "00:20:38",
+   "topic": "边境问题解决",
+   "viewpoint": "Anwar Ibrahim希望在年底前解决边境问题，包括桥梁建设和河流问题。",
+   "category": "国内政治",
+   "frame": "vlm/frames/MDKUCcyQq-M/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.6,
+   "desc": {
+    "scene": "1. The image shows a man standing behind a podium, suggesting a formal event, likely a formal event such as a conference, ceremony, or official event. The podium is visible, and there is a microphone attached to the podium. The image does not provide enough information to determine the exact nature of the event, but it is likely a formal event.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing at a podium, likely delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

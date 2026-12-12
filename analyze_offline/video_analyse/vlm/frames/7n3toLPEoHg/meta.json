@@ -1,0 +1,34 @@
+{
+ "video_id": "7n3toLPEoHg",
+ "title": "LIVE: Putin Hosts Brunei's Sultan Hassanal Bolkiah for Talks in Moscow During State Visit | AC1B",
+ "url": "https://www.youtube.com/watch?v=7n3toLPEoHg",
+ "elapsed_sec": 17.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:37:53",
+   "end": "00:38:13",
+   "mid_clock": "00:38:03",
+   "topic": "两国关系",
+   "viewpoint": "肯定35年来两国关系的强大联系。",
+   "category": "外交",
+   "frame": "vlm/frames/7n3toLPEoHg/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a diplomatic or state event, as indicated by the flags and the setting. There are no cameras visible in the image, so it is not possible to determine if there are cameras or not.",
+    "person": "The main person in the image is Vladimir Putin. He is currently seated in a luxurious chair in a richly decorated room.",
+    "others": "1. The main speaker is not visible in the image.\n2. The other people are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Russia's Putin Welcomes Brunei's Sultan DRM"
+    ],
+    "caption": [
+     "to the Kremlin on State Visit",
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

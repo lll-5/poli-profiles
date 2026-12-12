@@ -1,0 +1,67 @@
+{
+ "video_id": "CzKpmQXlkqg",
+ "title": "🇵🇪 Perú y Chile refuerzan su alianza en APEC: Fujimori y Kast anuncian planes para 2027 | DNews",
+ "url": "https://www.youtube.com/watch?v=CzKpmQXlkqg",
+ "elapsed_sec": 22.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:23",
+   "end": "00:03:03",
+   "mid_clock": "00:02:43",
+   "topic": "秘鲁智利关系",
+   "viewpoint": "深化商业关系，扩大投资机会，计划2027年举行双边内阁会议。",
+   "category": "外交",
+   "frame": "vlm/frames/CzKpmQXlkqg/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is an audience visible.\n3. The image shows a podium.",
+    "person": "The main person in the image is José Antonio Kast. He is currently tweeting.",
+    "others": "ext"
+   },
+   "text": {
+    "backdrop": [
+     "MereunfconKeikoFujimoriparaprofundizarlasrelacionescomerciales",
+     "avanzarencompromisosconcretos,ademasdelacooperacionfrenteal",
+     "entreChileyPeruyampliarlasoportunidadesdeinversion.cLPE",
+     "AbordamoslarealizaciondeunGabineteBinacionalen2027para",
+     "fenomenodeEl Ninoenprevencion,alertatempranaygestionde",
+     "ygenerarmasoportunidadesparaambospaises."
+    ],
+    "caption": [
+     "COMUNICATEALWHATSAPPDEDNEWS+5491172599163",
+     "KASTYKEIKOSEREUNIERONENCHINA",
+     "What'shappening"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:03",
+   "end": "00:03:43",
+   "mid_clock": "00:03:23",
+   "topic": "边境安全",
+   "viewpoint": "解决边境犯罪问题，增强合作。",
+   "category": "安全",
+   "frame": "vlm/frames/CzKpmQXlkqg/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there are no visible cameras or an audience.",
+    "person": "The main person in the image is Keiko. She is currently speaking into a microphone, suggesting she is a news reporter.",
+    "others": "1. The main speaker is not visible in the image.\n2. The other people are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "CUMBREAPEC2026",
+     "Santiago"
+    ],
+    "caption": [
+     "SOMOSDNEWS.LAPRIMERASENALDENOTICIASDELATINOAMERICA.",
+     "KASTYKEIKOSEREUNIERONENCHINA"
+    ]
+   }
+  }
+ ]
+}

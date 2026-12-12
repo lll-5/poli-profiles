@@ -1,0 +1,54 @@
+{
+ "video_id": "f8f0emGXRSA",
+ "title": "Heated exchange as Singapore PM details Nvidia investigation | 9 News Australia",
+ "url": "https://www.youtube.com/watch?v=f8f0emGXRSA",
+ "elapsed_sec": 23.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:03:20",
+   "end": "00:04:00",
+   "mid_clock": "00:03:40",
+   "topic": "澳大利亚立场",
+   "viewpoint": "澳大利亚认为指控严重，但非直接参与者。",
+   "category": "国内政治",
+   "frame": "vlm/frames/f8f0emGXRSA/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a podium, with a podium visible in the image. There is no audience visible in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing in front of a Singaporean flag.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:07:00",
+   "end": "00:08:00",
+   "mid_clock": "00:07:30",
+   "topic": "国家标准与合作",
+   "viewpoint": "澳大利亚将开发国家标准并与其他国家合作。",
+   "category": "国内政治",
+   "frame": "vlm/frames/f8f0emGXRSA/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a microphone, suggesting a press conference or press briefing.\n2. There is no podium visible in the image, and the person is not visibly interacting with an audience.\n3. The image does not provide enough information to determine if there is an audience or not.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing in front of a Singaporean flag.",
+    "others": "1."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

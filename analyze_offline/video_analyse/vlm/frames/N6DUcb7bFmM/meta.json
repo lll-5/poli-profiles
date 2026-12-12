@@ -1,0 +1,42 @@
+{
+ "video_id": "N6DUcb7bFmM",
+ "title": "Aussie PM calls out Putin in rousing speech",
+ "url": "https://www.youtube.com/watch?v=N6DUcb7bFmM",
+ "elapsed_sec": 23.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:00:22",
+   "mid_clock": "00:00:12",
+   "topic": "结束战争呼吁",
+   "viewpoint": "呼吁俄罗斯总统普京结束战争",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:02",
+   "end": "00:01:14",
+   "mid_clock": "00:01:08",
+   "topic": "支持多边会议",
+   "viewpoint": "欢迎多边领导人会议并期望积极成果",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "video_id": "dbsxZothv1o",
+ "title": "Keiko Fujimori invita a empresarios chinos a invertir en Perú y destaca nuestra fortaleza económica",
+ "url": "https://www.youtube.com/watch?v=dbsxZothv1o",
+ "elapsed_sec": 116.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:32",
+   "end": "00:04:32",
+   "mid_clock": "00:03:02",
+   "topic": "经济增长与稳定",
+   "viewpoint": "秘鲁经济稳定增长，宪法保障投资环境。",
+   "category": "经济",
+   "frame": "vlm/frames/dbsxZothv1o/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium and speaking into a microphone.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PRESIDENTA FUJIMORI DESTACA FORTALEZA ECONOMICA DEL PERU",
+     "NOTICIASTA-",
+     "15:03"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:04:32",
+   "end": "00:05:12",
+   "mid_clock": "00:04:52",
+   "topic": "政治稳定措施",
+   "viewpoint": "双议院系统促进政治稳定，吸引投资。",
+   "category": "国内政治",
+   "frame": "vlm/frames/dbsxZothv1o/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing at a podium with a microphone, suggesting she is likely delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI INVITAA EMPRESARIOSA INVERTIR EN EL PERU",
+     "NOTICIASTARDE",
+     "15:05"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:05:12",
+   "end": "00:05:52",
+   "mid_clock": "00:05:32",
+   "topic": "矿业项目解锁",
+   "viewpoint": "环境部长解锁矿业项目，促进投资。",
+   "category": "经济",
+   "frame": "vlm/frames/dbsxZothv1o/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PRESIDENTA FUJIMORI INVITAA EMPRESARIOS A INVERTIR EN EL PERU",
+     "15:05"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:05:52",
+   "end": "00:06:52",
+   "mid_clock": "00:06:22",
+   "topic": "应对El Niño",
+   "viewpoint": "投资50亿美元刺激经济，减少贫困。",
+   "category": "经济",
+   "frame": "vlm/frames/dbsxZothv1o/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is the woman in the foreground. She is standing at a podium, likely delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI DESTACA FORTALEZA ECONOMICA DELPERU",
+     "NOTICIASTARDE",
+     "15:06"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:06:52",
+   "end": "00:07:32",
+   "mid_clock": "00:07:12",
+   "topic": "中秘贸易合作",
+   "viewpoint": "中国是秘鲁主要贸易伙伴，港口项目促进贸易。",
+   "category": "外交",
+   "frame": "vlm/frames/dbsxZothv1o/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI DESTACA FORTALEZA ECONOMICA DELPERU",
+     "NOTICIASTARDE",
+     "15:07"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:07:32",
+   "end": "00:08:12",
+   "mid_clock": "00:07:52",
+   "topic": "邀请投资秘鲁",
+   "viewpoint": "邀请中国企业家投资秘鲁，参加商业峰会。",
+   "category": "经济",
+   "frame": "vlm/frames/dbsxZothv1o/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium and speaking into a microphone.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Noticias"
+    ],
+    "caption": [
+     "PRESIDENTA FUJIMORI DESTACA FORTALEZA ECONOMICA DELPERU",
+     "15:08"
+    ]
+   }
+  }
+ ]
+}

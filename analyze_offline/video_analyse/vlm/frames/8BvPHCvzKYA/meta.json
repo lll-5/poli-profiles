@@ -1,0 +1,76 @@
+{
+ "video_id": "8BvPHCvzKYA",
+ "title": "RECAP - Japanese PM Sanae Takaichi highlights the importance of POWERR Asia Initiative | GMA News",
+ "url": "https://www.youtube.com/watch?v=8BvPHCvzKYA",
+ "elapsed_sec": 158.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:02",
+   "end": "00:01:42",
+   "mid_clock": "00:01:22",
+   "topic": "亚洲石油安全任务force",
+   "viewpoint": "建立亚洲石油安全任务force以增强能源安全",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:42",
+   "end": "00:02:02",
+   "mid_clock": "00:01:52",
+   "topic": "绿色转型投资",
+   "viewpoint": "推动绿色转型投资以促进经济与能源安全",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:22",
+   "end": "00:02:42",
+   "mid_clock": "00:02:32",
+   "topic": "Power Asia Initiative",
+   "viewpoint": "强调加强Power Asia Initiative以促进亚洲能源安全与经济增长",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:42",
+   "end": "00:03:22",
+   "mid_clock": "00:03:02",
+   "topic": "日本连接角色",
+   "viewpoint": "日本作为连接亚洲产油国的节点，推动经济增长与气候变化措施兼容",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "video_id": "mivzjle6p4c",
+ "title": "LIVE: Prime Minister Mark Carney to host a media availability following First Ministers meeting",
+ "url": "https://www.youtube.com/watch?v=mivzjle6p4c",
+ "elapsed_sec": 71.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:03",
+   "end": "00:02:03",
+   "mid_clock": "00:01:33",
+   "topic": "反犹太主义问题",
+   "viewpoint": "承认反犹太主义在加拿大的挑战，并强调保护多样性和提供机会的重要性。",
+   "category": "国内政治",
+   "frame": "vlm/frames/mivzjle6p4c/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a wooden podium with a maple leaf emblem.\n2. There are two people visible in the image.",
+    "person": "The main person in the image is the man in the gray suit. He is standing behind a podium and appears to be giving a speech or presentation.",
+    "others": "1. The other person visible is standing to the left of the main speaker, wearing a red hoodie."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:03",
+   "end": "00:03:43",
+   "mid_clock": "00:02:53",
+   "topic": "Modi访问安排",
+   "viewpoint": "期待Modi的访问，强调安全和国家安全的重要性。",
+   "category": "外交",
+   "frame": "vlm/frames/mivzjle6p4c/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press conference-like event. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is the man in the gray suit. He is standing at a podium and appears to be giving a speech or presentation.",
+    "others": "1. The person on the left is wearing a red hoodie.\n2. The person on the right is wearing a suit and tie."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:04:23",
+   "end": "00:06:17",
+   "mid_clock": "00:05:20",
+   "topic": "C-39法案影响",
+   "viewpoint": "C-39法案不影响Inuit的现代条约，政府致力于资源和协作管理。",
+   "category": "国内政治",
+   "frame": "vlm/frames/mivzjle6p4c/03.jpg",
+   "ok": true,
+   "vlm_sec": 3.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a wooden podium with a maple leaf emblem.\n2. There is a person standing at the podium, wearing a red hoodie.\n3. There is a person standing at the podium, wearing a red hoodie.\n4. The person is wearing a red hoodie.\n5. The person is wearing a red hoodie.\n6. The person is wearing a red hoodie.\n7. The person is wearing a red hoodie.\n8. The person is wearing a red hoodie.\n9. The person is wearing a red hoodie.\n10. The person is wearing a red hoodie.\n11. The person is wearing a red hoodie.\n12. The person is wearing a red hoodie.\n13. The person is wearing a red hoodie.\n14. The person is wearing a red hoodie.\n15. The person is wearing a red",
+    "person": "The main person in the image is the man in the red jacket. He is standing at a podium and appears to be giving a speech or presentation.",
+    "others": "1. The person to the left of the main speaker appears to be a man in a gray suit."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

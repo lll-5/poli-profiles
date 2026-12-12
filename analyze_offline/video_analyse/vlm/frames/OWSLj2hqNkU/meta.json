@@ -1,0 +1,107 @@
+{
+ "video_id": "OWSLj2hqNkU",
+ "title": "Papua New Guinean prime minister: Small economies have a voice in global economic contribution",
+ "url": "https://www.youtube.com/watch?v=OWSLj2hqNkU",
+ "elapsed_sec": 18.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:00:42",
+   "mid_clock": "00:00:22",
+   "topic": "小型经济体在APEC中的作用",
+   "viewpoint": "强调小型经济体在APEC中发挥重要作用，共同繁荣。",
+   "category": "外交",
+   "frame": "vlm/frames/OWSLj2hqNkU/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image depicts a podium.\n2. There is no visible podium in the image.\n3. The image does not provide enough information to determine the presence of an audience.",
+    "person": "The main person in this image is not explicitly identified, but the image depicts a busy highway with multiple lanes of traffic. The person is driving a vehicle on the highway.",
+    "others": "1. **Reporter**: 1. **Reporter**: 1."
+   },
+   "text": {
+    "backdrop": [
+     "Coexistence"
+    ],
+    "caption": [
+     "小型小里|大型|大型",
+     "in trade,"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:00:42",
+   "end": "00:01:02",
+   "mid_clock": "00:00:52",
+   "topic": "PNG资源对全球经济的贡献",
+   "viewpoint": "PNG拥有丰富的自然资源，对全球经济有贡献。",
+   "category": "经济",
+   "frame": "vlm/frames/OWSLj2hqNkU/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is Papua New Guinea (PNG). The man in the image is Papua New Guinea (PNG).",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Papua New Guinea (PNG)"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:01:02",
+   "end": "00:01:22",
+   "mid_clock": "00:01:12",
+   "topic": "全球经济中的每个经济体角色",
+   "viewpoint": "每个经济体都应为全球经济贡献力量。",
+   "category": "外交",
+   "frame": "vlm/frames/OWSLj2hqNkU/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is not identifiable. The image does not contain any identifiable information about the person in the image.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "or every economy,"
+    ],
+    "caption": [
+     "for that matter -"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:01:22",
+   "end": "00:01:33",
+   "mid_clock": "00:01:27",
+   "topic": "利用市场资源促进人类福祉",
+   "viewpoint": "利用各国市场优势产品促进人类福祉。",
+   "category": "经济",
+   "frame": "vlm/frames/OWSLj2hqNkU/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving an interview.",
+    "others": "1. **Reporter**: 1. **Reporter**: 1."
+   },
+   "text": {
+    "backdrop": [
+     "what is best produced"
+    ],
+    "caption": [
+     "by each market"
+    ]
+   }
+  }
+ ]
+}

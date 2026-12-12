@@ -1,0 +1,42 @@
+{
+ "video_id": "3_oNCHYDtgg",
+ "title": "We're proud to be a renewable energy leader and proud to be fighting for our Pacific family.",
+ "url": "https://www.youtube.com/watch?v=3_oNCHYDtgg",
+ "elapsed_sec": 14.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:22",
+   "end": "00:01:02",
+   "mid_clock": "00:00:42",
+   "topic": "气候变化领导",
+   "viewpoint": "澳大利亚在气候变化谈判中扮演领导角色，特别是与Tuvalu的合作。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:02",
+   "end": "00:01:08",
+   "mid_clock": "00:01:05",
+   "topic": "太平洋合作",
+   "viewpoint": "澳大利亚致力于维护太平洋国家的利益，特别是通过紧急行动。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

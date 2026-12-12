@@ -1,0 +1,118 @@
+{
+ "video_id": "kMTmSsa4tg4",
+ "title": "BladPM Marape Proposes 15-Year Self-Government Path for Bougainville",
+ "url": "https://www.youtube.com/watch?v=kMTmSsa4tg4",
+ "elapsed_sec": 239.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:01",
+   "end": "00:00:21",
+   "mid_clock": "00:00:11",
+   "topic": "15年内的和平与治理",
+   "viewpoint": "强调在15年内确保经济独立、和平、安全和法治。",
+   "category": "安全",
+   "frame": "vlm/frames/kMTmSsa4tg4/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a legislative or governmental event, possibly a parliamentary session.\n2. There is 1 person visible in the image.",
+    "person": "The main person in the image is a man wearing a blue suit. He is standing at a podium in a formal setting, likely a legislative or governmental setting, possibly a parliament or a similar institution. He appears to be giving a speech or presentation.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable as reporters or officials, but they appear to be officials or officials in the background.\n3. The other people visible are not clearly identifiable as reporters or officials, but they appear to be officials or officials in the background."
+   },
+   "text": {
+    "backdrop": [
+     "LANEWCUINEA",
+     "WED12:38PM",
+     "02DEC2026"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:41",
+   "end": "00:02:01",
+   "mid_clock": "00:01:51",
+   "topic": "遵循2001年进程",
+   "viewpoint": "指出正在遵循2001年定义的第342节，得到联合国和安理会成员的认可。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:01",
+   "end": "00:02:21",
+   "mid_clock": "00:02:11",
+   "topic": "移除武器",
+   "viewpoint": "呼吁在15年内从布干维尔和整个国家移除所有枪支。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:41",
+   "end": "00:03:01",
+   "mid_clock": "00:02:51",
+   "topic": "避免武力冲突",
+   "viewpoint": "强调不再使用枪支解决争端，希望实现和平与繁荣。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:03:41",
+   "end": "00:04:01",
+   "mid_clock": "00:03:51",
+   "topic": "合作与时间",
+   "viewpoint": "呼吁与两国政府合作，给予时间以确保和平进程。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:05:01",
+   "end": "00:05:21",
+   "mid_clock": "00:05:11",
+   "topic": "议会投票结果",
+   "viewpoint": "提到议会投票未达到启动全面政治独立所需的票数。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

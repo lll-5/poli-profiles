@@ -1,0 +1,32 @@
+{
+ "video_id": "8YVbIkKibGg",
+ "title": "WATCH: Trump, Xi Jinping and Putin Hold Trilateral Meeting in China | APEC Summit 2026 | N18G",
+ "url": "https://www.youtube.com/watch?v=8YVbIkKibGg",
+ "elapsed_sec": 17.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:32",
+   "end": "00:02:12",
+   "mid_clock": "00:01:52",
+   "topic": "大国关系与全球挑战",
+   "viewpoint": "习近平主席强调中美俄三国应共同维护国际和平与稳定，合作应对全球挑战。",
+   "category": "外交",
+   "frame": "vlm/frames/8YVbIkKibGg/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a diplomatic or political event, possibly a diplomatic meeting or a formal meeting. 2. There are two people visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently seated at a round table in a formal setting, likely in a governmental or diplomatic setting, possibly during a diplomatic meeting or meeting.",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [
+     "SHENZHEN,CHINA",
+     "LIVEFROM"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

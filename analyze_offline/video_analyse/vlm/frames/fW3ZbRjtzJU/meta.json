@@ -1,0 +1,42 @@
+{
+ "video_id": "fW3ZbRjtzJU",
+ "title": "LIVE: Putin Meets Brunei Sultan Hassanal Bolkiah in Moscow | AC113",
+ "url": "https://www.youtube.com/watch?v=fW3ZbRjtzJU",
+ "elapsed_sec": 54.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:31:47",
+   "end": "00:32:07",
+   "mid_clock": "00:31:57",
+   "topic": "强调双边关系",
+   "viewpoint": "强调35年来与俄罗斯的强大联系",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:32:27",
+   "end": "00:32:47",
+   "mid_clock": "00:32:37",
+   "topic": "未来访问",
+   "viewpoint": "邀请俄罗斯领导人访问布鲁奈",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "video_id": "SMD24yhY1mQ",
+ "title": "PM Mark Carney discusses Canada-China trade relations – November 18, 2026",
+ "url": "https://www.youtube.com/watch?v=SMD24yhY1mQ",
+ "elapsed_sec": 310.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:42",
+   "end": "00:01:02",
+   "mid_clock": "00:00:52",
+   "topic": "加拿大-中国关系",
+   "viewpoint": "加拿大和中国正在恢复和扩展贸易关系，重点在金融服务、清洁能源和技术领域。",
+   "category": "外交",
+   "frame": "vlm/frames/SMD24yhY1mQ/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a man standing behind a podium, suggesting a podium.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. The man appears to be speaking into a microphone at the podium.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaic"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:02",
+   "end": "00:01:22",
+   "mid_clock": "00:01:12",
+   "topic": "战略伙伴关系",
+   "viewpoint": "加拿大和中国启动了新的战略伙伴关系，旨在恢复贸易、推动清洁能源和促进旅行便利化。",
+   "category": "外交",
+   "frame": "vlm/frames/SMD24yhY1mQ/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a maple leaf emblem, indicating a connection to Canada. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a maple leaf on it.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpac"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:01:22",
+   "end": "00:01:42",
+   "mid_clock": "00:01:32",
+   "topic": "贸易恢复",
+   "viewpoint": "加拿大对中国的出口显著增长，市场准入恢复了90%。",
+   "category": "经济",
+   "frame": "vlm/frames/SMD24yhY1mQ/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with a maple leaf emblem, indicating a connection to Canada. The podium has a maple leaf emblem, which is the national symbol of Canada. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaic"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:42",
+   "end": "00:03:02",
+   "mid_clock": "00:02:52",
+   "topic": "电子商务合作",
+   "viewpoint": "宣布加拿大-中国电子商务年，促进小企业的市场准入。",
+   "category": "经济",
+   "frame": "vlm/frames/SMD24yhY1mQ/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a maple leaf emblem, indicating a connection to Canada. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. He is standing behind a podium with a maple leaf symbol on the podium, indicating a connection to Canada. The man appears to be speaking into a microphone at the podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaIc"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:04:22",
+   "end": "00:04:42",
+   "mid_clock": "00:04:32",
+   "topic": "双边关系进展",
+   "viewpoint": "加拿大-中国关系在贸易、旅行、学习和文化交流方面取得了显著进展。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:05:22",
+   "end": "00:05:42",
+   "mid_clock": "00:05:32",
+   "topic": "贸易目标",
+   "viewpoint": "加拿大计划到2035年将对美国以外的出口量加倍。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:07:22",
+   "end": "00:07:42",
+   "mid_clock": "00:07:32",
+   "topic": "APEC合作",
+   "viewpoint": "在APEC会议上，加拿大与21个经济体合作，促进贸易和基础设施建设。",
+   "category": "外交",
+   "frame": "vlm/frames/SMD24yhY1mQ/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a maple leaf emblem, indicating a Canadian context. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a maple leaf symbol on it.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaic"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:08:22",
+   "end": "00:08:42",
+   "mid_clock": "00:08:32",
+   "topic": "经济连接",
+   "viewpoint": "加拿大是全球最连接的经济体，拥有20个自由贸易协议，覆盖60个国家。",
+   "category": "经济",
+   "frame": "vlm/frames/SMD24yhY1mQ/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a man standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a maple leaf symbol on it.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaic"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:18:02",
+   "end": "00:20:42",
+   "mid_clock": "00:19:22",
+   "topic": "加拿大对中国投资开放性",
+   "viewpoint": "明确了对中国投资开放的领域和标准。",
+   "category": "经济",
+   "frame": "vlm/frames/SMD24yhY1mQ/09.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a maple leaf emblem, indicating a Canadian context. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. The man is standing behind a podium with a maple leaf symbol, indicating a Canadian context. He is wearing a suit and tie, suggesting a formal event or professional setting.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaIc"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:21:02",
+   "end": "00:22:02",
+   "mid_clock": "00:21:32",
+   "topic": "国家安全",
+   "viewpoint": "政府在国家安全方面持清晰立场。",
+   "category": "安全",
+   "frame": "vlm/frames/SMD24yhY1mQ/10.jpg",
+   "ok": true,
+   "vlm_sec": 3.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a maple leaf emblem, indicating a connection to Canada. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. He is gesturing with his hands while speaking into a microphone at the podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaIc"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:22:02",
+   "end": "00:24:22",
+   "mid_clock": "00:23:12",
+   "topic": "加中贸易关系",
+   "viewpoint": "与中国达成协议的原因包括复杂关系和渐进进展。",
+   "category": "经济",
+   "frame": "vlm/frames/SMD24yhY1mQ/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a maple leaf emblem on the podium, indicating a connection to Canada. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium and appears to be giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaic"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:24:22",
+   "end": "00:25:42",
+   "mid_clock": "00:25:02",
+   "topic": "人权对话",
+   "viewpoint": "通过开放对话解决人权问题。",
+   "category": "外交",
+   "frame": "vlm/frames/SMD24yhY1mQ/12.jpg",
+   "ok": true,
+   "vlm_sec": 4.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a maple leaf emblem, indicating a Canadian context. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. He is standing behind a podium with a maple leaf symbol on it, indicating a Canadian context. He is wearing a suit and tie and is standing behind a podium with a maple leaf symbol on it, indicating a Canadian context. He is wearing a suit and tie and is standing behind a podium with a maple leaf symbol on it, indicating a Canadian context. He is wearing a suit and tie and is standing behind a podium with a maple leaf symbol on it, indicating a Canadian context. He is wearing a suit and tie and is standing behind a podium with a maple leaf symbol on it, indicating a Canadian context. He is wearing a suit and tie and is standing behind a podium with a maple leaf symbol on it, indicating a Canadian context. He is wearing a suit and tie and is",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaIc"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:25:42",
+   "end": "00:31:22",
+   "mid_clock": "00:28:32",
+   "topic": "人工智能治理",
+   "viewpoint": "强调必要的全球治理框架。",
+   "category": "安全",
+   "frame": "vlm/frames/SMD24yhY1mQ/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press event. 2. There is a podium in the image. 3. There is an audience. 4. The presence of an audience is implied by the context of the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a maple leaf symbol on it.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaIc"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:31:22",
+   "end": "00:32:02",
+   "mid_clock": "00:31:42",
+   "topic": "台湾协议",
+   "viewpoint": "协议进展良好，期待签署。",
+   "category": "经济",
+   "frame": "vlm/frames/SMD24yhY1mQ/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with a maple leaf emblem, indicating a connection to Canada. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a maple leaf symbol on it.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaic"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:32:02",
+   "end": "00:33:22",
+   "mid_clock": "00:32:42",
+   "topic": "俄罗斯制裁",
+   "viewpoint": "加拿大继续扩大对俄罗斯的制裁，并与盟友合作更新制裁清单，认为制裁有效且必要。",
+   "category": "安全",
+   "frame": "vlm/frames/SMD24yhY1mQ/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a man standing at a podium with a maple leaf emblem on the podium, indicating a Canadian context. The podium has a maple leaf emblem, which is a symbol of Canada. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. He is standing behind a podium with a maple leaf symbol on it.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cpaIc"
+    ]
+   }
+  }
+ ]
+}

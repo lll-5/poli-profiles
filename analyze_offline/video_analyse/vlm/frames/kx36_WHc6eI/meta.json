@@ -1,0 +1,336 @@
+{
+ "video_id": "kx36_WHc6eI",
+ "title": "Canadians Are LOVING This Honest & Hard Speech from Carney",
+ "url": "https://www.youtube.com/watch?v=kx36_WHc6eI",
+ "elapsed_sec": 541.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:00:22",
+   "mid_clock": "00:00:12",
+   "topic": "气候变化计划",
+   "viewpoint": "提出清晰计划以降低成本并促进合作。",
+   "category": "国内政治",
+   "frame": "vlm/frames/kx36_WHc6eI/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. There is no podium in the image. There is no podium in the image.",
+    "person": "The main person in the image is an older gentleman who appears to be seated at a wooden table with his hands clasped in front of him. He seems to be in a kitchen setting with a vase of flowers on the table.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Video from Carney's YT",
+     "canadian"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:02",
+   "end": "00:02:22",
+   "mid_clock": "00:02:12",
+   "topic": "气候诚实对话",
+   "viewpoint": "承诺坦率讨论气候问题。",
+   "category": "国内政治",
+   "frame": "vlm/frames/kx36_WHc6eI/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. There is no podium in the image. There is no podium in the image.",
+    "person": "The main person in the image appears to be giving a video or speech or presentation. The person is likely delivering a video or participating in a live stream or video content.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Video from Carney's YT",
+     "canadian"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:22",
+   "end": "00:03:02",
+   "mid_clock": "00:02:42",
+   "topic": "气候变化风险",
+   "viewpoint": "强调气候变化带来的极端天气风险。",
+   "category": "安全",
+   "frame": "vlm/frames/kx36_WHc6eI/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. There is no podium in the image.",
+    "person": "The main person in the image is not specified in the image. The image does not provide any information about the person in the image.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Abovepre-industrialtemperatures(1850-1900)",
+     "·Current-policy projections(SSP2-4.5)",
+     "Video from Carney'sYT",
+     "Mid-century average",
+     "Late-centuryaverage",
+     "Annual forecast"
+    ],
+    "caption": [
+     "2026FORECAST:COPERNICUS CLIMATECHANGE SERVICE,5 NOV 2026.",
+     "PROJECTIONS:ECCC,CANADA'SCHANGING CLIMATEREPORT2026,CH.3."
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:03:02",
+   "end": "00:03:42",
+   "mid_clock": "00:03:22",
+   "topic": "全球冲突影响",
+   "viewpoint": "指出全球冲突导致能源价格上涨。",
+   "category": "安全",
+   "frame": "vlm/frames/kx36_WHc6eI/04.jpg",
+   "ok": true,
+   "vlm_sec": 3.4,
+   "desc": {
+    "scene": "1. There is no podium in the image. There is no podium in the image.",
+    "person": "The main person in the image appears to be giving a video message or presentation, likely discussing a topic related to the video's content. The person seems to be engaged in delivering a message or presentation, possibly discussing the content of the video.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in terms of occupation or role."
+   },
+   "text": {
+    "backdrop": [
+     "Video from Carney's YT",
+     "canadian"
+    ],
+    "caption": [
+     "Like Video"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:03:42",
+   "end": "00:04:22",
+   "mid_clock": "00:04:02",
+   "topic": "新气候策略",
+   "viewpoint": "提出实际且雄心勃勃的新路径。",
+   "category": "国内政治",
+   "frame": "vlm/frames/kx36_WHc6eI/05.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. There is no podium in the image. There is no podium in the image.",
+    "person": "The main person in the image appears to be giving a speech or presentation as the man is gesturing with his hands while speaking.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Video from Carney's YT",
+     "canadian"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:04:22",
+   "end": "00:05:02",
+   "mid_clock": "00:04:42",
+   "topic": "能源供应角色",
+   "viewpoint": "加拿大作为低成本能源供应国。",
+   "category": "经济",
+   "frame": "vlm/frames/kx36_WHc6eI/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "0",
+    "person": "The main person in this image is Lauren Krugel. She is currently updating their YouTube channel.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Lauren Krugel·The Canadian Press·Posted: Jul 13, 2026 1:19 PM EDT|Last Updated: July 13",
+     "Alberta,federalgovernment,fiveoilsandscompaniesentereddealonJuly2",
+     "Pathways carbon capture and storage project",
+     "Agreementreached onmultibillion-dollar",
+     "Video from Carney's YT",
+     "Listen to this article"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:05:02",
+   "end": "00:05:42",
+   "mid_clock": "00:05:22",
+   "topic": "减排进展",
+   "viewpoint": "强调减排进展和新计划。",
+   "category": "国内政治",
+   "frame": "vlm/frames/kx36_WHc6eI/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man who appears to be giving a video message. He is speaking into a camera.",
+    "others": "No, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "VideofromCarney'sYT",
+     "canadian"
+    ],
+    "caption": [
+     "Carney stresses Canada must remain a reliable lower-carbon energy supplier",
+     "CARNEY'SHONESTHARDTAL"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:05:42",
+   "end": "00:06:22",
+   "mid_clock": "00:06:02",
+   "topic": "净零行动议程",
+   "viewpoint": "介绍行动议程的目标和效率。",
+   "category": "经济",
+   "frame": "vlm/frames/kx36_WHc6eI/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if a podium is present or not.",
+    "person": "The main person in the image is a man who appears to be in a kitchen setting. He is wearing a suit and tie, and he seems to be in a kitchen setting.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "VideofromCarney'sYT",
+     "canadian"
+    ],
+    "caption": [
+     "Plan prioritizes jobs, energy security, and keeping family energy bills down",
+     "CARNEY'SHONESTHARDTA"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:06:22",
+   "end": "00:07:42",
+   "mid_clock": "00:07:02",
+   "topic": "清洁能源投资",
+   "viewpoint": "讨论大规模清洁能源投资计划。",
+   "category": "经济",
+   "frame": "vlm/frames/kx36_WHc6eI/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. There is no podium in the image. There is no podium in the image.",
+    "person": "The main person in the image is an older man who appears to be sitting at a wooden table. He is wearing a suit and sitting at a wooden table.",
+    "others": "There are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Video from Carney's YT",
+     "canadian"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:09:42",
+   "end": "00:10:42",
+   "mid_clock": "00:10:12",
+   "topic": "电力使用转换",
+   "viewpoint": "目标是将电力使用比例加倍。",
+   "category": "经济",
+   "frame": "vlm/frames/kx36_WHc6eI/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene depicts a podium with a podium with flowers in the foreground, indicating a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with microphones and flowers in front of him.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "GlobalBusinessLeadersGatherInShenzhenFor",
+     "APEC CEO Summit Ahead Of Annual Meeting",
+     "EDWS"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:10:42",
+   "end": "00:11:22",
+   "mid_clock": "00:11:02",
+   "topic": "家庭节省",
+   "viewpoint": "说明家庭通过转换节省的具体金额。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:12:22",
+   "end": "00:13:42",
+   "mid_clock": "00:13:02",
+   "topic": "能源效率",
+   "viewpoint": "目标是将能源效率加倍。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:13:42",
+   "end": "00:14:22",
+   "mid_clock": "00:14:02",
+   "topic": "减少甲烷排放",
+   "viewpoint": "设定减少甲烷排放的具体目标。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:14:22",
+   "end": "00:15:42",
+   "mid_clock": "00:15:02",
+   "topic": "创新技术投资",
+   "viewpoint": "投资于清洁技术创新。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

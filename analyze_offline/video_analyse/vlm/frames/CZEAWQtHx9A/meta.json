@@ -1,0 +1,32 @@
+{
+ "video_id": "CZEAWQtHx9A",
+ "title": "Anthony Albanese will contest the 2028 election",
+ "url": "https://www.youtube.com/watch?v=CZEAWQtHx9A",
+ "elapsed_sec": 10.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:00",
+   "end": "00:01:39",
+   "mid_clock": "00:00:49",
+   "topic": "连任决心",
+   "viewpoint": "Albanese将在2028年竞选连任，认为三年任期过短，希望保持党的统一和纪律。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CZEAWQtHx9A/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: 1.",
+    "person": "The main person in the image is wearing a suit and standing in a professional setting. The person appears to be speaking or preparing to speak, as the person's mouth is open as if the person is in the middle of a conversation or about to begin a conversation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "and the responsibility",
+     "thatIhaveto"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

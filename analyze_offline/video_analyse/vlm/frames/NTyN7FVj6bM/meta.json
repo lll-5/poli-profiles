@@ -1,0 +1,183 @@
+{
+ "video_id": "NTyN7FVj6bM",
+ "title": "Thailand Prime Minister H.E. Mr. Anutin Charnvirakul Special Address | FUTURE-READY ECONOMY 2026",
+ "url": "https://www.youtube.com/watch?v=NTyN7FVj6bM",
+ "elapsed_sec": 146.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:05:46",
+   "end": "00:06:26",
+   "mid_clock": "00:06:06",
+   "topic": "国际合作与多样化",
+   "viewpoint": "泰国将保持开放，并多样化市场、伙伴、技术和供应链。",
+   "category": "外交",
+   "frame": "vlm/frames/NTyN7FVj6bM/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a person standing at the podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at an event. The man is standing at a podium with a microphone, suggesting he is giving a speech at an event.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "BRAND INSTITUTEO",
+     "TRANSFORMATION",
+     "OF SYSTEMATIC",
+     "FUTURE-READY"
+    ],
+    "caption": [
+     "LeavingNoFutureBehind",
+     "ECONOMY"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:07:46",
+   "end": "00:08:06",
+   "mid_clock": "00:07:56",
+   "topic": "政府角色",
+   "viewpoint": "政府应提供清晰规则，消除障碍，增强企业信心。",
+   "category": "国内政治",
+   "frame": "vlm/frames/NTyN7FVj6bM/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a seminar. 2. There is a podium visible in the image. 3. There is an audience visible in the image.",
+    "person": "The main person in the image is the Prime Minister of Thailand. The Prime Minister of Thailand is giving a speech at a conference.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable as reporters, officials, or audience based on the image provided."
+   },
+   "text": {
+    "backdrop": [
+     "Prime Minister of the Kingdom of Thalland",
+     "SPECIALADDRESS|FUTURE-READYTHAILAND",
+     "H.E.Mr.Anutin Charnvirakul",
+     "FUTURE-READY"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:08:26",
+   "end": "00:08:46",
+   "mid_clock": "00:08:36",
+   "topic": "长期合作伙伴关系",
+   "viewpoint": "寻求创造持久价值的长期合作伙伴关系。",
+   "category": "外交",
+   "frame": "vlm/frames/NTyN7FVj6bM/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium.",
+    "person": "The main person in the image appears to be giving a speech at an event. The speaker is standing behind a podium with a microphone, delivering a speech at an event. The background suggests it's a formal event, possibly a conference or a seminar. The exact details of the speech or the specific topic of the speaker is not specified in the image.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "BRAND INSTITUTE",
+     "TRANSFORMATION",
+     "OFSVSTEMATIC",
+     "FUTURE-READY",
+     "JTURE-READY"
+    ],
+    "caption": [
+     "LeavingNoFutureBehind",
+     "ECONOMY"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:08:46",
+   "end": "00:09:26",
+   "mid_clock": "00:09:06",
+   "topic": "OECD入会",
+   "viewpoint": "OECD入会过程对泰国的转型至关重要。",
+   "category": "经济",
+   "frame": "vlm/frames/NTyN7FVj6bM/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or cameras.",
+    "person": "The main person in the image appears to be giving a speech at an event. The speaker is standing at a podium with a microphone, delivering a speech at an event. The setting suggests it might be a conference or a formal event. The exact details of the speech or the specific topic of the speaker is not specified in the image.",
+    "others": "1. The main speaker at the podium.\n2. Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "BRAND INSTITUTE",
+     "TRANSFORMATION",
+     "OF SYSTEMATIC",
+     "FUTURE·READY",
+     "FUTURE-READY",
+     "JRE-READY"
+    ],
+    "caption": [
+     "LeavingNoFutureBehind",
+     "ECONOMY"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:10:06",
+   "end": "00:10:26",
+   "mid_clock": "00:10:16",
+   "topic": "深化伙伴关系",
+   "viewpoint": "利用国际会议深化伙伴关系，吸引投资。",
+   "category": "外交",
+   "frame": "vlm/frames/NTyN7FVj6bM/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or cameras.",
+    "person": "The main person in the image appears to be giving a speech at an event. The speaker is standing at a podium with a microphone, delivering a speech at an event. The event seems to be related to the \"Future-Ready Economy 2026\" event, as indicated by the signage in the background. The speaker seems to be addressing an audience at the event.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "BRAND INSTITUTE",
+     "TRANSFORMATION",
+     "OFSYSTEMATIC",
+     "FUTURE-READY"
+    ],
+    "caption": [
+     "LeavingNoFutureBehind",
+     "ECONOMY"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:11:06",
+   "end": "00:11:46",
+   "mid_clock": "00:11:26",
+   "topic": "全球合作伙伴",
+   "viewpoint": "泰国的进步将为全球伙伴创造机会。",
+   "category": "外交",
+   "frame": "vlm/frames/NTyN7FVj6bM/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a person standing behind a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be giving a speech at an event. The man is standing at a podium with a microphone, delivering a speech at an event. The event seems to be related to the \"Future-Ready Economy 2026\" event, as indicated by the signage in the background. The man appears to be addressing an audience at the event.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "BRAND INSTITUTE",
+     "TRANSFORMATION",
+     "OFSYSTEMATIC",
+     "FUTURE·READY",
+     "FUTURE-READY"
+    ],
+    "caption": [
+     "LeavingNoFutureBehind",
+     "ECONOMY"
+    ]
+   }
+  }
+ ]
+}

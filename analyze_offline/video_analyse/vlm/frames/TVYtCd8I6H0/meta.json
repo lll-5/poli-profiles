@@ -1,0 +1,79 @@
+{
+ "video_id": "TVYtCd8I6H0",
+ "title": "Xi Jinping's Full Speech At APEC Welcome Banquet | 'To See 50 Years Of China, Come To Shenzhen'",
+ "url": "https://www.youtube.com/watch?v=TVYtCd8I6H0",
+ "elapsed_sec": 41.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:01",
+   "end": "00:02:41",
+   "mid_clock": "00:02:21",
+   "topic": "开放合作与经济一体化",
+   "viewpoint": "强调开放区域合作的重要性，推动经济一体化。",
+   "category": "经济",
+   "frame": "vlm/frames/TVYtCd8I6H0/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or diplomatic event, possibly a diplomatic or political event.\n2. There is a podium in the image, indicating a podium.\n3. There is a camera visible in the image, indicating the presence of a camera.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States of America. He is currently speaking at a podium with a microphone in front of him.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "UNITED STATES OFAMERICA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:04:21",
+   "end": "00:05:01",
+   "mid_clock": "00:04:41",
+   "topic": "亚太自贸区建设",
+   "viewpoint": "提出构建四大支柱，推动亚太自贸区建设。",
+   "category": "经济",
+   "frame": "vlm/frames/TVYtCd8I6H0/02.jpg",
+   "ok": true,
+   "vlm_sec": 3.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or diplomatic event, possibly a diplomatic or political event.\n2. There are 3 people visible in the image.",
+    "person": "The main person in the image is a man who appears to be speaking at a podium. He is wearing a suit and tie, and he is speaking into a microphone.",
+    "others": "1. The main speaker is seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the image, seated at the front of the"
+   },
+   "text": {
+    "backdrop": [
+     "RUSSIAN FEDERATION"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:08:01",
+   "end": "00:08:41",
+   "mid_clock": "00:08:21",
+   "topic": "资金支持与合作机构",
+   "viewpoint": "中国将提供资金支持并设立研究中心促进合作。",
+   "category": "经济",
+   "frame": "vlm/frames/TVYtCd8I6H0/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "Xi Jinping, Chinese President Xi Jinping is the main person in this image. He is currently speaking at a podium.",
+    "others": "Other people visible: Reporters, officials, or audience."
+   },
+   "text": {
+    "backdrop": [
+     "XI JINPING,CHINESEPRESIDENT"
+    ],
+    "caption": [
+     "PEOPLE'SREPUBLICOFCHINA"
+    ]
+   }
+  }
+ ]
+}

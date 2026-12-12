@@ -1,0 +1,103 @@
+{
+ "video_id": "p0S9vxzDJoM",
+ "title": "¿POR QUÉ NO APOYAN? La tensa entrevista a Sergio Pérez por paro de camioneros - Contigo en la Mañana",
+ "url": "https://www.youtube.com/watch?v=p0S9vxzDJoM",
+ "elapsed_sec": 169.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:13:07",
+   "end": "00:13:47",
+   "mid_clock": "00:13:27",
+   "topic": "No More TAG运动立场",
+   "viewpoint": "澄清No More TAG运动反对的是私人公司有利的重新谈判条款，而非特许权制度。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:13:47",
+   "end": "00:14:27",
+   "mid_clock": "00:14:07",
+   "topic": "卡车停运应对",
+   "viewpoint": "询问卡车停运事件的影响及应对措施，并将在会议上评估情况。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:15:47",
+   "end": "00:16:27",
+   "mid_clock": "00:16:07",
+   "topic": "港口问题解决",
+   "viewpoint": "亲自介入解决圣安东尼奥港口问题，确保工作继续进行。",
+   "category": "国内政治",
+   "frame": "vlm/frames/p0S9vxzDJoM/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The scene depicts a podium.\n2. There is an audience.\n3.",
+    "person": "The main person in the image is Sergio Pérez, and he is currently speaking in the top right of the image.",
+    "others": "1. The image does not provide enough detail to determine the exact number of people in the audience, but it is clear that there are people present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SERGIOPEREZ-PDTE.CNTC",
+     "DIRECTO-TALCAHUANO",
+     "DIRECTO-QUILICURA"
+    ],
+    "caption": [
+     "18°22°-JFernandez",
+     "14°26°ReyJorge",
+     "ULTIMO MINUTO",
+     "-1°-1°RapaNui"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:19:27",
+   "end": "00:20:27",
+   "mid_clock": "00:19:57",
+   "topic": "政府债务与财政",
+   "viewpoint": "强调政府债务问题，反对过度负债以避免未来代的负担。",
+   "category": "经济",
+   "frame": "vlm/frames/p0S9vxzDJoM/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, with a podium visible in the image.",
+    "person": "The main person in the image is Sergio Pérez, who is a well-known figure. He is currently in the image, and he appears to be in the process of speaking or presenting something, possibly on a television program.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "SERGIOPEREZ-PDTE.CNTC",
+     "DIRECTO-QUILICURA",
+     "DRONE-TILTILL",
+     "Patssupert"
+    ],
+    "caption": [
+     "19°25°Antofagasta",
+     "21°25°。lquique",
+     "ULTIMO MINUTO",
+     "X#ContigoCHV"
+    ]
+   }
+  }
+ ]
+}

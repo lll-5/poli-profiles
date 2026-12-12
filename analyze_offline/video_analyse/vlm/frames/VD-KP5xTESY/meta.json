@@ -1,0 +1,655 @@
+{
+ "video_id": "VD-KP5xTESY",
+ "title": "LIVE: Trump holds a press conference after meeting with Putin and Xi",
+ "url": "https://www.youtube.com/watch?v=VD-KP5xTESY",
+ "elapsed_sec": 697.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:52",
+   "end": "00:01:52",
+   "mid_clock": "00:01:22",
+   "topic": "亚洲访问成果",
+   "viewpoint": "特朗普称亚洲访问成功，达成多项贸易协议。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "3 people are visible in the image. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently speaking at a podium with a microphone in front of him.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "oducts,"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:52",
+   "end": "00:02:32",
+   "mid_clock": "00:02:12",
+   "topic": "国际峰会参与",
+   "viewpoint": "特朗普参与四大国际峰会，巩固美国联盟。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "3 people are visible in the image. There is a podium in the image, but no audience is visible.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently speaking at a podium with a microphone in front of him.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cts,"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:32",
+   "end": "00:03:12",
+   "mid_clock": "00:02:52",
+   "topic": "经济增长数据",
+   "viewpoint": "美国经济增长显著，制造业和投资创纪录。",
+   "category": "经济",
+   "frame": "vlm/frames/VD-KP5xTESY/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "3 people are visible in the image, and there are no cameras or an audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "cts,"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:03:52",
+   "end": "00:04:52",
+   "mid_clock": "00:04:22",
+   "topic": "伊朗与油价",
+   "viewpoint": "特朗普提到伊朗问题和油价下跌。",
+   "category": "安全",
+   "frame": "vlm/frames/VD-KP5xTESY/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium, and an audience.",
+    "person": "The main person in the image is the main subject of this image. The main subject is standing at a podium with a microphone, suggesting that the main subject is likely delivering a speech or making an announcement.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:10:32",
+   "end": "00:11:12",
+   "mid_clock": "00:10:52",
+   "topic": "中美合作",
+   "viewpoint": "特朗普与习近平合作开发超级智能。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium, and an audience.",
+    "person": "The main person in the image is Donald Trump. He is speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:13:12",
+   "end": "00:14:12",
+   "mid_clock": "00:13:42",
+   "topic": "国际尊重",
+   "viewpoint": "特朗普认为美国在国际上受到新的尊重。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "3 people are visible in the image, and there are cameras present.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:13:52",
+   "end": "00:15:12",
+   "mid_clock": "00:14:32",
+   "topic": "四方峰会",
+   "viewpoint": "特朗普参加四方领导人峰会，推动经济安全合作。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "3 people are visible in the image. There is a podium in the image, but no audience is visible.",
+    "person": "The main person in the image is Donald Trump. He is speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:15:32",
+   "end": "00:15:52",
+   "mid_clock": "00:15:42",
+   "topic": "海上安全",
+   "viewpoint": "加强海上安全和监视操作，格陵兰加入。",
+   "category": "军事",
+   "frame": "vlm/frames/VD-KP5xTESY/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. There is a podium in the image, and there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:22:32",
+   "end": "00:23:12",
+   "mid_clock": "00:22:52",
+   "topic": "军事销售",
+   "viewpoint": "菲律宾购买超过20亿美元的美国军备。",
+   "category": "军事",
+   "frame": "vlm/frames/VD-KP5xTESY/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium and an audience.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently speaking at a podium with a microphone in front of him.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:26:12",
+   "end": "00:27:12",
+   "mid_clock": "00:26:42",
+   "topic": "乌克兰战争",
+   "viewpoint": "特朗普认为乌克兰战争是由于美国处理不当导致的，普京表示在特朗普担任总统期间不会发生战争。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "3 people are visible in the image, and there is a podium.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:27:12",
+   "end": "00:27:52",
+   "mid_clock": "00:27:32",
+   "topic": "芬太尼问题",
+   "viewpoint": "芬太尼流入美国大幅减少。",
+   "category": "安全",
+   "frame": "vlm/frames/VD-KP5xTESY/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "3 people are visible in the image, and there is a podium.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:27:52",
+   "end": "00:31:52",
+   "mid_clock": "00:29:52",
+   "topic": "历史性三边峰会",
+   "viewpoint": "特朗普提到这是美国、俄罗斯和中国首次三边峰会，讨论了核武器和全球安全问题。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium, and an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is standing at a podium with the presidential seal, indicating he is the President of the United States.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:31:52",
+   "end": "00:33:32",
+   "mid_clock": "00:32:42",
+   "topic": "核武器威胁",
+   "viewpoint": "三国讨论减少核武器威胁，特别是防止伊朗获得核武器。",
+   "category": "军事",
+   "frame": "vlm/frames/VD-KP5xTESY/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "3 people are visible in the image, and there is a podium.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is speaking at a podium with the Presidential Seal of the United States. He appears to be giving a speech or making an announcement.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:33:32",
+   "end": "00:34:32",
+   "mid_clock": "00:34:02",
+   "topic": "中美关系",
+   "viewpoint": "特朗普提到习近平称赞美国的发展和领导力。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "3 people are visible in the image, and there is a podium.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently speaking at a podium with a podium in front of him.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:34:32",
+   "end": "00:36:12",
+   "mid_clock": "00:35:22",
+   "topic": "核武器控制",
+   "viewpoint": "三国正式同意核冲突不应发生，中国首次同意三边核讨论。",
+   "category": "军事",
+   "frame": "vlm/frames/VD-KP5xTESY/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "3 people are visible in the image, and there is a podium.",
+    "person": "The main person in the image is Donald Trump, who is the main person in the image. He is standing at a podium, likely delivering a speech or making a public address.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:36:12",
+   "end": "00:36:32",
+   "mid_clock": "00:36:22",
+   "topic": "全球能源价格",
+   "viewpoint": "三国同意增加石油和燃料生产以降低全球价格。",
+   "category": "经济",
+   "frame": "vlm/frames/VD-KP5xTESY/16.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium, and an audience.",
+    "person": "The main person in the image is Donald Trump, the 45th President of the United States of America. He is giving a speech at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:36:32",
+   "end": "00:37:12",
+   "mid_clock": "00:36:52",
+   "topic": "国际刑事法院",
+   "viewpoint": "三国谴责国际刑事法院的滥用权力。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/17.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium, and an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is speaking at a podium.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 18,
+   "start": "00:37:12",
+   "end": "00:38:32",
+   "mid_clock": "00:37:52",
+   "topic": "军事重建",
+   "viewpoint": "特朗普提到他在第一任期内重建了美国军队，并升级了武器系统。",
+   "category": "军事",
+   "frame": "vlm/frames/VD-KP5xTESY/18.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "3",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 19,
+   "start": "00:42:12",
+   "end": "00:42:52",
+   "mid_clock": "00:42:32",
+   "topic": "菲律宾防务承诺",
+   "viewpoint": "美国是菲律宾的主要防务提供者，经济关系应反映这一承诺。",
+   "category": "军事",
+   "frame": "vlm/frames/VD-KP5xTESY/19.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium in the scene. There are several people visible in the image, including the main speaker and others in the background.",
+    "person": "The main person in the image is Donald Trump, and he is now speaking at a podium.",
+    "others": "1. The person visible in the image is not clearly identifiable in the image. The main speaker is the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "U.S.-Russia-China Heads of State Decl",
+     "bdsofstatereaffir",
+     "al Criminal Cou",
+     "med that a nu",
+     "products,",
+     "d'smarket"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 20,
+   "start": "00:45:52",
+   "end": "00:46:32",
+   "mid_clock": "00:46:12",
+   "topic": "霍尔木兹海峡控制",
+   "viewpoint": "美国海军控制霍尔木兹海峡，确保了记录量的石油输出。",
+   "category": "军事",
+   "frame": "vlm/frames/VD-KP5xTESY/20.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "3 people are visible in the image, and there is a podium.",
+    "person": "The main person in the image is the main subject of this image. The main subject is standing at a podium with a microphone, suggesting that the person is likely giving a speech or making an announcement. The person appears to be giving a speech or presentation.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 21,
+   "start": "00:46:52",
+   "end": "00:47:32",
+   "mid_clock": "00:47:12",
+   "topic": "伊朗核威胁",
+   "viewpoint": "伊朗不能拥有核武器，必须采取行动防止其核化。",
+   "category": "安全",
+   "frame": "vlm/frames/VD-KP5xTESY/21.jpg",
+   "ok": true,
+   "vlm_sec": 2.3,
+   "desc": {
+    "scene": "3 people are visible in the image, and there is a podium.",
+    "person": "The main person in the image is the main subject of the image. The main subject is standing at a podium, likely delivering a speech or making a public address. The person is wearing a dark suit and a blue tie. The person is standing behind the podium, with a microphone in front of the main subject. The main subject is wearing a dark suit and a blue tie. The person is standing behind the podium, with a microphone in front of the main subject. The main subject is wearing a dark suit and a blue tie. The person is standing behind the podium, with a microphone in front of the main subject. The main subject is wearing a dark suit and a blue tie. The person is standing behind the podium, with a microphone in front of the main subject. The main subject is wearing a dark suit and a blue tie. The main subject is standing behind the podium, with a",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 22,
+   "start": "00:47:32",
+   "end": "00:48:12",
+   "mid_clock": "00:47:52",
+   "topic": "与俄罗斯关系",
+   "viewpoint": "与普京保持良好关系有助于国家安全和力量。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/22.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "3 people are visible in the image, and there are no cameras or audience members in the image.",
+    "person": "The main person in the image is Donald Trump, the 45th President of the United States of America. He is now giving a speech at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 23,
+   "start": "00:48:52",
+   "end": "00:49:32",
+   "mid_clock": "00:49:12",
+   "topic": "乌克兰冲突",
+   "viewpoint": "提供了Javelin导弹帮助乌克兰，对抗俄罗斯。",
+   "category": "军事",
+   "frame": "vlm/frames/VD-KP5xTESY/23.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium, and an audience.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 24,
+   "start": "00:49:32",
+   "end": "00:50:52",
+   "mid_clock": "00:50:12",
+   "topic": "对华贸易",
+   "viewpoint": "与中国达成综合协议，改善贸易不平衡。",
+   "category": "经济",
+   "frame": "vlm/frames/VD-KP5xTESY/24.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, as indicated by the podium and the presence of a podium and a podium with the presidential seal. There are three people visible in the image.",
+    "person": "The main person in the image is Donald Trump, the 45th President of the United States of America. He is giving a speech at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 25,
+   "start": "00:51:12",
+   "end": "00:54:12",
+   "mid_clock": "00:52:42",
+   "topic": "芯片出口",
+   "viewpoint": "美国在芯片制造上领先中国十年，Blackwell芯片无法被复制。",
+   "category": "经济",
+   "frame": "vlm/frames/VD-KP5xTESY/25.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium, and an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is now the President of the United States.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "OFTHE"
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "start": "01:00:12",
+   "end": "01:01:52",
+   "mid_clock": "01:01:02",
+   "topic": "乌克兰安全保障",
+   "viewpoint": "美国愿意在和平协议后提供安全保障，但不愿公开讨论细节。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/26.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium, and an audience.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 27,
+   "start": "01:08:12",
+   "end": "01:08:52",
+   "mid_clock": "01:08:32",
+   "topic": "伊朗脏弹威胁",
+   "viewpoint": "特朗普表示将不允许伊朗在华盛顿特区使用脏弹，并强调有情报支持这一威胁。",
+   "category": "安全",
+   "frame": "vlm/frames/VD-KP5xTESY/27.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "3 people are visible in the image, and there is a podium.",
+    "person": "The main person in the image is Donald Trump. He is standing at a podium with a microphone, suggesting he is giving a speech or making a public address.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 28,
+   "start": "01:12:12",
+   "end": "01:12:32",
+   "mid_clock": "01:12:22",
+   "topic": "贸易影响力",
+   "viewpoint": "特朗普提到他使用贸易的力量来影响其他国家的行为。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/28.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, with a podium, and an audience.",
+    "person": "The main person in the image is Donald Trump. He is speaking at a podium.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "★★★★*"
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "start": "01:13:32",
+   "end": "01:14:12",
+   "mid_clock": "01:13:52",
+   "topic": "伊朗核武器威胁",
+   "viewpoint": "特朗普强调防止伊朗获得核武器的重要性，并指出伊朗是恐怖主义的主要支持者。",
+   "category": "军事",
+   "frame": "vlm/frames/VD-KP5xTESY/29.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press briefing, as indicated by the podium and the presence of the White House logo in the background. There are two people visible in the image.",
+    "person": "The main person in the image is the man in the foreground. He is standing behind the podium, speaking into the microphone.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 30,
+   "start": "01:18:32",
+   "end": "01:19:32",
+   "mid_clock": "01:19:02",
+   "topic": "美国在委内瑞拉的军事行动",
+   "viewpoint": "特朗普表示美国成功要求中国和俄罗斯离开委内瑞拉，并强调了与中国和俄罗斯的良好关系。",
+   "category": "外交",
+   "frame": "vlm/frames/VD-KP5xTESY/30.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "3 people are visible in the image. There is a podium in the image, but no audience is visible in the image.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently speaking at a podium with the presidential seal, indicating that he is likely delivering a speech or making an announcement.",
+    "others": "Yes, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "video_id": "BRD82IdPfPE",
+ "title": "President Lee prepares N. Korean Kim Jong-un's possible visit to China",
+ "url": "https://www.youtube.com/watch?v=BRD82IdPfPE",
+ "elapsed_sec": 9.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:41",
+   "end": "00:02:01",
+   "mid_clock": "00:01:51",
+   "topic": "作战指挥权",
+   "viewpoint": "重获作战指挥权以维护军事主权",
+   "category": "军事",
+   "frame": "vlm/frames/BRD82IdPfPE/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press event.\n2. There is an audience visible in the image.\n3. Yes, there are cameras visible in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing at a podium with a microphone, addressing an audience.",
+    "others": "1. Reporter: 2. Official: 3."
+   },
+   "text": {
+    "backdrop": [
+     "ALLIANCEISSUES"
+    ],
+    "caption": [
+     "Leereiteratesfaster transition ofwartime OPcON fromU.S.",
+     "Brasilia22:03",
+     "atarirang"
+    ]
+   }
+  }
+ ]
+}

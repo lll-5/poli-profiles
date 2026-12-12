@@ -1,0 +1,34 @@
+{
+ "video_id": "oQ7a2WYTxAw",
+ "title": "CGTN Interviewed PNG Prime Minister Hon James Marape",
+ "url": "https://www.youtube.com/watch?v=oQ7a2WYTxAw",
+ "elapsed_sec": 12.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:22",
+   "end": "00:01:29",
+   "mid_clock": "00:00:56",
+   "topic": "全球共存与合作",
+   "viewpoint": "支持习近平提议的共存共荣，强调全球共存和贸易合作的重要性。",
+   "category": "外交",
+   "frame": "vlm/frames/oQ7a2WYTxAw/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The image shows a man in a suit, but there is no podium visible in the image. There is no clear indication of a podium in the image. The image does not provide enough information to determine if there is a podium in the background. The image does not provide enough information to determine if there is a podium in the background.",
+    "person": "The main person in the image is a man in a suit. He appears to be giving an interview.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "POLITICAL",
+     "UPDATES-"
+    ],
+    "caption": [
+     "CGTN"
+    ]
+   }
+  }
+ ]
+}

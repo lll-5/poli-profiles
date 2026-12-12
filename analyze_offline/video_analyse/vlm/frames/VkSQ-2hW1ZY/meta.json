@@ -1,0 +1,197 @@
+{
+ "video_id": "VkSQ-2hW1ZY",
+ "title": "FULL EVENT: President Trump Addresses Leaders at ASEAN Dinner - 11/17/26",
+ "url": "https://www.youtube.com/watch?v=VkSQ-2hW1ZY",
+ "elapsed_sec": 30.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:20",
+   "end": "00:01:40",
+   "mid_clock": "00:01:30",
+   "topic": "美国对东南亚承诺",
+   "viewpoint": "美国致力于东南亚国家的成功、主权和繁荣。",
+   "category": "外交",
+   "frame": "vlm/frames/VkSQ-2hW1ZY/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:40",
+   "end": "00:02:20",
+   "mid_clock": "00:02:00",
+   "topic": "历史性和平协议",
+   "viewpoint": "美国促成柬埔寨和泰国之间的历史性停火协议。",
+   "category": "军事",
+   "frame": "vlm/frames/VkSQ-2hW1ZY/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium, suggesting a formal event or speech. There is a podium visible in the image, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:20",
+   "end": "00:02:40",
+   "mid_clock": "00:02:30",
+   "topic": "维持停火",
+   "viewpoint": "美国将维持停火，确保协议全面实施。",
+   "category": "安全",
+   "frame": "vlm/frames/VkSQ-2hW1ZY/03.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "Donald Trump is the main person in the image. He is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:03:20",
+   "end": "00:03:40",
+   "mid_clock": "00:03:30",
+   "topic": "经济关系和贸易",
+   "viewpoint": "美国加强与东南亚国家的经济关系和贸易协议。",
+   "category": "经济",
+   "frame": "vlm/frames/VkSQ-2hW1ZY/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The image focuses solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:03:40",
+   "end": "00:04:40",
+   "mid_clock": "00:04:10",
+   "topic": "能源出口",
+   "viewpoint": "美国通过基础设施项目增加能源出口。",
+   "category": "经济",
+   "frame": "vlm/frames/VkSQ-2hW1ZY/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:04:40",
+   "end": "00:05:40",
+   "mid_clock": "00:05:10",
+   "topic": "超级智能技术",
+   "viewpoint": "美国领导超级智能技术发展，促进经济增长。",
+   "category": "经济",
+   "frame": "vlm/frames/VkSQ-2hW1ZY/06.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:07:00",
+   "end": "00:08:00",
+   "mid_clock": "00:07:30",
+   "topic": "军事实力",
+   "viewpoint": "美国拥有世界上最强大的军事力量。",
+   "category": "军事",
+   "frame": "vlm/frames/VkSQ-2hW1ZY/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that the person is standing at a podium.\n2. There is no visible audience in the image; the focus is solely on the person at the podium.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:08:00",
+   "end": "00:08:40",
+   "mid_clock": "00:08:20",
+   "topic": "印尼和菲律宾合作",
+   "viewpoint": "美国加强与印尼和菲律宾的防务合作。",
+   "category": "军事",
+   "frame": "vlm/frames/VkSQ-2hW1ZY/08.jpg",
+   "ok": true,
+   "vlm_sec": 0.8,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that the person is likely at a podium.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:08:40",
+   "end": "00:09:00",
+   "mid_clock": "00:08:50",
+   "topic": "支持盟友",
+   "viewpoint": "美国全力支持盟友和伙伴。",
+   "category": "军事",
+   "frame": "vlm/frames/VkSQ-2hW1ZY/09.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium, suggesting a podium. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

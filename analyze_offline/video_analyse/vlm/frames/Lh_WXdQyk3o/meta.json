@@ -1,0 +1,34 @@
+{
+ "video_id": "Lh_WXdQyk3o",
+ "title": "Dư luận Nhật Bản chú ý tới bài phỏng vấn của Tổng Bí thư, Chủ tịch nước Tô Lâm",
+ "url": "https://www.youtube.com/watch?v=Lh_WXdQyk3o",
+ "elapsed_sec": 13.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:30",
+   "end": "00:01:50",
+   "mid_clock": "00:01:40",
+   "topic": "推动经济发展",
+   "viewpoint": "强调在不稳定环境中主动创造有利条件以推动国家发展",
+   "category": "外交",
+   "frame": "vlm/frames/Lh_WXdQyk3o/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a political or diplomatic event, as indicated by the presence of flags and the statue of a prominent figure in the background. There are two people visible in the image, seated on chairs facing each other. The image does not provide enough information to determine if there is an audience, as the image focuses on the two individuals.",
+    "person": "The main person in the image is a man who is seated in a chair. He is currently seated in the chair.",
+    "others": "1. Who is the main speaker?\n2. Who are the other people visible?\n3. Who are the other people visible?"
+   },
+   "text": {
+    "backdrop": [
+     "TONG Bi THU, CHU TICH NUOC TO LAM",
+     "Nguon:VoV.vn/Nguon hinh:Tonghop",
+     "DU LUAN NHAT BAN CHU Y TOI",
+     "BAI PHONG VAN CUA"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

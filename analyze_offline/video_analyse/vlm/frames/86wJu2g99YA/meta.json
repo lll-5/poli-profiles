@@ -1,0 +1,29 @@
+{
+ "video_id": "86wJu2g99YA",
+ "title": "LIVE: Putin hosts Brunei's Sultan Hassanal Bolkiah in Moscow",
+ "url": "https://www.youtube.com/watch?v=86wJu2g99YA",
+ "elapsed_sec": 14.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:17:03",
+   "end": "00:18:43",
+   "mid_clock": "00:17:53",
+   "topic": "双边关系",
+   "viewpoint": "强调与俄罗斯的友好关系和未来合作的期待。",
+   "category": "外交",
+   "frame": "vlm/frames/86wJu2g99YA/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.2,
+   "desc": {
+    "scene": "1. The image shows a person seated in a golden chair, dressed in a suit and wearing a black hat, seated in a luxurious chair with a golden chair. The person is wearing a suit and a black hat, seated in a golden chair. The person is wearing a suit and a black hat, seated in a luxurious chair. The person is wearing a suit and a black hat, seated in a golden chair. The person is wearing a suit and a black hat, seated in a luxurious chair. The person is wearing a suit and a black hat, seated in a golden chair. The person is wearing a suit and a black hat, seated in a luxurious chair. The person is wearing a suit and a black hat, seated in a golden chair. The person is wearing a suit and a black hat, seated in a luxurious chair. The person is wearing a suit and a black hat,",
+    "person": "The main person in the image is a man wearing a suit and a black hat, and he is sitting in a golden chair. He is speaking into a microphone, suggesting he is giving a speech or making a public address.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The image focuses solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

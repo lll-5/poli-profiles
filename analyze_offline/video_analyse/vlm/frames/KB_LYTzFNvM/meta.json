@@ -1,0 +1,96 @@
+{
+ "video_id": "KB_LYTzFNvM",
+ "title": "Albanese vows to stay as Labor faces electoral wipeout and growing anger over Bondi",
+ "url": "https://www.youtube.com/watch?v=KB_LYTzFNvM",
+ "elapsed_sec": 183.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:01:02",
+   "mid_clock": "00:00:32",
+   "topic": "领导承诺",
+   "viewpoint": "承诺继续担任总理并参加2028年选举，强调一致性和稳定性的重要性。",
+   "category": "国内政治",
+   "frame": "vlm/frames/KB_LYTzFNvM/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The image shows a television studio setting, suggesting a television studio setting.\n2. There is no podium visible in the image.\n3. There is no audience visible in the image.",
+    "person": "The main person in the image is not identifiable in the image. The person in the image appears to be a news anchor or reporter, likely a news anchor, who is currently speaking or reporting on a news broadcast. The person is likely delivering a news segment or reporting live from a news broadcast.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "TRUTHINAWOKESTORM"
+    ],
+    "caption": [
+     "ALBANESESAYSHE'SHERETOSTAY",
+     "News24.com.au",
+     "OPINION"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:22",
+   "end": "00:02:22",
+   "mid_clock": "00:01:52",
+   "topic": "政府自我评价",
+   "viewpoint": "认为政府表现良好、无丑闻，并且纪律严明。",
+   "category": "国内政治",
+   "frame": "vlm/frames/KB_LYTzFNvM/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image depicts a television news broadcast.\n2. There is no podium visible in the image.\n3. There is no audience visible in the image.",
+    "person": "The main person in the image is not identifiable in the image. The individual appears to be seated at a desk in what appears to be a news studio. The person seems to be in a news studio.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "TRUTHINAWOKESTORM"
+    ],
+    "caption": [
+     "ALBANESESAYSHE'SHERETOSTAY",
+     "News24.com.au",
+     "OPINION"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:07:22",
+   "end": "00:08:22",
+   "mid_clock": "00:07:52",
+   "topic": "通货膨胀应对",
+   "viewpoint": "提到全球压力和国内措施来应对通货膨胀。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:08:22",
+   "end": "00:09:02",
+   "mid_clock": "00:08:42",
+   "topic": "国内经济措施",
+   "viewpoint": "承认继承了高通胀，但强调国内措施的重要性。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

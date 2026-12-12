@@ -1,0 +1,313 @@
+{
+ "video_id": "5tG73ADSNQQ",
+ "title": "WATCH: Australian PM Albanese delivers opening remarks at 6th ASEAN-Australia Summit | ANC",
+ "url": "https://www.youtube.com/watch?v=5tG73ADSNQQ",
+ "elapsed_sec": 427.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:55",
+   "end": "00:01:15",
+   "mid_clock": "00:01:05",
+   "topic": "澳大利亚对东盟的支持",
+   "viewpoint": "澳大利亚作为东盟的第一对话伙伴，支持东盟的和平与发展。",
+   "category": "外交",
+   "frame": "vlm/frames/5tG73ADSNQQ/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.6,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a conference or summit, as indicated by the \"6th ASEAN Summit\" in the image. There are two people visible in the image.",
+    "person": "The main person in the image is the main subject of the image. The person appears to be giving a speech or presentation at the ASEAN-Australia Summit.",
+    "others": "1. The main speaker is seated at the center of the image, wearing a dark suit and wearing glasses, with a badge on his suit jacket.\n2. To the left of the main speaker, there is a person standing behind the main speaker, possibly a reporter or official.\n3. To the right of the main speaker, there is another person, possibly a reporter or official, with a floral patterned garment.\n4. To the far right, there is another person, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly a reporter or official, possibly"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "6THASEAN-AUSTRALIASUMMIT",
+     "ASEANO",
+     "SUMMIT"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:15",
+   "end": "00:01:35",
+   "mid_clock": "00:01:25",
+   "topic": "全面战略伙伴关系",
+   "viewpoint": "澳大利亚支持东盟的中心地位，并在多个论坛中发挥作用。",
+   "category": "外交",
+   "frame": "vlm/frames/5tG73ADSNQQ/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a conference or summit, with a podium and an audience.",
+    "person": "The main person in the image is the man in the foreground. He appears to be giving a speech or presentation at the ASEAN-Australia Summit.",
+    "others": "2"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "6THASEAN-AUSTRALIASUMMIT",
+     "ASEANO"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:01:35",
+   "end": "00:01:55",
+   "mid_clock": "00:01:45",
+   "topic": "合作领域",
+   "viewpoint": "澳大利亚与东盟在海上安全、网络安全、反恐等领域展开合作。",
+   "category": "安全",
+   "frame": "vlm/frames/5tG73ADSNQQ/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or summit.\n2. There is a podium visible in the image.\n3. There is an audience visible in the image.",
+    "person": "6th ASEAN-Australia Summit",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "49thASEAN"
+    ],
+    "caption": [
+     "6THASEAN-AUSTRALIASUMMIT",
+     "SUMMIT"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:01:55",
+   "end": "00:02:15",
+   "mid_clock": "00:02:05",
+   "topic": "经济联系",
+   "viewpoint": "澳大利亚与东盟的双边贸易额增长，并通过自贸区促进市场准入。",
+   "category": "经济",
+   "frame": "vlm/frames/5tG73ADSNQQ/04.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a conference or summit, as indicated by the \"6th ASEAN-Australia Summit\" in the image. There are four people visible in the image.",
+    "person": "The main person in the image is the man in the foreground. He appears to be giving a speech or presentation at the ASEAN Summit.",
+    "others": "1. The man in the foreground is wearing a dark suit and has a badge on his suit.\n2. The woman in the background is wearing a floral patterned scarf and has a neutral expression.\n3. The man in the foreground is wearing a dark suit and has a badge on his suit.\n4. The woman in the background is wearing a floral patterned scarf and has a neutral expression.\n5. The woman in the background is wearing a floral patterned scarf and has a neutral expression."
+   },
+   "text": {
+    "backdrop": [
+     "49thASEAN"
+    ],
+    "caption": [
+     "6THASEAN-AUSTRALIASUMMIT",
+     "SUMMIT"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:04:15",
+   "end": "00:04:35",
+   "mid_clock": "00:04:25",
+   "topic": "联合声明",
+   "viewpoint": "重申共同优先事项，包括贸易、投资、清洁能源和海上安全。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:04:35",
+   "end": "00:04:55",
+   "mid_clock": "00:04:45",
+   "topic": "能源供应链",
+   "viewpoint": "通过投资能源供应链的韧性来应对全球冲突的影响。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:04:55",
+   "end": "00:05:15",
+   "mid_clock": "00:05:05",
+   "topic": "人工智能标准",
+   "viewpoint": "澳大利亚立法设定世界领先的AI标准，确保人类控制AI。",
+   "category": "其他",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:05:15",
+   "end": "00:05:35",
+   "mid_clock": "00:05:25",
+   "topic": "数字合作",
+   "viewpoint": "宣布新的数字合作包，深化澳大利亚与东盟的数字未来合作。",
+   "category": "其他",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:05:35",
+   "end": "00:05:55",
+   "mid_clock": "00:05:45",
+   "topic": "数字生态系统",
+   "viewpoint": "加强数字生态系统，支持AI安全标准，建设数字化劳动力。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:05:55",
+   "end": "00:06:15",
+   "mid_clock": "00:06:05",
+   "topic": "可靠伙伴",
+   "viewpoint": "澳大利亚是东盟可靠的伙伴，继续投资于东盟和东盟主导机构。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:06:15",
+   "end": "00:06:35",
+   "mid_clock": "00:06:25",
+   "topic": "集体责任",
+   "viewpoint": "和平与稳定是集体责任，澳大利亚理解这一点。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:06:35",
+   "end": "00:06:55",
+   "mid_clock": "00:06:45",
+   "topic": "经济繁荣",
+   "viewpoint": "澳大利亚致力于加强与东盟的经济联系，确保地区的安全与繁荣。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:06:55",
+   "end": "00:07:35",
+   "mid_clock": "00:07:15",
+   "topic": "投资增长",
+   "viewpoint": "扩大投资团队，连接澳大利亚资本与东南亚增长最快的企业。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:07:35",
+   "end": "00:07:55",
+   "mid_clock": "00:07:45",
+   "topic": "跨国犯罪",
+   "viewpoint": "建立新的部长级会议，深化跨国安全问题的磋商。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:07:55",
+   "end": "00:08:15",
+   "mid_clock": "00:08:05",
+   "topic": "能源安全",
+   "viewpoint": "深化清洁能源转型合作，减少全球能源冲击的影响。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:08:15",
+   "end": "00:08:35",
+   "mid_clock": "00:08:25",
+   "topic": "区域合作",
+   "viewpoint": "合作应对挑战，保持关系的强度。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

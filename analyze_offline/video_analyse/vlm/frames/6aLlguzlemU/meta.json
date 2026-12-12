@@ -1,0 +1,361 @@
+{
+ "video_id": "6aLlguzlemU",
+ "title": "Japan PM Sanae Takaichi Hails Quad's 'Unwavering Unity' For Indo-Pacific Stability | Trump | N18G",
+ "url": "https://www.youtube.com/watch?v=6aLlguzlemU",
+ "elapsed_sec": 297.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:41",
+   "end": "00:02:21",
+   "mid_clock": "00:01:31",
+   "topic": "Quad领导人会议",
+   "viewpoint": "强调Quad领导人会议的战略重要性，展示了对实现自由开放印太的坚定团结。",
+   "category": "军事",
+   "frame": "vlm/frames/6aLlguzlemU/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium with a microphone, suggesting she is likely delivering a speech or presentation.",
+    "others": "Other people are not visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "order based on the rule of law,"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:21",
+   "end": "00:03:01",
+   "mid_clock": "00:02:41",
+   "topic": "反对武力改变现状",
+   "viewpoint": "四国领导人强烈反对任何通过武力或胁迫改变现状的行为，并对经济胁迫表示严重关切。",
+   "category": "安全",
+   "frame": "vlm/frames/6aLlguzlemU/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium with a microphone, suggesting she is likely delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "to unilateral attempts to"
+    ],
+    "caption": [
+     "change the status quo"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:01",
+   "end": "00:03:41",
+   "mid_clock": "00:03:21",
+   "topic": "地区自主性",
+   "viewpoint": "领导人重申了加强地区国家自主性和网络安全环境的具体政策。",
+   "category": "安全",
+   "frame": "vlm/frames/6aLlguzlemU/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium with a microphone, suggesting she is likely delivering a speech or presentation.",
+    "others": "Other people are not visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "in maritime security, economic"
+    ],
+    "caption": [
+     "and energy resilience"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:04:01",
+   "end": "00:04:41",
+   "mid_clock": "00:04:21",
+   "topic": "与ASEAN合作",
+   "viewpoint": "重申了与ASEAN的合作必要性，并确认了FOIP与AOIP之间的协同效应。",
+   "category": "外交",
+   "frame": "vlm/frames/6aLlguzlemU/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "Other people visible: Reporters, officials, or audience."
+   },
+   "text": {
+    "backdrop": [
+     "Confirming our"
+    ],
+    "caption": [
+     "pursuit of synergies"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:06:01",
+   "end": "00:06:41",
+   "mid_clock": "00:06:21",
+   "topic": "能源安全",
+   "viewpoint": "推出了亚洲能源转型计划，支持建立石油储备系统以加强区域能源安全。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:06:41",
+   "end": "00:07:21",
+   "mid_clock": "00:07:01",
+   "topic": "海湾合作",
+   "viewpoint": "提出了'Power Gulf'计划，促进海湾产油国与亚洲消费国在经济和能源领域的合作。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:07:21",
+   "end": "00:08:01",
+   "mid_clock": "00:07:41",
+   "topic": "国际经济秩序",
+   "viewpoint": "在APEC会议上强调了构建基于规则的自由公平国际经济秩序的必要性，并涉及WTO改革。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:11:01",
+   "end": "00:11:41",
+   "mid_clock": "00:11:21",
+   "topic": "外交政策总结",
+   "viewpoint": "总结过去一年的外交政策进展，强调日本在印太地区的领导角色。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:14:01",
+   "end": "00:14:21",
+   "mid_clock": "00:14:11",
+   "topic": "印太地区合作",
+   "viewpoint": "日本将与东盟及志同道合国家合作，促进印太地区自主性和韧性。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:14:21",
+   "end": "00:14:41",
+   "mid_clock": "00:14:31",
+   "topic": "经济韧性",
+   "viewpoint": "发布日东盟联合声明，专注于区域经济韧性，并提出EAS 2.0。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:15:01",
+   "end": "00:15:21",
+   "mid_clock": "00:15:11",
+   "topic": "国际经济秩序",
+   "viewpoint": "主张加强基于规则的国际经济秩序，增强经济和能源韧性。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:15:21",
+   "end": "00:16:41",
+   "mid_clock": "00:16:01",
+   "topic": "四方会谈",
+   "viewpoint": "四方会谈展示了民主国家在印太地区的战略一致和政策统一。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:16:41",
+   "end": "00:17:01",
+   "mid_clock": "00:16:51",
+   "topic": "国际监测",
+   "viewpoint": "继续监测美中俄峰会影响，并与盟友沟通应对。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:17:41",
+   "end": "00:18:21",
+   "mid_clock": "00:18:01",
+   "topic": "日中关系",
+   "viewpoint": "强调与中国的对话和沟通，构建稳定关系。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:18:21",
+   "end": "00:19:21",
+   "mid_clock": "00:18:51",
+   "topic": "日俄会面",
+   "viewpoint": "与普京会面，讨论日本国民和企业问题，达成沟通协议。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:26:41",
+   "end": "00:27:41",
+   "mid_clock": "00:27:11",
+   "topic": "国防能力加强",
+   "viewpoint": "日本必须加强国防能力以应对快速变化的安全环境，并计划在年底前修订国家安全战略。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:30:01",
+   "end": "00:30:41",
+   "mid_clock": "00:30:21",
+   "topic": "国防目的",
+   "viewpoint": "日本加强国防能力是为了保护人民的生命和和平生计，保持作为爱好和平国家的立场。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 18,
+   "start": "00:30:41",
+   "end": "00:31:01",
+   "mid_clock": "00:30:51",
+   "topic": "国际立场",
+   "viewpoint": "日本在联合国和东盟峰会上强调其和平立场，获得了东盟国家的信任。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 19,
+   "start": "00:31:21",
+   "end": "00:32:01",
+   "mid_clock": "00:31:41",
+   "topic": "台湾政策",
+   "viewpoint": "日本政府对台湾的立场未变，仍依据1972年中日联合公报。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

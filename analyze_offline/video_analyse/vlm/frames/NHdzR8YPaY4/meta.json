@@ -1,0 +1,707 @@
+{
+ "video_id": "NHdzR8YPaY4",
+ "title": "LIVE: President Trump Delivers Keynote Address at Reagan Defense Forum | AC1D",
+ "url": "https://www.youtube.com/watch?v=NHdzR8YPaY4",
+ "elapsed_sec": 504.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:28:50",
+   "end": "00:29:30",
+   "mid_clock": "00:29:10",
+   "topic": "伊朗核武器",
+   "viewpoint": "特朗普誓言伊朗永远不会拥有核武器",
+   "category": "军事",
+   "frame": "vlm/frames/NHdzR8YPaY4/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a seminar.\n2. There is a podium visible in the image.\n3. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is currently giving a keynote address at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATONLO",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:30:10",
+   "end": "00:30:50",
+   "mid_clock": "00:30:30",
+   "topic": "军事行动",
+   "viewpoint": "特朗普下令摧毁伊朗核能力",
+   "category": "军事",
+   "frame": "vlm/frames/NHdzR8YPaY4/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating a podium.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNIDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAI",
+     "REAGANNATIONAL",
+     "REAGAVNATIOYA"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATONLOR",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:32:10",
+   "end": "00:32:50",
+   "mid_clock": "00:32:30",
+   "topic": "伊朗海军",
+   "viewpoint": "美国摧毁了伊朗全部海军",
+   "category": "军事",
+   "frame": "vlm/frames/NHdzR8YPaY4/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is currently giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONNORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "DEFENSE FORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DAIONLORI",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:32:50",
+   "end": "00:33:30",
+   "mid_clock": "00:33:10",
+   "topic": "军事目标",
+   "viewpoint": "美国摧毁了伊朗的军事目标",
+   "category": "军事",
+   "frame": "vlm/frames/NHdzR8YPaY4/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating a podium.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is currently giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATTONLORG",
+     "REAGAN NATIONAI",
+     "REAGAVNATIONAL",
+     "REAGANNATIONAL"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATIONORN",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:33:50",
+   "end": "00:34:30",
+   "mid_clock": "00:34:10",
+   "topic": "海军封锁成功",
+   "viewpoint": "成功实施海军封锁，阻止伊朗石油出口，经济受重创。",
+   "category": "军事",
+   "frame": "vlm/frames/NHdzR8YPaY4/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a person standing at a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is now the President of the United States of America.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNOATIONLQRG",
+     "REAGANFOUNDATION.",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAI"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:35:10",
+   "end": "00:35:50",
+   "mid_clock": "00:35:30",
+   "topic": "伊朗战争",
+   "viewpoint": "伊朗长期对美作战，美方已在经济和军事上击败伊朗。",
+   "category": "军事",
+   "frame": "vlm/frames/NHdzR8YPaY4/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating a podium.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is now the President of the United States.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANNFOUNIDATIONLQRC",
+     "REAGANFOUNDATION.ORG",
+     "REAGANNATIONAL",
+     "REAGAVNATIOVA",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:37:10",
+   "end": "00:37:50",
+   "mid_clock": "00:37:30",
+   "topic": "边境安全与卡特尔",
+   "viewpoint": "收复边境，指定卡特尔为恐怖组织，恢复国家安全。",
+   "category": "安全",
+   "frame": "vlm/frames/NHdzR8YPaY4/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image depicts a person standing at a podium, suggesting a formal event.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is now the President of the United States.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANIFOUNIDATIORLQRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGANNATIOYAI",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATONLCRO",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:41:50",
+   "end": "00:42:50",
+   "mid_clock": "00:42:20",
+   "topic": "格陵兰控制",
+   "viewpoint": "成功收购格陵兰，增强国家安全和资源控制。",
+   "category": "军事",
+   "frame": "vlm/frames/NHdzR8YPaY4/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a seminar.\n2. There is a podium visible in the image.\n3. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLGRG",
+     "REAGANFOUNDATION.OR",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAL"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:42:50",
+   "end": "00:44:10",
+   "mid_clock": "00:43:30",
+   "topic": "资源控制",
+   "viewpoint": "通过收购格陵兰和委内瑞拉，显著增加美国的稀土资源。",
+   "category": "经济",
+   "frame": "vlm/frames/NHdzR8YPaY4/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating a podium.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump. He is giving a keynote speech at Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUMIDATIONLGRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIONAI",
+     "DEFENSE FORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:46:50",
+   "end": "00:48:10",
+   "mid_clock": "00:47:30",
+   "topic": "关税政策与制造业",
+   "viewpoint": "特朗普总统表示通过加征高关税，美国的制造业和就业机会正在回流。",
+   "category": "经济",
+   "frame": "vlm/frames/NHdzR8YPaY4/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a person standing at a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is currently giving a keynote address at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATONLORI",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:48:10",
+   "end": "00:48:50",
+   "mid_clock": "00:48:30",
+   "topic": "选举影响",
+   "viewpoint": "特朗普总统认为如果他未赢得选举，美国将面临严重后果。",
+   "category": "国内政治",
+   "frame": "vlm/frames/NHdzR8YPaY4/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a person standing at a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is now the President of the United States.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANIFOUNIDATIONLQRC",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "DEFENSE FORUM",
+     "REAGAVNATIONA"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATIONL.CM",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:48:50",
+   "end": "00:49:30",
+   "mid_clock": "00:49:10",
+   "topic": "芯片产业",
+   "viewpoint": "特朗普总统指出台湾芯片产业的市场主导地位，并提到关税的威胁。",
+   "category": "经济",
+   "frame": "vlm/frames/NHdzR8YPaY4/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a person standing at a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is currently giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNIDATTIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAI",
+     "DEFENSE FORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DAIONORO",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:49:30",
+   "end": "00:50:10",
+   "mid_clock": "00:49:50",
+   "topic": "贸易与冲突解决",
+   "viewpoint": "特朗普总统使用关税威胁解决了印巴冲突，避免了核战争。",
+   "category": "外交",
+   "frame": "vlm/frames/NHdzR8YPaY4/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a person standing at a podium.\n2. There is a podium in the image.\n3. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is currently giving a keynote address at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNIDATIONLQRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "DEAGAN NATIONAL",
+     "REAGAVNATIOVAL"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:50:10",
+   "end": "00:50:50",
+   "mid_clock": "00:50:30",
+   "topic": "工业回归",
+   "viewpoint": "特朗普总统提到美国工业基地的复苏和具体项目。",
+   "category": "经济",
+   "frame": "vlm/frames/NHdzR8YPaY4/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating a podium.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATIONLQHRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATION.OF",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAL"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "BATONLORI",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:50:50",
+   "end": "00:52:30",
+   "mid_clock": "00:51:40",
+   "topic": "TSMC投资",
+   "viewpoint": "特朗普总统讨论TSMC在美国的巨额投资和设施建设。",
+   "category": "经济",
+   "frame": "vlm/frames/NHdzR8YPaY4/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating a podium.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is currently giving a keynote address at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNIDATIONKORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "DEFENSE FORUM",
+     "REAGAVNATIOYA"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DAONLORO",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:52:30",
+   "end": "00:53:30",
+   "mid_clock": "00:53:00",
+   "topic": "芯片战略",
+   "viewpoint": "特朗普总统强调芯片在现代战略中的重要性。",
+   "category": "经济",
+   "frame": "vlm/frames/NHdzR8YPaY4/16.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is currently giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIGNLCRG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATONLCR",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:53:30",
+   "end": "00:54:10",
+   "mid_clock": "00:53:50",
+   "topic": "中美关系",
+   "viewpoint": "特朗普总统提到与中国的关系和理解。",
+   "category": "外交",
+   "frame": "vlm/frames/NHdzR8YPaY4/17.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a seminar. 2. There is a podium in the scene. 3. There is an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is now the President of the United States of America.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLCRG",
+     "REAGAN NATIONAL",
+     "REAGANNATIOYAL",
+     "DEFEASE FORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATONORI",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "start": "00:54:10",
+   "end": "00:55:10",
+   "mid_clock": "00:54:40",
+   "topic": "立法改革",
+   "viewpoint": "特朗普总统谈到通过立法改革促进美国发展。",
+   "category": "国内政治",
+   "frame": "vlm/frames/NHdzR8YPaY4/18.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image, so the number of people is not specified.",
+    "person": "The main person in the image is Donald Trump. He is giving a keynote speech at Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATIONLQRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONORG",
+     "REAGANNATIONAL",
+     "REAGANNATIOYAI"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "JEONOUYG",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "start": "00:55:10",
+   "end": "00:57:30",
+   "mid_clock": "00:56:20",
+   "topic": "军事强大",
+   "viewpoint": "特朗普总统讲述了美国军事技术的进步和预算增加。",
+   "category": "军事",
+   "frame": "vlm/frames/NHdzR8YPaY4/19.jpg",
+   "ok": true,
+   "vlm_sec": 2.9,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or seminar, as indicated by the podium and the podium text \"Defense Forum\". There is no visible audience in the image, so it's unclear if an audience is present.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is now the President of the United States of America.",
+    "others": "1. Main Speaker: The main speaker appears to be the main speaker.\n2. Reporter: A reporter is visible in the image, identifiable by their attire and posture.\n3. Official: An official is visible in the image, identifiable by their attire and posture.\n4. Official: An official is visible in the image, identifiable by their attire and posture.\n5. Official: An official is visible in the image, identifiable by their attire and posture.\n6. Official: An official is visible in the image, identifiable by their attire and posture.\n7. Official: An official is visible in the image, identifiable by their attire and posture.\n8. Official: An official is visible in the image, identifiable by their attire and posture.\n9. Official: An official is visible in the image, identifiable by their attire and posture.\n10. Official: An official is visible in the image, identifiable"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONIORC",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYA",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATIONLOR",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "start": "00:57:30",
+   "end": "00:58:30",
+   "mid_clock": "00:58:00",
+   "topic": "军事与文化",
+   "viewpoint": "特朗普总统讨论了军事强大和文化遗产的关系。",
+   "category": "军事",
+   "frame": "vlm/frames/NHdzR8YPaY4/20.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating a podium.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is now the President of the United States of America.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDLATIONLORRB",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAI",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "DATONLCRO",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "start": "01:01:10",
+   "end": "01:01:30",
+   "mid_clock": "01:01:20",
+   "topic": "死刑改革",
+   "viewpoint": "特朗普总统批评加州的司法决策并宣布改革死刑。",
+   "category": "国内政治",
+   "frame": "vlm/frames/NHdzR8YPaY4/21.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image depicts a person standing at a podium, suggesting a formal event or speech.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is now the President of the United States of America.",
+    "others": "1. Main Speaker: The main speaker appears to be the main speaker.\n2. Reporter: A reporter is a reporter who covers news stories for a news organization.\n3. Official: An official is an official who works for a government or organization.\n4. Official: An official is an official who works for a government or organization.\n5. Official: An official is an official who works for a government or organization."
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGANNATIONAL",
+     "DEFENSE FORUM",
+     "REAGANNATION"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "ONLORL",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "start": "01:02:30",
+   "end": "01:02:50",
+   "mid_clock": "01:02:40",
+   "topic": "推翻加州决定",
+   "viewpoint": "与加州合作推翻新森的死刑赦免决定",
+   "category": "国内政治",
+   "frame": "vlm/frames/NHdzR8YPaY4/22.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a person standing at a podium, suggesting a podium.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump, who is now delivering a keynote address at Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Trump Delivers Keynote Address DRM",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "DEFENSE FORUM",
+     "REAGANNATIOYA"
+    ],
+    "caption": [
+     "at Reagan Defense Forum",
+     "LONLORE",
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

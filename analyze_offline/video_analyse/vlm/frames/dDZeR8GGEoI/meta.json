@@ -1,0 +1,169 @@
+{
+ "video_id": "dDZeR8GGEoI",
+ "title": "IN FULL: Albanese speaks alongside senior ministers after sitting year ends | ABC NEWS",
+ "url": "https://www.youtube.com/watch?v=dDZeR8GGEoI",
+ "elapsed_sec": 100.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:07",
+   "end": "00:01:07",
+   "mid_clock": "00:00:37",
+   "topic": "Gas reservation scheme",
+   "viewpoint": "通过天然气储备计划以降低家庭和企业的能源价格，促进制造业和经济增长。",
+   "category": "经济",
+   "frame": "vlm/frames/dDZeR8GGEoI/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a microphone, suggesting a press conference or press briefing. 2. There is no podium visible in the image. 3. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving a speech or addressing an audience.",
+    "others": "Other people visible: 1."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:07",
+   "end": "00:03:47",
+   "mid_clock": "00:03:27",
+   "topic": "Pacific security agreements",
+   "viewpoint": "与所罗门群岛和太平洋国家签订安全协议，提升澳大利亚在该地区的影响力。",
+   "category": "外交",
+   "frame": "vlm/frames/dDZeR8GGEoI/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a man in a suit standing in front of a microphone, suggesting a formal event. There is a podium visible, and there is a camera in the bottom right corner of the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving a speech or addressing an audience.",
+    "others": "Other people visible: Reporters, officials, or audience."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:47",
+   "end": "00:04:07",
+   "mid_clock": "00:03:57",
+   "topic": "Opposition criticism",
+   "viewpoint": "批评反对党在议会中的分裂和对政策的阻挠。",
+   "category": "国内政治",
+   "frame": "vlm/frames/dDZeR8GGEoI/03.jpg",
+   "ok": true,
+   "vlm_sec": 2.1,
+   "desc": {
+    "scene": "1. The image shows a person in a suit, but there is no podium visible. The person is standing in front of a flag. There is no podium visible in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving a speech or addressing an audience.",
+    "others": "Other people visible: reporter, reporter, official, official, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, reporter, and reporter."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:13:27",
+   "end": "00:15:07",
+   "mid_clock": "00:14:17",
+   "topic": "Future policy agenda",
+   "viewpoint": "政府将继续推进经济改革、社会政策和气候行动，保持工作连续性。",
+   "category": "国内政治",
+   "frame": "vlm/frames/dDZeR8GGEoI/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a person standing in a formal setting, likely a political or official event. There is a podium visible in the image, indicating that this is likely a political event. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving a speech or addressing an audience.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:23:47",
+   "end": "00:25:07",
+   "mid_clock": "00:24:27",
+   "topic": "制裁执行",
+   "viewpoint": "加强对俄罗斯和以色列集tlement的制裁执行，增加资金支持审计建议。",
+   "category": "安全",
+   "frame": "vlm/frames/dDZeR8GGEoI/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows two individuals standing side by side, with one person in the foreground and another person in the background. There is a podium in the foreground, and the person in the background is the second person in the background.",
+    "person": "The main person in the image is the woman in the foreground. She appears to be giving a speech or addressing an audience.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:27:47",
+   "end": "00:28:27",
+   "mid_clock": "00:28:07",
+   "topic": "AI立法与国家安全",
+   "viewpoint": "强调通过立法利用AI优势并减轻风险，特别是在国家安全方面。",
+   "category": "安全",
+   "frame": "vlm/frames/dDZeR8GGEoI/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a podium, with a podium visible in the background. There is an audience in the background.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving a speech or presentation.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "ONEWS"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:28:27",
+   "end": "00:28:47",
+   "mid_clock": "00:28:37",
+   "topic": "澳新合作",
+   "viewpoint": "提到与新加坡在高科技经济领域的合作，特别是AI方面。",
+   "category": "外交",
+   "frame": "vlm/frames/dDZeR8GGEoI/07.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a podium, with a podium visible in the image. There is an audience visible in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing in a formal setting, possibly a governmental or official setting, possibly a press conference or press briefing. He appears to be giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "video_id": "tM0pPiWIK0U",
+ "title": "LIVE: Vietnam's To Lam and Japan's Takaichi Meet in Tokyo, Indo-Pacific Diplomacy | AC113",
+ "url": "https://www.youtube.com/watch?v=tM0pPiWIK0U",
+ "elapsed_sec": 34.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "01:16:31",
+   "end": "01:16:51",
+   "mid_clock": "01:16:41",
+   "topic": "日越关系",
+   "viewpoint": "对日越关系未来发展表示期待",
+   "category": "外交",
+   "frame": "vlm/frames/tM0pPiWIK0U/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium with a microphone, suggesting she is speaking at a formal event or conference.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "01:18:31",
+   "end": "01:18:51",
+   "mid_clock": "01:18:41",
+   "topic": "领事合作",
+   "viewpoint": "强调领事领域合作的重要性",
+   "category": "外交",
+   "frame": "vlm/frames/tM0pPiWIK0U/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium setup.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

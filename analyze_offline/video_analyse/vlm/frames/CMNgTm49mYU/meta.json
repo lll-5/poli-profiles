@@ -1,0 +1,832 @@
+{
+ "video_id": "CMNgTm49mYU",
+ "title": "President Trump delivers remarks at the Reagan National Defense Forum",
+ "url": "https://www.youtube.com/watch?v=CMNgTm49mYU",
+ "elapsed_sec": 546.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:06:40",
+   "end": "00:07:00",
+   "mid_clock": "00:06:50",
+   "topic": "军事和经济复苏",
+   "viewpoint": "美国军事受到敬畏，经济繁荣，边境安全。",
+   "category": "军事",
+   "frame": "vlm/frames/CMNgTm49mYU/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a speech or a public event. 2. There is a podium. 3. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORO",
+     "REAGAN NATIONAL",
+     "DFAGAN NATIONAL",
+     "REAGAVNATIOYAUI",
+     "DEFEASE FORUM"
+    ],
+    "caption": [
+     "REAGANFGUNUDATOOLORE",
+     "REAGANFOUNDATION.ORG",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:08:00",
+   "end": "00:09:00",
+   "mid_clock": "00:08:30",
+   "topic": "军事政策",
+   "viewpoint": "采取零容忍政策，确保美国安全。",
+   "category": "军事",
+   "frame": "vlm/frames/CMNgTm49mYU/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press event. 2. There is a podium. 3. There is an audience.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATIONLORRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYUI",
+     "DEFENSEFORUM",
+     "GAN NATIONAL"
+    ],
+    "caption": [
+     "REAGAJIFOUNDATION.ORG",
+     "REAGANFOUNDATONLORC",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:09:00",
+   "end": "00:11:00",
+   "mid_clock": "00:10:00",
+   "topic": "伊朗核计划",
+   "viewpoint": "伊朗核计划被摧毁，通过军事行动。",
+   "category": "军事",
+   "frame": "vlm/frames/CMNgTm49mYU/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUMIDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAU",
+     "DEFENSE FORUM",
+     "NATIONAL"
+    ],
+    "caption": [
+     "REAGANFOUNDATIONLCRG",
+     "REAGANFOUNDATION.ORG",
+     "OF THE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:12:20",
+   "end": "00:14:20",
+   "mid_clock": "00:13:20",
+   "topic": "军事打击",
+   "viewpoint": "摧毁伊朗军事能力，实施经济制裁。",
+   "category": "军事",
+   "frame": "vlm/frames/CMNgTm49mYU/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal on the podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAI",
+     "REAGAN NATIONAL",
+     "DEFENSE FORUM",
+     "REAGAVNATIOVU"
+    ],
+    "caption": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATON ORE",
+     "OF THE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:14:20",
+   "end": "00:15:20",
+   "mid_clock": "00:14:50",
+   "topic": "伊朗经济崩溃与海军封锁",
+   "viewpoint": "特朗普声称伊朗因美国海军封锁而经济崩溃，货币贬值80%，石油出口减少到零。",
+   "category": "军事",
+   "frame": "vlm/frames/CMNgTm49mYU/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium with the seal of the President of the United States.\n2. There is a podium with the President of the United States.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATIONKQIRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAI",
+     "DEFENSEFORUM",
+     "NNATIONAL"
+    ],
+    "caption": [
+     "REAGANIFOUNDATION.ORG",
+     "REAGANFOUNDATIONLCRE",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:16:00",
+   "end": "00:17:20",
+   "mid_clock": "00:16:40",
+   "topic": "边境安全与非法移民",
+   "viewpoint": "特朗普声称在他的领导下，美国南部边境变得最为安全，18个月来没有非法移民进入。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CMNgTm49mYU/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a speech or a public event. There is a podium in the image, indicating that the person is likely giving a speech or presentation. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDIATIONIORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "DEFENSE FORUM",
+     "REAGIVNATIOYU",
+     "DEFEASE FORUM"
+    ],
+    "caption": [
+     "REAGANFOUNDATION ORE",
+     "REAGANFOUNDATION.ORG",
+     "OF THE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:17:20",
+   "end": "00:20:20",
+   "mid_clock": "00:18:50",
+   "topic": "打击毒枭与恐怖主义",
+   "viewpoint": "特朗普提到他政府打击毒枭，包括将墨西哥贩毒集团的头目引渡到美国受审。",
+   "category": "安全",
+   "frame": "vlm/frames/CMNgTm49mYU/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating a formal event. There is a podium with the presidential seal, indicating a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "\"FAGAN NATIONAL",
+     "DEFEASE FORUVI",
+     "REAGAVNATIOYU"
+    ],
+    "caption": [
+     "REAGAJFOUNDATION.ORG",
+     "REAGANFOUNDATIONLCR",
+     "OF THE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:21:20",
+   "end": "00:22:20",
+   "mid_clock": "00:21:50",
+   "topic": "古巴与自由",
+   "viewpoint": "特朗普表示古巴将很快获得自由，并可能由马尔科·鲁比奥负责相关事务。",
+   "category": "外交",
+   "frame": "vlm/frames/CMNgTm49mYU/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a public speaking event, likely a speech or presentation. There is a podium in the image, but no visible audience members. The podium has the presidential seal, indicating a formal event.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONKORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "DEFENSEFORUMI",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "REAGAJFOUNDATION.ORG",
+     "REAGANOUNDATIONLORG",
+     "OFTHE",
+     "LINO"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:22:20",
+   "end": "00:23:40",
+   "mid_clock": "00:23:00",
+   "topic": "绿地与经济安全",
+   "viewpoint": "特朗普声称美国现在完全控制了格陵兰，这有助于保护美国的商业和资源。",
+   "category": "军事",
+   "frame": "vlm/frames/CMNgTm49mYU/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The scene appears to be a public speaking event, likely a speech or a formal event. There is a podium in the image, indicating that the person is likely giving a speech or presentation. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be Donald Trump, who is now a former president of the United States of America. He is now the former president of the United States of America.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "DEFEASE FORUM",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONORG",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:23:40",
+   "end": "00:24:20",
+   "mid_clock": "00:24:00",
+   "topic": "乌克兰与稀土",
+   "viewpoint": "特朗普提到通过与乌克兰的协议，美国获得了大量稀土资源。",
+   "category": "经济",
+   "frame": "vlm/frames/CMNgTm49mYU/10.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "DEFENSEFORUM",
+     "DEFEASEFORUM"
+    ],
+    "caption": [
+     "REAGANFOUNUDATTICINORIG",
+     "REAGANFOUNDATION.ORG",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:26:20",
+   "end": "00:27:00",
+   "mid_clock": "00:26:40",
+   "topic": "关税与经济主导",
+   "viewpoint": "特朗普强调使用关税恢复美国经济主导地位，迫使外国公司在美国建厂。",
+   "category": "经济",
+   "frame": "vlm/frames/CMNgTm49mYU/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a speech or a public event. There is a podium in the image, indicating that the person is likely giving a speech or presentation. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGANNATIONAL",
+     "REAGAVVATIOVAI",
+     "DEFENSE FORUM",
+     "FAGANNATIONAL"
+    ],
+    "caption": [
+     "REAGANIFOUNDATION.ORG",
+     "REAGANFOUNDATIONLCRG",
+     "OF THE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:28:00",
+   "end": "00:28:40",
+   "mid_clock": "00:28:20",
+   "topic": "制造业回流",
+   "viewpoint": "由于关税，制造业和就业机会回流美国，经济和就业数据创历史最佳。",
+   "category": "经济",
+   "frame": "vlm/frames/CMNgTm49mYU/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be giving a speech at the Reagan National Defense Forum. The speaker is standing behind a podium with the presidential seal, indicating a formal event or political event. The individual is likely delivering a speech or presentation at the forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORO",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "DEFENSEFORUM",
+     "DEFEASEFORUM"
+    ],
+    "caption": [
+     "REAGANFOUNDATONLCIRG",
+     "REAGANFOUNDATION.ORG",
+     "OFTHE",
+     "LINN"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:29:20",
+   "end": "00:30:00",
+   "mid_clock": "00:29:40",
+   "topic": "关税与外交谈判",
+   "viewpoint": "通过关税威胁解决印巴冲突，避免核战争，展示经济手段在外交中的力量。",
+   "category": "外交",
+   "frame": "vlm/frames/CMNgTm49mYU/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "EAGAN NATIONAL",
+     "REAGAVNATIOVAI",
+     "DEFEASE FORUM"
+    ],
+    "caption": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFCUNDATIONORE",
+     "OF THE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:30:00",
+   "end": "00:30:40",
+   "mid_clock": "00:30:20",
+   "topic": "经济手段解决冲突",
+   "viewpoint": "关税和贸易政策在解决国际冲突中发挥关键作用，避免核战争。",
+   "category": "外交",
+   "frame": "vlm/frames/CMNgTm49mYU/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a speech or a public event. There is a podium in the image, indicating that the person is likely giving a speech or presentation. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The image focuses solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "DEFENSE FORUM",
+     "AGANNATIONAL"
+    ],
+    "caption": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATONLCRE",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:32:40",
+   "end": "00:33:20",
+   "mid_clock": "00:33:00",
+   "topic": "半导体产业",
+   "viewpoint": "半导体是现代经济和安全的关键，政府采取措施带回供应链。",
+   "category": "经济",
+   "frame": "vlm/frames/CMNgTm49mYU/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating it is likely a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be giving a speech at the Reagan National Defense Forum. The speaker seems to be addressing an audience or participating in a public speaking event or conference setting.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "DEFENSE FORUM",
+     "REAGAVNATIOVI",
+     "AN NATIONAL"
+    ],
+    "caption": [
+     "REAGANFOUNDATIONL CRE",
+     "REAGAFOUNDATION.ORG",
+     "OF THE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:33:20",
+   "end": "00:34:00",
+   "mid_clock": "00:33:40",
+   "topic": "中美关系",
+   "viewpoint": "与中国有良好理解，推动美国在关键产业的回归和领先。",
+   "category": "外交",
+   "frame": "vlm/frames/CMNgTm49mYU/16.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the presence of a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.OR",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYA",
+     "DEFEASE FORUM"
+    ],
+    "caption": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATTONLOR",
+     "OFTHE",
+     "LINO"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:34:00",
+   "end": "00:34:40",
+   "mid_clock": "00:34:20",
+   "topic": "基础设施法案",
+   "viewpoint": "签署历史性法案，削减红带，推动美国再次快速建设。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CMNgTm49mYU/17.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The image focuses solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVA",
+     "DEFEASE FORUM",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATON CRG",
+     "OF THE",
+     "LINN"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "start": "00:35:20",
+   "end": "00:37:20",
+   "mid_clock": "00:36:20",
+   "topic": "军事实力",
+   "viewpoint": "呼吁国会通过1.5万亿美元的国防投资，以保持领先于中国。",
+   "category": "军事",
+   "frame": "vlm/frames/CMNgTm49mYU/18.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a speech or a public event. There is a podium in the image, indicating that the person is likely giving a speech or presentation. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONIORG",
+     "REAGANFOUNDATION.OR",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVA",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "REAGANFOUNDATIGNLORE",
+     "REAGANFOUNDATION.ORG",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "start": "00:37:20",
+   "end": "00:37:40",
+   "mid_clock": "00:37:30",
+   "topic": "超级智能",
+   "viewpoint": "超级智能是国家竞争的关键，必须保持领先。",
+   "category": "安全",
+   "frame": "vlm/frames/CMNgTm49mYU/19.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating it is a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The image focuses solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUIIDATIONLGIRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "DEFEASE FORUM",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "REAGANFOUNDATION CRC",
+     "REAGANFOUNDATION.ORG",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "start": "00:37:40",
+   "end": "00:38:20",
+   "mid_clock": "00:38:00",
+   "topic": "文化遗产",
+   "viewpoint": "保护和推广西方文化遗产，不容忽视或贬低。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CMNgTm49mYU/20.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a public speaking event, likely a speech or a formal event. There is a podium in the image, indicating that the person is likely giving a speech or presentation. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be Donald Trump, who is now. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDAJIONLCRG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYUI",
+     "DEFEASE FORUM",
+     "DEFENSEFORUM"
+    ],
+    "caption": [
+     "REAGANFOUNUDATIONLORE",
+     "REAGANFOUNDATION.ORG",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "start": "00:41:00",
+   "end": "00:41:40",
+   "mid_clock": "00:41:20",
+   "topic": "死刑改革",
+   "viewpoint": "宣布改革以加强死刑",
+   "category": "国内政治",
+   "frame": "vlm/frames/CMNgTm49mYU/21.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating a formal event. There is a podium with the presidential seal, indicating a formal event. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "DEFENSEFORUM",
+     "DEFENSEFORUV"
+    ],
+    "caption": [
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "OF THE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "start": "00:41:40",
+   "end": "00:42:00",
+   "mid_clock": "00:41:50",
+   "topic": "执行死刑",
+   "viewpoint": "批准执行恐怖分子",
+   "category": "安全",
+   "frame": "vlm/frames/CMNgTm49mYU/22.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the presence of a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUMIDATIONLQRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAI",
+     "DEFENSE FORUM",
+     "DEFEASEFORUVI"
+    ],
+    "caption": [
+     "REAGANFOUNDATTONLCRIG",
+     "REAGANFOUNDATION.ORG",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "start": "00:42:40",
+   "end": "00:43:20",
+   "mid_clock": "00:43:00",
+   "topic": "推翻加州决定",
+   "viewpoint": "与加州合作推翻决定",
+   "category": "国内政治",
+   "frame": "vlm/frames/CMNgTm49mYU/23.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a speech or conference. There is a podium in the scene, and there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAI",
+     "DEFENSEFORUM",
+     "DEFEASEFORUV"
+    ],
+    "caption": [
+     "REAGANFOUNDATIONLCRG",
+     "REAGASFOUNDATIONORG",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "start": "00:43:20",
+   "end": "00:44:20",
+   "mid_clock": "00:43:50",
+   "topic": "国家复兴",
+   "viewpoint": "过去22个月的成就",
+   "category": "国内政治",
+   "frame": "vlm/frames/CMNgTm49mYU/24.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating it is a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is speaking at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOVU",
+     "DEFENSEFORUM",
+     "SAN NATIONAL"
+    ],
+    "caption": [
+     "REAGASIFOUNDATIONORG",
+     "REAGANFOUNDATIONCRG",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  },
+  {
+   "id": 25,
+   "start": "00:44:20",
+   "end": "00:45:00",
+   "mid_clock": "00:44:40",
+   "topic": "未来目标",
+   "viewpoint": "恢复主权和领导",
+   "category": "国内政治",
+   "frame": "vlm/frames/CMNgTm49mYU/25.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a speech or a public event. There is a podium in the image, indicating that the person is likely giving a speech or presentation. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIONLORG",
+     "REAGAN NATIONAL",
+     "REAGAVNATIOYAL",
+     "DEFENSE FORUM",
+     "DEFEASE FORUM"
+    ],
+    "caption": [
+     "REAGANFGUNDATIGNLORG",
+     "REAGAFOUNDATION.ORG",
+     "OFTHE",
+     "UNIT"
+    ]
+   }
+  }
+ ]
+}

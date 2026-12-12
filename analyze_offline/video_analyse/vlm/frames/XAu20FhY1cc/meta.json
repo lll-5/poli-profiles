@@ -1,0 +1,173 @@
+{
+ "video_id": "XAu20FhY1cc",
+ "title": "FULL: Anthony Albanese Reveals Australia’s Mandatory Safety Rules for Frontier AI at APEC | AC1B",
+ "url": "https://www.youtube.com/watch?v=XAu20FhY1cc",
+ "elapsed_sec": 205.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:03",
+   "end": "00:00:43",
+   "mid_clock": "00:00:23",
+   "topic": "AI合作与风险",
+   "viewpoint": "强调AI合作的重要性及管理风险",
+   "category": "外交",
+   "frame": "vlm/frames/XAu20FhY1cc/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.6,
+   "desc": {
+    "scene": "1. The scene depicts a podium with flowers in the foreground, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing behind a podium with microphones in front of him. He appears to be giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Global Business Leaders Gather In Shenzhen, RM"
+    ],
+    "caption": [
+     "China For APEC CEO Summit",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:23",
+   "end": "00:02:03",
+   "mid_clock": "00:01:43",
+   "topic": "澳大利亚AI潜力",
+   "viewpoint": "澳大利亚拥有AI发展优势",
+   "category": "经济",
+   "frame": "vlm/frames/XAu20FhY1cc/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.9,
+   "desc": {
+    "scene": "1. The scene depicts a podium with flowers in the foreground.\n2. There is no visible audience or camera presence; it's unclear if an audience or camera presence cannot be confirmed from the given information.",
+    "person": "The main person in the image appears to be a man who is standing behind a podium with microphones. He seems to be giving a speech or presentation.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Global Business Leaders Gather In Shenzhen, RM"
+    ],
+    "caption": [
+     "China For APEC CEO Summit",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:03",
+   "end": "00:02:43",
+   "mid_clock": "00:02:23",
+   "topic": "区域合作",
+   "viewpoint": "推动区域内AI合作与投资",
+   "category": "外交",
+   "frame": "vlm/frames/XAu20FhY1cc/03.jpg",
+   "ok": true,
+   "vlm_sec": 2.3,
+   "desc": {
+    "scene": "1. The scene depicts an event where people are seated in rows facing the stage.\n2. There is a podium at the front of the stage.\n3. There are many people visible, with an audience of many people seated in rows of chairs.",
+    "person": "The main person in the image is the speaker at the APEC CEO Summit 2026. The speaker is now addressing the audience at the 2026.",
+    "others": "Other than the main speaker, there are other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Global Business Leaders Gather In Shenzhen, DRM",
+     "2026年亚太经合组织工商领导人峰会",
+     "APECCEOSUMMIT2026"
+    ],
+    "caption": [
+     "China For APEC CEO Summit",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:43",
+   "end": "00:03:23",
+   "mid_clock": "00:03:03",
+   "topic": "AI标准框架",
+   "viewpoint": "制定AI安全标准保护利益",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:03:43",
+   "end": "00:04:23",
+   "mid_clock": "00:04:03",
+   "topic": "AI安全研究所",
+   "viewpoint": "建立AI安全研究所以降低风险",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:04:23",
+   "end": "00:05:03",
+   "mid_clock": "00:04:43",
+   "topic": "投资吸引",
+   "viewpoint": "通过政策吸引投资促进经济",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:05:03",
+   "end": "00:05:43",
+   "mid_clock": "00:05:23",
+   "topic": "APEC合作",
+   "viewpoint": "与APEC伙伴推动AI发展",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:05:43",
+   "end": "00:07:23",
+   "mid_clock": "00:06:33",
+   "topic": "区域经济增长",
+   "viewpoint": "庆祝中国经济成就，推动区域繁荣",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

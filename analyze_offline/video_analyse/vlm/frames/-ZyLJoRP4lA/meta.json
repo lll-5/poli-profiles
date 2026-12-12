@@ -1,0 +1,42 @@
+{
+ "video_id": "-ZyLJoRP4lA",
+ "title": "Lee: ASEAN Plus Three must enhance capacity to respond to, recover from complex crisis | ANC",
+ "url": "https://www.youtube.com/watch?v=-ZyLJoRP4lA",
+ "elapsed_sec": 31.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:01",
+   "end": "00:02:21",
+   "mid_clock": "00:02:11",
+   "topic": "增强危机应对能力",
+   "viewpoint": "Lee Jae Myung强调ASEAN Plus 3必须提升应对复杂危机的能力。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:21",
+   "end": "00:02:41",
+   "mid_clock": "00:02:31",
+   "topic": "韩国领导角色",
+   "viewpoint": "Lee Jae Myung表示韩国将继续在ASEAN Plus 3中发挥领导作用。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

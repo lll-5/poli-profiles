@@ -1,0 +1,92 @@
+{
+ "video_id": "kHQ7Xb2J2Z0",
+ "title": "Peruvian president: APEC presents major opportunities for Peru",
+ "url": "https://www.youtube.com/watch?v=kHQ7Xb2J2Z0",
+ "elapsed_sec": 58.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:01",
+   "end": "00:02:21",
+   "mid_clock": "00:02:11",
+   "topic": "秘鲁-中国战略联盟",
+   "viewpoint": "秘鲁总统讨论了秘鲁与中国之间的战略联盟进程。",
+   "category": "外交",
+   "frame": "vlm/frames/kHQ7Xb2J2Z0/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a woman who appears to be an important figure or official. She is likely giving an interview or participating in a television program.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "and we also spoke about the first Chinese immigrants,",
+     "EXCLUSIVEWITH PERUVIAN PRESIDENT"
+    ],
+    "caption": [
+     "Fujimori: Peru and China mark 55 years of diplomatic ties",
+     "L三AD三RS",
+     "TALK"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:41",
+   "end": "00:03:01",
+   "mid_clock": "00:02:51",
+   "topic": "智能关务系统合作",
+   "viewpoint": "秘鲁总统提到与中国在智能关务系统方面的合作以促进贸易。",
+   "category": "经济",
+   "frame": "vlm/frames/kHQ7Xb2J2Z0/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: The image does not provide enough information to determine if there is a podium or an audience.",
+    "person": "The main person in the image is not clearly identifiable in the image. The person is currently seated and appears to be engaged in a conversation or an interview.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "President Xi Jinping and I also discussed cooperation on smart customs,",
+     "EXCLUSIVEWITHPERUVIAN PRESIDENT"
+    ],
+    "caption": [
+     "Fujimori:Peru and China mark 55 years of diplomatic ties",
+     "LEAD三RS",
+     "TALK"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:01",
+   "end": "00:03:13",
+   "mid_clock": "00:03:07",
+   "topic": "多领域合作",
+   "viewpoint": "秘鲁总统提到在教育、健康和文化等领域与中国的合作。",
+   "category": "外交",
+   "frame": "vlm/frames/kHQ7Xb2J2Z0/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience.",
+    "person": "The main person in the image is a woman who appears to be giving an interview or participating in a television program. She is likely participating in a television program or news segment.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "We also want to deepen our exchanges in education, health and culture.",
+     "EXCLUSIVEWITHPERUVIAN PRESIDENT"
+    ],
+    "caption": [
+     "Fujimori:Peru and China mark 55 years of diplomatic ties",
+     "LEAD三RS",
+     "TALK"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "video_id": "wrB8LwQzqDQ",
+ "title": "Sanae Takaichi Addresses China Tensions After APEC Summit in Shenzhen",
+ "url": "https://www.youtube.com/watch?v=wrB8LwQzqDQ",
+ "elapsed_sec": 214.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:27",
+   "end": "00:01:07",
+   "mid_clock": "00:00:47",
+   "topic": "FOIP政策合作",
+   "viewpoint": "将与美国、澳大利亚和印度合作，推动自由开放印太地区的政策。",
+   "category": "外交",
+   "frame": "vlm/frames/wrB8LwQzqDQ/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a microphone in front of the person. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is likely delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "CROSSWORLD"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:07",
+   "end": "00:01:27",
+   "mid_clock": "00:01:17",
+   "topic": "中美俄峰会回应",
+   "viewpoint": "将与盟友保持紧密沟通，适当回应中美俄峰会。",
+   "category": "外交",
+   "frame": "vlm/frames/wrB8LwQzqDQ/02.jpg",
+   "ok": true,
+   "vlm_sec": 4.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "1. The image does not provide enough detail to determine the presence of other people, as the image focuses solely on the main speaker. The image does not provide enough detail to determine the presence of other people, for example reporters, officials or audience."
+   },
+   "text": {
+    "backdrop": [
+     "CROSSWORLD"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:07",
+   "end": "00:02:47",
+   "mid_clock": "00:02:27",
+   "topic": "日中关系对话",
+   "viewpoint": "重视与中国的对话，推动战略互利关系。",
+   "category": "外交",
+   "frame": "vlm/frames/wrB8LwQzqDQ/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a microphone in front of the person. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is likely delivering a speech or presentation.",
+    "others": "1. The image does not provide enough detail to determine the presence of other people, as the image focuses solely on the main speaker. The image does not provide enough detail to determine the presence of other people, for example reporters, officials or audience."
+   },
+   "text": {
+    "backdrop": [
+     "CROSSWORLD"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:47",
+   "end": "00:03:27",
+   "mid_clock": "00:03:07",
+   "topic": "普京会面",
+   "viewpoint": "与普京会面，讨论企业拘留问题，同意未来直接沟通。",
+   "category": "外交",
+   "frame": "vlm/frames/wrB8LwQzqDQ/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone in front of her.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "TakaichiAddressesChina",
+     "BREAKINGNEWS",
+     "CROSSWORLD"
+    ],
+    "caption": [
+     "Takaichi Defends Taiwan Stance After Shenzhen Summit"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:05:07",
+   "end": "00:05:47",
+   "mid_clock": "00:05:27",
+   "topic": "供应链稳定",
+   "viewpoint": "强调在APEC峰会上指出稳定供应链的重要性，并将与G7国家合作。",
+   "category": "经济",
+   "frame": "vlm/frames/wrB8LwQzqDQ/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium microphone in the foreground, indicating the presence of a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "CROSSWORLD"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:06:07",
+   "end": "00:06:27",
+   "mid_clock": "00:06:17",
+   "topic": "日俄对话进展",
+   "viewpoint": "创造了日俄领导人直接沟通的环境。",
+   "category": "外交",
+   "frame": "vlm/frames/wrB8LwQzqDQ/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone in front of the person. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she might be giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "CROSSWORLD"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:06:27",
+   "end": "00:06:47",
+   "mid_clock": "00:06:37",
+   "topic": "盟友合作",
+   "viewpoint": "与盟友保持紧密沟通，适当回应国际局势。",
+   "category": "外交",
+   "frame": "vlm/frames/wrB8LwQzqDQ/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "CROSSWORLD"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:11:07",
+   "end": "00:12:47",
+   "mid_clock": "00:11:57",
+   "topic": "国防能力提升",
+   "viewpoint": "加快国防能力提升步伐，基于实际考虑制定预算。",
+   "category": "军事",
+   "frame": "vlm/frames/wrB8LwQzqDQ/08.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone in hand, suggesting she is delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "CROSSWORLD"
+    ],
+    "caption": [
+     "RRFAKINIG",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:14:27",
+   "end": "00:15:47",
+   "mid_clock": "00:15:07",
+   "topic": "和平与安全",
+   "viewpoint": "日本将继续作为和平国家，增强国防以保护人民的生命和和平生活。",
+   "category": "军事",
+   "frame": "vlm/frames/wrB8LwQzqDQ/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone in front of the person.\n2. There is a podium in the image.\n3. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "CROSSWORLD"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:15:47",
+   "end": "00:16:25",
+   "mid_clock": "00:16:06",
+   "topic": "台湾政策",
+   "viewpoint": "坚持1972年日中联合声明的立场，绝不改变。",
+   "category": "外交",
+   "frame": "vlm/frames/wrB8LwQzqDQ/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or official event, as indicated by the presence of a podium and microphone. There is only one person visible in the image, and no audience is visible.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "VIDEOSOURCE",
+     "CROSSWORLD"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

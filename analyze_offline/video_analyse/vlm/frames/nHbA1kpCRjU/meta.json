@@ -1,0 +1,59 @@
+{
+ "video_id": "nHbA1kpCRjU",
+ "title": "FULL PRESSER: Putin & Sultan Of Brunei Speak After Moscow Talks & Joint Declaration | AC14",
+ "url": "https://www.youtube.com/watch?v=nHbA1kpCRjU",
+ "elapsed_sec": 67.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:03:02",
+   "end": "00:03:42",
+   "mid_clock": "00:03:22",
+   "topic": "战略伙伴关系",
+   "viewpoint": "同意将双边关系提升到战略伙伴关系，反映了对长期友谊的承诺。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:42",
+   "end": "00:04:22",
+   "mid_clock": "00:04:02",
+   "topic": "扩大经济合作",
+   "viewpoint": "扩大合作到数字经济、人工智能和能源领域，并欢迎商界交流。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:04:42",
+   "end": "00:05:22",
+   "mid_clock": "00:05:02",
+   "topic": "东盟-俄罗斯接触",
+   "viewpoint": "重申东盟与俄罗斯持续接触的重要性，并提到在喀山举行的纪念峰会。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

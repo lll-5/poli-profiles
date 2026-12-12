@@ -1,0 +1,59 @@
+{
+ "video_id": "ue40hvUqKx8",
+ "title": "Prabowo apologises to Singapore and Malaysia for issues caused by haze during ASEAN Summit",
+ "url": "https://www.youtube.com/watch?v=ue40hvUqKx8",
+ "elapsed_sec": 66.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:42",
+   "end": "00:01:22",
+   "mid_clock": "00:01:02",
+   "topic": "动员消防人员",
+   "viewpoint": "Indonesia mobilized 71,000 firefighters and suffered casualties while controlling fires.",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:22",
+   "end": "00:02:02",
+   "mid_clock": "00:01:42",
+   "topic": "法律措施对企业",
+   "viewpoint": "Indonesia revoked concessions and is investigating corporations.",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:02",
+   "end": "00:02:27",
+   "mid_clock": "00:02:14",
+   "topic": "防火计划",
+   "viewpoint": "Indonesia is determined to start decisive programs to prevent fires.",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

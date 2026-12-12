@@ -1,0 +1,517 @@
+{
+ "video_id": "CPOs9OfLrQw",
+ "title": "Conferencia de prensa matutina en vivo. Miércoles 02 de diciembre 2026. Presidenta Claudia Sheinbaum",
+ "url": "https://www.youtube.com/watch?v=CPOs9OfLrQw",
+ "elapsed_sec": 413.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:15:35",
+   "end": "00:16:35",
+   "mid_clock": "00:16:05",
+   "topic": "手机警报系统",
+   "viewpoint": "墨西哥已与其他机构合作，特别是数字化转型和电信机构，开发了针对飓风、暴雨和海啸的手机警报系统。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:16:35",
+   "end": "00:17:35",
+   "mid_clock": "00:17:05",
+   "topic": "全国演练",
+   "viewpoint": "将于3月19日进行全国演练，以测试飓风、暴雨和海啸的警报声音。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:18:35",
+   "end": "00:19:35",
+   "mid_clock": "00:19:05",
+   "topic": "合作机构",
+   "viewpoint": "多个机构参与了警报系统的开发和实施，包括地震预警系统和气象局。",
+   "category": "安全",
+   "frame": "vlm/frames/CPOs9OfLrQw/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine the exact number of people, but it does mention \"Si\" which could imply the presence of an audience.",
+    "person": "2023",
+    "others": "4."
+   },
+   "text": {
+    "backdrop": [
+     "Grupo Interinstitucional de Analisisy",
+     "Coordinacion para Ciclones Tropicales",
+     "Huracian: impacto previsto en 12 h.",
+     "Como llega la alerta a tu celular",
+     "Centro de Instrumentacion",
+     "y Registro Sismico (A.C.)"
+    ],
+    "caption": [
+     "2026",
+     "Maza"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:22:15",
+   "end": "00:23:15",
+   "mid_clock": "00:22:45",
+   "topic": "系统启用",
+   "viewpoint": "警报系统已在所有手机上启用，用户需更新操作系统以接收警报。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "6",
+    "person": "The main person in the image is a woman who appears to be giving a presentation or presentation. She is gesturing with her hands.",
+    "others": "0 comments"
+   },
+   "text": {
+    "backdrop": [
+     "tu telefonosiguiendo estospasos:",
+     "EntraaSistemaoGeneralyselecciona",
+     "Descargalasactualizacionesen",
+     "Descarga e instala la ultima",
+     "Abre configuraciono ajustes",
+     "Mensajes de Alerta nivel1"
+    ],
+    "caption": [
+     "MensajesdeAlertanivel2",
+     "MensajesdeAlertanivel3",
+     "version disponible.",
+     "2026"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:28:35",
+   "end": "00:29:55",
+   "mid_clock": "00:29:15",
+   "topic": "气象预警系统",
+   "viewpoint": "墨西哥已在所有手机上实施气象预警，计划在3月进行全国模拟演练。",
+   "category": "安全",
+   "frame": "vlm/frames/CPOs9OfLrQw/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or cameras. The answer is: The answer is: 1.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image provided."
+   },
+   "text": {
+    "backdrop": [
+     "Margarita"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:29:55",
+   "end": "00:34:55",
+   "mid_clock": "00:32:25",
+   "topic": "贫困减少",
+   "viewpoint": "根据世界银行报告，墨西哥在2018-2026年期间减少了1700万贫困人口，显示收入分配改善。",
+   "category": "经济",
+   "frame": "vlm/frames/CPOs9OfLrQw/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium, but there is no visible podium in the image.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a presentation or presentation. He is standing in a room with a white background. He is wearing a gray sweater and appears to be gesturing with his hands.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "recibe variospuntosporcentuales",
+     "del PIBmasque antes,",
+     "N+Opinion"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:35:55",
+   "end": "00:36:55",
+   "mid_clock": "00:36:25",
+   "topic": "电话数据保护",
+   "viewpoint": "政府不存储电话用户数据，仅在犯罪调查时由运营商提供。",
+   "category": "安全",
+   "frame": "vlm/frames/CPOs9OfLrQw/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican coat of arms, indicating a governmental or official event. There is a podium with the Mexican coat of arms, indicating a governmental or official event.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with the Mexican coat of arms.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:36:55",
+   "end": "00:37:55",
+   "mid_clock": "00:37:25",
+   "topic": "警报声音选择",
+   "viewpoint": "选择预加载的警报声音以快速通知公众，包括地震和即将到来的危险。",
+   "category": "安全",
+   "frame": "vlm/frames/CPOs9OfLrQw/08.jpg",
+   "ok": true,
+   "vlm_sec": 2.3,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium with the Mexican coat of arms, indicating a governmental or official event. There is no visible audience in the image.",
+    "person": "The main person in the image is the man in the center of the image. He is standing at a podium and appears to be giving a speech or presentation.",
+    "others": "1. The person on the left side of the main speaker is a woman dressed in a dark suit, wearing a purple turtleneck sweater.\n2. The person on the right side of the main speaker is a man wearing a gray sweater vest over a white shirt, with a gray sweater vest over a white shirt.\n3. The person on the right side of the main speaker is a woman depicted in a historical painting, wearing a white dress with a gray sweater vest over a white shirt."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:37:55",
+   "end": "00:41:55",
+   "mid_clock": "00:39:55",
+   "topic": "蒂华纳洪水应对",
+   "viewpoint": "在蒂华纳和罗萨里托发生洪水，政府进行了疏散，部署了民防计划，目前无人员伤亡报告。",
+   "category": "安全",
+   "frame": "vlm/frames/CPOs9OfLrQw/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1",
+    "person": "The main person in this image is a firefighter. They are currently in action, implying they are actively involved in firefighting efforts.",
+    "others": "1."
+   },
+   "text": {
+    "backdrop": [
+     "Evento:Precipitaciones de 52 mm y vientos de hasta 63.9 km/h en Tijuana,B.C.,asi como",
+     "En losmunicipios deTijuana,Playas deRosaritoy San Quintin,seregistraron afectaciones",
+     "CFE ha restablecido el suministro electrico al 73% de laspersonas usuarias afectadas",
+     "Se mantienen suspendidas las clases presenciales en Ensenada,Playas de Rosarito,San",
+     "Saldo:1 persona no localizada que cayo a un rio en el Canon del Matadero,Tijuana.",
+     "CONAGUA realiza recorridos de vigilancia en la canalizacion delrio Tijuana,sin"
+    ],
+    "caption": [
+     "Fuente:CONAGUA/CFE/Gobierno deBajaCalifornia/CEPCBajaCalifornia/UMPCTijuana/Gobiernode Ensenada(2)",
+     "Una mision ECO de la CNPCse desplaza para fortalecer las actividades de atencion a las",
+     "El Gobierno de Ensenada decret6 la suspension de actividades no esenciales desde las",
+     "Alas01:00horas,cesaron las precipitaciones;asimismo,losniveles de encharcamientos"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:41:55",
+   "end": "00:42:35",
+   "mid_clock": "00:42:15",
+   "topic": "蒂华纳河治理",
+   "viewpoint": "蒂华纳河的治理工作旨在减少污染并改善暴雨排水能力。",
+   "category": "经济",
+   "frame": "vlm/frames/CPOs9OfLrQw/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with the Mexican coat of arms, indicating a governmental or governmental event. There is one person visible in the image.",
+    "person": "The main person in the image is a woman who is standing at a podium. She is giving a speech or presentation at the podium.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:42:35",
+   "end": "00:44:35",
+   "mid_clock": "00:43:35",
+   "topic": "官员账户冻结",
+   "viewpoint": "有关官员账户冻结的决定由司法机关报告，金融情报单位在发现可疑资金时采取行动。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican coat of arms, indicating a governmental or governmental event. There is one person visible in the image, and there is no audience.",
+    "person": "The main person in the image is a woman. She is standing at a podium.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:46:35",
+   "end": "00:47:35",
+   "mid_clock": "00:47:05",
+   "topic": "丹毒防治支持",
+   "viewpoint": "政府通过协调和资源支持帮助Sonora州减少丹毒病例。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican coat of arms, indicating a governmental or official event. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:49:15",
+   "end": "00:50:15",
+   "mid_clock": "00:49:45",
+   "topic": "政府合同透明度",
+   "viewpoint": "政府合法使用专门公司进行宣传活动，确保合同透明和合理定价。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/13.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press conference-like event. There is a podium in the image, and there is an inset image of a woman in the inset image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing at a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "1. The other person visible in the image is not clearly identifiable in the main image, but there is another person visible in the inset image on the right-hand side of the main image. This person is not clearly identifiable in the main image, but is visible in the inset image on the right side of the main image."
+   },
+   "text": {
+    "backdrop": [
+     "Conferencia",
+     "delPueblo",
+     "Ciudad de"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:58:35",
+   "end": "00:59:15",
+   "mid_clock": "00:58:55",
+   "topic": "政府合同透明度",
+   "viewpoint": "Sheinbaum强调政府合同的透明度和合法性，确保没有不当利益输送。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with the Mexican coat of arms, indicating a governmental or governmental event. There is one person visible in the image.",
+    "person": "The main person in the image is a woman who is standing at a podium. She is giving a speech or presentation.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:59:15",
+   "end": "01:00:15",
+   "mid_clock": "00:59:45",
+   "topic": "反腐措施",
+   "viewpoint": "Sheinbaum说明政府合同透明，不存在非法行为，任何投诉将由相关部门处理。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a scene with a podium, indicating that this is likely a podium. There are no visible cameras in the image. The presence of a podium suggests that this is likely a podium.",
+    "person": "The main person in the image is the woman in the foreground. She is standing and holding a microphone, suggesting she might be a speaker or presenter at an event.",
+    "others": "Other people are present in the image, but their faces are blurred. The individuals in the background are not clearly visible due to the blurring effect."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 16,
+   "start": "01:02:35",
+   "end": "01:02:55",
+   "mid_clock": "01:02:45",
+   "topic": "合同审计",
+   "viewpoint": "Sheinbaum支持规范政府合同审计，确保透明和合法。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/16.jpg",
+   "ok": true,
+   "vlm_sec": 2.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with the Mexican coat of arms, indicating a governmental or governmental event. There is one person visible in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "1. The other people visible include the main speaker at the podium and another person in the inset image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 17,
+   "start": "01:03:15",
+   "end": "01:03:35",
+   "mid_clock": "01:03:25",
+   "topic": "公司参与决策",
+   "viewpoint": "Sheinbaum否认公司在决策中存在不当影响，强调所有行为合法透明。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/17.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with the Mexican coat of arms, indicating a governmental or governmental event. There is one person visible in the image.",
+    "person": "The main person in the image is a woman who is standing at a podium. She is speaking at a podium.",
+    "others": "1. The other people visible include the main speaker at the podium and another person in the inset image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 18,
+   "start": "01:08:35",
+   "end": "01:08:55",
+   "mid_clock": "01:08:45",
+   "topic": "公共媒体管理",
+   "viewpoint": "Sheinbaum提到公共媒体的独立决策权，强调其内容的重要性和合法性。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/18.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican coat of arms, indicating a formal event. There is one person visible in the image, who appears to be a woman standing at the podium.",
+    "person": "The main person in the image is a woman who is standing at a podium, speaking at a podium. She is gesturing with her right hand.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Margarita"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 19,
+   "start": "01:29:55",
+   "end": "01:34:15",
+   "mid_clock": "01:32:05",
+   "topic": "国际认可与外交关系",
+   "viewpoint": "Claudia Sheinbaum appreciates international recognition and highlights the strong relationship between Mexico and Korea.",
+   "category": "外交",
+   "frame": "vlm/frames/CPOs9OfLrQw/19.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican coat of arms, indicating a governmental or official event. There is one person visible in the image, and there is no audience.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with the Mexican coat of arms on it.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 20,
+   "start": "01:34:35",
+   "end": "01:37:15",
+   "mid_clock": "01:35:55",
+   "topic": "保险法案",
+   "viewpoint": "Claudia Sheinbaum 认为保险公司的大额医疗保险费用的增加没有必要，并建议政府听取保险公司的意见，同时让相关部门介入调查。",
+   "category": "经济",
+   "frame": "vlm/frames/CPOs9OfLrQw/20.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The image shows a podium with the Mexican flag in the background, indicating a governmental or political event. There is one person visible in the image.",
+    "person": "The main person in the image is a woman who is standing at a podium. She is giving a speech or presentation.",
+    "others": "1. The main speaker is the main speaker at the podium.\n2. There are no other people visible in the main image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 21,
+   "start": "01:39:15",
+   "end": "01:40:15",
+   "mid_clock": "01:39:45",
+   "topic": "逮捕事件调查",
+   "viewpoint": "Claudia Sheinbaum 提到已经有一个嫌疑人被捕，并且正在调查中，涉及安全内阁的参与。",
+   "category": "安全",
+   "frame": "vlm/frames/CPOs9OfLrQw/21.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with the Mexican coat of arms, indicating a governmental or official event. There is one person visible in the image, and there is no audience.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image provided."
+   },
+   "text": {
+    "backdrop": [
+     "Margarita"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 22,
+   "start": "01:40:15",
+   "end": "01:46:10",
+   "mid_clock": "01:43:13",
+   "topic": "虚假信息回应",
+   "viewpoint": "Claudia Sheinbaum 批评了媒体和某些人物散布不实信息，特别是关于INE的选举偏见和Pemex的虚假爆炸报道，并提供了官方数据来反驳这些谣言。",
+   "category": "国内政治",
+   "frame": "vlm/frames/CPOs9OfLrQw/22.jpg",
+   "ok": true,
+   "vlm_sec": 4.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is Lorenzo Cordova, who appears to be giving a speech or presentation. Lorenzo is the main person in this image and they are currently speaking.",
+    "others": "1. The image does not provide enough detail to determine the exact roles of the other people in the image, but it is likely that there are other people present who are not the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "No es imposible",
+     "hacer eso."
+    ],
+    "caption": [
+     "CONSEJERO PRESIDENTE",
+     "DR LORENZO CORDOVA",
+     "VIANELLO"
+    ]
+   }
+  }
+ ]
+}

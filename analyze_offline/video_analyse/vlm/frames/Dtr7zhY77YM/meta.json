@@ -1,0 +1,90 @@
+{
+ "video_id": "Dtr7zhY77YM",
+ "title": "FULL SUMMIT: Putin, Lukashenko and Central Asian Leaders Discuss Military Expansion at CSTO | AL1G",
+ "url": "https://www.youtube.com/watch?v=Dtr7zhY77YM",
+ "elapsed_sec": 41.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:55",
+   "end": "00:06:55",
+   "mid_clock": "00:04:25",
+   "topic": "OДКБ军事合作",
+   "viewpoint": "强调OДКБ成员国在军事和安全领域的合作，包括联合军事演习和反恐措施。",
+   "category": "军事",
+   "frame": "vlm/frames/Dtr7zhY77YM/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or diplomatic event, as indicated by the presence of a podium and the presence of a podium and an audience.",
+    "person": "The main person in the image is Putin. He is currently seated at a formal event, likely a political or diplomatic event, possibly a summit or a formal meeting.",
+    "others": "1. The main speaker is the main speaker.\n2. The man in the foreground is wearing a dark suit and has a mustache.\n3. The man in the foreground is wearing a dark suit and has a mustache.\n4. The man in the foreground is wearing a dark suit and has a mustache.\n5. The man in the foreground is wearing a dark suit and has a mustache.\n6. The man in the foreground is wearing a dark suit and has a mustache.\n7. The man in the foreground is wearing a dark suit and has a mustache.\n8. The man in the foreground is wearing a dark suit and has a mustache.\n9. The man in the foreground is wearing a dark suit and has a mustache.\n10. The man in the foreground is wearing a dark suit and has a mustache."
+   },
+   "text": {
+    "backdrop": [
+     "Putin Addresses CSTO Leaders at Kremlin Summit",
+     "PECIIYBAHKA",
+     "BEAAPyCb"
+    ],
+    "caption": [
+     "as Russia Hosts Key Military Allies",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:23:15",
+   "end": "00:24:55",
+   "mid_clock": "00:24:05",
+   "topic": "生物安全威胁",
+   "viewpoint": "强调生物安全威胁的严重性，呼吁成员国加强合作与信息共享。",
+   "category": "安全",
+   "frame": "vlm/frames/Dtr7zhY77YM/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or diplomatic event, as indicated by the presence of a podium.\n2. There are no visible cameras or audience members in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible in the image are not clearly identifiable individuals but rather general figures in the background, possibly officials or audience members."
+   },
+   "text": {
+    "backdrop": [
+     "Putin Addresses CSTO Leaders at Kremlin Summit",
+     "BOBOAHbIN",
+     "IMKPOOOH"
+    ],
+    "caption": [
+     "as Russia Hosts Key Military Allies",
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:25:55",
+   "end": "00:26:55",
+   "mid_clock": "00:26:25",
+   "topic": "生物安全合作",
+   "viewpoint": "提议开发生物安全合作协议以应对跨境威胁。",
+   "category": "安全",
+   "frame": "vlm/frames/Dtr7zhY77YM/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "The scene depicts a podium, with the podium visible in the image. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Vladimir Putin, who is the President of Russia. He is currently speaking at the Kremlin Summit as Russia Hosts Key Military Allies.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Putin Addresses CSTO Leaders at Kremlin Summit"
+    ],
+    "caption": [
+     "as Russia Hosts Key Military Allies",
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

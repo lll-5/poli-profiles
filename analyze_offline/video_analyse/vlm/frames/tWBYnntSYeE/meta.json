@@ -1,0 +1,42 @@
+{
+ "video_id": "tWBYnntSYeE",
+ "title": "李家超在APEC工商領導人峰會上致辭： 沒有人能夠獨自贏得未來 香港能成為你的跳板和商業樞紐",
+ "url": "https://www.youtube.com/watch?v=tWBYnntSYeE",
+ "elapsed_sec": 20.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:44",
+   "end": "00:01:04",
+   "mid_clock": "00:00:54",
+   "topic": "推动合作伙伴关系",
+   "viewpoint": "促进与大湾区的合作伙伴关系",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:04",
+   "end": "00:01:19",
+   "mid_clock": "00:01:11",
+   "topic": "香港作为商业枢纽",
+   "viewpoint": "香港是可靠的合作伙伴和商业中心",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

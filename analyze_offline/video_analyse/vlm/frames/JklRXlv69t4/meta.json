@@ -1,0 +1,302 @@
+{
+ "video_id": "JklRXlv69t4",
+ "title": "President Donald Trump: The 2026 60 Minutes post-midterms interview",
+ "url": "https://www.youtube.com/watch?v=JklRXlv69t4",
+ "elapsed_sec": 370.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:41",
+   "end": "00:03:21",
+   "mid_clock": "00:03:01",
+   "topic": "伊朗战争决策",
+   "viewpoint": "特朗普支持伊朗战争决策，认为不让伊朗拥有核武器是正确的。",
+   "category": "安全",
+   "frame": "vlm/frames/JklRXlv69t4/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: 1.",
+    "person": "The main person in the image is Donald Trump. He is sitting in a chair.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:09:01",
+   "end": "00:09:41",
+   "mid_clock": "00:09:21",
+   "topic": "委内瑞拉战争成果",
+   "viewpoint": "特朗普声称在委内瑞拉战争中取得胜利并收回巨额资金。",
+   "category": "军事",
+   "frame": "vlm/frames/JklRXlv69t4/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:09:41",
+   "end": "00:10:21",
+   "mid_clock": "00:10:01",
+   "topic": "伊朗战争状态",
+   "viewpoint": "特朗普认为伊朗战争已经结束，但仍需关注其核活动。",
+   "category": "军事",
+   "frame": "vlm/frames/JklRXlv69t4/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a person in a formal setting, likely an official or formal setting, possibly a political or governmental setting. The image does not provide enough detail to determine if there is a podium or if there is an audience. The image does not provide enough detail to determine if there is a podium or if there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is sitting in a chair.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:10:21",
+   "end": "00:11:01",
+   "mid_clock": "00:10:41",
+   "topic": "以色列与伊朗行动",
+   "viewpoint": "特朗普帮助以色列对伊朗进行打击，防止其核能力。",
+   "category": "军事",
+   "frame": "vlm/frames/JklRXlv69t4/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a person in a suit, suggesting a formal event. The person is wearing a suit and tie, suggesting a formal event. The image does not provide enough information to determine if there is a podium or if there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:11:01",
+   "end": "00:11:41",
+   "mid_clock": "00:11:21",
+   "topic": "伊朗核协议",
+   "viewpoint": "特朗普强调通过交易防止伊朗拥有核武器。",
+   "category": "安全",
+   "frame": "vlm/frames/JklRXlv69t4/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No, there is no podium or an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:11:41",
+   "end": "00:12:21",
+   "mid_clock": "00:12:01",
+   "topic": "俄乌战争和平",
+   "viewpoint": "特朗普声称接近俄乌战争的和平解决，并相信战争即将结束。",
+   "category": "外交",
+   "frame": "vlm/frames/JklRXlv69t4/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of an audience or an event.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:13:01",
+   "end": "00:13:21",
+   "mid_clock": "00:13:11",
+   "topic": "俄罗斯石油供应",
+   "viewpoint": "特朗普表示他让俄罗斯向世界提供大量石油和柴油，以支持乌克兰的独立。",
+   "category": "经济",
+   "frame": "vlm/frames/JklRXlv69t4/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: 1.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:14:21",
+   "end": "00:15:01",
+   "mid_clock": "00:14:41",
+   "topic": "支持继任者",
+   "viewpoint": "特朗普表示可能会支持共和党继任者，并提到马尔科作为潜在人选。",
+   "category": "国内政治",
+   "frame": "vlm/frames/JklRXlv69t4/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of a podium, and there is no clear indication of a podium in the image.",
+    "person": "1. The main person in the image is Donald Trump.\n2. The individual appears to be looking down and looking downward.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:18:21",
+   "end": "00:19:01",
+   "mid_clock": "00:18:41",
+   "topic": "外国投资",
+   "viewpoint": "特朗普回应了关于其公司与外国投资者有关的腐败指控，表示他对此知之甚少。",
+   "category": "经济",
+   "frame": "vlm/frames/JklRXlv69t4/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of an audience.",
+    "person": "The main person in the image is a man in a suit. He appears to be giving an interview.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:20:21",
+   "end": "00:21:01",
+   "mid_clock": "00:20:41",
+   "topic": "AI竞赛",
+   "viewpoint": "特朗普认为AI是重要的竞赛领域，并提到中国在这方面的努力。",
+   "category": "经济",
+   "frame": "vlm/frames/JklRXlv69t4/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience.",
+    "person": "The main person in the image is a man dressed in a suit. He appears to be in the middle of a conversation, possibly in an interview setting.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:21:01",
+   "end": "00:21:21",
+   "mid_clock": "00:21:11",
+   "topic": "中美AI竞争",
+   "viewpoint": "特朗普强调与中国在AI领域的竞争，认为胜利者将获得巨大权力。",
+   "category": "外交",
+   "frame": "vlm/frames/JklRXlv69t4/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The image focuses solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:21:41",
+   "end": "00:22:21",
+   "mid_clock": "00:22:01",
+   "topic": "AI风险",
+   "viewpoint": "特朗普认为AI的风险可以管理，并强调中国的参与使其值得冒险。",
+   "category": "安全",
+   "frame": "vlm/frames/JklRXlv69t4/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a person seated in a chair, suggesting a formal setting.\n2. There is no podium visible in the image.\n3. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:22:41",
+   "end": "00:23:21",
+   "mid_clock": "00:23:01",
+   "topic": "UFO现象",
+   "viewpoint": "特朗普表示对UFO现象的存在持开放态度，并提到与空军飞行员的会面。",
+   "category": "安全",
+   "frame": "vlm/frames/JklRXlv69t4/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a person seated at a desk, with a podium in the background. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently seated at a desk, appearing to be in a formal setting, possibly an official setting.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:23:21",
+   "end": "00:24:01",
+   "mid_clock": "00:23:41",
+   "topic": "飞行员报告",
+   "viewpoint": "特朗普提到空军飞行员报告的神秘飞行物，描述其超高速和形状。",
+   "category": "安全",
+   "frame": "vlm/frames/JklRXlv69t4/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a person seated in a formal setting, likely in a professional or official setting, possibly in a formal setting such as a government or corporate setting. The person is wearing a suit and red tie, suggesting a formal setting. The image does not provide enough information to determine if there is a podium or if there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is sitting in a chair.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

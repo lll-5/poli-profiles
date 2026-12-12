@@ -1,0 +1,78 @@
+{
+ "video_id": "A7SlyYioTrw",
+ "title": "President Trump gives remarks at APEC summit in China",
+ "url": "https://www.youtube.com/watch?v=A7SlyYioTrw",
+ "elapsed_sec": 45.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:00",
+   "end": "00:00:20",
+   "mid_clock": "00:00:10",
+   "topic": "美国在亚太地区的角色",
+   "viewpoint": "The United States continues to promote growth and stability in the Asia-Pacific region.",
+   "category": "外交",
+   "frame": "vlm/frames/A7SlyYioTrw/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or diplomatic event, possibly a diplomatic or political event.\n2. There is a podium in the image, indicating that this is likely a podium.\n3. There is no visible audience in the image, so it's unclear if an audience is present or not.",
+    "person": "The main person in the image is Donald Trump, and he is speaking at a podium.",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [
+     "UNITED STATES OFAMERICA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:04:20",
+   "end": "00:04:40",
+   "mid_clock": "00:04:30",
+   "topic": "历史性的和平协议",
+   "viewpoint": "The United States facilitated a historic peace agreement between Cambodia and Thailand.",
+   "category": "外交",
+   "frame": "vlm/frames/A7SlyYioTrw/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a diplomatic meeting. There are two people visible in the image, and there are no cameras or an audience.",
+    "person": "The main person in the image is Donald Trump, and he is speaking at a podium.",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [
+     "UNITED STATES OFAMERICA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:04:40",
+   "end": "00:05:00",
+   "mid_clock": "00:04:50",
+   "topic": "三边会谈",
+   "viewpoint": "The United States looks forward to a trilateral meeting with China and Russia.",
+   "category": "外交",
+   "frame": "vlm/frames/A7SlyYioTrw/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or diplomatic event, as indicated by the presence of name tags and the presence of a podium. There is a podium in the image, indicating a podium.",
+    "person": "The main person in the image is Donald Trump, and he is speaking at a podium.",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [
+     "UNITED STATESOFAMERICA",
+     "THAILAND"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

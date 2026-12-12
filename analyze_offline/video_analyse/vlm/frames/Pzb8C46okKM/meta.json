@@ -1,0 +1,370 @@
+{
+ "video_id": "Pzb8C46okKM",
+ "title": "Exclusive with Papua New Guinean Prime Minister James Marape",
+ "url": "https://www.youtube.com/watch?v=Pzb8C46okKM",
+ "elapsed_sec": 1020.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:02",
+   "end": "00:02:42",
+   "mid_clock": "00:02:22",
+   "topic": "中巴新几内亚与中国关系",
+   "viewpoint": "重视与中国的50年外交关系，并对中国领导表示尊重。",
+   "category": "外交",
+   "frame": "vlm/frames/Pzb8C46okKM/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: The image does not provide enough information to determine if there is a podium or an audience.",
+    "person": "The main person in the image is a man in a suit. He is seated and appears to be in an interview setting, possibly an interview setting.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "LEADERS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:02",
+   "end": "00:03:42",
+   "mid_clock": "00:03:22",
+   "topic": "坚持一个中国政策",
+   "viewpoint": "坚持一个中国政策，并关闭台北办公室以示尊重。",
+   "category": "外交",
+   "frame": "vlm/frames/Pzb8C46okKM/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image depicts an interview setting with two people seated across from each other in an indoor setting with a podium in the background. There are two people visible in the image.",
+    "person": "The main person in the image is the woman in the image. She is currently seated in a chair, appearing to be engaged in an interview.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "高端访谈 高端访谈"
+    ],
+    "caption": [
+     "LEADERS",
+     "TALK"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:42",
+   "end": "00:04:22",
+   "mid_clock": "00:04:02",
+   "topic": "未来50年的经济合作",
+   "viewpoint": "希望未来50年加强中巴经贸合作，促进双边贸易。",
+   "category": "经济",
+   "frame": "vlm/frames/Pzb8C46okKM/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: There is no podium or an audience.",
+    "person": "The main person in the image is the man in the suit. He is seated and appears to be in an interview setting, likely an interview setting.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "LEADERS",
+     "TALK"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:06:02",
+   "end": "00:08:02",
+   "mid_clock": "00:07:02",
+   "topic": "开放经济与合作",
+   "viewpoint": "强调经济合作的重要性，减少全球经济冲击。",
+   "category": "经济",
+   "frame": "vlm/frames/Pzb8C46okKM/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: There is no podium or audience in the image.",
+    "person": "The main person in the image is Papua New Guinea PM. The Papua New Guinea PM is currently being interviewed.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "EXCLUSIVEWITH PAPUA NEW GUINEAN PM"
+    ],
+    "caption": [
+     "Marape: Let's not fight; let's coexist",
+     "LEAD三RS",
+     "TALK"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:10:02",
+   "end": "00:11:02",
+   "mid_clock": "00:10:32",
+   "topic": "与广东省的合作",
+   "viewpoint": "加强与广东省的经贸合作，增加航班频率，促进投资。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:11:02",
+   "end": "00:12:02",
+   "mid_clock": "00:11:32",
+   "topic": "投资与市场准入",
+   "viewpoint": "鼓励中国投资者进入巴新，开拓中国市场。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:12:02",
+   "end": "00:13:02",
+   "mid_clock": "00:12:32",
+   "topic": "从广东省学习经验",
+   "viewpoint": "从广东省的发展经验中汲取灵感，促进巴新经济转型。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:13:42",
+   "end": "00:14:22",
+   "mid_clock": "00:14:02",
+   "topic": "鼓励中国投资",
+   "viewpoint": "鼓励中国投资者来巴布亚新几内亚进行投资和旅游。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:14:22",
+   "end": "00:15:02",
+   "mid_clock": "00:14:42",
+   "topic": "教育与语言政策",
+   "viewpoint": "推动教育系统教授普通话，促进中巴文化交流。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:15:02",
+   "end": "00:15:42",
+   "mid_clock": "00:15:22",
+   "topic": "推广普通话",
+   "viewpoint": "推广普通话教育以促进未来经济合作。",
+   "category": "其他",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:16:22",
+   "end": "00:17:02",
+   "mid_clock": "00:16:42",
+   "topic": "政府间关系",
+   "viewpoint": "加强政府间和商业合作关系以促进长期经济发展。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:17:02",
+   "end": "00:17:22",
+   "mid_clock": "00:17:12",
+   "topic": "鼓励投资",
+   "viewpoint": "鼓励中国投资者参与下游加工和清洁能源。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:18:02",
+   "end": "00:19:02",
+   "mid_clock": "00:18:32",
+   "topic": "一带一路合作",
+   "viewpoint": "通过'一带一路'倡议加强经济合作。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:19:02",
+   "end": "00:21:02",
+   "mid_clock": "00:20:02",
+   "topic": "多边主义",
+   "viewpoint": "强调多边主义的重要性以促进共同发展。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:21:02",
+   "end": "00:22:22",
+   "mid_clock": "00:21:42",
+   "topic": "支持中国倡议",
+   "viewpoint": "支持中国提出的全球发展和安全倡议。",
+   "category": "外交",
+   "frame": "vlm/frames/Pzb8C46okKM/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The image depicts a television interview setting, likely a news segment or talk show. There is one person visible in the image, and there is no podium or audience in the image.",
+    "person": "The main person in the image is a woman who appears to be in the middle of an interview. She is wearing a black suit jacket and a red scarf. She is sitting in a chair and gesturing with her hands.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "LEADERS",
+     "TALK"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:23:02",
+   "end": "00:24:42",
+   "mid_clock": "00:23:52",
+   "topic": "气候变化",
+   "viewpoint": "关注气候变化对太平洋岛国的威胁。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:24:42",
+   "end": "00:25:42",
+   "mid_clock": "00:25:12",
+   "topic": "赞扬中国经济",
+   "viewpoint": "赞扬中国在减贫和经济发展方面的成就。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 18,
+   "start": "00:26:02",
+   "end": "00:26:42",
+   "mid_clock": "00:26:22",
+   "topic": "中巴新几内亚与中国合作",
+   "viewpoint": "促进与中国在经济和文化领域的合作与交流。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 19,
+   "start": "00:27:42",
+   "end": "00:28:02",
+   "mid_clock": "00:27:52",
+   "topic": "发展马拉松",
+   "viewpoint": "强调发展是长期过程，需要共同努力。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

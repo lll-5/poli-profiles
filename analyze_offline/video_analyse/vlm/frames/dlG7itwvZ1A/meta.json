@@ -1,0 +1,114 @@
+{
+ "video_id": "dlG7itwvZ1A",
+ "title": "🔥 ¡”KAST FUE HUMILLADO” Y “BORIC FUE UN FRAUDE”! EDUARDO ARTÉS DISPARA CONTRA EL GOBIERNO ",
+ "url": "https://www.youtube.com/watch?v=dlG7itwvZ1A",
+ "elapsed_sec": 297.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:42",
+   "end": "00:03:02",
+   "mid_clock": "00:02:22",
+   "topic": "Kast访问中国",
+   "viewpoint": "批评Kast总统在反共立场下寻求中国帮助，显示美国无法援助其盟友。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:02",
+   "end": "00:04:02",
+   "mid_clock": "00:03:32",
+   "topic": "经济困境",
+   "viewpoint": "指出政府经济衰退，失业率上升，寻求中国帮助。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:04:02",
+   "end": "00:05:22",
+   "mid_clock": "00:04:42",
+   "topic": "国际右翼选举失利",
+   "viewpoint": "讨论美国、巴西、以色列右翼选举失利，对美国民主党持批评态度。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:05:22",
+   "end": "00:06:22",
+   "mid_clock": "00:05:52",
+   "topic": "罢免公投",
+   "viewpoint": "支持罢免公投，认为社会动员可以推动变革。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:06:22",
+   "end": "00:07:22",
+   "mid_clock": "00:06:52",
+   "topic": "Rabab案",
+   "viewpoint": "批评政府释放犯罪嫌疑人，涉及司法政策。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:11:22",
+   "end": "00:12:22",
+   "mid_clock": "00:11:52",
+   "topic": "政府政策批评",
+   "viewpoint": "批评Boric政府未兑现承诺，涉及国内政治和经济政策。",
+   "category": "国内政治",
+   "frame": "vlm/frames/dlG7itwvZ1A/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No.",
+    "person": "The main person in the image is the man on the left. He is sitting on a bench in a park, and he is holding a red book.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

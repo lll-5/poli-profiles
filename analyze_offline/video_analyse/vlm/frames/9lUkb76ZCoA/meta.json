@@ -1,0 +1,90 @@
+{
+ "video_id": "9lUkb76ZCoA",
+ "title": "Xi Jinping delivers keynote address at APEC Summit 2026 in Shenzhen | Full",
+ "url": "https://www.youtube.com/watch?v=9lUkb76ZCoA",
+ "elapsed_sec": 146.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:00",
+   "end": "00:05:00",
+   "mid_clock": "00:03:00",
+   "topic": "亚太经济合作",
+   "viewpoint": "推动构建开放、包容的亚太社区，促进经济一体化和自由贸易区的建立。",
+   "category": "外交",
+   "frame": "vlm/frames/9lUkb76ZCoA/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.4,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a conference or a high-level meeting.\n2. There are no visible cameras in the image.\n3. The image does not provide enough information to determine the presence of an audience.",
+    "person": "The main person in the image is Xi Jinping Xi Jinping. He is the President of the People's Republic of China. He is the President of the People's Republic of China.",
+    "others": "1. **Reporter**: 2. **Reporter**: 3. **Reporter**: 4. **Reporter**: 5. **Reporter**: 6. **Reporter**: 7. **Reporter**: 8. **Reporter**: 9. **Reporter**: 10. **Reporter**: 11. **Reporter**: 12. **Reporter**: 13. **Reporter**: 14. **Reporter**: 15. **Reporter**: 16. **Reporter**: 16. **Reporter**: 17. **Reporter**: 17. **Reporter**: 18. **Reporter**: 18. **Reporter**: 19. **Reporter**: 19. **Reporter**: 20. **Reporter**: 21. **Reporter**: 22. **Reporter"
+   },
+   "text": {
+    "backdrop": [
+     "THE33RDAPECECONOMICLEADERS'MEETING",
+     "亚太经合组织第三十三次领导人非正式会议",
+     "APECCHINA",
+     "SHENZHEN"
+    ],
+    "caption": [
+     "Open cooperation is sure path to development of Asia-Pacific: Xi",
+     "tefoilerMaxMaedernamed2026maleWorldSailoroftheYear",
+     "Yemen'sHouthissaytarg",
+     "BREAKINGNEWS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:05:00",
+   "end": "00:06:20",
+   "mid_clock": "00:05:40",
+   "topic": "区域互联互通",
+   "viewpoint": "加强基础设施建设，促进政策协调和人员往来，推动区域经济一体化。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:06:20",
+   "end": "00:07:20",
+   "mid_clock": "00:06:50",
+   "topic": "创新驱动发展",
+   "viewpoint": "推动数字经济和人工智能发展，促进创新合作，实现产业升级。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:07:20",
+   "end": "00:09:00",
+   "mid_clock": "00:08:10",
+   "topic": "可持续发展",
+   "viewpoint": "支持绿色低碳合作，促进可持续经济增长，改善民生。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "video_id": "Tk_uPePKY2w",
+ "title": "Prime Minister James Marape \"Papua New Guinea will stop borrowing by 2027\"",
+ "url": "https://www.youtube.com/watch?v=Tk_uPePKY2w",
+ "elapsed_sec": 41.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:03",
+   "end": "00:00:23",
+   "mid_clock": "00:00:13",
+   "topic": "停止借贷计划",
+   "viewpoint": "宣布到2027年停止借贷，依靠自身资源支持预算。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:00:43",
+   "end": "00:02:00",
+   "mid_clock": "00:01:21",
+   "topic": "债务管理与预算平衡",
+   "viewpoint": "强调当前债务与GDP比例为40%，并承诺在2027年实现预算平衡。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

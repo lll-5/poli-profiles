@@ -1,0 +1,56 @@
+{
+ "video_id": "xfwgoe3s5iI",
+ "title": "GABRIEL BORIC LANZA FUERTE MENSAJE a la ULTRADERECHA y la OLIGARQUÍA en AMÉRICA LATINA",
+ "url": "https://www.youtube.com/watch?v=xfwgoe3s5iI",
+ "elapsed_sec": 21.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:13:42",
+   "end": "00:15:02",
+   "mid_clock": "00:14:22",
+   "topic": "加沙冲突",
+   "viewpoint": "谴责以色列在加沙的行动，并指责美国支持，呼吁国际社会关注。",
+   "category": "外交",
+   "frame": "vlm/frames/xfwgoe3s5iI/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a man standing at a podium, suggesting a podium.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. He is standing behind a podium with a microphone, suggesting that he is likely delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "ConferenciaMagistral Gabriel Boric",
+     "PoweredbyZoom"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:17:02",
+   "end": "00:23:37",
+   "mid_clock": "00:20:19",
+   "topic": "权力与民主",
+   "viewpoint": "强调经济权力和技术平台对公共生活的影响，呼吁民主监督",
+   "category": "国内政治",
+   "frame": "vlm/frames/xfwgoe3s5iI/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.3,
+   "desc": {
+    "scene": "1. The image shows a podium with a person standing behind the podium.\n2. There is a podium in the image.\n3. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. He is standing behind a podium with a microphone, suggesting that he is likely delivering a speech or presentation.",
+    "others": "1. The image does not provide enough detail to determine the presence of other people, as the image focuses solely on the main speaker at the podium. The image does not provide enough detail to determine the presence of other people, for example reporters, officials or audience."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "Conferencia Magistral Gabriel Boric",
+     "PoweredbyZoom"
+    ]
+   }
+  }
+ ]
+}

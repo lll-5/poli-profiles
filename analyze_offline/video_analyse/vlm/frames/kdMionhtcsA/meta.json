@@ -1,0 +1,32 @@
+{
+ "video_id": "kdMionhtcsA",
+ "title": "Inside President Trump's First Crypto Dinner",
+ "url": "https://www.youtube.com/watch?v=kdMionhtcsA",
+ "elapsed_sec": 13.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:00",
+   "end": "00:01:20",
+   "mid_clock": "00:01:10",
+   "topic": "经济状况",
+   "viewpoint": "特朗普声称国家经济表现良好，通货膨胀低，成本下降。",
+   "category": "经济",
+   "frame": "vlm/frames/kdMionhtcsA/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, with a podium visible in the image. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is a woman who appears to be sitting at a desk. She appears to be sitting at a desk in a classroom or lecture hall. The woman appears to be in a classroom or lecture hall.",
+    "others": "There are no other people visible in the image. The main speaker appears alone in the first image. The second image does not provide any other people in the second image."
+   },
+   "text": {
+    "backdrop": [
+     "Roll Call Factbase Videos YouTube",
+     "Comes out,"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

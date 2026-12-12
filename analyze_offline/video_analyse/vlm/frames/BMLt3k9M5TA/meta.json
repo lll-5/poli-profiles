@@ -1,0 +1,216 @@
+{
+ "video_id": "BMLt3k9M5TA",
+ "title": "Malaysia’s Anwar says easier to deal with China than US amid tech tensions",
+ "url": "https://www.youtube.com/watch?v=BMLt3k9M5TA",
+ "elapsed_sec": 365.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:43",
+   "end": "00:02:23",
+   "mid_clock": "00:01:33",
+   "topic": "中美关系平衡",
+   "viewpoint": "Anwar Ibrahim认为与中国更容易打交道，因为地理和文化的熟悉感，同时强调需要智慧和耐心处理中美关系。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:23",
+   "end": "00:03:43",
+   "mid_clock": "00:03:03",
+   "topic": "贸易政策",
+   "viewpoint": "Anwar Ibrahim表达了对美国单边主义的担忧，认为这可能损害新兴经济体的利益，并支持多边主义和WTO的作用。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:43",
+   "end": "00:05:03",
+   "mid_clock": "00:04:23",
+   "topic": "Pact Silica成员资格",
+   "viewpoint": "Anwar Ibrahim表示马来西亚对加入Pact Silica持开放态度，强调与中国的关系不会影响对美合作。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:05:03",
+   "end": "00:05:43",
+   "mid_clock": "00:05:23",
+   "topic": "南海问题",
+   "viewpoint": "Anwar Ibrahim提到南海存在争议问题，强调需要快速解决行为准则，并对中国的积极回应表示认可。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:05:43",
+   "end": "00:06:43",
+   "mid_clock": "00:06:13",
+   "topic": "对美经济合作",
+   "viewpoint": "Anwar Ibrahim强调马来西亚与美国在投资和贸易方面的紧密合作，指出美国企业在马来西亚的投资对双方都有益。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:06:43",
+   "end": "00:09:23",
+   "mid_clock": "00:08:03",
+   "topic": "芯片出口限制",
+   "viewpoint": "Anwar Ibrahim表示对美国对芯片出口的限制感到担忧，强调马来西亚支持自由贸易，并在与美国的谈判中寻求平衡。",
+   "category": "经济",
+   "frame": "vlm/frames/BMLt3k9M5TA/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The image shows a person in a formal setting, likely an interview or an interview setting. The person is wearing a suit and tie, suggesting a formal setting. The setting appears to be an indoor setting, possibly an interview setting.",
+    "person": "The main person in the image is an older man wearing a suit and tie. He appears to be seated and seems to be in the middle of a conversation or interview.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:09:23",
+   "end": "00:11:23",
+   "mid_clock": "00:10:23",
+   "topic": "投资谈判",
+   "viewpoint": "Anwar Ibrahim提到与美国的投资谈判，强调马来西亚会遵守国际规则，同时维护国家利益。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:11:23",
+   "end": "00:12:23",
+   "mid_clock": "00:11:53",
+   "topic": "特朗普会面",
+   "viewpoint": "Anwar Ibrahim回忆与特朗普的会面，强调马来西亚与美国的友好关系，并解释对美中关系的立场。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:12:23",
+   "end": "00:14:03",
+   "mid_clock": "00:13:13",
+   "topic": "经济影响",
+   "viewpoint": "Anwar Ibrahim提到美国的政策对马来西亚经济的潜在影响，但表示目前仍有新的投资进入。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:14:03",
+   "end": "00:15:03",
+   "mid_clock": "00:14:33",
+   "topic": "南海红线",
+   "viewpoint": "Anwar Ibrahim讨论了马来西亚与中国在南海问题上的红线，强调通过谈判解决争议。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:15:43",
+   "end": "00:16:23",
+   "mid_clock": "00:16:03",
+   "topic": "选举支持率",
+   "viewpoint": "对保持马来支持率充满信心。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:16:23",
+   "end": "00:17:03",
+   "mid_clock": "00:16:43",
+   "topic": "补贴与种族问题",
+   "viewpoint": "讨论补贴问题和种族、宗教政策。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

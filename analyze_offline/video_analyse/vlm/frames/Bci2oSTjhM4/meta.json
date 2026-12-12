@@ -1,0 +1,203 @@
+{
+ "video_id": "Bci2oSTjhM4",
+ "title": "BREAKING: Chinese President Xi Jinping Delivers Opening Remarks For APEC’s Economy Meeting",
+ "url": "https://www.youtube.com/watch?v=Bci2oSTjhM4",
+ "elapsed_sec": 488.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:05",
+   "end": "00:00:25",
+   "mid_clock": "00:00:15",
+   "topic": "APEC的作用",
+   "viewpoint": "习近平主席表示相信在共同努力下，APEC将成功，为地区和平稳定与繁荣作出贡献。",
+   "category": "外交",
+   "frame": "vlm/frames/Bci2oSTjhM4/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is President Xi Jinping. He is currently speaking at an event.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "NOVEMBER19,2026"
+    ],
+    "caption": [
+     "PRESIDENTTRUMPATTENDSCHINESEPRESIDENTXI",
+     "JINPING'SOPENINGREMARKSFORAPECSUMMIT",
+     "BREAKING",
+     "Forbes"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:05:25",
+   "end": "00:05:45",
+   "mid_clock": "00:05:35",
+   "topic": "亚太合作的重要性",
+   "viewpoint": "习近平主席强调了亚太合作的重要性，并提到APEC的启动为构建亚太社区奠定了基础。",
+   "category": "外交",
+   "frame": "vlm/frames/Bci2oSTjhM4/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.7,
+   "desc": {
+    "scene": "1. The scene appears to be a news broadcast, likely from a television news channel.\n2. There is no visible podium in the image.\n3. The image does not provide enough information to determine the presence of a podium.",
+    "person": "The main person in the image is Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prabowo Prab",
+    "others": "ext"
+   },
+   "text": {
+    "backdrop": [
+     "INDONESIA13-4DECEMIER2026",
+     "husantara ty",
+     "PROPERTYOF",
+     "breaking"
+    ],
+    "caption": [
+     "REKONSTRUKSIPERUNDUNGANSISWISMADIMALANG,POLISIGELAR50ADEGAN",
+     "2026BiroPers,Media,danInformasiSekretariatPresiden",
+     "PRESIDENPRAB0WOHADIRINEWASIAFORUM2026",
+     "11:13WIB"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:05:45",
+   "end": "00:07:45",
+   "mid_clock": "00:06:45",
+   "topic": "构建亚太共同体",
+   "viewpoint": "习近平主席提到构建亚太共同体需要坚持合作共济，开拓创新，推动开放融通。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:07:45",
+   "end": "00:08:45",
+   "mid_clock": "00:08:15",
+   "topic": "推动开放创新",
+   "viewpoint": "习近平主席指出创新是发展的驱动力，需要开放环境促进创新成果的商业化。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:08:45",
+   "end": "00:09:25",
+   "mid_clock": "00:09:05",
+   "topic": "包容性发展",
+   "viewpoint": "习近平主席提到要促进包容性发展，确保每个经济体都能受益。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:09:25",
+   "end": "00:10:25",
+   "mid_clock": "00:09:55",
+   "topic": "亚太经济合作",
+   "viewpoint": "习近平主席表示中国将与各方合作，推动亚太经济一体化和贸易便利化。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:10:25",
+   "end": "00:11:45",
+   "mid_clock": "00:11:05",
+   "topic": "区域连接性",
+   "viewpoint": "习近平主席强调加强区域连接性，包括基础设施和政策协调。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:11:45",
+   "end": "00:12:25",
+   "mid_clock": "00:12:05",
+   "topic": "创新驱动",
+   "viewpoint": "习近平主席提到数字经济和人工智能是创新驱动的引擎，需要加强数字基础设施。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:12:25",
+   "end": "00:13:25",
+   "mid_clock": "00:12:55",
+   "topic": "可持续发展",
+   "viewpoint": "习近平主席强调可持续发展，包括能源转型和绿色合作。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:13:25",
+   "end": "00:14:42",
+   "mid_clock": "00:14:03",
+   "topic": "资金支持",
+   "viewpoint": "习近平主席宣布中国将提供2000万美元支持APEC合作。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

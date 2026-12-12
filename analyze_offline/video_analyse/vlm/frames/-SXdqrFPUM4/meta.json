@@ -1,0 +1,233 @@
+{
+ "video_id": "-SXdqrFPUM4",
+ "title": "“Cuba no es una democracia” | Gabriel Boric | Yunta",
+ "url": "https://www.youtube.com/watch?v=-SXdqrFPUM4",
+ "elapsed_sec": 284.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:02",
+   "end": "00:02:42",
+   "mid_clock": "00:02:22",
+   "topic": "移民与犯罪现象",
+   "viewpoint": "Chile在2017-2022年间经历了严重的移民危机和犯罪行为变化，这些问题被右翼利用为竞选议题。",
+   "category": "安全",
+   "frame": "vlm/frames/-SXdqrFPUM4/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.8,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: 1.",
+    "person": "The main person in the image is a man who appears to be seated in a chair. He is wearing a black coat and has a beard. He is seated in a chair, and he seems to be in a relaxed posture with his hands crossed on his lap.",
+    "others": "Other people are not visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:08:02",
+   "end": "00:08:42",
+   "mid_clock": "00:08:22",
+   "topic": "打击犯罪",
+   "viewpoint": "通过专业机构打击犯罪，特别是有组织犯罪，包括国际犯罪如Tren de Aragua案和墨西哥贩毒集团。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:10:42",
+   "end": "00:11:22",
+   "mid_clock": "00:11:02",
+   "topic": "支持警察",
+   "viewpoint": "支持专业警察力量，确保国家安全和公民权利。",
+   "category": "安全",
+   "frame": "vlm/frames/-SXdqrFPUM4/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or camera presence.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a podium with a microphone, suggesting that he is likely delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:RUSSIANPOOLVIAREUTERS"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:11:22",
+   "end": "00:12:02",
+   "mid_clock": "00:11:42",
+   "topic": "犯罪预防",
+   "viewpoint": "通过文化、体育、教育和公共空间恢复来预防犯罪，打破犯罪链。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:13:02",
+   "end": "00:14:42",
+   "mid_clock": "00:13:52",
+   "topic": "毒品政策",
+   "viewpoint": "智利的毒品政策是国内反思的结果，而非美国强加，需区分毒贩和钱线。",
+   "category": "安全",
+   "frame": "vlm/frames/-SXdqrFPUM4/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image depicts a person seated in a chair, with a bookshelf in the background. There is no podium visible in the image. The person is seated in a chair, with a bookshelf in the background.",
+    "person": "The main person in the image is a man who appears to be sitting in a chair. He is wearing a black coat and blue jeans. He is sitting in a chair in a room with a wooden shelf in the background.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:14:42",
+   "end": "00:15:22",
+   "mid_clock": "00:15:02",
+   "topic": "没收毒资资产",
+   "viewpoint": "需摧毁毒品组织结构，没收资产。",
+   "category": "安全",
+   "frame": "vlm/frames/-SXdqrFPUM4/06.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is not applicable as there is no podium or an audience in the image.",
+    "person": "The main person in the image is a man who appears to be sitting in a chair. He is wearing a black coat and blue jeans. He is sitting in a chair in a room with a wooden bookshelf in the background.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:15:22",
+   "end": "00:17:02",
+   "mid_clock": "00:16:12",
+   "topic": "安全与社会变革",
+   "viewpoint": "安全是左翼政权的重要挑战。",
+   "category": "安全",
+   "frame": "vlm/frames/-SXdqrFPUM4/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is not applicable as there is no podium or an audience.",
+    "person": "The main person in the image is a man who appears to be sitting in a chair. He is wearing a black coat and blue jeans. He is sitting in a chair in a room with a wooden wall and a lamp in the background.",
+    "others": "1. No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:17:02",
+   "end": "00:20:02",
+   "mid_clock": "00:18:32",
+   "topic": "政治联盟与政策共识",
+   "viewpoint": "与民主右翼合作，推动政策共识。",
+   "category": "国内政治",
+   "frame": "vlm/frames/-SXdqrFPUM4/08.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is not applicable in this context.",
+    "person": "The main person in the image is a man who appears to be in the middle of a conversation, possibly in the midst of a discussion or discussion.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:20:02",
+   "end": "00:22:22",
+   "mid_clock": "00:21:12",
+   "topic": "政治沟通与反思",
+   "viewpoint": "反对短期关注，强调深入对话。",
+   "category": "国内政治",
+   "frame": "vlm/frames/-SXdqrFPUM4/09.jpg",
+   "ok": true,
+   "vlm_sec": 3.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about",
+    "person": "The main person in the image is a man who appears to be sitting in a chair. He is wearing a black coat and blue jeans. He is sitting in a chair in a room with a bookshelf in the background.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:22:22",
+   "end": "00:24:42",
+   "mid_clock": "00:23:32",
+   "topic": "古巴政治评价",
+   "viewpoint": "古巴非民主，需明确立场。",
+   "category": "外交",
+   "frame": "vlm/frames/-SXdqrFPUM4/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is not applicable as there is no podium or an audience.",
+    "person": "The main person in the image is a man who appears to be sitting in a chair. He is wearing a black coat and has his hand on his face.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:24:42",
+   "end": "00:27:00",
+   "mid_clock": "00:25:51",
+   "topic": "智利-阿根廷关系",
+   "viewpoint": "维护与阿根廷关系，尽管意识形态不同。",
+   "category": "外交",
+   "frame": "vlm/frames/-SXdqrFPUM4/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image depicts an interview setting.\n2. There is no podium in the image.\n3. There is no podium in the image.",
+    "person": "The main person in the image is the man on the left. He is sitting in a chair with his legs crossed and leaning forward.",
+    "others": "No, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

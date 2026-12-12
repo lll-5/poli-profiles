@@ -1,0 +1,215 @@
+{
+ "video_id": "G_LkQE9yp78",
+ "title": "Pidato Presiden Prabowo di HUT ke-15 Partai NasDem | Kabar Khusus",
+ "url": "https://www.youtube.com/watch?v=G_LkQE9yp78",
+ "elapsed_sec": 140.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:22:43",
+   "end": "00:23:03",
+   "mid_clock": "00:22:53",
+   "topic": "消除贫困",
+   "viewpoint": "呼吁消除贫困以成为可敬的国家",
+   "category": "经济",
+   "frame": "vlm/frames/G_LkQE9yp78/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or cameras. The answer is: 1.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, gesturing with his right hand.",
+    "others": "1. The image does not provide enough detail to determine the exact roles of the other people visible in the image. The image does not provide enough detail to determine the exact roles of the other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "TERKININASDEMTOWER,JAKARTA"
+    ],
+    "caption": [
+     "MENEGUHKAN RESTORASI,MENGUATKANBAKTI",
+     "HUTKE-15PARTAINASDEM",
+     "KHUSUS",
+     "KABAR"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:24:43",
+   "end": "00:25:23",
+   "mid_clock": "00:25:03",
+   "topic": "财富泄漏",
+   "viewpoint": "指出国家财富泄漏问题",
+   "category": "经济",
+   "frame": "vlm/frames/G_LkQE9yp78/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or cameras.",
+    "person": "The main person in the image is a man wearing a black hat and white shirt. He is standing behind a podium and appears to be giving a speech.",
+    "others": "1. The image does not provide enough detail to describe the people in the image, so I cannot describe the people in the image."
+   },
+   "text": {
+    "backdrop": [
+     "TERKININASDEMTOWER,JAKARTA"
+    ],
+    "caption": [
+     "MENEGUHKAN RESTORASI,MENGUATKANBAKTI",
+     "HUTKE-15PARTAINASDEM",
+     "KHUSUS",
+     "KABAR"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:25:23",
+   "end": "00:26:43",
+   "mid_clock": "00:26:03",
+   "topic": "预算浪费",
+   "viewpoint": "揭示政府采购中的浪费",
+   "category": "经济",
+   "frame": "vlm/frames/G_LkQE9yp78/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or cameras.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is delivering a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "TERKININASDEMTOWER,JAKARTA"
+    ],
+    "caption": [
+     "MENEGUHKAN RESTORASI,MENGUATKANBAKTI",
+     "HUTKE-15PARTAINASDEM",
+     "KHUSUS",
+     "KABAR"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:26:43",
+   "end": "00:28:23",
+   "mid_clock": "00:27:33",
+   "topic": "采购效率",
+   "viewpoint": "建议通过集中采购提高效率",
+   "category": "经济",
+   "frame": "vlm/frames/G_LkQE9yp78/04.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a speaker at a podium, likely delivering a speech or presentation. The person is standing at a podium with a microphone, gesturing with their right hand.",
+    "others": "1. The image shows a person standing at a podium, presumably giving a speech. The person is wearing a white shirt and a black hat, standing behind a podium. The person appears to be a speaker at a podium, presumably giving a speech. The person is wearing a white shirt and a black hat, standing behind a podium. The person appears to be a speaker at a podium. The person appears to be a speaker at a podium. The person appears to be a speaker at a podium. The person appears to be a speaker at a podium. The person appears to be a speaker at a podium. The person appears to be a speaker at a podium. The person appears to be a speaker at a podium. The person appears to be a speaker at a podium. The person appears to be a speaker at a podium. The person appears to be a speaker at a podium. The person appears"
+   },
+   "text": {
+    "backdrop": [
+     "TERKININASDEMTOWER,JAKARTA",
+     "Partai NasDem",
+     "MENEGUHKAN",
+     "RESTORASI,",
+     "MENGUATKAN"
+    ],
+    "caption": [
+     "HUTKE-15PARTAINASDEM",
+     "KHUSUS",
+     "KABAR"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:41:23",
+   "end": "00:42:43",
+   "mid_clock": "00:42:03",
+   "topic": "非法开采经济损失",
+   "viewpoint": "强调非法开采导致的巨大经济损失，呼吁将这笔资金用于教育投资。",
+   "category": "经济",
+   "frame": "vlm/frames/G_LkQE9yp78/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a speaker at a podium. The speaker is speaking at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "TERKININASDEMTOWER,JAKARTA"
+    ],
+    "caption": [
+     "MENEGUHKANRESTORASI,MENGUATKANBAKTI",
+     "HUTKE-15PARTAINASDEM",
+     "KHUSUS",
+     "KABAR"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:44:03",
+   "end": "00:44:43",
+   "mid_clock": "00:44:23",
+   "topic": "反腐与党派支持",
+   "viewpoint": "感谢NasDem党的支持，强调反腐的重要性。",
+   "category": "国内政治",
+   "frame": "vlm/frames/G_LkQE9yp78/06.jpg",
+   "ok": true,
+   "vlm_sec": 3.7,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is a speaker at a podium, likely delivering a speech or presentation. The person is standing behind a podium with a microphone, addressing an audience. The setting appears to be a formal event, possibly a political or official event, possibly a press conference or a formal event.",
+    "others": "1. The image shows a person standing at a podium, likely a speaker, who appears to be a man wearing a black hat.\n2. The image shows a person standing at a podium, likely a speaker, who appears to be a man wearing a black hat.\n3. The image shows a person standing at a podium, likely a speaker, who appears to be a man wearing a black hat.\n4. The image shows a person standing at a podium, likely a speaker, who appears to be a man wearing a black hat.\n5. The image shows a person standing at a podium, likely a speaker, who appears to be a man wearing a black hat.\n6. The image shows a person standing at a podium, likely a speaker, who appears to be a man wearing a black hat.\n7. The image shows a person standing at a podium, likely a speaker, who appears"
+   },
+   "text": {
+    "backdrop": [
+     "TERKININASDEMTOWER,JAKARTA",
+     "Partai NasDem",
+     "MENEGUHKAN",
+     "RESTORASI,",
+     "MENGUATKAN"
+    ],
+    "caption": [
+     "MENEGUHKANRESTORASI,MENGUATKANBAKTI",
+     "HUTKE-15PARTAINASDEM",
+     "KHUSUS",
+     "KABAR"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:45:43",
+   "end": "00:47:23",
+   "mid_clock": "00:46:33",
+   "topic": "城市管理与党内合作",
+   "viewpoint": "处理HI Roundabout的广告问题，展示党内合作与城市管理。",
+   "category": "国内政治",
+   "frame": "vlm/frames/G_LkQE9yp78/07.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. There is a podium in the image, and there is an audience.",
+    "person": "The main person in the image is a speaker at a podium, likely delivering a speech or presentation. The person is standing at a podium with a microphone, addressing an audience. The setting appears to be a formal event or conference.",
+    "others": "1. The image does not provide enough detail to determine the exact roles of the people in the image, but it is likely that they could be reporters or officials based on the context provided by the text overlay."
+   },
+   "text": {
+    "backdrop": [
+     "TERKININASDEMTOWER,JAKARTA",
+     "Partai NasDem",
+     "MENEGUHKAN",
+     "RESTORASI,",
+     "MENGUATKAN"
+    ],
+    "caption": [
+     "MENEGUHKANRESTORASI,MENGUATKANBAKTI",
+     "HUTKE-15PARTAINASDEM",
+     "KHUSUS",
+     "KABAR"
+    ]
+   }
+  }
+ ]
+}

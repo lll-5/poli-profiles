@@ -1,0 +1,31 @@
+{
+ "video_id": "E8Jsy-YHdKM",
+ "title": "【01秒看新聞】APEC深圳峰會｜李家超：與習近平短暫交流　談香港內聯外通優勢 ｜01新聞｜APEC｜李家超｜習近平｜深圳｜亞太經合組織",
+ "url": "https://www.youtube.com/watch?v=E8Jsy-YHdKM",
+ "elapsed_sec": 9.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:45",
+   "end": "00:00:58",
+   "mid_clock": "00:00:51",
+   "topic": "香港作为桥梁",
+   "viewpoint": "John Lee Ka-chiu认为香港在国家发展中扮演桥梁角色。",
+   "category": "国内政治",
+   "frame": "vlm/frames/E8Jsy-YHdKM/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image does not provide explicit information about a podium, but the image does not provide any information about a podium.\n2. There is no visible podium in the image.\n3. The image does not provide any information about an audience, as the image does not provide any information about an audience.",
+    "person": "李宗瑞 行政长官 行政长官",
+    "others": "1. The answer is: Yes, there are other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "發挥超級聯人"
+    ]
+   }
+  }
+ ]
+}

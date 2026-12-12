@@ -1,0 +1,64 @@
+{
+ "video_id": "YxwY1lwobMU",
+ "title": "Sheinbaum anuncia aumento al salario mínimo para 2027",
+ "url": "https://www.youtube.com/watch?v=YxwY1lwobMU",
+ "elapsed_sec": 11.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:22",
+   "end": "00:00:42",
+   "mid_clock": "00:00:32",
+   "topic": "Minimum Wage Increase",
+   "viewpoint": "宣布最低工资增加10.5%，边境地区5%。",
+   "category": "经济",
+   "frame": "vlm/frames/YxwY1lwobMU/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Claudia Sheinbaum, who appears to be giving a speech or presentation. She is currently speaking at a podium, likely delivering a speech or presentation.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Claudia Sheinbaum"
+    ],
+    "caption": [
+     "Mexico: Se queman locales antiguos en Mexicali",
+     "Presidenta de Mexico",
+     "CDMX11°",
+     "07:54"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:00:42",
+   "end": "00:01:00",
+   "mid_clock": "00:00:51",
+   "topic": "Real Wage Growth",
+   "viewpoint": "2018年至今实际工资增长173%。",
+   "category": "经济",
+   "frame": "vlm/frames/YxwY1lwobMU/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Claudia Sheinbaum. She is currently giving a speech at a podium.",
+    "others": "1. The main speaker is Claudia Sheinbaum, the main speaker.\n2. The other people visible are not clearly identifiable in the image, so their identities are not identifiable from the image alone."
+   },
+   "text": {
+    "backdrop": [
+     "Claudia Sheinbaum"
+    ],
+    "caption": [
+     "Mexico:Se queman locales antiguos en Mexicali",
+     "PresidentadeMexico",
+     "CVA14°",
+     "07:54"
+    ]
+   }
+  }
+ ]
+}

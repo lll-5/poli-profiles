@@ -1,0 +1,577 @@
+{
+ "video_id": "hovcsaTF2x0",
+ "title": "Press conference following visit to China",
+ "url": "https://www.youtube.com/watch?v=hovcsaTF2x0",
+ "elapsed_sec": 495.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:52",
+   "end": "00:01:12",
+   "mid_clock": "00:01:02",
+   "topic": "三边会谈的历史意义",
+   "viewpoint": "普京认为三边会谈是历史性的，开启了新的外交页面。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:32",
+   "end": "00:02:32",
+   "mid_clock": "00:02:02",
+   "topic": "联合国改革与安全议题",
+   "viewpoint": "普京讨论了联合国改革、安全问题、核武器扩散和国际法遵守。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:09:12",
+   "end": "00:09:52",
+   "mid_clock": "00:09:32",
+   "topic": "三边会谈的重要性",
+   "viewpoint": "普京赞扬中国倡议，认为三边会谈对国际安全至关重要。",
+   "category": "外交",
+   "frame": "vlm/frames/hovcsaTF2x0/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or a press conference.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:10:52",
+   "end": "00:12:52",
+   "mid_clock": "00:11:52",
+   "topic": "乌克兰冲突的起因",
+   "viewpoint": "普京解释了乌克兰冲突的起因，强调俄罗斯不是始作俑者。",
+   "category": "军事",
+   "frame": "vlm/frames/hovcsaTF2x0/04.jpg",
+   "ok": true,
+   "vlm_sec": 2.1,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a podium with a microphone, suggesting that he is delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:13:12",
+   "end": "00:14:12",
+   "mid_clock": "00:13:42",
+   "topic": "乌克兰冲突妥协",
+   "viewpoint": "俄罗斯愿意继续处理问题，并同意美国提出的妥协，但乌克兰当局和其西方赞助者目前不愿接受妥协。",
+   "category": "安全",
+   "frame": "vlm/frames/hovcsaTF2x0/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the Russian flag in the background. There is a podium in the image, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium with a microphone, suggesting he is giving a speech or a presentation.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:14:32",
+   "end": "00:15:12",
+   "mid_clock": "00:14:52",
+   "topic": "乌克兰当局的立场",
+   "viewpoint": "普京指出乌克兰当局不愿结束冲突，可能因为怕失去权力。",
+   "category": "安全",
+   "frame": "vlm/frames/hovcsaTF2x0/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium with a microphone, suggesting he is giving a speech or a presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:16:32",
+   "end": "00:18:32",
+   "mid_clock": "00:17:32",
+   "topic": "雅尔塔会议意义",
+   "viewpoint": "雅尔塔会议确立了战后和平，避免了全球军事冲突，强调消除新纳粹主义和不容忍的根源。",
+   "category": "军事",
+   "frame": "vlm/frames/hovcsaTF2x0/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting that he is delivering a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:22:32",
+   "end": "00:25:52",
+   "mid_clock": "00:24:12",
+   "topic": "AI技术合作",
+   "viewpoint": "俄罗斯在AI和核能领域具有优势，并愿意与其他国家合作。",
+   "category": "经济",
+   "frame": "vlm/frames/hovcsaTF2x0/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the presence of national flags and the emblem on the podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or a speech.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:26:12",
+   "end": "00:27:32",
+   "mid_clock": "00:26:52",
+   "topic": "加强与亚太合作",
+   "viewpoint": "俄罗斯在APEC框架下加强与亚太地区的合作，贸易额增长超过60%。",
+   "category": "经济",
+   "frame": "vlm/frames/hovcsaTF2x0/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, possibly a conference or a political event. 2. There are 4 people visible in the image.",
+    "person": "The main person in the image is a man wearing a gray suit. He is standing in a room with several other people. He is looking down at the floor.",
+    "others": "Other people visible include reporters, officials, or audience members."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:27:32",
+   "end": "00:28:32",
+   "mid_clock": "00:28:02",
+   "topic": "自由贸易原则",
+   "viewpoint": "在APEC峰会上建立自由贸易关系，避免限制，自由航行。",
+   "category": "经济",
+   "frame": "vlm/frames/hovcsaTF2x0/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. The man is standing at a podium with a microphone, suggesting that the person is likely delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:28:32",
+   "end": "00:29:52",
+   "mid_clock": "00:29:12",
+   "topic": "欧洲安全架构",
+   "viewpoint": "俄罗斯不打算牺牲，寻求妥协，认为回到90年代的局面没有意义。",
+   "category": "安全",
+   "frame": "vlm/frames/hovcsaTF2x0/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium with a microphone, suggesting he is giving a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:30:32",
+   "end": "00:31:12",
+   "mid_clock": "00:30:52",
+   "topic": "G20邀请",
+   "viewpoint": "考虑接受Trump的G20邀请，但因国内事务繁忙。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:31:12",
+   "end": "00:31:52",
+   "mid_clock": "00:31:32",
+   "topic": "改善欧洲关系",
+   "viewpoint": "批评美国要求改善与欧洲的关系，指责美国破坏了关系。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:32:32",
+   "end": "00:33:52",
+   "mid_clock": "00:33:12",
+   "topic": "乌克兰安全保障",
+   "viewpoint": "讨论与乌克兰和美国的三边对话，提到安全保障和历史上NATO东扩的问题。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:33:52",
+   "end": "00:35:12",
+   "mid_clock": "00:34:32",
+   "topic": "乌克兰NATO成员资格",
+   "viewpoint": "详细说明乌克兰加入NATO的历史，认为西方无视俄罗斯的担忧，导致战争。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:39:12",
+   "end": "00:40:12",
+   "mid_clock": "00:39:42",
+   "topic": "结束冲突",
+   "viewpoint": "中国和美国希望结束冲突，俄罗斯也希望结束，但乌克兰需接受妥协。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:40:12",
+   "end": "00:41:12",
+   "mid_clock": "00:40:42",
+   "topic": "乌克兰谈判进展",
+   "viewpoint": "关于下一轮谈判的日期和欧洲的参与，Putin表示日期未定，计划是否可接受需讨论。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 18,
+   "start": "00:41:12",
+   "end": "00:41:52",
+   "mid_clock": "00:41:32",
+   "topic": "欧洲安全参与",
+   "viewpoint": "质疑欧洲领导人准备战争，讨论欧洲参与三方会谈。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 19,
+   "start": "00:42:12",
+   "end": "00:43:32",
+   "mid_clock": "00:42:52",
+   "topic": "乌克兰安全与欧洲安全",
+   "viewpoint": "支持将乌克兰安全纳入欧洲安全框架，邀请欧洲明确立场。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 20,
+   "start": "00:46:32",
+   "end": "00:47:52",
+   "mid_clock": "00:47:12",
+   "topic": "WTO改革与国际贸易",
+   "viewpoint": "批评西方阻碍WTO功能，呼吁遵守原有原则。",
+   "category": "经济",
+   "frame": "vlm/frames/hovcsaTF2x0/20.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium, suggesting a formal event or speech. There is a podium in the image, indicating a podium.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing at a podium with a microphone, suggesting that he is delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 21,
+   "start": "00:48:12",
+   "end": "00:49:52",
+   "mid_clock": "00:49:02",
+   "topic": "塔吉克斯坦军事合作",
+   "viewpoint": "讨论在塔吉克斯坦的军事基地，确保地区安全。",
+   "category": "军事",
+   "frame": "vlm/frames/hovcsaTF2x0/21.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium with a microphone, suggesting he is giving a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 22,
+   "start": "00:50:32",
+   "end": "00:51:32",
+   "mid_clock": "00:51:02",
+   "topic": "中俄经济合作",
+   "viewpoint": "强调中俄关系的重要性，经济合作达到新高。",
+   "category": "经济",
+   "frame": "vlm/frames/hovcsaTF2x0/22.jpg",
+   "ok": true,
+   "vlm_sec": 2.7,
+   "desc": {
+    "scene": "1. The scene appears to be an indoor event with a podium. There are 1.",
+    "person": "The main person in the image is a man standing at a podium. He is giving a speech.",
+    "others": "Other people visible include reporters and officials."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 23,
+   "start": "00:51:32",
+   "end": "00:52:12",
+   "mid_clock": "00:51:52",
+   "topic": "北极海路合作",
+   "viewpoint": "愿与APAC国家合作开发北极海路。",
+   "category": "经济",
+   "frame": "vlm/frames/hovcsaTF2x0/23.jpg",
+   "ok": true,
+   "vlm_sec": 2.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a political event. There are 1.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a podium, facing an audience, and is likely delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 24,
+   "start": "00:53:12",
+   "end": "00:55:32",
+   "mid_clock": "00:54:22",
+   "topic": "体育与国际规则",
+   "viewpoint": "芬兰禁止俄罗斯运动员参加赛事，破坏了信任，违反了国际体育法庭的裁决，违背了奥林匹克宪章。",
+   "category": "外交",
+   "frame": "vlm/frames/hovcsaTF2x0/24.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or a speech.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 25,
+   "start": "00:55:32",
+   "end": "00:56:32",
+   "mid_clock": "00:56:02",
+   "topic": "欧洲政治精英的更换",
+   "viewpoint": "欧洲国家需要更换政治精英，以实现与俄罗斯的关系正常化。",
+   "category": "国内政治",
+   "frame": "vlm/frames/hovcsaTF2x0/25.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be an event with a podium, and there are 1.",
+    "person": "The main person in the image is a man standing at a podium, likely delivering a speech or presentation. He is standing at a podium, likely delivering a speech or presentation.",
+    "others": "1. Reporter: 2. Official: 3."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 26,
+   "start": "00:57:32",
+   "end": "00:58:12",
+   "mid_clock": "00:57:52",
+   "topic": "乌克兰冲突的策略",
+   "viewpoint": "俄罗斯在乌克兰问题上的克制是出于保持和平可能性的务实考虑，而非高贵性格。",
+   "category": "军事",
+   "frame": "vlm/frames/hovcsaTF2x0/26.jpg",
+   "ok": true,
+   "vlm_sec": 2.7,
+   "desc": {
+    "scene": "3 people are visible in the image. There is no podium in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is holding a microphone and appears to be speaking into the microphone.",
+    "others": "1. The person in the foreground is the main speaker.\n2. The person in the background is a reporter.\n3. The person in the foreground is the main speaker.\n4. The person in the background is the main speaker.\n5. The person in the background is the main speaker.\n6. The person in the background is the main speaker.\n7. The person in the background is the main speaker.\n8. The person in the background is the main speaker.\n9. The person in the background is the main speaker.\n10. The person in the background is the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 27,
+   "start": "00:58:52",
+   "end": "01:00:32",
+   "mid_clock": "00:59:42",
+   "topic": "克里米亚大桥的供应保障",
+   "viewpoint": "通过陆路桥接和增强军事存在来保护克里米亚大桥的供应线。",
+   "category": "军事",
+   "frame": "vlm/frames/hovcsaTF2x0/27.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium with a microphone, suggesting he is giving a speech or a presentation.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 28,
+   "start": "01:00:32",
+   "end": "01:02:12",
+   "mid_clock": "01:01:22",
+   "topic": "安全区的建立",
+   "viewpoint": "创建安全区保护居民，未来可能使这些地区加入俄罗斯。",
+   "category": "安全",
+   "frame": "vlm/frames/hovcsaTF2x0/28.jpg",
+   "ok": true,
+   "vlm_sec": 2.9,
+   "desc": {
+    "scene": "2",
+    "person": "The main person in the image is a man wearing a suit and holding a microphone, suggesting he is speaking at a conference or a formal event. He appears to be giving a speech or presentation.",
+    "others": "1. The main speaker is the main speaker, who is the main speaker in the image.\n2. The man in the background is a photographer, identifiable by his camera.\n3. The man in the background is a photographer, identifiable by his camera.\n4. The man in the background is a photographer, identifiable by his camera.\n5. The man in the background is a photographer, identifiable by his camera.\n6. The man in the background is a photographer, identifiable by his camera.\n7. The man in the background is a photographer, identifiable by his camera.\n8. The man in the background is a photographer, identifiable by his camera.\n9. The man in the background is a photographer, identifiable by his camera.\n10. The man in the background is a photographer, identifiable by his camera."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 29,
+   "start": "01:02:12",
+   "end": "01:03:46",
+   "mid_clock": "01:02:59",
+   "topic": "乌克兰加入欧盟",
+   "viewpoint": "反对乌克兰加入欧盟的军事合作，必须重视其对安全的影响。",
+   "category": "外交",
+   "frame": "vlm/frames/hovcsaTF2x0/29.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium with a microphone, suggesting he is giving a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

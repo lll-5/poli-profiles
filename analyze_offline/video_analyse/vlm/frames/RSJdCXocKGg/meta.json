@@ -1,0 +1,67 @@
+{
+ "video_id": "RSJdCXocKGg",
+ "title": "LIVE: US, Thailand Announces Trade Deal as Trump, Anutin Prepare Sign Joint Statement I ASEAN Summit",
+ "url": "https://www.youtube.com/watch?v=RSJdCXocKGg",
+ "elapsed_sec": 50.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:22",
+   "end": "00:03:42",
+   "mid_clock": "00:03:02",
+   "topic": "贸易协议",
+   "viewpoint": "赞赏与美国达成的贸易协议，预计将增强双边贸易关系并带来新机遇。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:13:42",
+   "end": "00:16:22",
+   "mid_clock": "00:15:02",
+   "topic": "贸易协议",
+   "viewpoint": "泰国将取消对美国出口的关税，并移除非关税壁垒，购买额外的美国农业产品。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:17:42",
+   "end": "00:18:02",
+   "mid_clock": "00:17:52",
+   "topic": "联合声明",
+   "viewpoint": "签署的联合声明是关于互惠贸易的协议。",
+   "category": "经济",
+   "frame": "vlm/frames/RSJdCXocKGg/03.jpg",
+   "ok": true,
+   "vlm_sec": 2.9,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is Donald Trump, who is now the 45th President of the United States. He is currently speaking at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:USNETWORKPOOLVIAREUTERS",
+     "UNITEDSTATES",
+     "THAILAND"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

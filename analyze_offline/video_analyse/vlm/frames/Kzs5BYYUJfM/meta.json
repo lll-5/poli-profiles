@@ -1,0 +1,204 @@
+{
+ "video_id": "Kzs5BYYUJfM",
+ "title": "[FULL] Malaysia-Singapore Leaders' Retreat press conference",
+ "url": "https://www.youtube.com/watch?v=Kzs5BYYUJfM",
+ "elapsed_sec": 548.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:42",
+   "end": "00:02:42",
+   "mid_clock": "00:02:12",
+   "topic": "航空安全问题",
+   "viewpoint": "积极看待FIR问题，以确保机场功能和双方利益。",
+   "category": "安全",
+   "frame": "vlm/frames/Kzs5BYYUJfM/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium.\n2. There is an audience visible in the background, indicating the presence of an audience.\n3. The presence of a podium suggests that this is likely a formal event, possibly a ceremony or a public speaking event.",
+    "person": "The main person in the image is not clearly identifiable, but the person is holding a Sony camera. The person appears to be operating the camera, possibly adjusting the camera or preparing to film or record something.",
+    "others": "Other people are visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:42",
+   "end": "00:03:22",
+   "mid_clock": "00:03:02",
+   "topic": "经济合作区计划",
+   "viewpoint": "计划于明年初启动Johor新加坡经济区和RTS链接。",
+   "category": "经济",
+   "frame": "vlm/frames/Kzs5BYYUJfM/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a microphone attached to the podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or a speech.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "PRIME MINISTER'S OFFICE"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:22",
+   "end": "00:03:42",
+   "mid_clock": "00:03:32",
+   "topic": "支持东盟主席国",
+   "viewpoint": "支持新加坡作为东盟主席国，确保其有效性。",
+   "category": "外交",
+   "frame": "vlm/frames/Kzs5BYYUJfM/03.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The scene appears to be an official event, likely a formal or ceremonial event, possibly a political or governmental event. 2. There is only one person visible in the image, and no audience is visible.",
+    "person": "The main person in the image is the Prime Minister's Office. The Prime Minister is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "PRIME MINISTER'SOFFICE"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:04:22",
+   "end": "00:05:02",
+   "mid_clock": "00:04:42",
+   "topic": "能源合作进展",
+   "viewpoint": "在Johor和新加坡之间取得重大进展，包括东盟能源网络。",
+   "category": "经济",
+   "frame": "vlm/frames/Kzs5BYYUJfM/04.jpg",
+   "ok": true,
+   "vlm_sec": 3.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or a public address.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "PRIME MINISTER'S OFFICE"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:05:02",
+   "end": "00:05:22",
+   "mid_clock": "00:05:12",
+   "topic": "解决Woodlands问题",
+   "viewpoint": "已解决该问题，满意双方，促进合作。",
+   "category": "外交",
+   "frame": "vlm/frames/Kzs5BYYUJfM/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, and there are no visible cameras or audience members.",
+    "person": "The main person in the image is the man on the right. He is standing at a podium and appears to be giving a speech or presentation.",
+    "others": "1."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:13:42",
+   "end": "00:15:02",
+   "mid_clock": "00:14:22",
+   "topic": "海上边界划界",
+   "viewpoint": "Anwar Ibrahim表示，马来西亚和新加坡在海上边界划界问题上取得了进展，更新了坐标，并将继续通过建设性对话解决分歧。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:15:02",
+   "end": "00:16:02",
+   "mid_clock": "00:15:32",
+   "topic": "边界争议解决",
+   "viewpoint": "Anwar Ibrahim强调，尽管边界问题复杂，但通过建设性对话和协商，双方已经取得了显著进展。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:16:22",
+   "end": "00:17:22",
+   "mid_clock": "00:16:52",
+   "topic": "应对贸易挑战",
+   "viewpoint": "Anwar Ibrahim表示，马来西亚和新加坡将继续与美国接触，深化经济合作，以应对贸易和技术政策带来的挑战。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:17:22",
+   "end": "00:18:22",
+   "mid_clock": "00:17:52",
+   "topic": "经济区合作",
+   "viewpoint": "Anwar Ibrahim认为，Johor-Singapore经济区的战略合作在当前全球环境下显得更加必要和紧迫。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:18:22",
+   "end": "00:20:21",
+   "mid_clock": "00:19:21",
+   "topic": "半导体合作",
+   "viewpoint": "Anwar Ibrahim表示，马来西亚和新加坡将在半导体和AI芯片问题上分享经验，探讨联合策略。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

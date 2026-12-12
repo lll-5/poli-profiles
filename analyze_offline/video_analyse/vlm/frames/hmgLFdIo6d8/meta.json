@@ -1,0 +1,80 @@
+{
+ "video_id": "hmgLFdIo6d8",
+ "title": "FULL SPEECH: Malaysian PM Anwar Ibrahim Reveals Major Johor Deal & Border Plan With Thailand | AC14",
+ "url": "https://www.youtube.com/watch?v=hmgLFdIo6d8",
+ "elapsed_sec": 121.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:05",
+   "end": "00:01:45",
+   "mid_clock": "00:01:25",
+   "topic": "边境发展与合作",
+   "viewpoint": "Anwar Ibrahim讨论了在Sungai Golok和Rantau Panjang地区的发展项目，促进边境地区的经济和人员交流。",
+   "category": "军事",
+   "frame": "vlm/frames/hmgLFdIo6d8/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium, suggesting a formal event, likely a formal event such as a conference, ceremony, or official event. 2. The person is wearing a suit and tie, suggesting a formal event. 3. The person is standing at a podium, suggesting a formal event, likely a formal event such as a conference, ceremony, or official event. 4. The person is wearing a suit and tie, suggesting a formal event, likely a formal event, such as a conference, ceremony, or official event. 5. The person is standing at a podium, suggesting a formal event, likely a formal event, such as a conference, ceremony, or official event. 6. The person is standing at a podium, suggesting a formal event, likely a formal event, such as a conference, ceremony, or official event. 7.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing at a podium, likely delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:05",
+   "end": "00:05:05",
+   "mid_clock": "00:04:05",
+   "topic": "贸易与投资",
+   "viewpoint": "Anwar Ibrahim提到马来西亚和泰国的贸易投资增加30%，并讨论了未来合作的潜力。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:05:05",
+   "end": "00:05:45",
+   "mid_clock": "00:05:25",
+   "topic": "边境执法",
+   "viewpoint": "Anwar Ibrahim强调了两国在打击走私和毒品问题上的合作重要性。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:06:25",
+   "end": "00:07:05",
+   "mid_clock": "00:06:45",
+   "topic": "缅甸问题",
+   "viewpoint": "Anwar Ibrahim表示两国对缅甸问题立场一致，支持持续接触和关注安全问题。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

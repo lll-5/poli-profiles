@@ -1,0 +1,33 @@
+{
+ "video_id": "65ls87nJ20k",
+ "title": "Albanese says he will contest the next federal election | ABC NEWS",
+ "url": "https://www.youtube.com/watch?v=65ls87nJ20k",
+ "elapsed_sec": 24.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:00:22",
+   "mid_clock": "00:00:12",
+   "topic": "领导职位承诺",
+   "viewpoint": "Albanese将竞选2028年大选，保持领导一致性。",
+   "category": "国内政治",
+   "frame": "vlm/frames/65ls87nJ20k/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is David Spears, who is a presenter for the ABC program \"Insiders.\" The person in the image is not visible in the image, but the main person in the image is David Spears, who is a presenter for the ABC program \"Insiders.\"",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Presenter, Insiders",
+     "standing aside?",
+     "David Spears"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

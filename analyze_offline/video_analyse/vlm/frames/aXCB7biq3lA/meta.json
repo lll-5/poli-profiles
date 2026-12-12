@@ -1,0 +1,54 @@
+{
+ "video_id": "aXCB7biq3lA",
+ "title": "Just concluded negotiations towards two major free trade agreements.",
+ "url": "https://www.youtube.com/watch?v=aXCB7biq3lA",
+ "elapsed_sec": 23.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:03",
+   "end": "00:00:43",
+   "mid_clock": "00:00:23",
+   "topic": "加拿大-菲律宾自由贸易协定",
+   "viewpoint": "宣布实质上完成了东盟-加拿大全面自由贸易协定的谈判。",
+   "category": "外交",
+   "frame": "vlm/frames/aXCB7biq3lA/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the presence of the Canadian flag. There is a podium in the foreground, and a person is standing behind the podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing behind a podium with a microphone, suggesting that the person is likely delivering a speech or making a public address. The maple leaf emblem on the podium suggests a Canadian context, possibly indicating a Canadian context.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "ambitious goals"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:00:43",
+   "end": "00:01:02",
+   "mid_clock": "00:00:52",
+   "topic": "减少对美国依赖",
+   "viewpoint": "通过发展可靠伙伴网络，减少对美国的依赖。",
+   "category": "经济",
+   "frame": "vlm/frames/aXCB7biq3lA/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press conference-like event. 2. There is a podium in the image, indicating a formal event. 3. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a podium with a microphone, suggesting he is speaking at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main speaker is the main subject of the image, with the Canadian flag in the background."
+   },
+   "text": {
+    "backdrop": [
+     "for our businesses,"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

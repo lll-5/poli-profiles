@@ -1,0 +1,134 @@
+{
+ "video_id": "Q72i2nH8pRM",
+ "title": "Why Mark Carney Doesn’t Want Canada to Depend on Starlink",
+ "url": "https://www.youtube.com/watch?v=Q72i2nH8pRM",
+ "elapsed_sec": 131.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:41",
+   "end": "00:02:21",
+   "mid_clock": "00:01:31",
+   "topic": "贸易谈判进展",
+   "viewpoint": "加拿大与中国的贸易谈判进展顺利，关税减少，但与美国仍有分歧。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:21",
+   "end": "00:03:01",
+   "mid_clock": "00:02:41",
+   "topic": "战略依赖",
+   "viewpoint": "加拿大通过多样化减少对中国和美国的战略依赖，特别是在关键矿物和情报基础设施方面。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:05:21",
+   "end": "00:06:01",
+   "mid_clock": "00:05:41",
+   "topic": "对华依赖",
+   "viewpoint": "加拿大与中国在情报基础设施方面的交易非常少，远低于美国，强调主权。",
+   "category": "经济",
+   "frame": "vlm/frames/Q72i2nH8pRM/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No.",
+    "person": "The main person in the image is a man in a suit. He appears to be giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "EheNeworkEimesDealBookSummit"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:11:01",
+   "end": "00:13:01",
+   "mid_clock": "00:12:01",
+   "topic": "Starlink依赖风险",
+   "viewpoint": "加拿大需避免对Starlink等技术的依赖，构建主权系统以防范潜在风险。",
+   "category": "军事",
+   "frame": "vlm/frames/Q72i2nH8pRM/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: 1.",
+    "person": "The main person in the image is wearing a black suit and tie. The person is gesturing with their hands while speaking.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "EheNeworkEimesDealBookSummit"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:13:01",
+   "end": "00:15:01",
+   "mid_clock": "00:14:01",
+   "topic": "未来威胁准备",
+   "viewpoint": "考虑到中国可能的行动，加拿大需审慎选择战略伙伴，管理风险以保持主权。",
+   "category": "外交",
+   "frame": "vlm/frames/Q72i2nH8pRM/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is wearing a suit and tie and gesturing with his hands.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "EheNeworkEimesDealBookSummit"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:16:21",
+   "end": "00:16:41",
+   "mid_clock": "00:16:31",
+   "topic": "加拿大-美国军事合作",
+   "viewpoint": "强调加拿大与美国在北极防御、NORAD和NATO等领域的紧密合作。",
+   "category": "军事",
+   "frame": "vlm/frames/Q72i2nH8pRM/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No.",
+    "person": "The main person in the image is a man in a suit. He appears to be giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "EheNeworkEimesDealBookSummit"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

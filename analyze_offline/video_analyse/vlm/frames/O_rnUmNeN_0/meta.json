@@ -1,0 +1,84 @@
+{
+ "video_id": "O_rnUmNeN_0",
+ "title": "LIVE: Japan's Takaichi speaks at the ASEAN-Japan summit in the Philippines",
+ "url": "https://www.youtube.com/watch?v=O_rnUmNeN_0",
+ "elapsed_sec": 36.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:03:03",
+   "end": "00:03:23",
+   "mid_clock": "00:03:13",
+   "topic": "东南亚安全合作",
+   "viewpoint": "重视通过东盟防务会议加强合作，打击跨国犯罪和网络威胁。",
+   "category": "安全",
+   "frame": "vlm/frames/O_rnUmNeN_0/01.jpg",
+   "ok": true,
+   "vlm_sec": 5.1,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a conference or a meeting, as indicated by the podium labeled \"CO - CHAIR - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL - PHIL",
+    "person": "The main person in the image is the main person in this image and they are speaking at a conference or speaking at a meeting.",
+    "others": "1. The person in the foreground is likely a speaker or official at the event.\n2. The people in the background are likely officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or officials or"
+   },
+   "text": {
+    "backdrop": [
+     "PHILIPPINES 2026"
+    ],
+    "caption": [
+     "PHILIPPINES",
+     "CO-CHAIR"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:05:23",
+   "end": "00:05:43",
+   "mid_clock": "00:05:33",
+   "topic": "国际秩序角色",
+   "viewpoint": "日本将在维护国际秩序方面发挥更积极角色，基于自由和法治。",
+   "category": "外交",
+   "frame": "vlm/frames/O_rnUmNeN_0/02.jpg",
+   "ok": true,
+   "vlm_sec": 3.5,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a diplomatic event.\n2. There are several people visible in the background, indicating an audience or an audience.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium with a microphone, suggesting she is addressing an audience or participating in a formal event.",
+    "others": "1. The main speaker is the main speaker.\n2. The main speaker is the main speaker.\n3. The main speaker is the main speaker.\n4. The main speaker is the main speaker.\n5. The main speaker is the main speaker.\n6. The main speaker is the main speaker.\n7. The main speaker is the main speaker.\n8. The main speaker is the main speaker.\n9. The main speaker is the main speaker.\n10. The main speaker is the main speaker.\n11. The main speaker is the main speaker.\n12. The main speaker is the main speaker.\n13. The main speaker is the main speaker.\n14. The main speaker is the main speaker.\n15. The main speaker is the main speaker.\n16. The main speaker is the main speaker.\n17. The main speaker is the main speaker.\n18. The main speaker is the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "PHILIPPINES 2026"
+    ],
+    "caption": [
+     "CO-CHAIR"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:07:23",
+   "end": "00:07:43",
+   "mid_clock": "00:07:33",
+   "topic": "海上安全支持",
+   "viewpoint": "日本将继续支持东盟国家提高海上安全和打击有组织犯罪。",
+   "category": "军事",
+   "frame": "vlm/frames/O_rnUmNeN_0/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "3",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium with the name \"CO - CHAIR\" on it. She is likely addressing an audience or participating in a conference or meeting.",
+    "others": "1. The main speaker is the main speaker.\n2. The man in the background is a reporter.\n3. The man in the background is a reporter.\n4. The man in the background is a reporter."
+   },
+   "text": {
+    "backdrop": [
+     "PHILIPPINES 2026"
+    ],
+    "caption": [
+     "CO-CHAIR"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "video_id": "t4K81eeqO3g",
+ "title": "Sheinbaum anuncia aumento al salario mínimo: así quedará en México y la frontera",
+ "url": "https://www.youtube.com/watch?v=t4K81eeqO3g",
+ "elapsed_sec": 11.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:42",
+   "end": "00:01:32",
+   "mid_clock": "00:01:07",
+   "topic": "最低工资增长",
+   "viewpoint": "宣布增加最低工资10.5%和5%。",
+   "category": "经济",
+   "frame": "vlm/frames/t4K81eeqO3g/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a formal event, likely a political or official event. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with the Mexican flag in the background. She appears to be giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PARA PODER HACER"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

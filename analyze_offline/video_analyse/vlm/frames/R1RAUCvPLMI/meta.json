@@ -1,0 +1,114 @@
+{
+ "video_id": "R1RAUCvPLMI",
+ "title": "BORIC VUELVE A LA CARGA CON OTRA CONSTITUCIÓN #Shorts",
+ "url": "https://www.youtube.com/watch?v=R1RAUCvPLMI",
+ "elapsed_sec": 24.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:04",
+   "end": "00:00:24",
+   "mid_clock": "00:00:14",
+   "topic": "宪法改革讨论",
+   "viewpoint": "认为第一宪法制定过程非常宝贵，值得公平讨论。",
+   "category": "国内政治",
+   "frame": "vlm/frames/R1RAUCvPLMI/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine the presence of a podium or an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation, as he is standing behind a microphone, suggesting he is likely a speaker at a public event or conference. The man appears to be in the middle of a presentation or presentation, possibly at a conference or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "BORICVUELVEALACARGA",
+     "CONOTRACONSTITUCION",
+     "&QUE OPINAS TU?",
+     "SINMAQUILLAJE",
+     "merecenuna"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:00:24",
+   "end": "00:00:44",
+   "mid_clock": "00:00:34",
+   "topic": "国家角色",
+   "viewpoint": "主张更具企业家精神的国家以应对工业化挑战。",
+   "category": "经济",
+   "frame": "vlm/frames/R1RAUCvPLMI/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.1,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine the presence of a podium or the presence of an audience. The answer is: No information provided in the image.",
+    "person": "The main person in the image is a man who appears to be a speaker at a public event or event. The man is holding a microphone, suggesting he is likely a speaker at a public event or event. The image is a screenshot from a video, so the image is likely from a video call or a live stream of a public event.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "particular en materia",
+     "BORICVUELVEALACARGA",
+     "CONOTRACONSTITUCION",
+     "&QUE OPINAS TU?",
+     "SINMAQUILLAJE"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:00:44",
+   "end": "00:01:04",
+   "mid_clock": "00:00:54",
+   "topic": "公共-私人合作",
+   "viewpoint": "通过公共-私人合作推动进步，而非仅依赖国家或私人。",
+   "category": "经济",
+   "frame": "vlm/frames/R1RAUCvPLMI/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "mucho",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "BORICVUELVEALACARGA",
+     "CONOTRACONSTITUCION",
+     "&QUE OPINAS TU?",
+     "SINMAQUILLAJE"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:01:04",
+   "end": "00:01:10",
+   "mid_clock": "00:01:07",
+   "topic": "可持续发展",
+   "viewpoint": "支持将经济引向可持续和丰富的发展模式。",
+   "category": "经济",
+   "frame": "vlm/frames/R1RAUCvPLMI/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation, as he is holding a microphone and standing behind a podium. He seems to be speaking into the microphone, possibly delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "BORICVUELVEALACARGA",
+     "CONOTRACONSTITUCION",
+     "&QUE OPINAS TU?",
+     "SINMAQUILLAJE"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

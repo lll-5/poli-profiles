@@ -1,0 +1,279 @@
+{
+ "video_id": "dBrF3SxRKbw",
+ "title": "FULL SPEECH: President Trump delivers Veterans Day remarks",
+ "url": "https://www.youtube.com/watch?v=dBrF3SxRKbw",
+ "elapsed_sec": 199.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:04:40",
+   "end": "00:05:00",
+   "mid_clock": "00:04:50",
+   "topic": "军事胜利与国家强大",
+   "viewpoint": "美国军人在250年来总是胜利，国家变得更强。",
+   "category": "军事",
+   "frame": "vlm/frames/dBrF3SxRKbw/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at Arlington National Cemetery.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRES. TRUMP PAYS TRIBUTE TO VETERANS",
+     "VETERANSDAY",
+     "NEWSLIVE",
+     "OF THE"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:09:40",
+   "end": "00:10:00",
+   "mid_clock": "00:09:50",
+   "topic": "保护国家安全",
+   "viewpoint": "不允许任何人伤害美国，反对有害意识形态。",
+   "category": "外交",
+   "frame": "vlm/frames/dBrF3SxRKbw/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at Arlington National Cemetery.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRES.TRUMP PAYS TRIBUTE TO VETERANS",
+     "VETERANSDAY",
+     "NEWSLIVE"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:13:00",
+   "end": "00:13:20",
+   "mid_clock": "00:13:10",
+   "topic": "军队士气与招募",
+   "viewpoint": "军队士气高涨，招募人数创历史新高。",
+   "category": "国内政治",
+   "frame": "vlm/frames/dBrF3SxRKbw/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image, so the number of people is not specified.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at Arlington National Cemetery.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRES.TRUMP PAYS TRIBUTE TO VETERANS",
+     "VETERANSDAY",
+     "NEWSLIVE"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:13:40",
+   "end": "00:14:20",
+   "mid_clock": "00:14:00",
+   "topic": "军事实力与委内瑞拉行动",
+   "viewpoint": "美国军队在特朗普政府下变得更强大，并在委内瑞拉迅速取得胜利。",
+   "category": "军事",
+   "frame": "vlm/frames/dBrF3SxRKbw/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image, so the presence of an audience cannot be confirmed from the image alone.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is giving a speech at Arlington National Cemetery.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRES.TRUMP PAYSTRIBUTE TO VETERANS",
+     "VETERANSDAY",
+     "NEWSLIVE"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:16:20",
+   "end": "00:17:00",
+   "mid_clock": "00:16:40",
+   "topic": "伊朗冲突",
+   "viewpoint": "美国正在积极反击伊朗，目标是彻底胜利。",
+   "category": "军事",
+   "frame": "vlm/frames/dBrF3SxRKbw/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at Arlington National Cemetery.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     ">ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRES.TRUMP PAYS TRIBUTE TO VETERANS",
+     "VETERANSDAY",
+     "NEWSLIVE"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:17:00",
+   "end": "00:18:20",
+   "mid_clock": "00:17:40",
+   "topic": "战争比较与经济收益",
+   "viewpoint": "美国在委内瑞拉获得了巨大的经济收益，超出了历史战争的损失。",
+   "category": "军事",
+   "frame": "vlm/frames/dBrF3SxRKbw/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is an audience.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at Arlington National Cemetery.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRES.TRUMP PAYS TRIBUTE TO VETERANS",
+     "VETERANSDAY",
+     "NEWSLIVE"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:18:20",
+   "end": "00:19:00",
+   "mid_clock": "00:18:40",
+   "topic": "伊朗核武器与冲突结果",
+   "viewpoint": "美国成功阻止伊朗获得核武器，冲突结束后世界更安全。",
+   "category": "安全",
+   "frame": "vlm/frames/dBrF3SxRKbw/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a public or ceremonial event, possibly a speech or ceremony. There is a podium in the image, indicating that the person is likely giving a speech or participating in a ceremony. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at Arlington National Cemetery.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRES.TRUMP PAYS TRIBUTE TO VETERANS",
+     "VETERANSDAY",
+     "NEWSLIVE"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:19:00",
+   "end": "00:19:20",
+   "mid_clock": "00:19:10",
+   "topic": "中国和俄罗斯撤离",
+   "viewpoint": "特朗普要求中国和俄罗斯撤离，展示外交影响力。",
+   "category": "外交",
+   "frame": "vlm/frames/dBrF3SxRKbw/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at Arlington National Cemetery.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRES.TRUMP PAYS TRIBUTE TO VETERANS",
+     "VETERANSDAY",
+     "NEWSLIVE"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:19:20",
+   "end": "00:19:40",
+   "mid_clock": "00:19:30",
+   "topic": "战后承诺",
+   "viewpoint": "美国承诺在冲突结束后继续支持退伍军人。",
+   "category": "国内政治",
+   "frame": "vlm/frames/dBrF3SxRKbw/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast, as indicated by the \"abc NEWS LIVE\" logo in the bottom right corner.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is giving a speech at Arlington National Cemetery.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRES.TRUMP PAYS TRIBUTE TO VETERANS",
+     "VETERANSDAY",
+     "NEWSLIVE"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:20:00",
+   "end": "00:21:40",
+   "mid_clock": "00:20:50",
+   "topic": "退伍军人福利",
+   "viewpoint": "特朗普政府通过立法改善退伍军人福利，如VA Choice和 Accountability Act。",
+   "category": "国内政治",
+   "frame": "vlm/frames/dBrF3SxRKbw/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is an audience visible in the image, indicating an audience is present.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at Arlington National Cemetery.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ARLINGTONNATIONALCEMETERY"
+    ],
+    "caption": [
+     "PRESIDENT TRUMP DELIVERS REMARKS",
+     "VETERANSDAY",
+     "NEWSLIVE"
+    ]
+   }
+  }
+ ]
+}

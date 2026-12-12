@@ -1,0 +1,54 @@
+{
+ "video_id": "FO-5bSxU6F8",
+ "title": "\"Don’t Fight\": Putin Appeals to Ukrainian Soldiers in Interview With Kusturica | APT",
+ "url": "https://www.youtube.com/watch?v=FO-5bSxU6F8",
+ "elapsed_sec": 24.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:23",
+   "end": "00:02:43",
+   "mid_clock": "00:02:03",
+   "topic": "外部势力干预",
+   "viewpoint": "指责外部势力试图削弱俄罗斯，呼吁乌克兰人民理解并寻求统一。",
+   "category": "外交",
+   "frame": "vlm/frames/FO-5bSxU6F8/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: 1.",
+    "person": "The main person in the image is not identifiable, but the person in the image is speaking into a microphone, possibly during an interview or speech. The person appears to be gesturing with their right hand while speaking.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "MOSCOW,rUSSIA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:43",
+   "end": "00:04:03",
+   "mid_clock": "00:03:53",
+   "topic": "呼吁换边",
+   "viewpoint": "呼吁乌克兰军人加入俄罗斯一方，认为这是历史正确的一方。",
+   "category": "军事",
+   "frame": "vlm/frames/FO-5bSxU6F8/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "0",
+    "person": "The main person in the image is not identifiable, but the person in the image is speaking into a microphone, possibly during an interview or speech. The person appears to be addressing an audience or participating in a broadcast, as indicated by the \"APT\" logo in the corner.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "MOSCOW,rUSSIA"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

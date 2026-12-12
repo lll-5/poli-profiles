@@ -1,0 +1,50 @@
+{
+ "video_id": "qJB_H7c43uU",
+ "title": "FULL NEWS CONFERENCE: Japan PM Sanae Takaichi Speaks After APEC Summit in China | AC1W",
+ "url": "https://www.youtube.com/watch?v=qJB_H7c43uU",
+ "elapsed_sec": 43.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:27:37",
+   "end": "00:28:17",
+   "mid_clock": "00:27:57",
+   "topic": "国家安全战略审议",
+   "viewpoint": "推进国家安全保障战略审议，应对快速变化的安全环境。",
+   "category": "安全",
+   "frame": "vlm/frames/qJB_H7c43uU/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.2,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:28:17",
+   "end": "00:28:57",
+   "mid_clock": "00:28:37",
+   "topic": "防卫力强化预算",
+   "viewpoint": "基于国家判断，强化防卫力，确保必要预算。",
+   "category": "军事",
+   "frame": "vlm/frames/qJB_H7c43uU/02.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is the Prime Minister of Japan. The Prime Minister of Japan is giving a speech at a podium.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

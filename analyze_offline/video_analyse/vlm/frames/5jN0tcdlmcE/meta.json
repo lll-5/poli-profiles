@@ -1,0 +1,64 @@
+{
+ "video_id": "5jN0tcdlmcE",
+ "title": "Trump’s ‘60 Minutes’ interview reflects on Republicans’ midterm losses",
+ "url": "https://www.youtube.com/watch?v=5jN0tcdlmcE",
+ "elapsed_sec": 44.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:40",
+   "end": "00:01:20",
+   "mid_clock": "00:01:00",
+   "topic": "移民政策",
+   "viewpoint": "承认移民政策过于严厉，并愿意与民主党合作。",
+   "category": "国内政治",
+   "frame": "vlm/frames/5jN0tcdlmcE/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No, there is no podium or an audience.",
+    "person": "The main person in the image is a man who appears to be speaking or presenting something. The man appears to be giving an interview.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ASX20019,033.90",
+     "U.S.POLITICS"
+    ],
+    "caption": [
+     "U.S.PRESIDENTREFLECTSONMIDTERMELECTIONSLOSSININTERVIEW",
+     "TRUMPWILLINGTOWORKWITHDEMOCRATS",
+     "News24.com.au"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:00",
+   "end": "00:02:20",
+   "mid_clock": "00:02:10",
+   "topic": "跨党合作",
+   "viewpoint": "表达愿意不攻击民主党以达成协议的意愿。",
+   "category": "国内政治",
+   "frame": "vlm/frames/5jN0tcdlmcE/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal interview setting, likely in a studio or a similar setting.",
+    "person": "The main person in the image is not identifiable in the image. The person appears to be engaged in an interview, possibly for a news segment or an interview segment. The specific details of the person's actions are not clearly visible in the image.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ASX20019,032.30",
+     "U.S.POLITICS"
+    ],
+    "caption": [
+     "U.S.PRESIDENTREFLECTSONMIDTERMELECTIONSLOSSININTERVIEW",
+     "TRUMPWILLINGTOWORKWITHDEMOCRATS",
+     "News24.com.au"
+    ]
+   }
+  }
+ ]
+}

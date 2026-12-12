@@ -1,0 +1,162 @@
+{
+ "video_id": "inI4kL74or0",
+ "title": "[LIVE] Malaysia–Singapore Leaders' Retreat | Joint Press Conference with PM Anwar Ibrahim",
+ "url": "https://www.youtube.com/watch?v=inI4kL74or0",
+ "elapsed_sec": 372.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:43:02",
+   "end": "00:43:42",
+   "mid_clock": "00:43:22",
+   "topic": "FIR for airspace safety",
+   "viewpoint": "支持新加坡的FIR以确保机场安全，同时保护马来西亚利益。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:44:02",
+   "end": "00:44:42",
+   "mid_clock": "00:44:22",
+   "topic": "Johor Singapore Economic Zone",
+   "viewpoint": "计划在明年初启动Johor Singapore经济区，并启动RTS链接项目。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:44:42",
+   "end": "00:45:22",
+   "mid_clock": "00:45:02",
+   "topic": "支持新加坡担任东盟主席国",
+   "viewpoint": "支持新加坡作为东盟主席国，确保其角色有效。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:45:42",
+   "end": "00:46:22",
+   "mid_clock": "00:46:02",
+   "topic": "贸易和能源合作",
+   "viewpoint": "通过连接性和能源合作促进双边贸易和投资。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:46:22",
+   "end": "00:47:02",
+   "mid_clock": "00:46:42",
+   "topic": "解决历史遗留问题",
+   "viewpoint": "解决Woodlands等历史遗留问题，推动双边关系。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:56:22",
+   "end": "00:57:02",
+   "mid_clock": "00:56:42",
+   "topic": "边界争议处理",
+   "viewpoint": "承认边界问题的复杂性，强调通过建设性对话解决争议。",
+   "category": "外交",
+   "frame": "vlm/frames/inI4kL74or0/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the presence of flags and the podium. There is 1 person visible in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PRIME MINISTER'S OFFICE"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:59:42",
+   "end": "01:00:22",
+   "mid_clock": "01:00:02",
+   "topic": "贸易与技术限制",
+   "viewpoint": "两国坚持自由贸易，对单边决定持反对态度，需应对技术限制。",
+   "category": "经济",
+   "frame": "vlm/frames/inI4kL74or0/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the presence of national flags and the presence of a podium.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PRIME MINISTER'S OFFICE"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "01:01:02",
+   "end": "01:01:42",
+   "mid_clock": "01:01:22",
+   "topic": "半导体合作",
+   "viewpoint": "需共同策略应对美国技术限制，促进半导体产业合作。",
+   "category": "经济",
+   "frame": "vlm/frames/inI4kL74or0/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the presence of flags and the emblem on the podium. There is one person visible in the image, who appears to be the speaker at the podium.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or a public address.",
+    "others": "No other people are visibly present in the image. The focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "RIME-MINISTER'S OFFICE"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

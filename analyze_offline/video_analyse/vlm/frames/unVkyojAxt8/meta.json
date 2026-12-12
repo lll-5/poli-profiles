@@ -1,0 +1,32 @@
+{
+ "video_id": "unVkyojAxt8",
+ "title": "ROK president calls on Asia-Pacific economies to make APEC a platform for shared prosperity",
+ "url": "https://www.youtube.com/watch?v=unVkyojAxt8",
+ "elapsed_sec": 14.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:05",
+   "end": "00:01:05",
+   "mid_clock": "00:00:35",
+   "topic": "APEC合作",
+   "viewpoint": "支持APEC作为开放、创新、合作的平台，促进共同繁荣。",
+   "category": "外交",
+   "frame": "vlm/frames/unVkyojAxt8/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with flowers in the foreground, suggesting a ceremonial or celebratory event. There is a podium with flowers in the foreground, and the podium is visible in the background. The podium is not clearly visible, but the flowers in the foreground suggest a ceremonial or celebratory event. The presence of flowers in the foreground suggests a special occasion or celebration.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing behind a podium, suggesting he is giving a speech or a speech.",
+    "others": "Other people are not visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "part of daily life here.",
+     "have already become"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

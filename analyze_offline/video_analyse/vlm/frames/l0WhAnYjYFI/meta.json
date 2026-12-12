@@ -1,0 +1,29 @@
+{
+ "video_id": "l0WhAnYjYFI",
+ "title": "Presidente Kast realiza declaración tras el Comité Político Ampliado",
+ "url": "https://www.youtube.com/watch?v=l0WhAnYjYFI",
+ "elapsed_sec": 12.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:37",
+   "end": "00:01:57",
+   "mid_clock": "00:01:47",
+   "topic": "安全问题与合作",
+   "viewpoint": "讨论了安全问题，边境控制和打击犯罪的进展，以及通过圣地亚哥协议与其他国家的合作。",
+   "category": "安全",
+   "frame": "vlm/frames/l0WhAnYjYFI/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium.\n2. There are no cameras visible in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is the main subject of the image. The main person is standing at a podium, appearing to be giving a speech or making a public address.",
+    "others": "2"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "video_id": "gmWpgIZdEN4",
+ "title": "Indonesia President Prabowo apologises to Singapore, Malaysia over transboundary haze",
+ "url": "https://www.youtube.com/watch?v=gmWpgIZdEN4",
+ "elapsed_sec": 84.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:23",
+   "end": "00:01:03",
+   "mid_clock": "00:00:43",
+   "topic": "跨境雾霾道歉",
+   "viewpoint": "为森林大火导致的跨境雾霾向马来西亚和新加坡道歉。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:03",
+   "end": "00:02:23",
+   "mid_clock": "00:01:43",
+   "topic": "处罚相关企业",
+   "viewpoint": "对涉及森林火灾的企业采取严厉措施，包括撤销许可和起诉。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:43",
+   "end": "00:03:19",
+   "mid_clock": "00:03:01",
+   "topic": "预防森林火灾",
+   "viewpoint": "设立新机构并启动预防火灾的计划。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "video_id": "eBsy4SotU8c",
+ "title": "LIVE: President Vladimir Putin holds press conference after summit",
+ "url": "https://www.youtube.com/watch?v=eBsy4SotU8c",
+ "elapsed_sec": 455.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:22",
+   "end": "00:02:22",
+   "mid_clock": "00:01:52",
+   "topic": "军事行动",
+   "viewpoint": "强调了对民用设施的攻击和俄罗斯的军事打击行动。",
+   "category": "军事",
+   "frame": "vlm/frames/eBsy4SotU8c/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press conference-like event. There are 1.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing at a podium, addressing an audience.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:22",
+   "end": "00:03:42",
+   "mid_clock": "00:03:02",
+   "topic": "乌克兰冲突",
+   "viewpoint": "俄罗斯和其他国家对结束冲突的立场一致，但乌克兰方面需接受妥协。",
+   "category": "外交",
+   "frame": "vlm/frames/eBsy4SotU8c/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is one person visible in the image, and there is no audience. The image does not provide information about an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing behind a podium with microphones, indicating that he is likely delivering a speech or addressing an audience.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:05:02",
+   "end": "00:07:22",
+   "mid_clock": "00:06:12",
+   "topic": "安全保障",
+   "viewpoint": "俄罗斯同意将乌克兰安全纳入欧洲安全框架，但需明确欧洲的立场。",
+   "category": "安全",
+   "frame": "vlm/frames/eBsy4SotU8c/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image, so it's unclear if there is an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing at a podium with a microphone, suggesting that he is delivering a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:10:22",
+   "end": "00:11:42",
+   "mid_clock": "00:11:02",
+   "topic": "WTO改革",
+   "viewpoint": "批评西方国家阻碍WTO的正常运作，呼吁遵守现有规则。",
+   "category": "经济",
+   "frame": "vlm/frames/eBsy4SotU8c/04.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the Russian flags in the background. There is one person visible in the image, and there is no audience. The image does not provide information about an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. The man is standing behind a podium with a microphone, suggesting that he is delivering a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:13:02",
+   "end": "00:13:42",
+   "mid_clock": "00:13:22",
+   "topic": "俄双边经济合作",
+   "viewpoint": "俄罗斯与合作伙伴的贸易经济关系发展良好，存在多项大型合作项目。",
+   "category": "经济",
+   "frame": "vlm/frames/eBsy4SotU8c/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a conference or a political event. There are 1.",
+    "person": "The main person in the image is a man standing at a podium. He is giving a speech.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:14:22",
+   "end": "00:14:42",
+   "mid_clock": "00:14:32",
+   "topic": "俄中关系重要性",
+   "viewpoint": "俄中关系是国际安全和平衡的关键因素。",
+   "category": "安全",
+   "frame": "vlm/frames/eBsy4SotU8c/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image.",
+    "person": "The main person in the image is standing at a podium, likely delivering a speech or addressing an audience. The person is standing behind a podium with a microphone, suggesting a formal event or press conference. The Russian flag in the background suggests a connection to Russia.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:14:42",
+   "end": "00:15:42",
+   "mid_clock": "00:15:12",
+   "topic": "贸易增长预期",
+   "viewpoint": "预计俄贸易额将达到280亿美元，并在能源和物流领域扩展合作。",
+   "category": "经济",
+   "frame": "vlm/frames/eBsy4SotU8c/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a press conference or official event. There is a podium, and the podium is visible in the image. There are two flags in the image, indicating the presence of two national flags.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a podium, speaking into a microphone, and addressing an audience.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:18:02",
+   "end": "00:19:02",
+   "mid_clock": "00:18:32",
+   "topic": "体育禁令对信任影响",
+   "viewpoint": "芬兰禁止俄运动员参加赛事，降低了信任水平，违背国际法。",
+   "category": "安全",
+   "frame": "vlm/frames/eBsy4SotU8c/08.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is no visible audience in the image, so it's unclear if an audience is present. The answer is: 1.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a podium with a microphone, suggesting that he is delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:19:22",
+   "end": "00:20:22",
+   "mid_clock": "00:19:52",
+   "topic": "欧洲政治变革需求",
+   "viewpoint": "欧洲部分国家的政治精英变动可能影响与俄关系正常化。",
+   "category": "国内政治",
+   "frame": "vlm/frames/eBsy4SotU8c/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or a formal event, as indicated by the podium and the presence of flags. There is only one person visible in the image, and no audience is visible.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting that he is delivering a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:21:42",
+   "end": "00:22:22",
+   "mid_clock": "00:22:02",
+   "topic": "军事回应与和平可能性",
+   "viewpoint": "俄寻求和平解决冲突，但将继续采取反制措施。",
+   "category": "军事",
+   "frame": "vlm/frames/eBsy4SotU8c/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or a formal event, as indicated by the podium and the presence of flags. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing behind a podium with a microphone, suggesting that he is delivering a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:23:02",
+   "end": "00:23:42",
+   "mid_clock": "00:23:22",
+   "topic": "克里米亚陆路连接",
+   "viewpoint": "通过陆路加强克里米亚与俄其他地区的连接，并增强防御。",
+   "category": "军事",
+   "frame": "vlm/frames/eBsy4SotU8c/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, possibly a conference or a professional event. There are 3 people visible in the image.",
+    "person": "The main person in the image is the man in the foreground. He appears to be seated and looking forward.",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:23:42",
+   "end": "00:24:42",
+   "mid_clock": "00:24:12",
+   "topic": "供应线保护",
+   "viewpoint": "将保护关键供应线，类似战争时期的生命线。",
+   "category": "军事",
+   "frame": "vlm/frames/eBsy4SotU8c/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium with a microphone, suggesting a formal event or speech. There is one person visible in the image, and there is no audience. The image does not provide information about an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. He is standing at a podium with a microphone, suggesting that he is delivering a speech or addressing an audience.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:25:02",
+   "end": "00:25:42",
+   "mid_clock": "00:25:22",
+   "topic": "安全区法律地位",
+   "viewpoint": "安全区由军事占领，未来法律处理待定。",
+   "category": "军事",
+   "frame": "vlm/frames/eBsy4SotU8c/13.jpg",
+   "ok": true,
+   "vlm_sec": 6.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or official event, as indicated by the presence of national flags and the formal attire of the person in the image. There is one person visible in the image, and there are no other people or objects visible in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing at a podium with a microphone, suggesting he is giving a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:25:42",
+   "end": "00:27:02",
+   "mid_clock": "00:26:22",
+   "topic": "乌克兰加入欧盟",
+   "viewpoint": "乌克兰加入欧盟带来军事合作问题，需关注。",
+   "category": "安全",
+   "frame": "vlm/frames/eBsy4SotU8c/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, as indicated by the Russian flags in the background. There is one person visible in the image, and no audience is visible in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing behind a podium with microphones, indicating a formal event or speech.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "video_id": "aG2LBHT0r24",
+ "title": "Live: Papua New Guinea PM James Marape arrives in Shenzhen, China",
+ "url": "https://www.youtube.com/watch?v=aG2LBHT0r24",
+ "elapsed_sec": 132.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:25:23",
+   "end": "00:26:43",
+   "mid_clock": "00:26:03",
+   "topic": "中巴新几内亚经济合作可持续性",
+   "viewpoint": "强调经济合作需从资源型向多元化发展，注重环境责任和本地参与。",
+   "category": "经济",
+   "frame": "vlm/frames/aG2LBHT0r24/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "现场解说: 现场解说: 现场解说: 现场解说: 现场解说 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说 现场解说: 现场解说 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说: 现场解说 现场解说: 现场解说: 现场解说 现场解说: 现场解说: 现场解说: 现场解说: 现场解说 现场解说: 现场解说: 现场解说 现场解说: 现场解说: 现场解说: 现场解说 现场解说: 现场解说 现场解说: 现场解说 现场解说",
+    "others": "1. The main speaker is not visible in the image.\n2. The other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Earlier footage",
+     "现场解说：总台央视记者黄达",
+     "巴布亚新几内亚总理抵达深圳"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:27:03",
+   "end": "00:27:43",
+   "mid_clock": "00:27:23",
+   "topic": "农业技术合作潜力",
+   "viewpoint": "农业技术可以帮助农民提高收入，增强自主发展能力。",
+   "category": "经济",
+   "frame": "vlm/frames/aG2LBHT0r24/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There are no visible cameras.\n3. There are no people visible.",
+    "person": "The main person in the image is a man in a suit. He appears to be in a professional setting, possibly a news studio.",
+    "others": "1. The main speaker is not visible in the image.\n2. The other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "Earlier footage",
+     "巴布亚新几内亚总理抵达深圳"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

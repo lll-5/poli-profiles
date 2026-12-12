@@ -1,0 +1,42 @@
+{
+ "video_id": "IRJxonwmNz8",
+ "title": "Indonesia President Prabowo apologises to Singapore, Malaysia over haze",
+ "url": "https://www.youtube.com/watch?v=IRJxonwmNz8",
+ "elapsed_sec": 109.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:04",
+   "end": "00:01:04",
+   "mid_clock": "00:00:34",
+   "topic": "跨国雾霾问题",
+   "viewpoint": "为森林大火导致的跨国雾霾问题道歉，并解释了应对措施。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:04",
+   "end": "00:02:04",
+   "mid_clock": "00:01:34",
+   "topic": "法律措施",
+   "viewpoint": "采取法律措施对付污染企业，包括吊销许可证和起诉。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "video_id": "LEAYXrLFFnI",
+ "title": "‘It’s Not Just Hooligans Running Riot in Europe’s Major Cities’, Putin Takes Aim At Europe's Unrest",
+ "url": "https://www.youtube.com/watch?v=LEAYXrLFFnI",
+ "elapsed_sec": 151.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:26:40",
+   "end": "00:27:40",
+   "mid_clock": "00:27:10",
+   "topic": "俄罗斯战略地位",
+   "viewpoint": "西方试图削弱俄罗斯，乌克兰领导层不符合乌克兰利益，应寻求团结。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:28:40",
+   "end": "00:29:00",
+   "mid_clock": "00:28:50",
+   "topic": "乌克兰领导层",
+   "viewpoint": "乌克兰领导层是民族主义者，导致国家问题。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:29:40",
+   "end": "00:30:20",
+   "mid_clock": "00:30:00",
+   "topic": "乌克兰军队",
+   "viewpoint": "呼吁乌克兰士兵加入俄罗斯一方。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:31:00",
+   "end": "00:31:40",
+   "mid_clock": "00:31:20",
+   "topic": "现代战争",
+   "viewpoint": "现代战争中速度和技术，数学知识和快速反应至关重要。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:34:20",
+   "end": "00:34:40",
+   "mid_clock": "00:34:30",
+   "topic": "欧洲骚乱",
+   "viewpoint": "欧洲骚乱反映内部问题，而非仅流氓行为。",
+   "category": "安全",
+   "frame": "vlm/frames/LEAYXrLFFnI/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The image shows a person seated at a desk, with a podium visible in the background. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is not identifiable, but the person in the image appears to be giving an interview or participating in a televised interview. The person is dressed in a formal suit and is seated in a room with a bookshelf in the background.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

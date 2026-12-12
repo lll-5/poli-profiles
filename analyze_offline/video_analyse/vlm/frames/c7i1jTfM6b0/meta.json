@@ -1,0 +1,295 @@
+{
+ "video_id": "c7i1jTfM6b0",
+ "title": "'You Punished Yourselves': Russian President Putin Humiliates US & EU Pressure At APEC Summit",
+ "url": "https://www.youtube.com/watch?v=c7i1jTfM6b0",
+ "elapsed_sec": 357.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:23",
+   "end": "00:02:23",
+   "mid_clock": "00:01:53",
+   "topic": "亚太经济增长",
+   "viewpoint": "亚太地区成为全球经济中心，APEC占全球GDP的60%。",
+   "category": "经济",
+   "frame": "vlm/frames/c7i1jTfM6b0/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with microphones and is speaking into the microphones.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:04:03",
+   "end": "00:04:43",
+   "mid_clock": "00:04:23",
+   "topic": "全球经济转变",
+   "viewpoint": "传统主导国试图阻碍亚洲国家发展。",
+   "category": "外交",
+   "frame": "vlm/frames/c7i1jTfM6b0/02.jpg",
+   "ok": true,
+   "vlm_sec": 4.4,
+   "desc": {
+    "scene": "1. The event appears to be the 2026th 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026",
+    "person": "The main person in the image is Vladimir Putin, the President of Russia. He is giving a speech at the 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 2026th 202",
+    "others": "Other people visible include reporters or officials who may be reporters or officials attending the event."
+   },
+   "text": {
+    "backdrop": [
+     "2026年亚太经合组织工商领导人峰会",
+     "APECCEO SUMMIT2026",
+     "SHENZEN,CHINA",
+     "202111月17-1日"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:05:03",
+   "end": "00:05:43",
+   "mid_clock": "00:05:23",
+   "topic": "经济制裁影响",
+   "viewpoint": "制裁未能阻止俄罗斯发展，反而损害欧盟。",
+   "category": "安全",
+   "frame": "vlm/frames/c7i1jTfM6b0/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with flowers in the foreground, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with microphones and flowers in front of him.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:07:03",
+   "end": "00:07:43",
+   "mid_clock": "00:07:23",
+   "topic": "俄罗斯经济增长",
+   "viewpoint": "俄罗斯在压力下增强技术主权，经济持续增长。",
+   "category": "国内政治",
+   "frame": "vlm/frames/c7i1jTfM6b0/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with flowers in the foreground, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. The man is standing behind a podium with microphones and is speaking into the microphones.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:08:03",
+   "end": "00:08:43",
+   "mid_clock": "00:08:23",
+   "topic": "货币政策调整",
+   "viewpoint": "俄罗斯减少美元和欧元使用，转向其他货币。",
+   "category": "经济",
+   "frame": "vlm/frames/c7i1jTfM6b0/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.3,
+   "desc": {
+    "scene": "1. The image shows a podium with a floral arrangement in the foreground, suggesting a formal event. There is no visible audience in the image, so it's unclear if there is an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with microphones and flowers in front of him.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:10:23",
+   "end": "00:11:03",
+   "mid_clock": "00:10:43",
+   "topic": "物流基础设施",
+   "viewpoint": "俄罗斯改善物流和基础设施，促进亚太贸易。",
+   "category": "经济",
+   "frame": "vlm/frames/c7i1jTfM6b0/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a floral arrangement in the foreground, suggesting a formal event. There is no visible audience in the image, so the audience is not visible in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. The man is standing at a podium with microphones in front of him.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The image focuses solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:11:23",
+   "end": "00:12:03",
+   "mid_clock": "00:11:43",
+   "topic": "数字转型领导",
+   "viewpoint": "俄罗斯在数字转型中处于领先地位。",
+   "category": "经济",
+   "frame": "vlm/frames/c7i1jTfM6b0/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with flowers in the foreground, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with microphones and flowers in front of him.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:12:43",
+   "end": "00:13:23",
+   "mid_clock": "00:13:03",
+   "topic": "粮食安全贡献",
+   "viewpoint": "俄罗斯将继续为粮食安全做出贡献，并扩大农业产品和矿物肥料的运输。",
+   "category": "经济",
+   "frame": "vlm/frames/c7i1jTfM6b0/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with flowers in the foreground, indicating a podium.\n2. There is no visible audience in the image, so the audience is not visible in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with microphones and flowers in front of him.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:13:23",
+   "end": "00:14:03",
+   "mid_clock": "00:13:43",
+   "topic": "远东发展计划",
+   "viewpoint": "俄罗斯远东地区将推出优惠政策，吸引投资和高科技产业发展。",
+   "category": "经济",
+   "frame": "vlm/frames/c7i1jTfM6b0/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with flowers in the foreground, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with microphones and is speaking into the microphones.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:14:03",
+   "end": "00:14:43",
+   "mid_clock": "00:14:23",
+   "topic": "远东经济模式",
+   "viewpoint": "2027年俄罗斯远东实行特殊经济模式。",
+   "category": "国内政治",
+   "frame": "vlm/frames/c7i1jTfM6b0/10.jpg",
+   "ok": true,
+   "vlm_sec": 5.8,
+   "desc": {
+    "scene": "1. The event appears to be the 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026",
+    "person": "The main person in the image is Vladimir Putin. He is giving a speech at the 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026",
+    "others": "1. The main speaker at the podium is the main speaker at the podium.\n2. The other people visible are not clearly identifiable in the image, so their identities are not discernible from the image."
+   },
+   "text": {
+    "backdrop": [
+     "2026年亚太经合组织工商领导人峰会",
+     "APECCEOSUMMIT2026",
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:14:43",
+   "end": "00:16:43",
+   "mid_clock": "00:15:43",
+   "topic": "欧亚经济合作",
+   "viewpoint": "俄罗斯通过欧亚经济联盟扩大了与多国的贸易合作，目标覆盖四亿人。",
+   "category": "外交",
+   "frame": "vlm/frames/c7i1jTfM6b0/11.jpg",
+   "ok": true,
+   "vlm_sec": 4.4,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a conference or a high-profile event. The image does not provide enough information to determine the exact nature of the event, but it appears to be a formal event, possibly a conference or a high-profile event. The image does not provide enough information to determine the exact nature of the event, but it appears to be a formal event, possibly a conference or a high-profile event. The image does not provide enough information to determine the exact nature of the event, but it appears to be a formal event, possibly a conference or a high-profile event. The image does not provide enough information to determine the exact nature of the event, but it appears to be a formal event, possibly a conference or a high-profile event. The image does not provide enough information to determine the exact nature of the event, but it appears to be a formal event, possibly",
+    "person": "The main person in the image is Vladimir Putin, the President of Russia. He is giving a speech at the 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 202",
+    "others": "Other people visible include reporters, officials, or officials."
+   },
+   "text": {
+    "backdrop": [
+     "2026年亚太经合组织工商领导人峰会",
+     "APECCEOSUMMIT2026",
+     "SHENZEN,CHINA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:16:43",
+   "end": "00:18:03",
+   "mid_clock": "00:17:23",
+   "topic": "欧亚伙伴关系",
+   "viewpoint": "俄罗斯致力于建立更广泛的欧亚伙伴关系，促进公平合作。",
+   "category": "外交",
+   "frame": "vlm/frames/c7i1jTfM6b0/12.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The image depicts a large gathering of people in a large hall, suggesting a formal event or conference. There is a podium visible in the background, indicating a podium. The presence of a podium suggests that this is likely a formal event, possibly a conference or a large-scale event. The presence of a podium suggests that this is likely a formal event, possibly a conference or a large-scale event. The presence of a podium suggests that this is likely a formal event, possibly a conference or a large-scale event. The presence of a podium suggests that this is likely a formal event, possibly a conference or a large-scale event. The presence of a podium suggests that this is likely a formal event, possibly a conference or a large-scale event. The presence of a podium suggests that this is likely a formal event, possibly a conference or a large-scale event. The presence of a podium suggests that",
+    "person": "The main person in the image is not clearly identifiable from the image provided. The person appears to be seated in the audience, likely attending the same event as the person in the image.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "2026年亚太配组织工商银导人峰会",
+     "SHENZEN,CHINA",
+     "SUMMIT2026"
+    ],
+    "caption": [
+     "1048"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "video_id": "GQeprgrTjJQ",
+ "title": "LIVE: Putin Meets Brunei’s Sultan Hassanal Bolkiah During Official Visit to Moscow | AC1F",
+ "url": "https://www.youtube.com/watch?v=GQeprgrTjJQ",
+ "elapsed_sec": 77.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:04:00",
+   "end": "00:04:40",
+   "mid_clock": "00:04:20",
+   "topic": "战略伙伴关系",
+   "viewpoint": "Hassanal Bolkiah和普京同意将双边关系提升到战略伙伴关系，反映了他们在长期友谊基础上的共同承诺。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:04:40",
+   "end": "00:05:20",
+   "mid_clock": "00:05:00",
+   "topic": "经济合作扩展",
+   "viewpoint": "双方同意扩大合作到数字经济、人工智能和能源领域，并欢迎商界交流。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:06:00",
+   "end": "00:06:40",
+   "mid_clock": "00:06:20",
+   "topic": "东盟-俄罗斯关系",
+   "viewpoint": "重申东盟-俄罗斯关系的重要性，并邀请普京访问布鲁奈。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

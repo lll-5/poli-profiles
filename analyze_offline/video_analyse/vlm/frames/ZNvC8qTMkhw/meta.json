@@ -1,0 +1,77 @@
+{
+ "video_id": "ZNvC8qTMkhw",
+ "title": "\"Are you ready to end the war?\" I ask Vladimir Putin.",
+ "url": "https://www.youtube.com/watch?v=ZNvC8qTMkhw",
+ "elapsed_sec": 77.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:04",
+   "end": "00:02:24",
+   "mid_clock": "00:01:44",
+   "topic": "三方会谈意义",
+   "viewpoint": "三方会谈是严肃的合作，但不是新的格式。",
+   "category": "外交",
+   "frame": "vlm/frames/ZNvC8qTMkhw/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone.",
+    "others": "1. Main Speaker: The main speaker appears to be the main speaker.\n2. Reporter: 1."
+   },
+   "text": {
+    "backdrop": [
+     "Nor doesitseekto force others"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:24",
+   "end": "00:03:04",
+   "mid_clock": "00:02:44",
+   "topic": "克里米亚大桥攻击",
+   "viewpoint": "指责对方攻击克里米亚大桥，强调这是严重打击。",
+   "category": "安全",
+   "frame": "vlm/frames/ZNvC8qTMkhw/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "and our tankers."
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:04",
+   "end": "00:04:38",
+   "mid_clock": "00:03:51",
+   "topic": "乌克兰冲突立场",
+   "viewpoint": "俄罗斯愿意结束冲突，但乌克兰需接受之前提议。",
+   "category": "军事",
+   "frame": "vlm/frames/ZNvC8qTMkhw/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is a podium in the image.\n3. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. He is standing behind a podium with a microphone, suggesting he is delivering a speech or making a public address.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "were proposed before the Anchorage talks"
+    ]
+   }
+  }
+ ]
+}

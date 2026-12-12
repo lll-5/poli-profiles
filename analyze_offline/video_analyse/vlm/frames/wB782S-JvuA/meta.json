@@ -1,0 +1,123 @@
+{
+ "video_id": "wB782S-JvuA",
+ "title": "JAMES MARAPE RESPONDS TO YOUTH CRISIS: Jobs in Australia, SMEs and Second-Chance Education",
+ "url": "https://www.youtube.com/watch?v=wB782S-JvuA",
+ "elapsed_sec": 64.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:41",
+   "end": "00:03:21",
+   "mid_clock": "00:02:31",
+   "topic": "政策落实与教育",
+   "viewpoint": "强调政策在省份和地区的落实，确保教育覆盖所有孩子。",
+   "category": "国内政治",
+   "frame": "vlm/frames/wB782S-JvuA/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.7,
+   "desc": {
+    "scene": "1. The image shows a person standing in a formal setting, likely a parliamentary setting, possibly a parliamentary setting. There is a podium visible in the image, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man dressed in a suit. He appears to be giving a speech or presentation in a formal setting, likely in a legislative or parliamentary setting. He is standing behind a podium with a microphone, suggesting he is delivering a speech or presentation in a formal setting, likely in a legislative or parliamentary setting.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PARLIAMENT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:04:21",
+   "end": "00:05:01",
+   "mid_clock": "00:04:41",
+   "topic": "灵活教育解决失业",
+   "viewpoint": "通过灵活开放的远程教育解决青年失业问题。",
+   "category": "其他",
+   "frame": "vlm/frames/wB782S-JvuA/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium in a formal setting, likely a parliamentary setting. There is a podium visible in the image, and the person is standing at the podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing in a parliamentary setting, likely a parliament, and appears to be giving a speech or presentation. He is gesturing with his hands, possibly emphasizing a point or expressing a point of view.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PARLIAMENT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:06:21",
+   "end": "00:07:21",
+   "mid_clock": "00:06:51",
+   "topic": "SME政策与就业",
+   "viewpoint": "通过SME政策创造就业机会，特别是在Tari区。",
+   "category": "经济",
+   "frame": "vlm/frames/wB782S-JvuA/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a parliamentary setting, likely a parliamentary session in a parliamentary setting. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man dressed in a suit. He appears to be giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PARLIAMENT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:08:41",
+   "end": "00:10:21",
+   "mid_clock": "00:09:31",
+   "topic": "海外就业与合作",
+   "viewpoint": "与澳大利亚合作，提供海外就业机会，提升经济回报。",
+   "category": "外交",
+   "frame": "vlm/frames/wB782S-JvuA/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium, with a microphone in front of him. There is a podium in the image, and the person is standing at the podium. There is a podium in the image, and the person is standing at the podium.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation in a formal setting, likely in a legislative or parliamentary setting. He is wearing a suit and tie, and he is holding a piece of paper, possibly reading from the paper.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PARLIAMENT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:13:41",
+   "end": "00:13:59",
+   "mid_clock": "00:13:50",
+   "topic": "青年问题的安全影响",
+   "viewpoint": "如果不妥善处理青年问题，可能威胁国家安全。",
+   "category": "安全",
+   "frame": "vlm/frames/wB782S-JvuA/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium in a formal setting, likely a parliamentary setting. There is a podium, and there is a visible camera, indicating the presence of a camera.",
+    "person": "The main person in the image is a man dressed in a suit. He appears to be giving a speech or presentation in a formal setting, likely in a legislative or parliamentary setting.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "PARLIAMENT"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

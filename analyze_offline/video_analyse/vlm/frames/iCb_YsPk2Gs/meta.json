@@ -1,0 +1,161 @@
+{
+ "video_id": "iCb_YsPk2Gs",
+ "title": "FULL EVENT: Chinese President Xi Jinping delivers opening remarks at Apec summit",
+ "url": "https://www.youtube.com/watch?v=iCb_YsPk2Gs",
+ "elapsed_sec": 262.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:05:11",
+   "end": "00:06:11",
+   "mid_clock": "00:05:41",
+   "topic": "亚太命运共同体",
+   "viewpoint": "中国愿与亚太各方共同构建命运共同体，促进地区繁荣。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:06:11",
+   "end": "00:06:31",
+   "mid_clock": "00:06:21",
+   "topic": "国际秩序",
+   "viewpoint": "应维护战后国际秩序，推动多边主义。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:06:31",
+   "end": "00:06:51",
+   "mid_clock": "00:06:41",
+   "topic": "对话与合作",
+   "viewpoint": "通过对话解决分歧，合作应对挑战。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:06:51",
+   "end": "00:07:51",
+   "mid_clock": "00:07:21",
+   "topic": "开放合作",
+   "viewpoint": "维护多边贸易体系，推动自由贸易区。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:17:31",
+   "end": "00:18:11",
+   "mid_clock": "00:17:51",
+   "topic": "多边主义承诺",
+   "viewpoint": "中国坚持多边主义，反对单边主义和保护主义，支持多边贸易体系。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:18:11",
+   "end": "00:18:31",
+   "mid_clock": "00:18:21",
+   "topic": "国际合作承诺",
+   "viewpoint": "中国将继续与各国追求互利合作。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:18:31",
+   "end": "00:18:51",
+   "mid_clock": "00:18:41",
+   "topic": "一带一路合作",
+   "viewpoint": "中国欢迎亚太企业参与一带一路合作，共同创造发展机遇。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:18:51",
+   "end": "00:19:31",
+   "mid_clock": "00:19:11",
+   "topic": "市场开放改革",
+   "viewpoint": "中国将改革规则和标准，扩大服务业开放，营造更稳定的投资环境。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:20:31",
+   "end": "00:20:51",
+   "mid_clock": "00:20:41",
+   "topic": "合作与发展",
+   "viewpoint": "通过合作和创新，共同应对发展挑战。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

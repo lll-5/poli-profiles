@@ -29,3 +29,9 @@ video_crawl/media/
 video_crawl/logs/
 video_crawl/**/*.part
 video_crawl/**/*.live_chat.json
+
+# video_analyse 抽帧图片不入库（仅保留 frames 下的 json 元数据）
+analyze_offline/video_analyse/vlm/frames/**/*.jpg
+analyze_offline/video_analyse/vlm/frames/**/*.jpeg
+analyze_offline/video_analyse/vlm/frames/**/*.png
+analyze_offline/video_analyse/vlm/.frametmp/

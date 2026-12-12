@@ -1,0 +1,35 @@
+{
+ "video_id": "anBKeXqzmkk",
+ "title": "Prabowo Urge Effective Negotiations on South China Sea",
+ "url": "https://www.youtube.com/watch?v=anBKeXqzmkk",
+ "elapsed_sec": 14.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:00:47",
+   "mid_clock": "00:00:25",
+   "topic": "南海问题谈判",
+   "viewpoint": "寻求和平解决南海争议，强调东盟团结和国际法",
+   "category": "外交",
+   "frame": "vlm/frames/anBKeXqzmkk/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or official event, as indicated by the Indonesian flag and the presence of the Indonesian Presidential Secretary.",
+    "person": "The main person in the image is the main subject of the image. The person appears to be giving a speech or presentation, as indicated by the microphone and the posture of the person suggests that the person is likely delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "COOPERATIONAND MUTUAL RESPECT",
+     "THE BASIS OF OUR MUTUAL",
+     "INDONESIA"
+    ],
+    "caption": [
+     "Video:Indonesian Presidential Secretariat"
+    ]
+   }
+  }
+ ]
+}

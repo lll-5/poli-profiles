@@ -1,0 +1,749 @@
+{
+ "video_id": "awIWGTspA4E",
+ "title": "President Trump Keynote Address at Reagan National Defense Forum",
+ "url": "https://www.youtube.com/watch?v=awIWGTspA4E",
+ "elapsed_sec": 467.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:05:41",
+   "end": "00:06:41",
+   "mid_clock": "00:06:11",
+   "topic": "国家危机",
+   "viewpoint": "特朗普继承了严重的经济和军事危机。",
+   "category": "安全",
+   "frame": "vlm/frames/awIWGTspA4E/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is speaking at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATIORL",
+     "REAGANFOUNDATIOI",
+     "REAGAN NATIONAL",
+     "TONIGHTat9PMET"
+    ],
+    "caption": [
+     "U.S.AIRFORCEACADEMYHOSTSHOLIDAYCONCERTLIVE9PMETC-SPAN2",
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:07:01",
+   "end": "00:07:21",
+   "mid_clock": "00:07:11",
+   "topic": "军事恢复",
+   "viewpoint": "美国军事被重新树立为受人敬畏的力量。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image, so the number of people is not specified.\n3. The image does not provide information about an audience, so the number of people is not specified.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATONLORG",
+     "REAGAN NATIONAL",
+     "DEAGANNATIONAL",
+     "TONIGHTat9PMET"
+    ],
+    "caption": [
+     "U.S.AIRFORCEBANDHOSTSHOLIDAYCONCERTLIVEONC·SPAN3",
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICY",
+     "C-SPAN2",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:08:01",
+   "end": "00:08:21",
+   "mid_clock": "00:08:11",
+   "topic": "外交政策",
+   "viewpoint": "美国外交必须促进美国的繁荣。",
+   "category": "外交",
+   "frame": "vlm/frames/awIWGTspA4E/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast, as indicated by the \"ON\" in the bottom right corner of the image.",
+    "person": "The main person in the image is Donald Trump, who is now giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUIIDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATION",
+     "REAGAN NATIONAL",
+     "RFAGANNATIOVAL"
+    ],
+    "caption": [
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:08:21",
+   "end": "00:08:41",
+   "mid_clock": "00:08:31",
+   "topic": "威胁回应",
+   "viewpoint": "对任何威胁采取强硬立场，确保胜利。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "TONIGHTat9PMET",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "AMERICA'SBOOKCLUB:CO-AUTHORSEVAN&OSCIETHOMASSUN.6PMETC-SPAN",
+     "PRESIDENTTOATTENDREAGANNAT'LDEFENSEFORUM",
+     "TRUMPGIVESKEYNOTEADDRESSASFIRSTSITTING",
+     "C-SPAN2"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:09:01",
+   "end": "00:09:21",
+   "mid_clock": "00:09:11",
+   "topic": "军事建设",
+   "viewpoint": "重建军队以维护国家安全。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is an audience visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is now giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATTONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "TONIGHTat9PMET",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "AMERICA'SBOOKCLUB:CO-AUTHORSEVAN&OSCIETHOMASSUN.6PMETC-SPAN",
+     "PRESIDENTTOATTENDREAGANNAT'LDEFENSEFORUM",
+     "TRUMPGIVESKEYNOTEADDRESSASFIRSTSITTING",
+     "C-SPAN2"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:09:21",
+   "end": "00:10:01",
+   "mid_clock": "00:09:41",
+   "topic": "伊朗核问题",
+   "viewpoint": "坚决防止伊朗获得核武器。",
+   "category": "安全",
+   "frame": "vlm/frames/awIWGTspA4E/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image, so the number of people is not specified.\n3. The image does not provide information about the presence of an audience, so the number of people is not specified.",
+    "person": "The main person in the image is Donald Trump, who is now giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUMIDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "TONIGHTat9PMET",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "PRESIDENTTOATTENDREAGANNATLDEFENSEFORUM",
+     "TRUMPGIVESKEYNOTEADDRESSASFIRSTSITTING",
+     "C-SPAN2"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:10:41",
+   "end": "00:11:01",
+   "mid_clock": "00:10:51",
+   "topic": "军事行动",
+   "viewpoint": "通过军事行动摧毁伊朗的核能力。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or camera presence.",
+    "person": "The main person in the image is Donald Trump, and he is giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "1."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUMIDATIONLQRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGANNATIONAL",
+     "TONIGHTat9PMET",
+     "SIMIVALLEY,CA"
+    ],
+    "caption": [
+     "U.S.AIRFORCEACADEMYHOSTSHOLIDAYCONCERTLIVE9PMETC·SPAN2",
+     "PRESIDENTTOATTENDREAGANNAT'LDEFENSEFORUM",
+     "TRUMPGIVESKEYNOTEADDRESSASFIRSTSITTING",
+     "C-SPAN2"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:12:21",
+   "end": "00:13:21",
+   "mid_clock": "00:12:51",
+   "topic": "军事打击效果",
+   "viewpoint": "成功摧毁了伊朗的军事能力。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image, as the image focuses on the podium and the podium area.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAL",
+     "REAGIVNATIONAL",
+     "TONIGHTat9PMET"
+    ],
+    "caption": [
+     "U.S.AIRFORCEBANDHOSTSHOLIDAYCONCERTLIVEONC·SPAN3",
+     "TRUMPSPEAKSABOUTIRANWARDURING",
+     "SPEECHATREAGANDEFENSEFORUM",
+     "C-SPAN2"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:13:21",
+   "end": "00:13:41",
+   "mid_clock": "00:13:31",
+   "topic": "经济制裁伊朗",
+   "viewpoint": "美国对伊朗实施了严厉的经济制裁，包括海上封锁和经济制裁，导致伊朗经济崩溃。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "Donald Trump is the main person in the image. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLQRG",
+     "REAGANFOUNDATION.ORG",
+     "REAGAN NATIONAI",
+     "REAGAVNATIOVAL",
+     "REAGANNATIONAL"
+    ],
+    "caption": [
+     "U.S.AIRFORCEBANDHOSTSHOLIDAYCONCERTLIVEONC·SPAN3",
+     "TRUMPSPEAKSABOUTIRANWARDURING",
+     "SPEECHATREAGANDEFENSEFORUM",
+     "C-SPAN2"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:15:21",
+   "end": "00:16:21",
+   "mid_clock": "00:15:51",
+   "topic": "与伊朗的战争",
+   "viewpoint": "美国在经济和军事上击败了伊朗，并表示可以随时结束冲突。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a live event, likely a live event, as indicated by the text \"WATCH\" in the image. There is no clear indication of an audience in the image.",
+    "person": "Donald Trump is the main person in this image. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "U.S.AIRFORCEACADEMYHOSTSHOLIDAYCONCERTLIVE9PMETC·SPAN2",
+     "TRUMPSPEAKSABOUTIRANWARDURING",
+     "SPEECHATREAGANDEFENSEFORUM",
+     "DATUONLOR"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:16:21",
+   "end": "00:19:21",
+   "mid_clock": "00:17:51",
+   "topic": "边境安全",
+   "viewpoint": "美国加强了边境安全，成功阻止了非法移民和犯罪组织的入侵。",
+   "category": "国内政治",
+   "frame": "vlm/frames/awIWGTspA4E/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast, as indicated by the \"C-SPAN2\" logo in the top right corner. There is a podium in the scene, but the podium is not visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUMDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "DAUTONLORO"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:19:21",
+   "end": "00:20:21",
+   "mid_clock": "00:19:51",
+   "topic": "控制委内瑞拉",
+   "viewpoint": "美国控制了委内瑞拉的石油资源，有效增加了美国的经济和能源安全。",
+   "category": "经济",
+   "frame": "vlm/frames/awIWGTspA4E/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast, as indicated by the \"C-SPAN2\" logo in the bottom right corner. There is a podium in the scene, but the podium is not visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently speaking at the Reagan National Defense Forum. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATTONLORC",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "DATIONLORE"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:20:21",
+   "end": "00:21:21",
+   "mid_clock": "00:20:51",
+   "topic": "打击毒枭",
+   "viewpoint": "美国成功打击了主要的毒枭组织，逮捕了大量的贩毒分子和人贩子。",
+   "category": "安全",
+   "frame": "vlm/frames/awIWGTspA4E/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast, as indicated by the \"C-SPAN2\" logo in the bottom right corner of the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at Reagan National Defense Forum.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLQRG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "DATONLOR"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:21:41",
+   "end": "00:22:21",
+   "mid_clock": "00:22:01",
+   "topic": "古巴问题",
+   "viewpoint": "美国期待古巴的自由，并可能在未来采取行动支持古巴的民主转型。",
+   "category": "外交",
+   "frame": "vlm/frames/awIWGTspA4E/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast, as indicated by the text \"LIVE NOW\" in the top right corner of the image. There is a podium in the image, and there is an inset showing a live broadcast of a live performance.",
+    "person": "The main person in the image is Donald Trump, who is now. He is giving a keynote address at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUMIDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "PRESIDENTTOATTENDREAGANNATLDEFENSEFORUM",
+     "TRUMPGIVESKEYNOTEADDRESSASFIRSTSITTING",
+     "C-SPAN2"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:22:21",
+   "end": "00:23:01",
+   "mid_clock": "00:22:41",
+   "topic": "控制格陵兰",
+   "viewpoint": "美国成功控制了格陵兰，增强了国家安全和战略地位。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast, as indicated by the \"SPAN 2\" logo in the top right corner. There is a podium in the scene, and there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONNORG",
+     "REAGANFOUNDATION.ORG",
+     "REAGANFOUNDATION.OF",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL"
+    ],
+    "caption": [
+     "TheReaganNationalDefenseForumisanannualgatheringof",
+     "military,government&defenseindustryleaders.",
+     "DATIONLORI",
+     "C-SPAN2"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:23:21",
+   "end": "00:24:21",
+   "mid_clock": "00:23:51",
+   "topic": "稀土资源",
+   "viewpoint": "美国通过与乌克兰的协议，显著增加了对稀土资源的获取，提升了经济和技术安全。",
+   "category": "经济",
+   "frame": "vlm/frames/awIWGTspA4E/16.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast of a live event, likely a live event, possibly a live interview or a live event.",
+    "person": "The main person in the image is Donald Trump, who is now a former president of the United States. He is now the 45th president of the United States.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNNDATIONIORG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "THEU.S.ARMYBAND\"PERSHING'SOWN\"HOLIDAYCONCERTLIVESAT.8PMETC-SPAN",
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:24:21",
+   "end": "00:24:41",
+   "mid_clock": "00:24:31",
+   "topic": "控制巴拿马运河",
+   "viewpoint": "美国成功阻止了中国对巴拿马运河的影响，确保了运河的安全和美国的战略利益。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/17.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast of a live event, likely a live broadcast of a live event.",
+    "person": "The main person in the image is Donald Trump, who is currently speaking at the Reagan National Defense Forum. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "THEU.S.ARMYBAND\"PERSHING'SOWN\"HOLIDAYCONCERTLIVESAT.8PMETC-SPAN",
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "start": "00:24:41",
+   "end": "00:28:01",
+   "mid_clock": "00:26:21",
+   "topic": "经济政策",
+   "viewpoint": "美国通过高关税政策，成功吸引了外国公司在美国投资，提升了美国的经济主导地位。",
+   "category": "经济",
+   "frame": "vlm/frames/awIWGTspA4E/18.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is a podium.\n3. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "U.S.AIRFORCEACADEMYHOSTSHOLIDAYCONCERTLIVE9PMETC-SPAN2",
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "start": "00:29:41",
+   "end": "00:30:41",
+   "mid_clock": "00:30:11",
+   "topic": "使用关税威胁解决冲突",
+   "viewpoint": "通过关税威胁解决印巴冲突，展示经济外交手段的有效性。",
+   "category": "外交",
+   "frame": "vlm/frames/awIWGTspA4E/19.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast of a live event, likely a live broadcast of a live event.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLQRG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "TEAGANNATIONAL"
+    ],
+    "caption": [
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "start": "00:35:41",
+   "end": "00:38:01",
+   "mid_clock": "00:36:51",
+   "topic": "增强军事实力",
+   "viewpoint": "呼吁国会通过1.5万亿美元的国防投资，以保持领先于中国和其他国家。",
+   "category": "军事",
+   "frame": "vlm/frames/awIWGTspA4E/20.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live event, likely a press conference or a public speaking event. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently giving a speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "PRESIDENTTOATTENDREAGANNAT'LDEFENSEFORUM",
+     "TRUMPGIVESKEYNOTEADDRESSASFIRSTSITTING",
+     "C-SPAN2",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "start": "00:39:01",
+   "end": "00:39:41",
+   "mid_clock": "00:39:21",
+   "topic": "纪念约翰·韦恩",
+   "viewpoint": "宣布将不更改航空地图名称，并将山峰和森林改名为约翰·韦恩峰和约翰·韦恩国家森林。",
+   "category": "国内政治",
+   "frame": "vlm/frames/awIWGTspA4E/21.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast of a live event, likely a political event or a public event.\n2. There is an audience visible in the image, indicating the presence of an audience.",
+    "person": "Donald Trump is the main person in this image. He is giving a speech at the Reagan National Defense Forum.",
+    "others": "1. **Reporter**: 1. **Reporter**: 1."
+   },
+   "text": {
+    "backdrop": [
+     "45thand47thPresident of the Un",
+     "REAGANNATIONALDEFENSEFORUM",
+     "REAGANPRESIDENTIALLIBRARY",
+     "U.S.AIRFORCEBAND",
+     "IKEYNOTEADDRESS",
+     "REAGANNATIONAL"
+    ],
+    "caption": [
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "start": "00:41:21",
+   "end": "00:42:21",
+   "mid_clock": "00:41:51",
+   "topic": "死刑改革",
+   "viewpoint": "批评加文·纽森赦免死刑犯，宣布加强联邦死刑制度。",
+   "category": "安全",
+   "frame": "vlm/frames/awIWGTspA4E/22.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a live broadcast of a live event, likely a live event.",
+    "person": "The main person in the image is Donald Trump, who is now a former president of the United States. He is now a former president of the United States.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "THEU.S.ARMYBAND\"PERSHING'SOWN\"HOLIDAYCONCERTLIVESAT.8PMETC-SPAN",
+     "TRUMPONU.S.NATIONALSECURITY&DEFENSEPOLICYC-SPAN2",
+     "ONLORO",
+     "WATCH"
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "start": "00:43:41",
+   "end": "00:45:41",
+   "mid_clock": "00:44:41",
+   "topic": "国家复兴",
+   "viewpoint": "总结过去22个月的成就，展望未来四年恢复美国繁荣、主权和领导地位。",
+   "category": "国内政治",
+   "frame": "vlm/frames/awIWGTspA4E/23.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a keynote speech at the Reagan National Defense Forum.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "REAGANPRESIDENTIALLIBRARY",
+     "REAGANFOUNIDATIONLORG",
+     "REAGANFOUNDATION.ORG",
+     "U.S.AIRFORCEBAND",
+     "REAGAN NATIONAL",
+     "LIVENOWC·SPAN3"
+    ],
+    "caption": [
+     "THEU.S.ARMYBAND\"PERSHING'SOWN\"HOLIDAYCONCERTLIVESAT.8PMETC-SPAN",
+     "PRESIDENTTOATTENDREAGANNAT'LDEFENSEFORUM",
+     "TRUMPGIVESKEYNOTEADDRESSASFIRSTSITTING",
+     "C-SPAN2"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "video_id": "pPq3GItjFu8",
+ "title": "FULL SPEECH: President Trump Speaks at Arizona Semiconductor Groundbreaking Ceremony - 12/04/26",
+ "url": "https://www.youtube.com/watch?v=pPq3GItjFu8",
+ "elapsed_sec": 231.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:05:00",
+   "end": "00:05:40",
+   "mid_clock": "00:05:20",
+   "topic": "芯片制造回流",
+   "viewpoint": "美国芯片制造能力从20%增长到40-50%，保护国家安全。",
+   "category": "经济",
+   "frame": "vlm/frames/pPq3GItjFu8/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press event, as indicated by the presence of a podium and a podium with the presidential seal. There are two people visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at an event in Phoenix, AZ.",
+    "others": "1. The man on the left is wearing a dark suit with a red tie.\n2. The man on the right is wearing a dark suit with a purple tie."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "ESIDENTTRUMPDEFENDSTHE'BABERUTH'OFTHECHIPINDUSTRY",
+     "PRESIDENTTRUMPADVANCESMAHAAGENDAV",
+     "AMERICA'S",
+     "3:05PMET"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:07:20",
+   "end": "00:08:00",
+   "mid_clock": "00:07:40",
+   "topic": "关税政策",
+   "viewpoint": "通过关税政策吸引企业在美国建厂，避免支付关税。",
+   "category": "经济",
+   "frame": "vlm/frames/pPq3GItjFu8/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at the 2016/2017",
+    "others": "Other than the main speaker, there are no other people visible in the image. The focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "TWENTYFOUR-STARMILITARYLEADERSURGECONGRESS",
+     "KSPRESIDENTTRUMPFORDEFENDINGACTOR'SLEGACY",
+     "AMERICAS",
+     "3:08PMET"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:08:00",
+   "end": "00:09:00",
+   "mid_clock": "00:08:30",
+   "topic": "全球权力转移",
+   "viewpoint": "庆祝全球权力和资源转移回美国，标志性事件。",
+   "category": "其他",
+   "frame": "vlm/frames/pPq3GItjFu8/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is an audience visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is now the President of the United States of America.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "COMMERCESECRETARYAGREESTOAPPEARFORPUBLICSE",
+     "OSHRINKISBASEDONMASSIMMIGRATIONSYMPATHY",
+     "AMERICA'S",
+     "3:08PMET"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:09:00",
+   "end": "00:10:00",
+   "mid_clock": "00:09:30",
+   "topic": "芯片重要性",
+   "viewpoint": "芯片是现代世界的关键，重要性超过工业革命。",
+   "category": "安全",
+   "frame": "vlm/frames/pPq3GItjFu8/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or a formal event, as indicated by the podium and the presence of a podium.\n2. There is no visible audience in the image, as the image focuses on the person at the podium.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is giving a speech at a conference in Phoenix, AZ.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "PRESIDENTTRUMPDEFENDSTHE'BABERUTH'OFTHECHIPINDUSTRY",
+     "CHRISTMASTHISYEAR",
+     "PRESIDENTTRUMP",
+     "AMERICA'S"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:10:00",
+   "end": "00:12:00",
+   "mid_clock": "00:11:00",
+   "topic": "投资和工业政策",
+   "viewpoint": "通过历史性投资和政策将芯片制造业带回美国。",
+   "category": "经济",
+   "frame": "vlm/frames/pPq3GItjFu8/05.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium.\n2. There is an audience visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is now giving a speech at the 2024",
+    "others": "Other people are not visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "VILLTHE2028REPUBLICANPRESIDENTIALNOMINEEBE?PLACEYOURTRADENOWATKALSHI.COM/R/RSBN|PRESID",
+     "AMERICA'S",
+     "3:11PMET",
+     "......."
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:12:00",
+   "end": "00:14:00",
+   "mid_clock": "00:13:00",
+   "topic": "芯片生产领导地位",
+   "viewpoint": "美国将生产最先进芯片，保持技术领导地位。",
+   "category": "安全",
+   "frame": "vlm/frames/pPq3GItjFu8/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or corporate event, as indicated by the podium and the presence of a podium.\n2. There is no visible audience in the image, as the image focuses on the person at the podium.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at the America's Tech Resurgence event.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "INGAMIDNVIDIAUPROARUNEMPLOYMENTCLAIMSDROPTOLOWESTRATEINDECADESPRESIDENTTRUMP'SOF",
+     "AMERICA'S",
+     "3:13PMET",
+     "AMERI"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:14:00",
+   "end": "00:15:00",
+   "mid_clock": "00:14:30",
+   "topic": "政策改革",
+   "viewpoint": "通过关税、税收减免和许可改革促进国内制造。",
+   "category": "经济",
+   "frame": "vlm/frames/pPq3GItjFu8/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium, and there is an audience visible in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at a conference.",
+    "others": "No, there are no other people visible in the image. The focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "SFEDERALRESPONSETOREMOVALOFJOHNWAYNE'SNAMEFROMAIRPORT",
+     "ICEARRESTSMORETHANS,OOOILLEG",
+     "AMERICA'S",
+     "3:14PMET"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:14:20",
+   "end": "00:14:40",
+   "mid_clock": "00:14:30",
+   "topic": "法案签署",
+   "viewpoint": "签署法案，加快项目审批。",
+   "category": "经济",
+   "frame": "vlm/frames/pPq3GItjFu8/08.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or a formal event, as indicated by the podium and the presence of a podium.\n2. There is no visible audience in the image, so it's unclear if there is an audience.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at a conference.",
+    "others": "No, there are no other people visible in the image. The focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "SFEDERALRESPONSETOREMOVALOFJOHNWAYNE'SNAMEFROMAIRPORT",
+     "ICEARRESTSMORETHANS,OOOILLEG",
+     "AMERICA'S",
+     "3:14PMET"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:15:20",
+   "end": "00:15:40",
+   "mid_clock": "00:15:30",
+   "topic": "两党合作",
+   "viewpoint": "两党合作通过法案。",
+   "category": "国内政治",
+   "frame": "vlm/frames/pPq3GItjFu8/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a microphone in front of the person. There is an audience visible in the image.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is giving a speech at the America's Tech Resurgence conference in Phoenix, AZ.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "PRESIDENTTRUMPTOUTSTHERESULTSOFHISTARIFFPOLICIES",
+     "BETTINGODDSPREDICTWHICHREPUBLICANPRES",
+     "AMERICA'S",
+     "3:15PMET"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:25:00",
+   "end": "00:25:20",
+   "mid_clock": "00:25:10",
+   "topic": "军队招募",
+   "viewpoint": "军队招募创纪录。",
+   "category": "军事",
+   "frame": "vlm/frames/pPq3GItjFu8/10.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is an audience visible in the image, indicating the presence of an audience.",
+    "person": "The main person in the image is Donald Trump, and he is speaking at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "GOTOKALSHI.COM/R/RSBNTRADE25$ANDGET$5SWHENYOUTRADEONANYMARKET!TRUMP",
+     "DR'SLEGACY",
+     "AMERICA'S",
+     "3:25PMET"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:25:20",
+   "end": "00:25:40",
+   "mid_clock": "00:25:30",
+   "topic": "技术未来",
+   "viewpoint": "美国不怕未来，领导未来。",
+   "category": "安全",
+   "frame": "vlm/frames/pPq3GItjFu8/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image; the image focuses on the person at the podium.",
+    "person": "The main person in the image is Donald Trump, and he is speaking at a podium.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "NISTRATIONTARGETSPAKISTANIBANKBRANCHESOVERIRANIANSANCTIONSEVASION|FLAWEDREPORTTHATU.S",
+     "AMERICA'S",
+     "3:25PMET",
+     "AMERIC"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:27:00",
+   "end": "00:27:20",
+   "mid_clock": "00:27:10",
+   "topic": "创新地位",
+   "viewpoint": "恢复美国创新地位。",
+   "category": "经济",
+   "frame": "vlm/frames/pPq3GItjFu8/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or official event, as indicated by the podium and the presence of a podium.\n2. There is no visible audience in the image, as the image focuses solely on the speaker at the podium.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States of America. He is now the President of the United States of America.",
+    "others": "No, there are no other people visible in the image. The focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "RESURGENCE",
+     "PHOENIX,AZ",
+     "AMERICA'S"
+    ],
+    "caption": [
+     "REPORTSSWIRLTI",
+     "AMERICA'S",
+     "3:27PMET",
+     "AMERIO"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,565 @@
+{
+ "video_id": "-KzsKuC1AUs",
+ "title": "Watch CNBC's full interview with President Trump",
+ "url": "https://www.youtube.com/watch?v=-KzsKuC1AUs",
+ "elapsed_sec": 418.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:21",
+   "end": "00:00:41",
+   "mid_clock": "00:00:31",
+   "topic": "Jensen Wong的调查",
+   "viewpoint": "特朗普认为Jensen Wong没有做错什么，并强调他为国家做出了重要贡献。",
+   "category": "国内政治",
+   "frame": "vlm/frames/-KzsKuC1AUs/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. There is a podium.\n2. There is no visible audience in the image.\n3. There is no visible camera in the image.",
+    "person": "Donald Trump is the main person in this image. The person is currently being discussed in the image.",
+    "others": "1. **Reporter**: 1. **Reporter**: 1."
+   },
+   "text": {
+    "backdrop": [
+     "FIRSTREACTIONTOJENSENHUANG'SRETURN",
+     "PRESIDENTTRUMPLIVEONCNBC",
+     "PRESIDENTDONALD",
+     "ON THE PHONE",
+     "BREAKING"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:01",
+   "end": "00:01:21",
+   "mid_clock": "00:01:11",
+   "topic": "中美关系",
+   "viewpoint": "特朗普提到习近平称赞Jensen Wong为世界上最杰出的芯片行业专家。",
+   "category": "外交",
+   "frame": "vlm/frames/-KzsKuC1AUs/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. There is no podium in the image. The image does not provide information about a podium.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at a press conference or event.",
+    "others": "1. **Reporter**: 1."
+   },
+   "text": {
+    "backdrop": [
+     "FIRSTREACTIONTOJENSENHUANG'SRETURN",
+     "PRESIDENTTRUMPLIVEONCNBC",
+     "NASDAQCOMPOSITE",
+     "PRESIDENTDONALD",
+     "DOWINDUSTRIALS",
+     "CNBCREAL-TIME"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:41",
+   "end": "00:03:01",
+   "mid_clock": "00:02:51",
+   "topic": "中美关系",
+   "viewpoint": "特朗普表示习近平对美国的尊重有所增加，并提到最近的成功会晤。",
+   "category": "外交",
+   "frame": "vlm/frames/-KzsKuC1AUs/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. There is a podium in the scene.\n2. There is no visible podium in the image.\n3. There is no visible audience in the image.",
+    "person": "The person in the image is Donald Trump. He is currently speaking at the moment.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:WEHAVETO",
+     "PROTECTOURGENIUSES",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:08:58A"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:03:01",
+   "end": "00:03:21",
+   "mid_clock": "00:03:11",
+   "topic": "国家安全威胁",
+   "viewpoint": "特朗普认为保护Jensen Wong这样的天才对国家安全更为重要。",
+   "category": "安全",
+   "frame": "vlm/frames/-KzsKuC1AUs/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. There is a podium in the scene.\n2. There is an audience visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at the moment.",
+    "others": "ext"
+   },
+   "text": {
+    "backdrop": [
+     "PRES.TRUMP:INVESTIGATEDANDFOUND",
+     "JENSENDIDNOTHINGWRONG",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:09:11A"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:04:41",
+   "end": "00:05:01",
+   "mid_clock": "00:04:51",
+   "topic": "国家安全保证",
+   "viewpoint": "特朗普表示已向Nvidia董事会提供国家安全保证。",
+   "category": "国内政治",
+   "frame": "vlm/frames/-KzsKuC1AUs/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. There is a podium in the image.\n2. There is no visible podium in the image.\n3. There is no visible audience in the image.",
+    "person": "Donald Trump; President Donald Trump is the main person in this image and he is now.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:THENVIDIABOARDWAS",
+     "PLACEDINAVERYBADPOSITION",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:10:45A"
+    ],
+    "caption": [
+     "STREAM NOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:05:41",
+   "end": "00:06:21",
+   "mid_clock": "00:06:01",
+   "topic": "芯片技术",
+   "viewpoint": "特朗普强调Jensen Wong开发的高级芯片无法被复制，具有长期重要性。",
+   "category": "安全",
+   "frame": "vlm/frames/-KzsKuC1AUs/06.jpg",
+   "ok": true,
+   "vlm_sec": 0.8,
+   "desc": {
+    "scene": "1. There is a podium.\n2. There is an audience.",
+    "person": "PRESIDENTIFYING",
+    "others": "ext"
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTXIATLENGTHABOUTJENSEN",
+     "PRESIDENTTRUMP:ISPOKEWITH",
+     "PRESIDENTDONALD",
+     "NASDAQCOMPOSITE",
+     "DOWINDUSTRIALS",
+     "ONTHEPHONE"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:11:01",
+   "end": "00:12:21",
+   "mid_clock": "00:11:41",
+   "topic": "芯片出口政策",
+   "viewpoint": "特朗普讨论了向中国出售先进芯片的利弊，认为中国可能会自己开发。",
+   "category": "经济",
+   "frame": "vlm/frames/-KzsKuC1AUs/07.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. There is a podium.\n2. There is an audience.",
+    "person": "Donald Trump; now",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "WILLSTARTATAHIGHERLEVEL",
+     "PRES.TRUMP:THINKJENSEN",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:17:32A"
+    ],
+    "caption": [
+     "STREAM NOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:12:41",
+   "end": "00:13:21",
+   "mid_clock": "00:13:01",
+   "topic": "公司恢复",
+   "viewpoint": "特朗普对Nvidia董事会的决定表示满意，并期待公司未来表现。",
+   "category": "国内政治",
+   "frame": "vlm/frames/-KzsKuC1AUs/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. There is a podium in the image.\n2. There is no visible podium in the image.\n3. There is no visible audience in the image.",
+    "person": "PRESIDENTIFYING",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:IDON'TTHINKJENSENHUANG",
+     "WILLBEDIMINISHEDATALL",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:19:08A"
+    ],
+    "caption": [
+     "STREAM NOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:14:21",
+   "end": "00:14:41",
+   "mid_clock": "00:14:31",
+   "topic": "Jensen Wong的重要性",
+   "viewpoint": "特朗普认为Jensen Wong对美国至关重要，不应被视为太大而无法失败。",
+   "category": "安全",
+   "frame": "vlm/frames/-KzsKuC1AUs/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. There is a podium in the image.\n2. There is an audience visible in the image.\n3. The image does not provide enough information to determine the presence of an audience.",
+    "person": "PRESIDENTIFYING THE MAIN CHARACTER IN THE IMAGE",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PRES.TRUMP:INVESTIGATEDANDFOUND",
+     "JENSENDIDNOTHINGWRONG",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:20:34A"
+    ],
+    "caption": [
+     "STREAM NOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:22:21",
+   "end": "00:23:21",
+   "mid_clock": "00:22:51",
+   "topic": "贸易协议",
+   "viewpoint": "提到与中国达成的贸易协议，涉及农产品购买量的增加。",
+   "category": "经济",
+   "frame": "vlm/frames/-KzsKuC1AUs/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. There is a podium in the scene.\n2. There is an audience visible in the scene.",
+    "person": "Donald Trump; I am not concerned",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:IAMNOTCONCERNED",
+     "NOWABOUTANAIBUBBLE",
+     "PRESIDENTDONALD",
+     "NASDAQCOMPOSITE",
+     "DOWINDUSTRIALS",
+     "ONTHEPHONE"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:25:01",
+   "end": "00:28:01",
+   "mid_clock": "00:26:31",
+   "topic": "关键人物保护",
+   "viewpoint": "强调保护Jensen Wong等关键人物的重要性，以维护国家安全和技术领先。",
+   "category": "安全",
+   "frame": "vlm/frames/-KzsKuC1AUs/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. There is a podium in the image.\n2. There is an audience visible in the image.\n3. The answer is: 1.",
+    "person": "PRESIDENTIFYING THEME",
+    "others": "1. **Reporter**: 1. **Reporter**: 1."
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:IAMNOTCONCERNED",
+     "NOWABOUTANAIBUBBLE",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:32:28A"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:39:01",
+   "end": "00:40:41",
+   "mid_clock": "00:39:51",
+   "topic": "关税对芯片产业的影响",
+   "viewpoint": "特朗普认为关税政策使芯片公司在美国建厂，恢复了美国芯片产业。",
+   "category": "经济",
+   "frame": "vlm/frames/-KzsKuC1AUs/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. There is a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is currently the President of the United States. He is now the President of the United States.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:ITHINK",
+     "DARIOAMODEIISTERRIFIC",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:45:54A"
+    ],
+    "caption": [
+     "STREAM NOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:40:41",
+   "end": "00:41:01",
+   "mid_clock": "00:40:51",
+   "topic": "Tariffs on Chips",
+   "viewpoint": "The president discusses the impact of tariffs on the chip industry and how it will bring chip production back to the United States.",
+   "category": "经济",
+   "frame": "vlm/frames/-KzsKuC1AUs/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. There is a podium in the image.\n2. There is an audience visible in the image.\n3. The answer is: 1.",
+    "person": "PRESIDENTIFYING THEME",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:IASKEDJENSENHUANG",
+     "TODOONETHING,\"WORKHARD\"",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:46:39A"
+    ],
+    "caption": [
+     "STREAM NOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:41:01",
+   "end": "00:42:01",
+   "mid_clock": "00:41:31",
+   "topic": "关税促进制造业投资",
+   "viewpoint": "特朗普指出关税措施促使企业在美国建厂，避免高额关税。",
+   "category": "经济",
+   "frame": "vlm/frames/-KzsKuC1AUs/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. There is a podium in the image.\n2. There is no visible audience in the image.\n3. The image does not provide enough information to determine if there is an audience or not.",
+    "person": "PRESIDENTIFYING THEME",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:IASKEDJENSENHUANG",
+     "TODOONETHING,\"WORKHARD\"",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:47:27A"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:42:01",
+   "end": "00:43:01",
+   "mid_clock": "00:42:31",
+   "topic": "汽车制造业的发展",
+   "viewpoint": "特朗普提到关税政策促进了汽车制造业的发展，如Ford的例子。",
+   "category": "经济",
+   "frame": "vlm/frames/-KzsKuC1AUs/15.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. There is no podium in the image. The image does not provide any information about an audience.",
+    "person": "Donald Trump; President Donald Trump",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:IASKEDJENSENHUANG",
+     "TODOONETHING,\"WORKHARD\"",
+     "PRESIDENTDONALD",
+     "NASDAQCOMPOSITE",
+     "DOWINDUSTRIALS",
+     "ONTHEPHONE"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:43:01",
+   "end": "00:44:01",
+   "mid_clock": "00:43:31",
+   "topic": "共和党内部的议员问题",
+   "viewpoint": "特朗普回应了共和党内部的担忧，提到立法通过的情况。",
+   "category": "国内政治",
+   "frame": "vlm/frames/-KzsKuC1AUs/16.jpg",
+   "ok": true,
+   "vlm_sec": 2.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is not applicable as the image does not provide enough information about a podium or an audience.",
+    "person": "PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE PRESIDENTIFYING THE",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:IFITHOUGHTJENSENHUANGDID",
+     "WRONGIWOULDN'TRECOMMENDBOARDHIREHIM",
+     "PRESIDENTDONALD",
+     "NASDAQCOMPOSITE",
+     "DOWINDUSTRIALS",
+     "ONTHEPHONE"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:44:01",
+   "end": "00:45:01",
+   "mid_clock": "00:44:31",
+   "topic": "税收减免措施",
+   "viewpoint": "特朗普强调了税收减免对经济的积极影响。",
+   "category": "经济",
+   "frame": "vlm/frames/-KzsKuC1AUs/17.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. There is a podium.\n2. There is an audience.",
+    "person": "The main person in this image is Donald Trump, who is currently the President of the United States. He is now the President of the United States.",
+    "others": "ext"
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:JENSENHUANG",
+     "ISANATIONALTREASURE",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:50:33A"
+    ],
+    "caption": [
+     "STREAMNOW",
+     "CNBC"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "start": "00:45:01",
+   "end": "00:47:21",
+   "mid_clock": "00:46:11",
+   "topic": "政府支持关键科技公司",
+   "viewpoint": "特朗普讨论了NVIDIA等科技公司作为国家冠军的重要性。",
+   "category": "经济",
+   "frame": "vlm/frames/-KzsKuC1AUs/18.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. There is a podium visible in the image.\n2. There is no clear indication of an audience in the image.\n3. The image does not provide enough information to determine if an audience is present or not.",
+    "person": "Donald Trump; President Donald Trump is the main person in the image, and he is currently speaking at the moment.",
+    "others": "Other people are not visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "PRESIDENTTRUMP:IASKEDJENSENHUANG",
+     "TODOONETHING,\"WORKHARD\"",
+     "PRESIDENTDONALD",
+     "ONTHEPHONE",
+     "TICKBYTICK",
+     "10:52:01A"
+    ],
+    "caption": [
+     "STREAM NOW",
+     "CNBC"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "video_id": "m2aC8lAOQbg",
+ "title": "Extended Interview: President Trump on 60 Minutes",
+ "url": "https://www.youtube.com/watch?v=m2aC8lAOQbg",
+ "elapsed_sec": 313.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:20",
+   "end": "00:01:40",
+   "mid_clock": "00:01:00",
+   "topic": "中期选举分析",
+   "viewpoint": "特朗普认为选民对战争和油价不满导致共和党失利。",
+   "category": "军事",
+   "frame": "vlm/frames/m2aC8lAOQbg/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of a podium, and there is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The image focuses solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:40",
+   "end": "00:02:20",
+   "mid_clock": "00:02:00",
+   "topic": "伊朗核威胁",
+   "viewpoint": "特朗普强调必须防止伊朗拥有核武器。",
+   "category": "安全",
+   "frame": "vlm/frames/m2aC8lAOQbg/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about a podium or an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:09:00",
+   "end": "00:09:40",
+   "mid_clock": "00:09:20",
+   "topic": "伊朗战争决策",
+   "viewpoint": "特朗普重申攻击伊朗的决定是正确的。",
+   "category": "军事",
+   "frame": "vlm/frames/m2aC8lAOQbg/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of an audience or an event.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:11:20",
+   "end": "00:12:00",
+   "mid_clock": "00:11:40",
+   "topic": "保护以色列",
+   "viewpoint": "特朗普认为他的行动保障了以色列的存在。",
+   "category": "军事",
+   "frame": "vlm/frames/m2aC8lAOQbg/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a person in a suit, suggesting a formal event or professional setting.\n2. There is no podium visible in the image.\n3. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:12:40",
+   "end": "00:13:20",
+   "mid_clock": "00:13:00",
+   "topic": "长期战略",
+   "viewpoint": "特朗普强调长期防范伊朗核威胁的重要性。",
+   "category": "军事",
+   "frame": "vlm/frames/m2aC8lAOQbg/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a person in a formal setting, likely a political or official event, possibly a political event or a formal event. The person in the image is wearing a suit and tie, suggesting a formal setting. The image does not provide enough information to determine if there is a podium or if there is an audience. The image does not provide enough information to determine if there is a podium or if there is an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:13:40",
+   "end": "00:14:20",
+   "mid_clock": "00:14:00",
+   "topic": "移民政策",
+   "viewpoint": "特朗普认为边境关闭有效，但驱逐政策可能过于严厉，影响选举。",
+   "category": "国内政治",
+   "frame": "vlm/frames/m2aC8lAOQbg/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be an interview setting with two individuals engaged in conversation. There is no podium in the image, and only one person is visible.",
+    "person": "The main person in the image is Donald Trump. He is sitting in the White House.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main speaker is the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:21:20",
+   "end": "00:24:00",
+   "mid_clock": "00:22:40",
+   "topic": "超级智能竞赛",
+   "viewpoint": "特朗普强调与中国在AI领域的竞争，认为这是决定未来的关键。",
+   "category": "经济",
+   "frame": "vlm/frames/m2aC8lAOQbg/07.jpg",
+   "ok": true,
+   "vlm_sec": 2.7,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of an audience or an audience-like structure. The image does not provide enough information about the presence of an audience or an audience-like structure. The image does not provide enough information about the presence of an audience or an audience-like structure. The image does not provide enough information about the presence of an audience or an audience-like structure. The image does not provide enough information about the presence of an audience or an audience-like structure. The image does not provide enough information about the presence of an audience or an audience-like structure. The image does not provide enough information about the presence of an audience or an audience-like structure. The image does not provide enough information about the presence of an audience or an audience-like structure. The image does not provide enough information",
+    "person": "1. The main person in the image is Donald Trump, the 45th President of the United States of America. He is currently seated in a chair, appearing to be in a formal setting, possibly an interview setting.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:26:20",
+   "end": "00:28:00",
+   "mid_clock": "00:27:10",
+   "topic": "委内瑞拉军事行动",
+   "viewpoint": "特朗普声称美国成功进行了委内瑞拉军事行动，消灭了该国领导人及其妻子。",
+   "category": "军事",
+   "frame": "vlm/frames/m2aC8lAOQbg/08.jpg",
+   "ok": true,
+   "vlm_sec": 2.5,
+   "desc": {
+    "scene": "1. The image shows a person in a suit, suggesting a formal event.\n2. The image does not provide enough information to determine if there is a podium or not.\n3. The image does not provide enough information to determine if there is a podium or not.\n4. The image does not provide enough information to determine if there is a podium or not.\n5. The image does not provide enough information to determine if there is a podium or not.\n6. The image does not provide enough information to determine if there is a podium or not.\n7. The image does not provide enough information to determine if there is a podium or not.\n8. The image does not provide enough information to determine if there is a podium or not.\n9. The image does not provide enough information to determine if there is a podium or not.\n10. The image does not provide enough information to determine if",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:28:40",
+   "end": "00:29:40",
+   "mid_clock": "00:29:10",
+   "topic": "伊朗军事行动",
+   "viewpoint": "特朗普表示伊朗的海军和空军已被摧毁，称伊朗目前处于'沸腾'状态。",
+   "category": "军事",
+   "frame": "vlm/frames/m2aC8lAOQbg/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of a podium, and there is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is now speaking.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:40:20",
+   "end": "00:41:00",
+   "mid_clock": "00:40:40",
+   "topic": "乌克兰和平进程",
+   "viewpoint": "特朗普认为乌克兰总统泽伦斯基与普京之间的仇恨是和平的主要障碍。",
+   "category": "外交",
+   "frame": "vlm/frames/m2aC8lAOQbg/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about a podium or an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:42:00",
+   "end": "00:44:00",
+   "mid_clock": "00:43:00",
+   "topic": "对俄制裁和对乌支持",
+   "viewpoint": "通过制裁和军事支持来对抗俄罗斯，支持乌克兰。",
+   "category": "经济",
+   "frame": "vlm/frames/m2aC8lAOQbg/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of an audience, as there is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:44:00",
+   "end": "00:45:00",
+   "mid_clock": "00:44:30",
+   "topic": "Starlink系统使用",
+   "viewpoint": "控制Starlink系统，尽管速度曾被放慢。",
+   "category": "军事",
+   "frame": "vlm/frames/m2aC8lAOQbg/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. There is a podium in the image, but it's not clearly visible in the image. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is a man dressed in a suit. He appears to be giving an interview.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:47:40",
+   "end": "00:49:00",
+   "mid_clock": "00:48:20",
+   "topic": "伊朗战争成果",
+   "viewpoint": "认为伊朗战争成功，避免了核扩散。",
+   "category": "军事",
+   "frame": "vlm/frames/m2aC8lAOQbg/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience.",
+    "person": "The main person in the image is Donald Trump. He is sitting in a chair.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "video_id": "H-lWpLiFaRs",
+ "title": "\"Cuba no es una democracia\" | Gabriel Boric denuncia la persecución de opositores",
+ "url": "https://www.youtube.com/watch?v=H-lWpLiFaRs",
+ "elapsed_sec": 146.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:00:22",
+   "mid_clock": "00:00:12",
+   "topic": "古巴民主评价",
+   "viewpoint": "古巴不是民主国家，反对派受到迫害，缺乏自由。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:00:42",
+   "end": "00:01:02",
+   "mid_clock": "00:00:52",
+   "topic": "智利对古巴的感激",
+   "viewpoint": "智利左翼和进步派对古巴有很多感激的理由。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:01:22",
+   "end": "00:01:42",
+   "mid_clock": "00:01:32",
+   "topic": "美国对古巴的封锁",
+   "viewpoint": "美国对古巴的经济封锁是不可接受的。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:01:42",
+   "end": "00:02:02",
+   "mid_clock": "00:01:52",
+   "topic": "古巴抵抗美国",
+   "viewpoint": "古巴在美国压力下表现出尊严和抵抗精神。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:02:02",
+   "end": "00:02:20",
+   "mid_clock": "00:02:11",
+   "topic": "古巴政府责任",
+   "viewpoint": "古巴政府在当前局势中也承担部分责任。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "video_id": "ENa_HNu9UTo",
+ "title": "IN FULL: Singaporean and Australian prime ministers announce agreement | ABC NEWS",
+ "url": "https://www.youtube.com/watch?v=ENa_HNu9UTo",
+ "elapsed_sec": 64.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:43",
+   "end": "00:02:23",
+   "mid_clock": "00:01:33",
+   "topic": "续签Oki条约",
+   "viewpoint": "澳大利亚和新加坡续签了Oki条约，支持新加坡在昆士兰的训练活动，强化防务合作。",
+   "category": "军事",
+   "frame": "vlm/frames/ENa_HNu9UTo/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a flag, which appears to be the Singaporean flag. The person is wearing a suit and tie, suggesting a formal event. There is a podium in the image, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit. He is standing in front of a Singaporean flag.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:13:03",
+   "end": "00:14:23",
+   "mid_clock": "00:13:43",
+   "topic": "加强澳新合作",
+   "viewpoint": "澳大利亚和新加坡将加强在开放、自由贸易和基于规则的全球体系方面的合作，特别是在能源、供应链和AI领域。",
+   "category": "外交",
+   "frame": "vlm/frames/ENa_HNu9UTo/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.1,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:15:43",
+   "end": "00:16:03",
+   "mid_clock": "00:15:53",
+   "topic": "军事历史与纪念",
+   "viewpoint": "澳大利亚领导人纪念二战期间在新加坡的澳大利亚战俘，强调两国深厚的历史关系。",
+   "category": "军事",
+   "frame": "vlm/frames/ENa_HNu9UTo/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of a Singaporean flag. He is wearing a suit and tie.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:16:23",
+   "end": "00:19:03",
+   "mid_clock": "00:17:43",
+   "topic": "AI安全与全球治理",
+   "viewpoint": "澳大利亚支持与美国合作，推动全球AI治理，确保AI的安全和负责任使用。",
+   "category": "安全",
+   "frame": "vlm/frames/ENa_HNu9UTo/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:21:03",
+   "end": "00:23:23",
+   "mid_clock": "00:22:13",
+   "topic": "应对美中竞争",
+   "viewpoint": "澳大利亚将与新加坡合作，维护多边体系，确保不被大国支配，推动地区稳定。",
+   "category": "外交",
+   "frame": "vlm/frames/ENa_HNu9UTo/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of a podium or a podium-like structure. The image does not provide enough information about the presence of an audience, as there is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of a Singaporean flag. He is gesturing with his right hand.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

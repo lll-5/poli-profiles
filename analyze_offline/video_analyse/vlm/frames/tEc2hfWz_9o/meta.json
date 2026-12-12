@@ -1,0 +1,391 @@
+{
+ "video_id": "tEc2hfWz_9o",
+ "title": "LIVE REPLAY: Trump 60 minutes interview featuring Mugsy 🐸 and Sylvester 😺...",
+ "url": "https://www.youtube.com/watch?v=tEc2hfWz_9o",
+ "elapsed_sec": 308.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:20",
+   "end": "00:02:20",
+   "mid_clock": "00:01:50",
+   "topic": "伊朗战争责任",
+   "viewpoint": "认为伊朗战争和气价上涨是选民不满的主要原因。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no podium visible in the image. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump, the 45th President of the United States of America. He is currently speaking.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "nuclear weapon. They won't have that.",
+     "But uh and there's a a great"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:09:40",
+   "end": "00:11:00",
+   "mid_clock": "00:10:20",
+   "topic": "伊朗核武器",
+   "viewpoint": "坚决反对伊朗拥有核武器，认为这是必要的军事行动。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but it's not clearly visible in the image. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "had or within the next few days we would",
+     "nave this eleetion we mignt nave even"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:12:40",
+   "end": "00:14:00",
+   "mid_clock": "00:13:20",
+   "topic": "霍尔木兹海峡",
+   "viewpoint": "美国军队保护霍尔木兹海峡的油轮，确保交通畅通。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/03.jpg",
+   "ok": true,
+   "vlm_sec": 2.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium.\n2. The image does not provide enough information to determine if there is a podium.\n3. The image does not provide enough information to determine if there is a podium.\n4. The image does not provide enough information to determine if there is a podium.\n5. The image does not provide enough information to determine if there is a podium.\n6. The image does not provide enough information to determine if there is a podium.\n7. The image does not provide enough information to determine if there is a podium.\n8. The image does not provide enough information to determine if there is a podium.\n9. The image does not provide enough information to determine if there is a podium.\n10. The image does not provide enough information to determine if there is a podium.\n11. The image does not provide enough information to determine if there is a",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "beautiful B2 bombers more than a year"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:14:00",
+   "end": "00:14:20",
+   "mid_clock": "00:14:10",
+   "topic": "以色列和伊朗的核设施攻击",
+   "viewpoint": "特朗普声称在他的领导下，美国通过空袭摧毁了伊朗的核设施，防止了伊朗获得核武器，并保护了以色列的存在。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, but there is no podium visible in the image. The image does not provide enough information to determine if there is a podium or not. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "had people that would would have gone",
+     "further. Look, uh this I want"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:26:00",
+   "end": "00:26:40",
+   "mid_clock": "00:26:20",
+   "topic": "能源政策",
+   "viewpoint": "要求数据中心自建电厂，解决电力问题。",
+   "category": "国内政治",
+   "frame": "vlm/frames/tEc2hfWz_9o/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium, but it's not clearly visible in the image.\n2. There is no clear indication of an audience in the image.\n3. The image does not provide enough information to determine if there's an audience.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "under me is building their own electric.",
+     "And they're giving the excess electric."
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:27:40",
+   "end": "00:28:20",
+   "mid_clock": "00:28:00",
+   "topic": "AI竞争",
+   "viewpoint": "中国将拥有AI，美国必须保持领先。",
+   "category": "外交",
+   "frame": "vlm/frames/tEc2hfWz_9o/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is Donald Trump, the 45th President of the United States of America. He is now giving a speech.",
+    "others": "There are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "It's all between us and China. There's"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:28:20",
+   "end": "00:29:00",
+   "mid_clock": "00:28:40",
+   "topic": "AI监管",
+   "viewpoint": "DOJ监管AI，威胁违法者入狱。",
+   "category": "安全",
+   "frame": "vlm/frames/tEc2hfWz_9o/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is a podium visible in the image. The podium is located in the center of the image, positioned centrally in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "You know who? By who? The DoJ.",
+     "Uh we had a situation"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:31:00",
+   "end": "00:32:00",
+   "mid_clock": "00:31:30",
+   "topic": "战争胜利",
+   "viewpoint": "赢得委内瑞拉和伊朗战争，赞扬团队。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a television broadcast, likely from a news program.\n2. There is a podium visible in the image.\n3. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at a press conference.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "We've won Venezuela and taken out",
+     "atlon,theeconoyndmore",
+     "we've won two wars."
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:32:00",
+   "end": "00:33:20",
+   "mid_clock": "00:32:40",
+   "topic": "军事行动",
+   "viewpoint": "成功攻击委内瑞拉，展示军事实力。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/09.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "201.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "many people and we had 201. And we flew",
+     "in with fire and"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:33:40",
+   "end": "00:35:20",
+   "mid_clock": "00:34:30",
+   "topic": "战争结果",
+   "viewpoint": "赢得两场战争，展示领导力。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium.\n2. There is no visible audience in the image.\n3. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is Donald Trump, the 45th President of the United States. He is now speaking at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "won lran. Now lran is simmering, but"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:47:40",
+   "end": "00:51:00",
+   "mid_clock": "00:49:20",
+   "topic": "乌克兰战争的结束",
+   "viewpoint": "特朗普认为乌克兰战争的结束是因为他的努力，并强调他在冲突解决中的作用。",
+   "category": "外交",
+   "frame": "vlm/frames/tEc2hfWz_9o/11.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium.\n2. There is a podium, indicating a podium.\n3. The image does not provide enough information to determine if there is a podium, as the image does not provide enough information to determine if there is a podium, as the image does not provide enough information to determine if there is a podium, as the image does not provide enough information to determine if there is a podium, as the image does not provide enough information to determine if there is a podium, as the image does not provide enough information to determine if there is a podium, as the image does not provide enough information to determine if there is a podium, as the image does not provide enough information to determine if there is a podium, as the image does not provide enough information to determine if there is a podium, as the image does not provide enough information to determine if there",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at a press conference.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "dtermelections,mmigrationtheeconomyandmore",
+     "Saturday, but it's going to extend to",
+     "Sunday and to Monday into"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:52:00",
+   "end": "00:53:00",
+   "mid_clock": "00:52:30",
+   "topic": "军事援助与经济政策",
+   "viewpoint": "批评拜登提供350亿美元援助，强调自己向欧洲出售武器以获取资金。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, indicating a podium is present.\n2. There is no visible audience in the image, so the presence of an audience cannot be confirmed from the image alone.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at a podium.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "1BAf aM Ae BaVeB KnAAAlI inA nibd SADii",
+     "gave weapon after weapen after weapon"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:52:40",
+   "end": "00:53:00",
+   "mid_clock": "00:52:50",
+   "topic": "战略目标",
+   "viewpoint": "期望乌克兰独立，但尚未实现。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/13.jpg",
+   "ok": true,
+   "vlm_sec": 2.6,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, possibly a political event, possibly a speech or a public event.\n2. The image does not provide enough information to determine if it's a podium or a podium-like structure, but it's not explicitly visible in the image.\n3. The image does not provide enough information to determine if there's an audience, but it's not explicitly visible in the image.\n4. The image does not provide enough information to determine if there's an audience, but it's not explicitly visible in the image.\n5. The image does not provide enough information to determine if there's an audience, but it's not explicitly visible in the image.\n6. The image does not provide enough information to determine if there's an audience, but it's not explicitly visible in the image.\n7. The image does not provide enough information to determine if there's an audience",
+    "person": "The main person in the image is Donald Trump. He is currently speaking.",
+    "others": "1. The image shows a person in a suit, suggesting a formal setting.\n2. The person is wearing a suit, suggesting a formal setting.\n3. The person is wearing a suit, suggesting a formal setting."
+   },
+   "text": {
+    "backdrop": [
+     ">> Well, you haven't gotten it yet. You",
+     "haven't gotten anything yet."
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:53:00",
+   "end": "00:53:20",
+   "mid_clock": "00:53:10",
+   "topic": "战争预防",
+   "viewpoint": "声称如果他是总统，战争不会发生。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is a man who appears to be a middle-aged man with a beard, wearing a blue suit. He is standing in a television studio, likely from a talk show.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "If 1 were president, this war would have",
+     "never happened. Last Ukraine question on"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:53:20",
+   "end": "00:54:20",
+   "mid_clock": "00:53:50",
+   "topic": "Starlink系统控制",
+   "viewpoint": "讨论Starlink系统的控制权，可能涉及政府权力。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, possibly a political or ceremonial event, possibly a political event.\n2. There is no clear indication of a podium in the image, and no audience is visible in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently seated and appears to be seated in a chair, facing another person who is not visible in the image.",
+    "others": "1. Other people visible: There are no other people visibly present in the image. The focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "the president. You have a lot of power.",
+     "So, I'm not going to"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:56:40",
+   "end": "00:58:40",
+   "mid_clock": "00:57:40",
+   "topic": "伊朗战争伤亡",
+   "viewpoint": "比较伊朗战争与其他战争的伤亡，强调较少伤亡。",
+   "category": "军事",
+   "frame": "vlm/frames/tEc2hfWz_9o/16.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a podium-based event, with a podium visible in the image. The podium is not clearly visible in the image, but the podium is implied by the context of the image.",
+    "person": "The main person in the image is Donald Trump, the 45th President of the United States of America. He is now giving a speech.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "killed. The Korean War four years 40,000",
+     "people killed. This is this is a good"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "video_id": "n6YWwtBUC8o",
+ "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Nhân đạo vô tư, cứu người không phân biệt | Báo VietNamNet",
+ "url": "https://www.youtube.com/watch?v=n6YWwtBUC8o",
+ "elapsed_sec": 96.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:13:07",
+   "end": "00:13:27",
+   "mid_clock": "00:13:17",
+   "topic": "增强国家协同作用",
+   "viewpoint": "呼吁同胞参与会议，为国家发展贡献力量。",
+   "category": "国内政治",
+   "frame": "vlm/frames/n6YWwtBUC8o/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a formal event, possibly a ceremony or a formal event.\n2. There are no podiums visible in the image, so it's unclear if a podium is present or not.\n3. There is no clear indication of an audience in the image, so it's unclear if an audience is present or not.",
+    "person": "The main person in the image is the main subject of the image. The person is shaking hands with another person, indicating a handshake between the two individuals.",
+    "others": "1. The man in the red jacket is an official."
+   },
+   "text": {
+    "backdrop": [
+     "VIETNAMNET.VN",
+     "Hinhminhhoa",
+     "Letnamnet"
+    ],
+    "caption": [
+     "Nguon:VietNamNet|Anh:VietNamNet,VOV"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:15:07",
+   "end": "00:15:27",
+   "mid_clock": "00:15:17",
+   "topic": "邀请美国总统访问",
+   "viewpoint": "邀请特朗普总统访问越南，参加APEC 2027。",
+   "category": "外交",
+   "frame": "vlm/frames/n6YWwtBUC8o/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.2,
+   "desc": {
+    "scene": "1. The scene appears to be a podium.\n2. There is an audience visible in the background.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking at the 2022",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "VIETNAMNET.VN",
+     "LEthamnet"
+    ],
+    "caption": [
+     "TONGBiTHUCHUTICHNUOCTOAMGAPTONGTHONGMYDONALDTRUMP,MITHAMVIETNAMVADPEC2027",
+     "Tinturcthoisu24H"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:15:27",
+   "end": "00:16:07",
+   "mid_clock": "00:15:47",
+   "topic": "越南-美国关系",
+   "viewpoint": "强调美国在APEC中的作用，请求支持越南主办APEC 2027。",
+   "category": "外交",
+   "frame": "vlm/frames/n6YWwtBUC8o/03.jpg",
+   "ok": true,
+   "vlm_sec": 3.2,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is the main subject of the image. The main subject is speaking at a conference or a formal event, as indicated by the microphone and the formal setting. The person appears to be giving a speech or presentation at the event.",
+    "others": "Other people are present in the image, but their roles are not explicitly mentioned in the image."
+   },
+   "text": {
+    "backdrop": [
+     "VIETNAMNET.VN",
+     "Hinhminhhoa"
+    ],
+    "caption": [
+     "Nguon:VietNamNet|Anh:TTXVN,Tan Hoa Xa"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:21:47",
+   "end": "00:22:27",
+   "mid_clock": "00:22:07",
+   "topic": "亚太地区合作",
+   "viewpoint": "亚太地区需要加强合作，抓住机遇，应对挑战。",
+   "category": "经济",
+   "frame": "vlm/frames/n6YWwtBUC8o/04.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or diplomatic event. 2. There are 1.",
+    "person": "The main person in the image is Donald Trump. He is now the 45th President of the United States.",
+    "others": "1. A reporter (reporter) - A reporter is not visible.\n2. An official - An official is not visible.\n3. An official - An official is not visible.\n4. An official - An official is not visible.\n5. An official - An official is not visible.\n6. An official - An official is not visible.\n7. An official - An official is not visible.\n8. An official - An official is not visible.\n9. An official - An official is not visible.\n10. An official - An official is not visible.\n11. An official - An official is not visible.\n12. An official - An official is not visible.\n13. An official - An official is not visible.\n14. An official - An official is not visible.\n15. An official - An official is not visible.\n16. An official - An official is not visible."
+   },
+   "text": {
+    "backdrop": [
+     "THE33RDAPECECONOMICLEADERS'MEETING",
+     "NOVEMBER19,2026 SHENZHEN,CHINA",
+     "EconomicCooperation",
+     "亚太经合组织第三十三次领导人非正式会议",
+     "Hinh minh hoa",
+     "VIETNAMNET.VN"
+    ],
+    "caption": [
+     "Nguon:VietNamNet|Anh:TTXVN,APEC"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:22:47",
+   "end": "00:24:07",
+   "mid_clock": "00:23:27",
+   "topic": "推动APEC作用",
+   "viewpoint": "提出了三个方向：开放贸易、解锁发展空间、促进对话合作。",
+   "category": "经济",
+   "frame": "vlm/frames/n6YWwtBUC8o/05.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a diplomatic or political event. 2. There are 1.",
+    "person": "The main person in the image is Donald Trump. He is now the 45th President of the United States. He is now the 45th President of the United States.",
+    "others": "1. Main Speaker - The main speaker is not visible in the image.\n2. Official - There are no other people visible in the image.\n3. The other people - There are no other people visible in the image.\n4. The other people - There are no other people visible in the image.\n5. The other people - There are no other people visible in the image.\n6. The other people - There are no other people visible in the image.\n7. The other people - There are no other people visible in the image.\n8. The other people - There are no other people visible in the image.\n9. The other people - There are no other people visible in the image.\n10. The other people - There are no other people visible in the image.\n11. The other people - There are no other people visible in the image.\n12. The other people - There"
+   },
+   "text": {
+    "backdrop": [
+     "THE33RDAPECECONOMICLEADERS'MEETING",
+     "NOVEMBER19,2026 SHENZHEN,CHINA",
+     "EconomicCooperation",
+     "亚太经合组织第三十三次领导人非正式会议",
+     "2026年11月19日中国·深圳",
+     "VIETNAMNET.VN"
+    ],
+    "caption": [
+     "Nguon:VietNamNet|Anh:TTXVN,APEC"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:27:27",
+   "end": "00:27:47",
+   "mid_clock": "00:27:37",
+   "topic": "推动双边合作",
+   "viewpoint": "提议加强广东与越南的合作机制，促进高质量合作和人文交流。",
+   "category": "经济",
+   "frame": "vlm/frames/n6YWwtBUC8o/06.jpg",
+   "ok": true,
+   "vlm_sec": 2.7,
+   "desc": {
+    "scene": "1. The image shows a formal event, likely a diplomatic or official event, as indicated by the formal attire of the individuals and the presence of a podium.",
+    "person": "The main person in the image is sitting in a chair.",
+    "others": "1. The main speaker is seated in the center of the image, seated in a chair on the left side of the image.\n2. The other person is standing on the right side of the image, dressed in a suit, with a red tie, and wearing a dark suit.\n3. The other person is standing on the left side of the image, dressed in a dark suit, with a red tie, and wearing a dark suit.\n4. The other person is standing on the right side of the image, dressed in a dark suit, with a red tie, and wearing a dark suit.\n5. The other person is standing on the right side of the image, dressed in a dark suit, with a red tie, and wearing a dark suit."
+   },
+   "text": {
+    "backdrop": [
+     "VIETNAMNET.VN",
+     "letnamnet"
+    ],
+    "caption": [
+     "Nguon:VietNamNet|Anh:TTXVN"
+    ]
+   }
+  }
+ ]
+}

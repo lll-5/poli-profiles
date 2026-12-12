@@ -1,0 +1,36 @@
+{
+ "video_id": "8Ih7P5-xs2Q",
+ "title": "\"La riqueza la generan los trabajadores\": El mensaje de Gabriel Boric sobre impuestos a súper ricos",
+ "url": "https://www.youtube.com/watch?v=8Ih7P5-xs2Q",
+ "elapsed_sec": 11.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:55",
+   "end": "00:02:15",
+   "mid_clock": "00:02:05",
+   "topic": "税改政策",
+   "viewpoint": "实施了针对大财富和高收入者的税收改革。",
+   "category": "经济",
+   "frame": "vlm/frames/8Ih7P5-xs2Q/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium.\n2. There is a podium.\n3. There is an audience.",
+    "person": "The main person in the image is Gabriel Boric, who is giving a speech at the Paris Summit.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "Y sé que ganar una eleccion no significa"
+    ],
+    "caption": [
+     "\"La riqueza la generan los",
+     "trabajadores\":El mensaje",
+     "impuestos a super ricos",
+     "de Gabriel Boricsobre"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "video_id": "oGmRJlv9Uz0",
+ "title": "South Korea's President Lee Proposes AI and Cultural Initiatives with ASEAN | GBS News | AC1C",
+ "url": "https://www.youtube.com/watch?v=oGmRJlv9Uz0",
+ "elapsed_sec": 34.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:36",
+   "end": "00:04:16",
+   "mid_clock": "00:02:56",
+   "topic": "韩亚自贸协定升级",
+   "viewpoint": "Lee Jae Myung宣布开始谈判以升级韩亚自贸协定，目标是实现每年3000亿美元的贸易额。",
+   "category": "经济",
+   "frame": "vlm/frames/oGmRJlv9Uz0/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.7,
+   "desc": {
+    "scene": "3",
+    "person": "The main person in the image is the man in the foreground. He is speaking at a podium.",
+    "others": "1. The person visible behind the main speaker appears to be a reporter, identifiable by their attire and posture.\n2. The person visible behind the main speaker is wearing a suit and tie, suggesting a formal setting.\n3. The other person visible behind the main speaker appears to be a reporter, identifiable by their attire and posture.\n4. The person visible behind the main speaker appears to be a reporter, identifiable by their attire and posture.\n5. The person visible behind the main speaker appears to be a reporter, identifiable by their attire and posture.\n6. The person visible behind the main speaker appears to be a reporter, identifiable by their attire and posture.\n7. The person visible behind the main speaker appears to be a reporter, identifiable by their attire and posture.\n8. The person visible behind the main speaker appears to be a reporter, identifiable by their attire and posture.\n9. The person"
+   },
+   "text": {
+    "backdrop": [
+     "PHILIPPINES",
+     "CO-CHAIR"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:05:56",
+   "end": "00:06:28",
+   "mid_clock": "00:06:12",
+   "topic": "支持东盟愿景",
+   "viewpoint": "Lee Jae Myung表示韩国将是东盟实现其愿景2025的可靠合作伙伴，并感谢东盟在朝鲜半岛和平稳定中的作用。",
+   "category": "外交",
+   "frame": "vlm/frames/oGmRJlv9Uz0/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a podium with the label \"REPUBLIC OF KOREAST",
+    "person": "The main person in the image is the man in the foreground. He is speaking at a podium.",
+    "others": "1. Reporter: 1."
+   },
+   "text": {
+    "backdrop": [
+     "CO-CHAIR"
+    ],
+    "caption": [
+     "REPUBLICOFKOREA",
+     "Coconag"
+    ]
+   }
+  }
+ ]
+}

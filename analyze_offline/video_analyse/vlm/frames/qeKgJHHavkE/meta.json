@@ -1,0 +1,304 @@
+{
+ "video_id": "qeKgJHHavkE",
+ "title": "Discurso completo del presidente José Antonio Kast en encuentro de la Sofofa",
+ "url": "https://www.youtube.com/watch?v=qeKgJHHavkE",
+ "elapsed_sec": 1443.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:10:43",
+   "end": "00:11:43",
+   "mid_clock": "00:11:13",
+   "topic": "安全措施与成效",
+   "viewpoint": "政府已经采取措施恢复安全，数据显示犯罪率下降。",
+   "category": "安全",
+   "frame": "vlm/frames/qeKgJHHavkE/01.jpg",
+   "ok": true,
+   "vlm_sec": 4.6,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of a podium and the presence of",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "ESPECIAL RADIO INFINITA DESDE SOFOFA",
+     "121:34"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:13:23",
+   "end": "00:14:03",
+   "mid_clock": "00:13:43",
+   "topic": "企业税率改革",
+   "viewpoint": "政府通过了降低企业税率的法律，提供税收稳定性和支持正式就业。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:14:03",
+   "end": "00:14:43",
+   "mid_clock": "00:14:23",
+   "topic": "国际合作与外交成就",
+   "viewpoint": "政府在国际舞台上取得了显著成就，与多国建立了合作关系。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:14:43",
+   "end": "00:15:43",
+   "mid_clock": "00:15:13",
+   "topic": "日托政策",
+   "viewpoint": "国会通过了普遍日托法案，减轻企业负担。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:16:23",
+   "end": "00:17:03",
+   "mid_clock": "00:16:43",
+   "topic": "经济增长预期",
+   "viewpoint": "经济预计将在2027年实现显著增长，领先拉美。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:17:03",
+   "end": "00:17:43",
+   "mid_clock": "00:17:23",
+   "topic": "最低工资政策",
+   "viewpoint": "最低工资是底限，企业应承担社会责任。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:18:03",
+   "end": "00:19:03",
+   "mid_clock": "00:18:33",
+   "topic": "打击违法行为",
+   "viewpoint": "政府打击违法活动，减少监管以促进就业。",
+   "category": "国内政治",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:19:03",
+   "end": "00:20:03",
+   "mid_clock": "00:19:33",
+   "topic": "工业计划",
+   "viewpoint": "推动工业计划，恢复地区希望。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:21:03",
+   "end": "00:22:03",
+   "mid_clock": "00:21:33",
+   "topic": "施政成果",
+   "viewpoint": "政府在就业和经济恢复上取得进展。",
+   "category": "国内政治",
+   "frame": "vlm/frames/qeKgJHHavkE/09.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the presence of a podium, a podium with a microphone, and a podium with a microphone.",
+    "person": "The main person in the image is José Antonio Kast, who is giving a speech at a podium.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PDTE. JOSE ANTONIO KAST DESDE SOFOFA",
+     "MEGANOTICIAS.CL",
+     "INFINITA",
+     "121:44"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:23:03",
+   "end": "00:24:03",
+   "mid_clock": "00:23:33",
+   "topic": "项目解阻",
+   "viewpoint": "政府积极解阻项目，推动经济发展。",
+   "category": "经济",
+   "frame": "vlm/frames/qeKgJHHavkE/10.jpg",
+   "ok": true,
+   "vlm_sec": 2.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image.\n3. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is José Antonio Kast. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PDTE. JOSE ANTONIO KAST DESDE SOFOFA",
+     "121:46"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:24:03",
+   "end": "00:25:03",
+   "mid_clock": "00:24:33",
+   "topic": "政策通过",
+   "viewpoint": "多项重要法律通过，显示政府行动。",
+   "category": "国内政治",
+   "frame": "vlm/frames/qeKgJHHavkE/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, but there is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "ENCUENTROANUALDELAINDUSTRIA2026",
+     "MEGANOTICIAS.CL",
+     "INFINIT",
+     "121:47"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:25:03",
+   "end": "00:25:43",
+   "mid_clock": "00:25:23",
+   "topic": "投资邀请",
+   "viewpoint": "呼吁企业投资，相信智利的未来。",
+   "category": "经济",
+   "frame": "vlm/frames/qeKgJHHavkE/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, but there is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PDTE. KAST PARTICIPA DEL ENCUENTRO ANUAL DE LA INDUSTRIA",
+     "INFINITA",
+     "121:48"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:25:43",
+   "end": "00:26:43",
+   "mid_clock": "00:26:13",
+   "topic": "区域发展",
+   "viewpoint": "加强区域基础设施建设，促进就业。",
+   "category": "国内政治",
+   "frame": "vlm/frames/qeKgJHHavkE/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a podium with a microphone, suggesting he is likely delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "TRANSMISION ESPECIAL DE INFINITA DESDE SOFOFA",
+     "NOTICIAS",
+     "121:49",
+     "AHORA"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:26:43",
+   "end": "00:28:23",
+   "mid_clock": "00:27:33",
+   "topic": "国内团结与经济复苏",
+   "viewpoint": "呼吁各界共同努力，推动经济复苏和创造就业，强调国家团结的重要性。",
+   "category": "国内政治",
+   "frame": "vlm/frames/qeKgJHHavkE/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a professional or corporate event, possibly a conference or seminar.\n2. There are many people visible in the image, indicating a large audience.\n3. The image does not provide enough information to determine if there is a podium, but the image suggests a formal event.",
+    "person": "The main person in the image is not clearly identifiable, but the person is currently seated and facing the same direction as the rest of the audience.",
+    "others": "Other people visible include reporters or officials."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "PDTE. KAST PARTICIPA DEL ENCUENTRO ANUAL DE LA INDUSTRIA",
+     "MEGANOTICIAS.CL",
+     "INFINITA",
+     "121:50"
+    ]
+   }
+  }
+ ]
+}

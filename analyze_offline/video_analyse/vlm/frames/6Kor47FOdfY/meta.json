@@ -1,0 +1,93 @@
+{
+ "video_id": "6Kor47FOdfY",
+ "title": "LIVE: Putin Meets Brunei Sultan Hassanal Bolkiah in Moscow | AC113",
+ "url": "https://www.youtube.com/watch?v=6Kor47FOdfY",
+ "elapsed_sec": 431.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:04",
+   "end": "00:00:44",
+   "mid_clock": "00:00:24",
+   "topic": "提升双边关系",
+   "viewpoint": "提议将双边关系提升到战略伙伴关系，反映对长期友谊的承诺。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:04",
+   "end": "00:01:24",
+   "mid_clock": "00:01:14",
+   "topic": "扩展经济合作领域",
+   "viewpoint": "同意扩展合作到数字经济、人工智能和能源领域。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:01:24",
+   "end": "00:02:04",
+   "mid_clock": "00:01:44",
+   "topic": "促进旅游合作",
+   "viewpoint": "鼓励两国旅游业的合作与交流。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:04",
+   "end": "00:02:44",
+   "mid_clock": "00:02:24",
+   "topic": "加强区域合作",
+   "viewpoint": "重申ASEAN与俄罗斯持续接触的重要性。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:02:44",
+   "end": "00:03:04",
+   "mid_clock": "00:02:54",
+   "topic": "邀请访问",
+   "viewpoint": "邀请普京进行首次国事访问，以加强友谊。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

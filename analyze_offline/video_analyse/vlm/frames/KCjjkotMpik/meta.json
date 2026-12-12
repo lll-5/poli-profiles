@@ -1,0 +1,42 @@
+{
+ "video_id": "KCjjkotMpik",
+ "title": "Putin Says Russia Accepted US Ukraine Peace Compromises, Urges Kyiv and Europe to Agree | N18G",
+ "url": "https://www.youtube.com/watch?v=KCjjkotMpik",
+ "elapsed_sec": 59.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:02",
+   "end": "00:02:42",
+   "mid_clock": "00:02:22",
+   "topic": "克里米亚大桥攻击",
+   "viewpoint": "指出对克里米亚大桥的攻击是针对民用对象的，强调其严重性。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:02",
+   "end": "00:04:40",
+   "mid_clock": "00:03:51",
+   "topic": "俄罗斯在乌克兰冲突中的立场",
+   "viewpoint": "俄罗斯有兴趣结束冲突，同意美国提出的妥协，呼吁乌克兰接受。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "video_id": "JzQbBJH-8Rg",
+ "title": "Putin and Brunei's Sultan Announce Strategic Partnership After High-Level Moscow Talks | AC1G",
+ "url": "https://www.youtube.com/watch?v=JzQbBJH-8Rg",
+ "elapsed_sec": 159.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:42",
+   "end": "00:03:22",
+   "mid_clock": "00:03:02",
+   "topic": "战略伙伴关系",
+   "viewpoint": "提升与俄罗斯的战略伙伴关系，深化合作。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:03:42",
+   "end": "00:04:02",
+   "mid_clock": "00:03:52",
+   "topic": "经济合作扩展",
+   "viewpoint": "扩展到数字经济、人工智能和能源领域的合作。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:05:02",
+   "end": "00:05:42",
+   "mid_clock": "00:05:22",
+   "topic": "东盟-俄罗斯关系",
+   "viewpoint": "加强东盟与俄罗斯的接触与合作。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

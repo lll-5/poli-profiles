@@ -1,0 +1,97 @@
+{
+ "video_id": "TUr1yOijh7M",
+ "title": "FULL SPEECH: Australia's Anthony Albanese Addresses APEC CEO Summit in China | AC1W",
+ "url": "https://www.youtube.com/watch?v=TUr1yOijh7M",
+ "elapsed_sec": 109.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:02",
+   "end": "00:02:22",
+   "mid_clock": "00:02:12",
+   "topic": "澳中关系",
+   "viewpoint": "澳大利亚希望与中国合作，促进技术发展。",
+   "category": "外交",
+   "frame": "vlm/frames/TUr1yOijh7M/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a floral arrangement in front of the podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit. He is standing behind a podium, likely delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:42",
+   "end": "00:03:22",
+   "mid_clock": "00:03:02",
+   "topic": "AI标准框架",
+   "viewpoint": "澳大利亚开发世界领先的AI标准，确保安全和责任感。",
+   "category": "经济",
+   "frame": "vlm/frames/TUr1yOijh7M/02.jpg",
+   "ok": true,
+   "vlm_sec": 3.9,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:04:22",
+   "end": "00:04:42",
+   "mid_clock": "00:04:32",
+   "topic": "投资吸引",
+   "viewpoint": "通过'未来澳大利亚制造'议程吸引投资，推动经济增长。",
+   "category": "经济",
+   "frame": "vlm/frames/TUr1yOijh7M/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "2022",
+    "person": "1. The main person in the image is a man wearing a suit and standing behind a podium. He is giving a speech at a podium.",
+    "others": "1. The main speaker is the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "APECCEOSUMMIT2026",
+     "2026年亚太经合组织",
+     "APECCHINA",
+     "工商领导人峰会"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:05:02",
+   "end": "00:05:42",
+   "mid_clock": "00:05:22",
+   "topic": "APEC合作",
+   "viewpoint": "澳大利亚愿与APEC伙伴合作，抓住AI机遇，促进区域繁荣。",
+   "category": "外交",
+   "frame": "vlm/frames/TUr1yOijh7M/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the presence of a podium.",
+    "person": "The main person in the image is a man wearing a suit. He is standing behind a podium, likely delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

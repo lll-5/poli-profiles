@@ -1,0 +1,220 @@
+{
+ "video_id": "hGp-53lcGW0",
+ "title": "US President Trump Delivers Remarks at NASA Kennedy Space Center UP Summit",
+ "url": "https://www.youtube.com/watch?v=hGp-53lcGW0",
+ "elapsed_sec": 210.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:04:40",
+   "end": "00:05:40",
+   "mid_clock": "00:05:10",
+   "topic": "伊朗核武器威胁",
+   "viewpoint": "美国将确保伊朗永远不会拥有核武器。",
+   "category": "安全",
+   "frame": "vlm/frames/hGp-53lcGW0/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at the Kennedy Space Center.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "★★★★★★★★★★*"
+    ],
+    "caption": [
+     "CAPE CANA ERAL,FLORIDA",
+     "CAPE CANAV RAL,FLORIDA",
+     "KENNEDY SIACE CENTER",
+     "ENNEDYS?ACECENTER"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:08:40",
+   "end": "00:10:00",
+   "mid_clock": "00:09:20",
+   "topic": "美国航空展",
+   "viewpoint": "美国将在两年内举办世界上最大的航空展，超过巴黎航空展。",
+   "category": "经济",
+   "frame": "vlm/frames/hGp-53lcGW0/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a press conference or press event. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is now the President of the United States.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "★★★★★★*★★★*"
+    ],
+    "caption": [
+     "CAPE CANA ERAL,FLORIDA",
+     "CAPE CANAV RAL,FLORIDA",
+     "KENNEDY SI ACE CENTER",
+     "ENNEDYS?ACECENTER"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:14:20",
+   "end": "00:16:40",
+   "mid_clock": "00:15:30",
+   "topic": "阿耳忒弥斯计划",
+   "viewpoint": "指示NASA返回月球并推进到火星。",
+   "category": "军事",
+   "frame": "vlm/frames/hGp-53lcGW0/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a podium, indicating that there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at the Kennedy Space Center.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus is solely on the main speaker."
+   },
+   "text": {
+    "backdrop": [
+     "CAPE CANAV RAL.FLORIDA",
+     "KENNEDYSI ACE CENTER"
+    ],
+    "caption": [
+     "NASA"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:16:40",
+   "end": "00:17:00",
+   "mid_clock": "00:16:50",
+   "topic": "太空宣言",
+   "viewpoint": "宣布太空开放并计划发射核动力飞船。",
+   "category": "军事",
+   "frame": "vlm/frames/hGp-53lcGW0/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium with a podium.",
+    "person": "The main person in the image is Donald Trump, who is now the President of the United States. He is now the President of the United States.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "CAPE CANA ERAL,FLORIDA",
+     "CAPE CANAV RAL,FLORIDA",
+     "KENNEDY SIACE CENTER",
+     "KENNEDYS?ACECENTER"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:18:20",
+   "end": "00:19:00",
+   "mid_clock": "00:18:40",
+   "topic": "太空军",
+   "viewpoint": "创建太空军和太空学院。",
+   "category": "军事",
+   "frame": "vlm/frames/hGp-53lcGW0/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech at the Kennedy Space Center.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "CAPE CANA ERAL,FLORIDA",
+     "CAPE CANAV RAL,FLORIDA",
+     "KENNEDY SI ACE CENTER",
+     "KENNEDYSPACECENTER"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:19:00",
+   "end": "00:20:00",
+   "mid_clock": "00:19:30",
+   "topic": "超音速飞行",
+   "viewpoint": "允许超音速飞行，推动航空业发展。",
+   "category": "经济",
+   "frame": "vlm/frames/hGp-53lcGW0/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be giving a speech at the Kennedy Space Center in Cape Cana, Florida. The exact details of their actions cannot be determined from the image provided.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "CAPE CANA ERAL,FLORIDA",
+     "CAPE CANAV RAL,FLORIDA",
+     "KENNEDY SI ACE CENTER",
+     "KENNEDYS?ACECENTER"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:20:00",
+   "end": "00:20:20",
+   "mid_clock": "00:20:10",
+   "topic": "无人机产业",
+   "viewpoint": "推动无人机和电动垂直起降飞行器。",
+   "category": "经济",
+   "frame": "vlm/frames/hGp-53lcGW0/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be giving a speech at the Kennedy Space Center in Cape Canaveral, Florida. The individual is standing at a podium with the President of the United States, who is the main person in the image, is giving a speech at the Kennedy Space Center in Cape Canaveral, Florida.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "CAPE CANA ERAL,FLORIDA",
+     "CAPE CANAV RAL,FLORIDA",
+     "KENNEDY SI ACE CENTER",
+     "KENNEDYS?ACECENTER"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:20:20",
+   "end": "00:21:00",
+   "mid_clock": "00:20:40",
+   "topic": "超级智能",
+   "viewpoint": "领导超级智能，保持优势。",
+   "category": "安全",
+   "frame": "vlm/frames/hGp-53lcGW0/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The image shows a podium, but there is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is speaking at a podium.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "CAPE CANA ERAL,FLORIDA",
+     "CAPE CANAV RAL,FLORIDA",
+     "KENNEDY SI ACE CENTER",
+     "KENNEDYS?ACECENTER"
+    ]
+   }
+  }
+ ]
+}

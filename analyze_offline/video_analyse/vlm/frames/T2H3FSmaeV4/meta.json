@@ -1,0 +1,59 @@
+{
+ "video_id": "T2H3FSmaeV4",
+ "title": "PM Marape wants to bring Chinese mandarin to Papua New Guinea schools",
+ "url": "https://www.youtube.com/watch?v=T2H3FSmaeV4",
+ "elapsed_sec": 61.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:21",
+   "end": "00:00:41",
+   "mid_clock": "00:00:31",
+   "topic": "引入普通话教育",
+   "viewpoint": "认为普通话教育对未来贸易和文化交流有帮助",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:21",
+   "end": "00:02:01",
+   "mid_clock": "00:01:41",
+   "topic": "中巴经济合作",
+   "viewpoint": "强调政府间和商业合作的重要性，促进长期关系",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:01",
+   "end": "00:02:19",
+   "mid_clock": "00:02:10",
+   "topic": "吸引中国投资",
+   "viewpoint": "鼓励中国投资者参与下游加工、制造和清洁能源项目",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

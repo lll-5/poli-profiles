@@ -1,0 +1,34 @@
+{
+ "video_id": "sbHDYL8jemg",
+ "title": "FULL SPEECH: Carney's Hilarious Press Gallery Dinner Speech Takes Aim at Trump and Poilievre | AC1D",
+ "url": "https://www.youtube.com/watch?v=sbHDYL8jemg",
+ "elapsed_sec": 15.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:09:55",
+   "end": "00:10:35",
+   "mid_clock": "00:10:15",
+   "topic": "战斗机采购决策",
+   "viewpoint": "加拿大选择了本国制造的Air Canada Rouge战斗机以威慑敌人。",
+   "category": "军事",
+   "frame": "vlm/frames/sbHDYL8jemg/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a press conference or press event, as indicated by the text overlay in the image. There are two people visible in the image, and there is a podium.",
+    "person": "The main person in the image is the man in the foreground. He is standing behind a podium and gesturing with his right hand.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "Mark Carney Joins Journalists and Guests at RM"
+    ],
+    "caption": [
+     "Annual Parliamentary Press Gallery Dinner",
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

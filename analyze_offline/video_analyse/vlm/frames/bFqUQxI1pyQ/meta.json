@@ -1,0 +1,50 @@
+{
+ "video_id": "bFqUQxI1pyQ",
+ "title": "Papua New Guinea Prime Minister, James Marape ",
+ "url": "https://www.youtube.com/watch?v=bFqUQxI1pyQ",
+ "elapsed_sec": 48.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:42",
+   "end": "00:02:02",
+   "mid_clock": "00:01:22",
+   "topic": "支持一个中国政策",
+   "viewpoint": "Marape强调了对一个中国政策的支持，并在庆祝双方关系50周年时关闭了台湾的办事处。",
+   "category": "外交",
+   "frame": "vlm/frames/bFqUQxI1pyQ/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that this is likely a podium. There is a podium in the image, confirming the presence of a podium.",
+    "person": "The main person in the image is a man dressed in a suit and tie. He appears to be giving an interview.",
+    "others": "1. The image shows a man in a suit, dressed in a suit and tie, with a microphone in hand. The man appears to be speaking or preparing to speak. The microphone has a logo on the microphone, which appears to be a blue circle with a yellow crescent shape inside it. The microphone has a logo on the microphone, which appears to be a blue crescent shape inside a blue circle with a yellow crescent shape inside it. The microphone has a logo on the microphone, which appears to be a blue crescent shape inside a blue circle with a yellow crescent shape inside it. The microphone has a logo on the microphone, which appears to be a blue crescent shape inside a blue circle with a yellow crescent shape inside it. The microphone has a logo on the microphone, which appears to be a blue crescent shape inside a blue circle with a yellow crescent shape inside it. The microphone has a logo"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:02",
+   "end": "00:03:02",
+   "mid_clock": "00:02:32",
+   "topic": "促进经济合作与投资",
+   "viewpoint": "Marape鼓励中国投资者与巴新几内亚合作，推动资源下游加工和经济发展。",
+   "category": "经济",
+   "frame": "vlm/frames/bFqUQxI1pyQ/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.1,
+   "desc": {
+    "scene": "1. The image shows a blurred background, so the details of the background are not clearly visible.\n2. There is no podium in the image, so there is no podium in the image.\n3. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is a man dressed in a suit and tie. He appears to be giving an interview.",
+    "others": "Other people are not clearly visible in the image. The image focuses on the main speaker, and no other people are clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "video_id": "4eY6uPGjTa8",
+ "title": "Trump says higher prices are a 'small price to pay' for Iran war",
+ "url": "https://www.youtube.com/watch?v=4eY6uPGjTa8",
+ "elapsed_sec": 11.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:20",
+   "end": "00:01:14",
+   "mid_clock": "00:00:47",
+   "topic": "伊朗战争立场",
+   "viewpoint": "美国在经济和军事上击败了伊朗，战争是正当的。",
+   "category": "军事",
+   "frame": "vlm/frames/4eY6uPGjTa8/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a podium with the presidential seal, indicating a formal event.\n2. There is no visible audience in the image, as the focus is on the podium and the podium itself.",
+    "person": "The main person in the image is Donald Trump. He is speaking into a microphone.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "you remember, so many others.",
+     "NNATIONAL"
+    ],
+    "caption": [
+     "OF THE",
+     "SIDENT",
+     "UNIT"
+    ]
+   }
+  }
+ ]
+}

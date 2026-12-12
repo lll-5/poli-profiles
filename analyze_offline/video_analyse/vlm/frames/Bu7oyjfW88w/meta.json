@@ -1,0 +1,67 @@
+{
+ "video_id": "Bu7oyjfW88w",
+ "title": "John Lee Attends the APEC CEO Summit",
+ "url": "https://www.youtube.com/watch?v=Bu7oyjfW88w",
+ "elapsed_sec": 39.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:00:22",
+   "mid_clock": "00:00:12",
+   "topic": "香港在APEC中的角色",
+   "viewpoint": "香港在'一国两制'下保持自身贸易政策和声音，同时是中国的一部分。",
+   "category": "外交",
+   "frame": "vlm/frames/Bu7oyjfW88w/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of an audience or cameras.",
+    "person": "The main person in the image is not clearly identifiable in the image. The person appears to be giving a speech or presentation, as the person is standing behind a podium with a microphone, suggesting a formal event or conference. The text overlay mentions \"2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026: 2026:",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "table with our own delegation",
+     "Chief Executive of HKSAR",
+     "APEC CHINA 2026:",
+     "APECCHINA"
+    ],
+    "caption": [
+     "John Lee Attends the",
+     "APECCEOSummit"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:00:22",
+   "end": "00:01:00",
+   "mid_clock": "00:00:41",
+   "topic": "大湾区的经济合作",
+   "viewpoint": "大湾区通过合作优势创造机遇，促进亚太地区的繁荣。",
+   "category": "经济",
+   "frame": "vlm/frames/Bu7oyjfW88w/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a microphone, indicating a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is John Lee, who appears to be giving a speech or presentation. He is likely delivering a speech or presentation at an event.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "complementary strengths can",
+     "Chief Executive of HKSAR",
+     "APEC CHINA 2026:",
+     "APECCHINA",
+     "generate"
+    ],
+    "caption": [
+     "John Lee Attends the",
+     "APECCEOSummit"
+    ]
+   }
+  }
+ ]
+}

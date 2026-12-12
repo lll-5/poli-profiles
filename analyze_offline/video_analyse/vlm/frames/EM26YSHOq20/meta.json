@@ -1,0 +1,191 @@
+{
+ "video_id": "EM26YSHOq20",
+ "title": "Keynote Remarks: President Gabriel Boric",
+ "url": "https://www.youtube.com/watch?v=EM26YSHOq20",
+ "elapsed_sec": 106.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:11:12",
+   "end": "00:13:12",
+   "mid_clock": "00:12:12",
+   "topic": "民主制度与怀疑",
+   "viewpoint": "强调怀疑的重要性，认为民主制度需要在分歧中建立机制。",
+   "category": "国内政治",
+   "frame": "vlm/frames/EM26YSHOq20/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is no visible audience in the image.",
+    "person": "The main person in the image appears to be giving a speech or presentation at an event held by Georgetown University. The exact details of his current activity cannot be determined from the image alone.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "GEORGETOWN",
+     "UNIVERSITY",
+     "AMERICAS",
+     "DSTITUTE"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:13:12",
+   "end": "00:16:12",
+   "mid_clock": "00:14:42",
+   "topic": "社会包容性",
+   "viewpoint": "指出算法导致信息茧房，智利宪法失败因排斥少数派。",
+   "category": "国内政治",
+   "frame": "vlm/frames/EM26YSHOq20/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. There is a podium in the image.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. He is likely delivering a speech or presentation at an event at Georgetown University.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "GEORGETOWN",
+     "INSTITUTE",
+     "AMERICAS",
+     "IVERSITY"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:16:12",
+   "end": "00:17:12",
+   "mid_clock": "00:16:42",
+   "topic": "国际进步与希望",
+   "viewpoint": "提到各国进步案例，表达对未来的希望。",
+   "category": "外交",
+   "frame": "vlm/frames/EM26YSHOq20/03.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The scene appears to be a podium, and there is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "GEORGETOWN",
+     "INSTITUTE",
+     "IIVERSITY",
+     "AMERICAS"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:34:12",
+   "end": "00:38:52",
+   "mid_clock": "00:36:32",
+   "topic": "左翼运动的未来",
+   "viewpoint": "左翼运动需要坚持民主和一致性，以恢复民众信任。",
+   "category": "国内政治",
+   "frame": "vlm/frames/EM26YSHOq20/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image depicts a panel discussion or panel discussion event, with a podium visible in the background. There are several people visible in the image, with at least one person visible in the foreground.",
+    "person": "The main person in the image is the woman on the left. She is currently seated and appears to be seated in a chair.",
+    "others": "Other people visible include reporters or reporters, officials, or officials, or audience members."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:40:12",
+   "end": "00:44:12",
+   "mid_clock": "00:42:12",
+   "topic": "可再生能源发展",
+   "viewpoint": "拉美国家应利用可再生能源潜力，通过投资和国际合作促进经济发展。",
+   "category": "经济",
+   "frame": "vlm/frames/EM26YSHOq20/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person sitting in a chair, with a microphone clipped to their shirt. There is no podium visible in the image. There is an audience member of the image.",
+    "person": "The main person in the image is a man who appears to be giving a presentation or presentation. He is holding a microphone and gesturing with his hands, suggesting he is speaking or presenting.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:44:12",
+   "end": "00:45:12",
+   "mid_clock": "00:44:42",
+   "topic": "经济转型与科技投资",
+   "viewpoint": "Gabriel Boric强调了投资于科学、技术和知识的重要性，以实现经济转型和可持续发展。",
+   "category": "经济",
+   "frame": "vlm/frames/EM26YSHOq20/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a man seated in a chair, gesturing with his hands, suggesting he is speaking or presenting. There is no podium visible in the image, and no audience is visible in the image.",
+    "person": "The main person in the image is a man who appears to be giving a presentation or presentation. He is likely delivering a presentation or presentation.",
+    "others": "1."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:46:32",
+   "end": "00:48:52",
+   "mid_clock": "00:47:42",
+   "topic": "左翼运动的责任",
+   "viewpoint": "Gabriel Boric指出左翼运动需要在各自国家努力，而不能依赖其他国家的领导人来改变潮流。",
+   "category": "国内政治",
+   "frame": "vlm/frames/EM26YSHOq20/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image depicts a person seated in a chair, with a fireplace in the background. There is no podium visible in the image. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image appears to be giving a presentation or presentation-like presentation. The man seems to be giving a presentation or presentation-like presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:50:32",
+   "end": "00:53:52",
+   "mid_clock": "00:52:12",
+   "topic": "海地的制度重建",
+   "viewpoint": "Gabriel Boric认为海地需要通过重建制度信任来恢复民主，强调制度的重要性。",
+   "category": "安全",
+   "frame": "vlm/frames/EM26YSHOq20/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a person seated in a chair, with a fireplace in the background. There is an audience visible in the image.",
+    "person": "The main person in the image is a man who appears to be giving a presentation or presentation. He is wearing a white shirt and black pants.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main speaker is the main focus of the image, with no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

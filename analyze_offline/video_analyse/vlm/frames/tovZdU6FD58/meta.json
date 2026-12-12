@@ -1,0 +1,135 @@
+{
+ "video_id": "tovZdU6FD58",
+ "title": "🇵🇬 PM Marape Reports on APEC: Trade, Investment & Opportunities for PNG | 22 November 2026",
+ "url": "https://www.youtube.com/watch?v=tovZdU6FD58",
+ "elapsed_sec": 450.1,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:03:42",
+   "end": "00:04:02",
+   "mid_clock": "00:03:52",
+   "topic": "中国市场保障",
+   "viewpoint": "James Marape 提到在 2023 年 APEC 会议期间，中国领导人习近平承诺不会拒绝 PNG 的任何出口产品。",
+   "category": "外交",
+   "frame": "vlm/frames/tovZdU6FD58/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium, but there is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:04:42",
+   "end": "00:05:02",
+   "mid_clock": "00:04:52",
+   "topic": "支持一个中国政策",
+   "viewpoint": "James Marape 表示 PNG 关闭了其在台湾的办公室，完全支持一个中国政策。",
+   "category": "外交",
+   "frame": "vlm/frames/tovZdU6FD58/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, but there is no visible audience in the image.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation at a podium. He is standing behind a podium with a microphone, suggesting he is giving a speech or presentation.",
+    "others": "1."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:13:02",
+   "end": "00:14:02",
+   "mid_clock": "00:13:32",
+   "topic": "市场建立与能源销售",
+   "viewpoint": "巴布亚新几内亚已在欧洲和亚太地区建立了农业、渔业、林业和LNG的市场，并获得中国的购买保证。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:14:22",
+   "end": "00:15:02",
+   "mid_clock": "00:14:42",
+   "topic": "绿色能源合作",
+   "viewpoint": "James Marape 提到 PNG 正在探索绿色能源，包括太阳能和水电，并与中国在清洁能源领域进行合作。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:15:42",
+   "end": "00:16:42",
+   "mid_clock": "00:16:12",
+   "topic": "国际领导会面",
+   "viewpoint": "在APEC会议上，Marape会晤了习近平、特朗普和普京，获得他们对巴布亚新几内亚的支持。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:16:42",
+   "end": "00:17:22",
+   "mid_clock": "00:17:02",
+   "topic": "国防合作与燃料安全",
+   "viewpoint": "美国将通过国防合作帮助巴布亚新几内亚解决燃料安全问题。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:17:22",
+   "end": "00:18:22",
+   "mid_clock": "00:17:52",
+   "topic": "一个中国政策支持",
+   "viewpoint": "巴布亚新几内亚坚持一个中国政策，获得美国和澳大利亚的理解与支持。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

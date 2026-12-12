@@ -1,0 +1,138 @@
+{
+ "video_id": "MDqXvsJQ_7Q",
+ "title": "Papua New Guinean PM calls for APEC to prosper together",
+ "url": "https://www.youtube.com/watch?v=MDqXvsJQ_7Q",
+ "elapsed_sec": 109.3,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:21",
+   "end": "00:01:01",
+   "mid_clock": "00:00:41",
+   "topic": "全球经济影响",
+   "viewpoint": "小经济体受全球经济影响，需合作应对。",
+   "category": "经济",
+   "frame": "vlm/frames/MDqXvsJQ_7Q/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a conference or a formal event, as indicated by the presence of a podium. The podium is visible in the background, indicating the presence of a podium.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving an interview.",
+    "others": "Other people visible include reporters or reporters."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:01",
+   "end": "00:01:41",
+   "mid_clock": "00:01:21",
+   "topic": "APEC合作",
+   "viewpoint": "APEC应共同繁荣，推动贸易合作。",
+   "category": "外交",
+   "frame": "vlm/frames/MDqXvsJQ_7Q/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium, and there is a podium visible in the image. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving an interview.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:01:41",
+   "end": "00:02:21",
+   "mid_clock": "00:02:01",
+   "topic": "资源贡献",
+   "viewpoint": "小经济体有资源贡献，需被重视。",
+   "category": "经济",
+   "frame": "vlm/frames/MDqXvsJQ_7Q/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, but there is no visible podium in the image.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving an interview.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:41",
+   "end": "00:03:21",
+   "mid_clock": "00:03:01",
+   "topic": "外交政策",
+   "viewpoint": "PNG作为桥梁，推动公平贸易。",
+   "category": "外交",
+   "frame": "vlm/frames/MDqXvsJQ_7Q/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a conference or a formal event, as indicated by the presence of a podium and a podium. The podium is visible in the image, indicating a podium.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving an interview.",
+    "others": "ext"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:04:21",
+   "end": "00:05:01",
+   "mid_clock": "00:04:41",
+   "topic": "经济转型",
+   "viewpoint": "推动下游加工，提升经济结构。",
+   "category": "经济",
+   "frame": "vlm/frames/MDqXvsJQ_7Q/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image depicts a podium, but there is no visible podium in the image. There is no visible audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving an interview.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "CGTN"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:07:01",
+   "end": "00:08:14",
+   "mid_clock": "00:07:37",
+   "topic": "全球共存",
+   "viewpoint": "全球共存对所有国家至关重要。",
+   "category": "外交",
+   "frame": "vlm/frames/MDqXvsJQ_7Q/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, possibly a conference or a formal event. There is a podium visible in the background, indicating a podium. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving an interview.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "CGTN"
+    ]
+   }
+  }
+ ]
+}

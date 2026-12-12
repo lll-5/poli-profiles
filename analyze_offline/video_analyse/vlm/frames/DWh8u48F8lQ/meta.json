@@ -1,0 +1,133 @@
+{
+ "video_id": "DWh8u48F8lQ",
+ "title": "Putin Hits Back at Europe's Russian Energy Restrictions: 'They're Bringing It Upon Themselves' | APT",
+ "url": "https://www.youtube.com/watch?v=DWh8u48F8lQ",
+ "elapsed_sec": 141.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:13",
+   "end": "00:01:13",
+   "mid_clock": "00:00:43",
+   "topic": "能源市场稳定",
+   "viewpoint": "强调国内能源市场的稳定和可靠供应。",
+   "category": "国内政治",
+   "frame": "vlm/frames/DWh8u48F8lQ/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event.\n2. There are two people visible in the image.\n3. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is Vladimir Putin. He is currently speaking at a press conference.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "PUTIN BLAMES EUROPEAN LEADERS FOR ENERGY",
+     "MOSCOW,RUSSIA"
+    ],
+    "caption": [
+     "SUPPLY DISRUPTIONS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:13",
+   "end": "00:01:33",
+   "mid_clock": "00:01:23",
+   "topic": "能源出口限制",
+   "viewpoint": "与美国总统协议限制燃料出口。",
+   "category": "外交",
+   "frame": "vlm/frames/DWh8u48F8lQ/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a political or governmental event, as indicated by the Russian flag and the setting. The podium is visible in the image, indicating the presence of a podium. There is no visible audience in the image.",
+    "person": "The main person in the image is not clearly identifiable in the image. The person in the image appears to be engaged in a formal event or meeting, possibly a political or governmental event, possibly a press conference or official meeting. The setting suggests a formal setting, possibly a press conference or official event.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "MOSCOW,RUSSIA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:13",
+   "end": "00:02:33",
+   "mid_clock": "00:02:23",
+   "topic": "报复行动",
+   "viewpoint": "警告乌克兰攻击需报复。",
+   "category": "军事",
+   "frame": "vlm/frames/DWh8u48F8lQ/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a political or governmental event, as indicated by the Russian flag and the setting. There are three people visible in the image, seated at a long table. There is no audience visible in the image.",
+    "person": "The main person in the image is not specified, but the person is currently speaking. The main person in the image is not specified, but the person is currently speaking.",
+    "others": "2"
+   },
+   "text": {
+    "backdrop": [
+     "Hrops Hfnamonas",
+     "MOSCOW,RUSSIA",
+     "rckcanp BLuam"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:03:33",
+   "end": "00:04:33",
+   "mid_clock": "00:04:03",
+   "topic": "能源限制对欧影响",
+   "viewpoint": "指出欧洲限制俄能源的后果。",
+   "category": "经济",
+   "frame": "vlm/frames/DWh8u48F8lQ/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a person seated at a desk, presumably giving a speech or presentation. The person is seated at a desk, suggesting a formal setting. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is a man who appears to be giving a speech or presentation. He is standing behind a podium with a microphone, suggesting he is delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "MOSCOW,RUSSIA"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:04:33",
+   "end": "00:05:53",
+   "mid_clock": "00:05:13",
+   "topic": "新运输路线",
+   "viewpoint": "发展北极运输走廊和亚洲市场。",
+   "category": "经济",
+   "frame": "vlm/frames/DWh8u48F8lQ/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.5,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a political or governmental event, as indicated by the Russian flag and the APT logo in the image. The podium is not visible in the image, but the podium is implied by the podium in the image. The image does not provide enough information to determine if there is an audience, but the image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is not explicitly mentioned in the image, but it seems like the person is currently seated at the table, possibly in a meeting or meeting room setting. The person is seated at a table, possibly in a meeting or meeting room setting. The person is seated at a table, possibly in a meeting or meeting room setting. The person is likely participating in a formal event or meeting.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "Aurros Aupeemm",
+     "AsenMFemmaenn4",
+     "MOSCOW,RUSSIA",
+     "Arpei Pmoury",
+     "SEIOYCOB",
+     "AJIXAHOB"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

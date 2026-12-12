@@ -1,0 +1,29 @@
+{
+ "video_id": "tZcTSb6mNgQ",
+ "title": "\"Poner primero lo urgente\": Presidente Kast se refiere a Presupuesto 2027",
+ "url": "https://www.youtube.com/watch?v=tZcTSb6mNgQ",
+ "elapsed_sec": 16.7,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:01:18",
+   "mid_clock": "00:00:40",
+   "topic": "优先满足民众需求",
+   "viewpoint": "将预算重点放在就业、公共工程和社会保护上，确保资源合理分配。",
+   "category": "国内政治",
+   "frame": "vlm/frames/tZcTSb6mNgQ/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or official event, as indicated by the podium and the presence of a podium.",
+    "person": "The main person in the image is a man who appears to be giving a speech or making a public address. The man is standing at a podium with a microphone, suggesting that the man is likely delivering a speech or making a public address. The setting suggests a formal setting, possibly a governmental or official setting.",
+    "others": "1."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

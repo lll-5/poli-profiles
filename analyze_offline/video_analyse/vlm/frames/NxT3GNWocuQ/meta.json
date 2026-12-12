@@ -1,0 +1,59 @@
+{
+ "video_id": "NxT3GNWocuQ",
+ "title": "Presidente Kast entrega declaraciones tras reunión con Primera Ministra de Japón, Sanae Takaichi",
+ "url": "https://www.youtube.com/watch?v=NxT3GNWocuQ",
+ "elapsed_sec": 19.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:05",
+   "end": "00:02:25",
+   "mid_clock": "00:02:15",
+   "topic": "关键矿产合作",
+   "viewpoint": "加强与日本在关键矿产上的合作，确保供应链稳定。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:45",
+   "end": "00:03:05",
+   "mid_clock": "00:02:55",
+   "topic": "防务合作",
+   "viewpoint": "重申与日本在防务领域的合作。",
+   "category": "军事",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:45",
+   "end": "00:04:05",
+   "mid_clock": "00:03:55",
+   "topic": "国际秩序",
+   "viewpoint": "支持基于法治和自由航行的国际秩序。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

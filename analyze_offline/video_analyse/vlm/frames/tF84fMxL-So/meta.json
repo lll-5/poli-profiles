@@ -1,0 +1,448 @@
+{
+ "video_id": "tF84fMxL-So",
+ "title": "FULL: 'AI Exploits in 10 Hours...,' Australian PM Anthony Albanese Exposes OpenAI Security Threat",
+ "url": "https://www.youtube.com/watch?v=tF84fMxL-So",
+ "elapsed_sec": 360.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:23",
+   "end": "00:02:43",
+   "mid_clock": "00:01:33",
+   "topic": "AI立法标准",
+   "viewpoint": "宣布世界领先的澳大利亚AI标准，确保AI在澳大利亚的利益中得到正确引导。",
+   "category": "经济",
+   "frame": "vlm/frames/tF84fMxL-So/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information about the presence of a podium or an audience.",
+    "person": "The main person in the image is a man wearing a suit. He is standing in front of the Australian Parliament.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "which will be part of our Al legislation."
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:43",
+   "end": "00:03:43",
+   "mid_clock": "00:03:13",
+   "topic": "OpenAI事件回应",
+   "viewpoint": "接受快速审查的18项建议，以应对AI安全和问责挑战。",
+   "category": "安全",
+   "frame": "vlm/frames/tF84fMxL-So/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, indicating a podium is present.\n2. There is no visible audience in the image.\n3. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is a man wearing a suit. He is standing in front of the Australian flag. He is speaking.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "They include mandatory",
+     "Al company reporting"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:43",
+   "end": "00:06:03",
+   "mid_clock": "00:04:53",
+   "topic": "AI潜力与风险",
+   "viewpoint": "强调AI带来的机遇和需要减轻的风险，以确保其为澳大利亚带来益处。",
+   "category": "经济",
+   "frame": "vlm/frames/tF84fMxL-So/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. There is a podium in the scene.\n2. There is an audience.",
+    "person": "The main person in the image is the man in the foreground. He appears to be speaking, possibly during a press conference or a formal event.",
+    "others": "1. The person visible in the image is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "security measures put in place",
+     "that.there are guardrails,"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:06:03",
+   "end": "00:07:23",
+   "mid_clock": "00:06:43",
+   "topic": "国际合作与国内协调",
+   "viewpoint": "通过与国际伙伴和国内机构的合作，增强AI安全和响应能力。",
+   "category": "安全",
+   "frame": "vlm/frames/tF84fMxL-So/04.jpg",
+   "ok": true,
+   "vlm_sec": 3.4,
+   "desc": {
+    "scene": "1. The image shows a scene with a podium, indicating a podium.\n2. There is no visible audience in the image, so the audience is not visible in the image.",
+    "person": "The main person in the image is the main subject of the image. The person appears to be giving a speech or presentation, as indicated by the subtitle \"for Australians, the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can shape AI, but the way in which we can",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "we can shape Al, but the way in which",
+     "for Australians, the way in which"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:13:43",
+   "end": "00:14:43",
+   "mid_clock": "00:14:13",
+   "topic": "国家安全处理",
+   "viewpoint": "承诺适当处理国家安全问题，保护利益。",
+   "category": "安全",
+   "frame": "vlm/frames/tF84fMxL-So/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, possibly a press conference or press briefing.\n2. There is no clear indication of an audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian Parliament House.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "with the new measures that in the future,",
+     "if this exact thing happen?"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:14:43",
+   "end": "00:15:23",
+   "mid_clock": "00:15:03",
+   "topic": "AI标准",
+   "viewpoint": "将实施AI标准，确保通知和安全。",
+   "category": "经济",
+   "frame": "vlm/frames/tF84fMxL-So/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: 1.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is giving a speech.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "that there's got to be proper",
+     "it willbemandated"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:16:43",
+   "end": "00:17:23",
+   "mid_clock": "00:17:03",
+   "topic": "AI在国家安全中的作用",
+   "viewpoint": "AI对国家安全和经济至关重要。",
+   "category": "安全",
+   "frame": "vlm/frames/tF84fMxL-So/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: 1.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is now giving a speech.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "One of our five partners has had their",
+     "biggest company in video of their CEO"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:18:23",
+   "end": "00:19:03",
+   "mid_clock": "00:18:43",
+   "topic": "AI标准与投资",
+   "viewpoint": "澳大利亚将保护国家利益，设置高AI标准。",
+   "category": "经济",
+   "frame": "vlm/frames/tF84fMxL-So/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a person standing in a formal setting, likely a political setting, possibly a parliamentary setting.\n2. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian Parliament House.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "Will they need to up their game, or are we"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:19:43",
+   "end": "00:20:23",
+   "mid_clock": "00:20:03",
+   "topic": "国家安全报告",
+   "viewpoint": "发布报告以保护国家安全。",
+   "category": "安全",
+   "frame": "vlm/frames/tF84fMxL-So/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or governmental event, possibly a press conference or press briefing.\n2. There is no clear indication of an audience in the image, so it's unclear if there is an audience.",
+    "person": "The main person in the image is wearing a suit and standing in front of the Australian flag. The person appears to be giving a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENT HOUSE"
+    ],
+    "caption": [
+     "if we're better informed by reading",
+     "stuff, will ask harder questions?"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:21:03",
+   "end": "00:21:43",
+   "mid_clock": "00:21:23",
+   "topic": "全球冲突影响",
+   "viewpoint": "全球冲突影响经济和安全。",
+   "category": "安全",
+   "frame": "vlm/frames/tF84fMxL-So/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The image does not provide enough information to determine if there is a podium or an audience.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is giving a speech.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "My government focuses each and every day",
+     "on cost of living, on how we can make"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:21:43",
+   "end": "00:23:03",
+   "mid_clock": "00:22:23",
+   "topic": "AI模型禁令",
+   "viewpoint": "考虑禁止使用中国AI模型，保护基础设施。",
+   "category": "安全",
+   "frame": "vlm/frames/tF84fMxL-So/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No, there is no podium or an audience.",
+    "person": "The main person in the image is a man wearing a gray suit. He is standing in front of a flag.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "so much the economy works now",
+     "the nature of how"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:24:03",
+   "end": "00:25:03",
+   "mid_clock": "00:24:33",
+   "topic": "国际合作",
+   "viewpoint": "国际合作对国家利益至关重要。",
+   "category": "外交",
+   "frame": "vlm/frames/tF84fMxL-So/12.jpg",
+   "ok": true,
+   "vlm_sec": 2.8,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a microphone, suggesting a press conference or press briefing.\n2. There is no podium visible in the image, and no audience is visible in the image.",
+    "person": "The main person in the image is a man wearing a suit and tie. He is standing in a formal setting, possibly a governmental or official setting, possibly a political setting. He appears to be giving a speech or making a statement.",
+    "others": "Other than the main speaker, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "I have with the Prime Minister of the UK,",
+     "one of the issues we discussed"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:26:03",
+   "end": "00:26:43",
+   "mid_clock": "00:26:23",
+   "topic": "领导力与安全",
+   "viewpoint": "领导力在太平洋地区的安全影响。",
+   "category": "安全",
+   "frame": "vlm/frames/tF84fMxL-So/13.jpg",
+   "ok": true,
+   "vlm_sec": 4.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: \n2. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1. The answer is: \n1.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian Parliament House.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "That will be far more costly",
+     "than any of the investments"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:26:23",
+   "end": "00:26:43",
+   "mid_clock": "00:26:33",
+   "topic": "东盟经济战略",
+   "viewpoint": "强调了与东盟国家的接触对区域安全和经济的重要性",
+   "category": "经济",
+   "frame": "vlm/frames/tF84fMxL-So/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is giving a speech.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "It's absolutely vital that we engage with",
+     "the countries in our region to the north."
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:26:43",
+   "end": "00:27:03",
+   "mid_clock": "00:26:53",
+   "topic": "贸易多样化",
+   "viewpoint": "指出过去政府对中国依赖的风险，并强调了经济多样化的必要性",
+   "category": "经济",
+   "frame": "vlm/frames/tF84fMxL-So/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is now giving a speech.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "was that the dependance on China,",
+     "our major trading partner,"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:27:03",
+   "end": "00:27:23",
+   "mid_clock": "00:27:13",
+   "topic": "四边会谈",
+   "viewpoint": "提到即将举行的四边会谈，强调其对区域安全的重要性",
+   "category": "军事",
+   "frame": "vlm/frames/tF84fMxL-So/16.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No, there is no podium or an audience.",
+    "person": "The main person in the image is a man wearing a suit. He is standing in front of the Australian flag. He is speaking into a microphone.",
+    "others": "No, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "ministers of Japan, India and Australia.",
+     "of the United States and the prime"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "start": "00:27:23",
+   "end": "00:27:43",
+   "mid_clock": "00:27:33",
+   "topic": "对华贸易",
+   "viewpoint": "强调了与中国的贸易关系对澳大利亚经济和安全的重要性",
+   "category": "外交",
+   "frame": "vlm/frames/tF84fMxL-So/17.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No, there is no podium or an audience.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is speaking into a microphone.",
+    "others": "1. The image does not provide enough detail to determine the exact roles of the other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:AUSTRALIANPARLIAMENTHOUSE"
+    ],
+    "caption": [
+     "with the leadership of through bilateral",
+     "Will also have engagement"
+    ]
+   }
+  }
+ ]
+}

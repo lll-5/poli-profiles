@@ -1,0 +1,168 @@
+{
+ "video_id": "gutt24pGfJQ",
+ "title": "IN FULL: Anthony Albanese announces mandatory AI safeguards | ABC NEWS",
+ "url": "https://www.youtube.com/watch?v=gutt24pGfJQ",
+ "elapsed_sec": 163.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:02",
+   "end": "00:01:02",
+   "mid_clock": "00:00:32",
+   "topic": "AI战略机会",
+   "viewpoint": "强调澳大利亚需要主导AI发展，以确保其符合国家利益。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:01:02",
+   "end": "00:02:22",
+   "mid_clock": "00:01:42",
+   "topic": "AI安全保护",
+   "viewpoint": "宣布强制性AI安全和安全保护措施，包括新的监管机构。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:42",
+   "end": "00:03:22",
+   "mid_clock": "00:03:02",
+   "topic": "OpenAI事件建议",
+   "viewpoint": "接受审查建议，包括强制报告和法律改革。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:03:42",
+   "end": "00:04:22",
+   "mid_clock": "00:04:02",
+   "topic": "全球AI领导",
+   "viewpoint": "澳大利亚有机会成为全球AI领导者。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:06:42",
+   "end": "00:07:22",
+   "mid_clock": "00:07:02",
+   "topic": "政府协调",
+   "viewpoint": "加强政府机构协调和快速响应。",
+   "category": "安全",
+   "frame": "vlm/frames/gutt24pGfJQ/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a press conference or press briefing. 2. There is no podium visible in the image. 3. There is no audience visible in the image.",
+    "person": "The main person in the image is the man in the foreground. He appears to be giving a speech or making a statement.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:26:02",
+   "end": "00:26:42",
+   "mid_clock": "00:26:22",
+   "topic": "国家安全利益",
+   "viewpoint": "如果澳大利亚不在太平洋地区展示领导力，将面临更高的国家安全风险。",
+   "category": "安全",
+   "frame": "vlm/frames/gutt24pGfJQ/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.9,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a flag, with the Australian flag visible in the background. There is a logo in the bottom right corner of the image.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is speaking into a microphone.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The image focuses solely on the main speaker, with no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:26:42",
+   "end": "00:27:02",
+   "mid_clock": "00:26:52",
+   "topic": "区域安全",
+   "viewpoint": "四边会谈对于区域安全至关重要。",
+   "category": "军事",
+   "frame": "vlm/frames/gutt24pGfJQ/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a flag, with the Australian flag visible in the background. There is a podium in the image, and the person is standing behind the podium. There is an audience visible in the background.",
+    "person": "The main person in the image is a man in a suit. He is standing in front of the Australian flag. He is speaking into a microphone.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:27:02",
+   "end": "00:27:42",
+   "mid_clock": "00:27:22",
+   "topic": "对华贸易",
+   "viewpoint": "维护与中国的贸易关系符合澳大利亚的国家利益。",
+   "category": "外交",
+   "frame": "vlm/frames/gutt24pGfJQ/08.jpg",
+   "ok": true,
+   "vlm_sec": 3.2,
+   "desc": {
+    "scene": "1. The image shows a person standing in front of a podium, with a podium visible in the image. There is an audience visible in the background.",
+    "person": "The main person in the image is a man wearing a suit and tie. He appears to be giving a speech or making a public address.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is the main speaker."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

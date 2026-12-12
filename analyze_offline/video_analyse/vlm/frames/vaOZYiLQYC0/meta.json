@@ -1,0 +1,31 @@
+{
+ "video_id": "vaOZYiLQYC0",
+ "title": "WATCH LIVE: APEC Summit: Japan PM Takaichi Shares Key Takeaways at News Conference",
+ "url": "https://www.youtube.com/watch?v=vaOZYiLQYC0",
+ "elapsed_sec": 10.8,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:30:05",
+   "end": "00:31:25",
+   "mid_clock": "00:30:45",
+   "topic": "防卫能力增强",
+   "viewpoint": "日本防卫能力增强是为了保护国民生命和平和生活，符合和平国家角色。",
+   "category": "军事",
+   "frame": "vlm/frames/vaOZYiLQYC0/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with the Prime Minister of Japan at the podium. There is a podium with the Prime Minister of Japan at the podium.",
+    "person": "The main person in the image is the Prime Minister of Japan. The Prime Minister of Japan is currently speaking at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "SOURCE:REUTERS"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

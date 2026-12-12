@@ -1,0 +1,291 @@
+{
+ "video_id": "odM0hihkIqE",
+ "title": "LIVE | Japan's PM Sanae Takaichi Holds News Conference After APEC Summit In China | VERTEX",
+ "url": "https://www.youtube.com/watch?v=odM0hihkIqE",
+ "elapsed_sec": 277.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:43",
+   "end": "00:02:23",
+   "mid_clock": "00:01:33",
+   "topic": "Quad合作",
+   "viewpoint": "强调Quad四国合作推进法治和自由开放的国际秩序",
+   "category": "外交",
+   "frame": "vlm/frames/odM0hihkIqE/01.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "Minister of"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:23",
+   "end": "00:03:03",
+   "mid_clock": "00:02:43",
+   "topic": "地区安全",
+   "viewpoint": "反对单边改变现状和经济压力",
+   "category": "安全",
+   "frame": "vlm/frames/odM0hihkIqE/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium, and there is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "Minister of Ja"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:03:03",
+   "end": "00:04:03",
+   "mid_clock": "00:03:33",
+   "topic": "经济强化",
+   "viewpoint": "推进与ASEAN的经济合作",
+   "category": "经济",
+   "frame": "vlm/frames/odM0hihkIqE/03.jpg",
+   "ok": true,
+   "vlm_sec": 3.2,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "Minister of"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:05:03",
+   "end": "00:06:03",
+   "mid_clock": "00:05:33",
+   "topic": "能源安全",
+   "viewpoint": "支持能源安全保障",
+   "category": "安全",
+   "frame": "vlm/frames/odM0hihkIqE/04.jpg",
+   "ok": true,
+   "vlm_sec": 2.9,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing at a podium with a microphone, suggesting she is likely delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "Minister of J"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:07:23",
+   "end": "00:09:23",
+   "mid_clock": "00:08:23",
+   "topic": "外交合作",
+   "viewpoint": "加强与各国首脑的合作",
+   "category": "外交",
+   "frame": "vlm/frames/odM0hihkIqE/05.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "Minister"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:13:23",
+   "end": "00:14:23",
+   "mid_clock": "00:13:53",
+   "topic": "经济强化",
+   "viewpoint": "日本将推动与ASEAN国家的经济强化合作，并通过RCEP会议增强亚洲经济。",
+   "category": "经济",
+   "frame": "vlm/frames/odM0hihkIqE/06.jpg",
+   "ok": true,
+   "vlm_sec": 3.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:14:23",
+   "end": "00:15:03",
+   "mid_clock": "00:14:43",
+   "topic": "Quad合作",
+   "viewpoint": "Quad四国将在安全保障和经济领域展开合作，确保地区繁荣。",
+   "category": "军事",
+   "frame": "vlm/frames/odM0hihkIqE/07.jpg",
+   "ok": true,
+   "vlm_sec": 3.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is the Prime Minister of Japan. The Prime Minister of Japan is now giving a speech at a podium.",
+    "others": "其他"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:15:43",
+   "end": "00:16:03",
+   "mid_clock": "00:15:53",
+   "topic": "中美关系",
+   "viewpoint": "密切关注国际局势，确保与盟国紧密沟通。",
+   "category": "外交",
+   "frame": "vlm/frames/odM0hihkIqE/08.jpg",
+   "ok": true,
+   "vlm_sec": 2.8,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is the Prime Minister of Japan. The Prime Minister of Japan is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:17:03",
+   "end": "00:18:23",
+   "mid_clock": "00:17:43",
+   "topic": "中日关系",
+   "viewpoint": "与普京会谈，讨论企业问题和沟通机制。",
+   "category": "外交",
+   "frame": "vlm/frames/odM0hihkIqE/09.jpg",
+   "ok": true,
+   "vlm_sec": 3.0,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "其他"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:19:43",
+   "end": "00:21:03",
+   "mid_clock": "00:20:23",
+   "topic": "经济安全",
+   "viewpoint": "Quad会议将加强经济和能源安全合作。",
+   "category": "经济",
+   "frame": "vlm/frames/odM0hihkIqE/10.jpg",
+   "ok": true,
+   "vlm_sec": 4.7,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "其他"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:21:03",
+   "end": "00:21:43",
+   "mid_clock": "00:21:23",
+   "topic": "国家利益",
+   "viewpoint": "日本利益不受损，维护国家安全。",
+   "category": "安全",
+   "frame": "vlm/frames/odM0hihkIqE/11.jpg",
+   "ok": true,
+   "vlm_sec": 5.2,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in this image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "其他"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:29:23",
+   "end": "00:30:03",
+   "mid_clock": "00:29:43",
+   "topic": "日本和平国家立场",
+   "viewpoint": "日本将继续作为和平国家，贡献国际社会的和平与繁荣，并在台湾问题上维持一贯立场。",
+   "category": "外交",
+   "frame": "vlm/frames/odM0hihkIqE/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with the Prime Minister of Japan's emblem on it. There is no visible audience in the image.",
+    "person": "The main person in the image is the Prime Minister of Japan. The Prime Minister of Japan is now giving a speech at a podium.",
+    "others": "其他"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:30:03",
+   "end": "00:30:23",
+   "mid_clock": "00:30:13",
+   "topic": "安全保障政策透明度",
+   "viewpoint": "将明确安全保障政策，确保透明度，并与地区伙伴合作。",
+   "category": "安全",
+   "frame": "vlm/frames/odM0hihkIqE/13.jpg",
+   "ok": true,
+   "vlm_sec": 3.1,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in the image is the Prime Minister of Japan. The Prime Minister of Japan is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

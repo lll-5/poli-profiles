@@ -1,0 +1,76 @@
+{
+ "video_id": "NP1V1woEfho",
+ "title": "Putin's Aura Shines In China: Russian Prez Gets Rousing Welcome After Signature Walk Steals Show",
+ "url": "https://www.youtube.com/watch?v=NP1V1woEfho",
+ "elapsed_sec": 56.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:05:22",
+   "end": "00:06:02",
+   "mid_clock": "00:05:42",
+   "topic": "俄罗斯经济表现",
+   "viewpoint": "俄罗斯在面对前所未有的制裁压力下表现出色。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:06:02",
+   "end": "00:06:42",
+   "mid_clock": "00:06:22",
+   "topic": "欧盟经济困境",
+   "viewpoint": "欧盟因制裁俄罗斯而面临严重经济问题。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:06:42",
+   "end": "00:07:22",
+   "mid_clock": "00:07:02",
+   "topic": "俄罗斯技术主权",
+   "viewpoint": "俄罗斯通过制裁提升了技术主权和经济发展。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:07:22",
+   "end": "00:07:42",
+   "mid_clock": "00:07:32",
+   "topic": "俄罗斯经济增长",
+   "viewpoint": "俄罗斯经济持续增长，成为欧洲第一经济体。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

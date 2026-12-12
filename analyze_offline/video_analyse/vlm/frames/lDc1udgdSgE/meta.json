@@ -1,0 +1,161 @@
+{
+ "video_id": "lDc1udgdSgE",
+ "title": "Trump meets Thai PM, ASEAN leaders dinner, Trump remarks",
+ "url": "https://www.youtube.com/watch?v=lDc1udgdSgE",
+ "elapsed_sec": 108.4,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:20",
+   "end": "00:02:20",
+   "mid_clock": "00:01:20",
+   "topic": "美泰贸易协议",
+   "viewpoint": "签署历史性贸易协议，促进双边贸易，消除关税和非关税壁垒。",
+   "category": "经济",
+   "frame": "vlm/frames/lDc1udgdSgE/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image depicts a formal event, likely a diplomatic or political event, as indicated by the presence of national flags and official insignia. There are two people visible in the image, seated at a table with a podium. The podium has a presidential seal, indicating a governmental or political event. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, and he is now speaking.",
+    "others": "Other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "UNITEDSTATES",
+     "THAILAND"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:20",
+   "end": "00:02:40",
+   "mid_clock": "00:02:30",
+   "topic": "农业产品出口",
+   "viewpoint": "泰国将增加对美国农业产品的购买，金额达26亿美元。",
+   "category": "经济",
+   "frame": "vlm/frames/lDc1udgdSgE/02.jpg",
+   "ok": true,
+   "vlm_sec": 2.8,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a podium with a",
+    "person": "The main person in this image is Donald Trump. He is currently speaking at a podium.",
+    "others": "Other people are not visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "UNITEDSTATES",
+     "THAILAND"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:15:00",
+   "end": "00:17:40",
+   "mid_clock": "00:16:20",
+   "topic": "美国对东南亚的承诺",
+   "viewpoint": "重申美国对东南亚国家的支持，强调历史和平协议及经济合作。",
+   "category": "外交",
+   "frame": "vlm/frames/lDc1udgdSgE/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.1,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a formal event, possibly a diplomatic or diplomatic event. There are 4 people visible in the image.",
+    "person": "The main person in the image is Donald Trump, and he is giving a speech.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:17:20",
+   "end": "00:17:40",
+   "mid_clock": "00:17:30",
+   "topic": "新贸易协议",
+   "viewpoint": "签署与泰国的新贸易协议，促进双边经济合作。",
+   "category": "经济",
+   "frame": "vlm/frames/lDc1udgdSgE/04.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the setting.\n2. There is no visible audience in the image, so it's unclear if an audience is present or not.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:18:00",
+   "end": "00:19:00",
+   "mid_clock": "00:18:30",
+   "topic": "能源出口",
+   "viewpoint": "通过液化天然气管道增加美国能源出口，提升区域能源安全。",
+   "category": "经济",
+   "frame": "vlm/frames/lDc1udgdSgE/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the speaker's attire. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is giving a speech at a podium.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:20:00",
+   "end": "00:21:20",
+   "mid_clock": "00:20:40",
+   "topic": "军事实力",
+   "viewpoint": "美国拥有世界上最强大的军事力量，支持盟友。",
+   "category": "军事",
+   "frame": "vlm/frames/lDc1udgdSgE/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, likely a political or ceremonial event, as indicated by the podium and the speaker's attire. There is only one person visible in the image, and no audience is visible.",
+    "person": "The main person in the image is Donald Trump. He is currently giving a speech at a podium.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:21:40",
+   "end": "00:22:20",
+   "mid_clock": "00:22:00",
+   "topic": "防务合作",
+   "viewpoint": "与印尼和菲律宾加强防务合作，扩大联合训练和现代化。",
+   "category": "军事",
+   "frame": "vlm/frames/lDc1udgdSgE/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The scene appears to be a formal event, possibly a conference or a formal gathering. There is a podium visible in the image, indicating that this is likely a formal event. There are 1.",
+    "person": "The main person in the image is Donald Trump, and he is now giving a speech at a podium.",
+    "others": "Other people visible include reporters or officials who may be present at the event."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "video_id": "Q2xPvRnU4oI",
+ "title": "One-on-One With President Donald Trump",
+ "url": "https://www.youtube.com/watch?v=Q2xPvRnU4oI",
+ "elapsed_sec": 249.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:02:00",
+   "end": "00:02:40",
+   "mid_clock": "00:02:20",
+   "topic": "伊朗威胁",
+   "viewpoint": "伊朗是全球恐怖主义的主要赞助国，必须阻止其获取核武器。",
+   "category": "安全",
+   "frame": "vlm/frames/Q2xPvRnU4oI/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium. 2. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be Donald Trump, who was the 45th President of the United States of America. He was the 45th President of the United States of America.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:09:00",
+   "end": "00:10:00",
+   "mid_clock": "00:09:30",
+   "topic": "伊朗战争必要性",
+   "viewpoint": "伊朗战争是必要的，尽管影响了选举，但必须保护国家安全。",
+   "category": "军事",
+   "frame": "vlm/frames/Q2xPvRnU4oI/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image does not provide enough information about the presence of a podium or an audience. The answer is: No.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently seated and looking to his left.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:10:00",
+   "end": "00:10:40",
+   "mid_clock": "00:10:20",
+   "topic": "延长战争原因",
+   "viewpoint": "延长战争是为了保护沙特等盟友的利益，确保地区稳定。",
+   "category": "外交",
+   "frame": "vlm/frames/Q2xPvRnU4oI/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image depicts an interview setting with two individuals seated across from each other in an indoor setting with an American flag in the background. There are no podiums or podiums visible in the image. The presence of an audience or camera presence cannot be confirmed from the image alone.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently seated in the White House, likely in the Oval Office of the White House.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:13:00",
+   "end": "00:13:40",
+   "mid_clock": "00:13:20",
+   "topic": "关税政策",
+   "viewpoint": "关税政策促进了美国国内工厂建设，防止了经济崩溃。",
+   "category": "经济",
+   "frame": "vlm/frames/Q2xPvRnU4oI/04.jpg",
+   "ok": true,
+   "vlm_sec": 0.9,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating a podium.",
+    "person": "The main person in the image appears to be Donald Trump, who was the 45th President of the United States of America. He is currently seated and seems to be engaged in a conversation or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:13:40",
+   "end": "00:14:40",
+   "mid_clock": "00:14:10",
+   "topic": "伊朗威胁",
+   "viewpoint": "伊朗是全球恐怖主义的主要支持者，领导层恶行，危害全球安全。",
+   "category": "安全",
+   "frame": "vlm/frames/Q2xPvRnU4oI/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a person in a formal setting, likely an official or formal setting, possibly a political or governmental setting. There is one person visible in the image, and there is no clear indication of an audience. The image does not provide enough context to determine if there is an audience.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently seated and appears to be speaking or preparing to speak.",
+    "others": "No other people are visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:15:20",
+   "end": "00:16:20",
+   "mid_clock": "00:15:50",
+   "topic": "军事行动",
+   "viewpoint": "如果不受限，美国将迅速摧毁伊朗的基础设施和经济。",
+   "category": "军事",
+   "frame": "vlm/frames/Q2xPvRnU4oI/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, suggesting a podium is present. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently seated and appears to be speaking or preparing to speak.",
+    "others": "No other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:17:00",
+   "end": "00:18:20",
+   "mid_clock": "00:17:40",
+   "topic": "伊朗核威胁",
+   "viewpoint": "伊朗若获得核武器将立即使用，危及全球安全。",
+   "category": "安全",
+   "frame": "vlm/frames/Q2xPvRnU4oI/07.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The image depicts an interview setting with two individuals seated across from each other, engaged in conversation. There is one person visible in the image, and there is no podium or audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is sitting in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White House in the Oval Office of the White",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:18:20",
+   "end": "00:19:20",
+   "mid_clock": "00:18:50",
+   "topic": "军事打击",
+   "viewpoint": "美国已摧毁伊朗核设施，防止其获得核武器。",
+   "category": "军事",
+   "frame": "vlm/frames/Q2xPvRnU4oI/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts an interview setting with two individuals seated across from each other, engaged in conversation. There is no podium in the image, and there are no visible cameras or an audience in the image.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently seated in the Oval Office of the White House in Washington DC.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:20:20",
+   "end": "00:21:20",
+   "mid_clock": "00:20:50",
+   "topic": "钢铁产业救助",
+   "viewpoint": "通过关税救助了美国钢铁产业，恢复了其竞争力。",
+   "category": "经济",
+   "frame": "vlm/frames/Q2xPvRnU4oI/09.jpg",
+   "ok": true,
+   "vlm_sec": 2.6,
+   "desc": {
+    "scene": "1. The image depicts an interview setting with two individuals seated across from each other, engaged in conversation. There are no podiums or podiums visible in the image. The individuals are not visibly interacting with an audience or an audience.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently sitting in the Oval Office of the White House in Washington DC.",
+    "others": "1. Other people visible: 2. Other people visible: 3. Other people visible: 4. Other people visible: 5. Other people visible: 6. Other people visible: 7. Other people visible: 8. Other people visible: 9. Other people visible: 10. Other people visible: 11. Other people visible: 12. Other people visible: 13. Other people visible: 14. Other people visible: 15. Other people visible: 16. Other people visible: 17. Other people visible: 18. Other people visible: 19. Other people visible: 20. Other people visible: 21. Other people visible: 22. Other people visible: 23. Other people visible: 24. Other people visible: 25. Other people visible: 26. Other people visible"
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:22:00",
+   "end": "00:23:20",
+   "mid_clock": "00:22:40",
+   "topic": "经济复苏",
+   "viewpoint": "关税政策使美国经济强劲复苏，创造了大量就业机会。",
+   "category": "经济",
+   "frame": "vlm/frames/Q2xPvRnU4oI/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image depicts an interview setting with two individuals seated across from each other, engaged in conversation. There are two people visible in the image, and there are no cameras or an audience in the image.",
+    "person": "The main person in the image is Donald Trump, the former President of the United States. He is currently seated in the Oval Office of the White House in Washington DC.",
+    "others": "Other than the main speaker, there are no other people visible."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:23:40",
+   "end": "00:25:00",
+   "mid_clock": "00:24:20",
+   "topic": "医疗产业回流",
+   "viewpoint": "通过关税政策，推动医疗和制造业回流美国，减少对外依赖。",
+   "category": "经济",
+   "frame": "vlm/frames/Q2xPvRnU4oI/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, suggesting a podium is present. There is no visible audience in the image.",
+    "person": "The main person in the image is Donald Trump. He is currently speaking or gesturing as he speaks into a microphone.",
+    "others": "There are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:39:20",
+   "end": "00:43:00",
+   "mid_clock": "00:41:10",
+   "topic": "移民政策与边境安全",
+   "viewpoint": "强调在任期内通过严格移民政策和ICE行动成功移除大量犯罪分子和不法者。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Q2xPvRnU4oI/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a person sitting in a formal setting, likely in a professional or official setting. There is a podium visible in the image, indicating a podium. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be Donald Trump, who was the 45th President of the United States of America. He is currently seated and seems to be engaged in a conversation or speech.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:43:00",
+   "end": "00:44:20",
+   "mid_clock": "00:43:40",
+   "topic": "经济复苏与投资",
+   "viewpoint": "声称在任期内使美国经济强劲复苏，成为全球最热门投资地。",
+   "category": "经济",
+   "frame": "vlm/frames/Q2xPvRnU4oI/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a person sitting in a formal setting, likely in a governmental or official setting, possibly in a governmental or governmental setting. The person is wearing a suit and tie, suggesting a formal setting. The image does not provide enough information to determine if there is a podium or if there is an audience. The image does not provide enough information to determine if there is a podium or if there is an audience.",
+    "person": "The main person in the image appears to be Donald Trump, who was the 45th President of the United States of America. He is currently sitting down and speaking.",
+    "others": "There are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:46:20",
+   "end": "00:47:00",
+   "mid_clock": "00:46:40",
+   "topic": "与民主党的合作",
+   "viewpoint": "表明将否决民主党不利于国家的法案，但愿意在医疗保健等问题上合作。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Q2xPvRnU4oI/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.2,
+   "desc": {
+    "scene": "1. The image depicts an interview setting with two individuals seated across from each other, engaged in conversation. There are no podiums or podiums are not visible in the image. The image does not provide enough information about an audience or camera presence.",
+    "person": "The main person in the image is Donald Trump. He is sitting in the White House.",
+    "others": "1. Other people visible: 2. Other people visible: 3."
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S"
+    ],
+    "caption": []
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:47:00",
+   "end": "00:48:00",
+   "mid_clock": "00:47:30",
+   "topic": "药品价格与关税政策",
+   "viewpoint": "通过关税政策成功降低美国药品价格，使其成为全球最低。",
+   "category": "经济",
+   "frame": "vlm/frames/Q2xPvRnU4oI/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.0,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, suggesting a podium is present. 2. There is no visible audience in the image.",
+    "person": "The main person in the image appears to be Donald Trump, who was the 45th President of the United States of America. He is currently sitting down.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "STEPHENA'S",
+     "STRNIGHT"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,472 @@
+{
+ "video_id": "Vp3FG541hoA",
+ "title": "Presidenta Fujimori: “El futuro del Perú nos pertenece a todos los peruanos”",
+ "url": "https://www.youtube.com/watch?v=Vp3FG541hoA",
+ "elapsed_sec": 795.0,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:03:22",
+   "end": "00:05:02",
+   "mid_clock": "00:04:12",
+   "topic": "社会福利与贫困",
+   "viewpoint": "强调解决贫困和改善生活质量的必要性。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Vp3FG541hoA/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone in hand, suggesting she is delivering a speech or presentation.",
+    "others": "Other people visible: 1. Reporter: 2. Reporter: 3."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "ACCCN EMPRESAHA",
+     "Noticias",
+     "ECUTIVOS"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "11:55",
+     "HEIS"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:05:02",
+   "end": "00:07:02",
+   "mid_clock": "00:06:02",
+   "topic": "政府效率与法规",
+   "viewpoint": "批评法规阻碍投资，呼吁政府支持合法项目。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Vp3FG541hoA/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "AGCONLMPREIARAI"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "11:57"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:07:02",
+   "end": "00:08:42",
+   "mid_clock": "00:07:52",
+   "topic": "基础设施项目",
+   "viewpoint": "推进多个长期等待的基础设施项目。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Vp3FG541hoA/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "JECUTIVOS",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "11:59"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:08:42",
+   "end": "00:09:42",
+   "mid_clock": "00:09:12",
+   "topic": "天然气项目",
+   "viewpoint": "承诺扩展天然气网络，惠及多个地区。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Vp3FG541hoA/04.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image depicts a podium with a podium.\n2. There is an audience visible in the image.\n3. The image shows a podium with a podium.",
+    "person": "The main person in the image is Clausura de la 64. The person is now being applauded.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible include reporters, officials, or audience members of the event."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "RESERVADO",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:00"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:10:42",
+   "end": "00:12:02",
+   "mid_clock": "00:11:22",
+   "topic": "El Niño应对",
+   "viewpoint": "加速基础设施建设，部署军舰和医疗资源应对自然灾害。",
+   "category": "军事",
+   "frame": "vlm/frames/Vp3FG541hoA/05.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is delivering a speech or presentation.",
+    "others": "Other people visible: 1. [Insert description of other people]"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "ACCION EMPRESARAL",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:02"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:12:02",
+   "end": "00:12:42",
+   "mid_clock": "00:12:22",
+   "topic": "公共安全",
+   "viewpoint": "打击犯罪，改善监狱安全。",
+   "category": "安全",
+   "frame": "vlm/frames/Vp3FG541hoA/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is delivering a speech or presentation.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDAD OFICIAL-URUBAMBA,CUSCO",
+     "ACCICNLMPHEGARAL",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:03"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:12:42",
+   "end": "00:14:02",
+   "mid_clock": "00:13:22",
+   "topic": "经济稳定",
+   "viewpoint": "强调经济稳定和规划条件。",
+   "category": "经济",
+   "frame": "vlm/frames/Vp3FG541hoA/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is likely delivering a speech or presentation.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable as reporters, officials, or audience members."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "ACCOEIMEREMAIOAI",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:04"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:14:22",
+   "end": "00:15:02",
+   "mid_clock": "00:14:42",
+   "topic": "机构改革",
+   "viewpoint": "恢复双院制，参与国际组织。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Vp3FG541hoA/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is delivering a speech or presentation.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "EJECUTIVOS",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:06"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "start": "00:14:42",
+   "end": "00:15:02",
+   "mid_clock": "00:14:52",
+   "topic": "国际合作与贸易",
+   "viewpoint": "佩鲁参与APEC、太平洋联盟等国际组织，促进全球贸易。",
+   "category": "外交",
+   "frame": "vlm/frames/Vp3FG541hoA/09.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium with a podium with a microphone attached to the podium.\n2. There is a podium with a microphone attached to the podium.\n3. The image does not provide enough information to determine if there is an audience.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is likely delivering a speech or presentation.",
+    "others": "Other people are not visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "ACONEHRNBARAE",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:06"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "start": "00:16:02",
+   "end": "00:16:22",
+   "mid_clock": "00:16:12",
+   "topic": "支持中小企业",
+   "viewpoint": "承诺支持中小企业，帮助他们竞争和出口，促进增长。",
+   "category": "经济",
+   "frame": "vlm/frames/Vp3FG541hoA/10.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is delivering a speech or presentation.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:07"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "start": "00:17:22",
+   "end": "00:17:42",
+   "mid_clock": "00:17:32",
+   "topic": "预算与法律通过",
+   "viewpoint": "国会通过2027年预算和重要法律，展示政治合作。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Vp3FG541hoA/11.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is giving a speech or presentation.",
+    "others": "Other people are not visibly present in the image. The image focuses solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:09"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "start": "00:18:02",
+   "end": "00:18:22",
+   "mid_clock": "00:18:12",
+   "topic": "矿业法规",
+   "viewpoint": "呼吁通过小型和工艺矿业法，推动正式化。",
+   "category": "安全",
+   "frame": "vlm/frames/Vp3FG541hoA/12.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is delivering a speech or presentation.",
+    "others": "0"
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "ACCHONEMPRESAEIA",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:09",
+     "15-35"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "start": "00:18:42",
+   "end": "00:19:02",
+   "mid_clock": "00:18:52",
+   "topic": "改革与决策",
+   "viewpoint": "强调推动改革和正式化，做出艰难的政治决策。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Vp3FG541hoA/13.jpg",
+   "ok": true,
+   "vlm_sec": 1.6,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image.\n3. The image does not provide information about an audience.",
+    "person": "The main person in the image is not specified, but the main subject is a woman who appears to be giving a speech at a podium. The woman appears to be speaking at a podium with a microphone in hand.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "ACCOHEMPERARA",
+     "Noticias"
+    ],
+    "caption": [
+     "KEIKO FUJIMORI,PRESIDENTA DELA REPUBLICA",
+     "NOTICIASMANANA",
+     "12:10"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start": "00:19:02",
+   "end": "00:19:42",
+   "mid_clock": "00:19:22",
+   "topic": "国家愿景",
+   "viewpoint": "描绘一个公平、有机会的国家，通过努力和才能实现进步。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Vp3FG541hoA/14.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is delivering a speech or presentation.",
+    "others": "Other people are not visibly present in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "AOCOHEMPRESARIAI",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:10",
+     "14547"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "start": "00:19:42",
+   "end": "00:20:02",
+   "mid_clock": "00:19:52",
+   "topic": "私营部门合作",
+   "viewpoint": "强调私营部门是政府的合作伙伴，共同推动经济发展。",
+   "category": "经济",
+   "frame": "vlm/frames/Vp3FG541hoA/15.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the image.\n2. There is no visible audience in the image.",
+    "person": "The main person in the image is a woman who appears to be giving a speech at a podium. She is standing behind a podium with a microphone, suggesting she is delivering a speech or presentation.",
+    "others": "1. The main speaker is the main speaker.\n2. The other people visible are not clearly identifiable in the image, so their identities are not identifiable."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "NOCIONEMPRERARA",
+     "EJECUTIVOS",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:11"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "start": "00:21:02",
+   "end": "00:21:42",
+   "mid_clock": "00:21:22",
+   "topic": "国家未来",
+   "viewpoint": "强调国家未来属于所有秘鲁人，需要共同努力来建设。",
+   "category": "国内政治",
+   "frame": "vlm/frames/Vp3FG541hoA/16.jpg",
+   "ok": true,
+   "vlm_sec": 1.3,
+   "desc": {
+    "scene": "1. The image does not provide enough information to determine if there is a podium or not.",
+    "person": "The main person in the image is a woman who appears to be giving a speech or presentation. She is standing behind a podium and holding a microphone, suggesting she is speaking or presenting at an event.",
+    "others": "No, there are no other people visible in the image."
+   },
+   "text": {
+    "backdrop": [
+     "ACTIVIDADOFICIAL-URUBAMBA,CUSCO",
+     "Noticias"
+    ],
+    "caption": [
+     "CLAUSURA DE LA 64.°EDICION DE CADE EJECUTIVOS 2026",
+     "NOTICIASMANANA",
+     "12:12"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "video_id": "qBIUZT8t-yk",
+ "title": "Carney answers questions after House passes major projects bill",
+ "url": "https://www.youtube.com/watch?v=qBIUZT8t-yk",
+ "elapsed_sec": 91.9,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:16:11",
+   "end": "00:19:11",
+   "mid_clock": "00:17:41",
+   "topic": "气候目标和减排计划",
+   "viewpoint": "强调了政府在气候变化方面的透明度和清晰度，提出了通过创新和清洁能源来实现减排目标。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:19:51",
+   "end": "00:21:11",
+   "mid_clock": "00:20:31",
+   "topic": "中国汽车制造商投资",
+   "viewpoint": "强调了中国汽车制造商在加拿大投资需满足的高价值增值和劳动标准。",
+   "category": "经济",
+   "frame": "vlm/frames/qBIUZT8t-yk/02.jpg",
+   "ok": true,
+   "vlm_sec": 1.7,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium, suggesting a podium-like setting.\n2. There is no visible podium in the image, but the person is speaking at a podium-like setting.\n3. The person is standing at a podium, suggesting a podium-like setting.",
+    "person": "The main person in the image is a man in a suit. He is standing behind a microphone, suggesting he is speaking at a press conference or press briefing.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:21:11",
+   "end": "00:23:31",
+   "mid_clock": "00:22:21",
+   "topic": "工业碳定价",
+   "viewpoint": "阐述了工业碳定价的重要性，并提到与Alberta省的协议。",
+   "category": "经济",
+   "frame": "vlm/frames/qBIUZT8t-yk/03.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a person standing behind a podium, with a microphone in front of the person. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He appears to be giving a speech or presentation.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:23:31",
+   "end": "00:26:51",
+   "mid_clock": "00:25:11",
+   "topic": "网络安全和防御",
+   "viewpoint": "讨论了网络攻击的威胁和加拿大的防御能力，提到可能的国家行为者。",
+   "category": "安全",
+   "frame": "vlm/frames/qBIUZT8t-yk/04.jpg",
+   "ok": true,
+   "vlm_sec": 2.5,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium, suggesting a podium. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is the main subject of this image. The person appears to be giving a speech or presentation, as the person is gesturing with their hands as if emphasizing a point.",
+    "others": "Other people are not clearly identifiable as reporters or audience members; therefore, it's not possible to determine their roles with certainty."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "start": "00:26:51",
+   "end": "00:28:51",
+   "mid_clock": "00:27:51",
+   "topic": "C-39法案和国家公园保护",
+   "viewpoint": "回应了关于C-39法案的担忧，强调保护措施不变。",
+   "category": "国内政治",
+   "frame": "vlm/frames/qBIUZT8t-yk/05.jpg",
+   "ok": true,
+   "vlm_sec": 2.0,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium, suggesting a podium. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is standing behind a microphone and gesturing with his right hand.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "start": "00:29:31",
+   "end": "00:30:51",
+   "mid_clock": "00:30:11",
+   "topic": "贸易谈判",
+   "viewpoint": "提到与美国的贸易谈判进展和可能的临时协议。",
+   "category": "经济",
+   "frame": "vlm/frames/qBIUZT8t-yk/06.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the scene. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He appears to be giving a speech or presentation.",
+    "others": "Other than the main speaker, there are other people visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "start": "00:33:31",
+   "end": "00:34:11",
+   "mid_clock": "00:33:51",
+   "topic": "加拿大-中国农业贸易",
+   "viewpoint": "加拿大通过与中国的协议重开了农业市场，增加了农民的收益。",
+   "category": "经济",
+   "frame": "vlm/frames/qBIUZT8t-yk/07.jpg",
+   "ok": true,
+   "vlm_sec": 1.5,
+   "desc": {
+    "scene": "1. The image shows a person standing at a podium, suggesting a podium. 2. There is no visible audience in the image.",
+    "person": "The main person in the image is a man in a suit. He is speaking into a microphone.",
+    "others": "Other people are not clearly visible in the image."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "start": "00:39:31",
+   "end": "00:40:51",
+   "mid_clock": "00:40:11",
+   "topic": "C-39法案的紧急性",
+   "viewpoint": "C-39法案是加拿大经济增长的关键，旨在增强国家的独立性和韧性。",
+   "category": "经济",
+   "frame": "vlm/frames/qBIUZT8t-yk/08.jpg",
+   "ok": true,
+   "vlm_sec": 1.4,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that there is a podium in the scene.\n2. There is an audience, as indicated by the CBC News logo, indicating that there is an audience.",
+    "person": "The main person in the image is a man in a suit. He is speaking into a microphone.",
+    "others": "Other people are not visible."
+   },
+   "text": {
+    "backdrop": [],
+    "caption": [
+     "NEWS"
+    ]
+   }
+  }
+ ]
+}

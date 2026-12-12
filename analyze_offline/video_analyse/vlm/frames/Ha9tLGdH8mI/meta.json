@@ -1,0 +1,36 @@
+{
+ "video_id": "Ha9tLGdH8mI",
+ "title": "PRABOWO SETOP IMPOR SOLAR B50 DAN E50 JADI ANDALAN BONGKAR BOCOR Rp400 TRILIUN!",
+ "url": "https://www.youtube.com/watch?v=Ha9tLGdH8mI",
+ "elapsed_sec": 9.5,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:00:03",
+   "end": "00:01:33",
+   "mid_clock": "00:00:48",
+   "topic": "减少燃料进口",
+   "viewpoint": "印尼将停止进口柴油和汽油，转而使用棕榈油和乙醇生产燃料，以节省数千万亿盾。",
+   "category": "经济",
+   "frame": "vlm/frames/Ha9tLGdH8mI/01.jpg",
+   "ok": true,
+   "vlm_sec": 1.8,
+   "desc": {
+    "scene": "1. The image shows a podium, indicating that the person is likely at a formal event or official event.",
+    "person": "The main person in the image appears to be a man who appears to be giving a speech or presentation. He is standing behind a podium with a microphone, suggesting that he is likely delivering a speech or presentation.",
+    "others": "Other than the main speaker, there are no other people visible in the image. The focus is solely on the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "kaltimpost"
+    ],
+    "caption": [
+     "Video:YouTube/Sekretariat Presiden",
+     "kaltimpostonline",
+     "kaltimpostnews",
+     "kaltim_post"
+    ]
+   }
+  }
+ ]
+}
