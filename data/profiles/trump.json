@@ -1,0 +1,909 @@
+{
+  "slug": "trump",
+  "official_name": "Donald John Trump",
+  "position": null,
+  "document_count": null,
+  "source_url_count": null,
+  "profile_created_at": null,
+  "merged_at": "2026-11-23 20:03:14",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 89,
+    "items_without_source": 8
+  },
+  "fields": {
+    "name": {
+      "value": "Donald John Trump",
+      "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "evidence": "Donald John Trump (born June 14, 1946)"
+    },
+    "aliases": [
+      {
+        "value": "The Donald",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "The Don",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "The Trumpster",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "DJT",
+        "source_url": "https://www.wikidata.org/wiki/Q22686",
+        "evidence": "Donald J. Trump DJT"
+      },
+      {
+        "value": "Mr. Brexit",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "POTUS",
+        "source_url": "https://www.wikidata.org/wiki/Q22686",
+        "evidence": "POTUS45 POTUS47"
+      },
+      {
+        "value": "Teflon Don",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "The Reality TV President",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "Tariff Man",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "Honest Don",
+        "source_url": null,
+        "evidence": null
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.wikidata.org/wiki/Q22686",
+      "evidence": "sex or gender male"
+    },
+    "birth_date": {
+      "value": "1946.06.14",
+      "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "evidence": "Donald John Trump was born on June 14, 1946"
+    },
+    "native_place": {
+      "value": "New York, Queens",
+      "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "evidence": "Queens, New York City, U.S."
+    },
+    "birth_place": {
+      "value": "United States, New York, Queens",
+      "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "evidence": "Queens, New York City, U.S."
+    },
+    "nationality": {
+      "value": "American",
+      "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "evidence": "is an American politician"
+    },
+    "ethnicity": {
+      "value": "White/Caucasian",
+      "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "evidence": "He is of German and Scottish descent."
+    },
+    "religion": {
+      "value": "Christian (non-denominational; raised Presbyterian)",
+      "source_url": "https://en.wikipedia.org/wiki/Donald_Trump_and_religion",
+      "evidence": "Trump declared that he no longer identified as Presbyterian and now considered himself a nondenominational Christian."
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2021.06",
+          "evaluator": "C-SPAN Presidential Historians Survey",
+          "stance": "Negative",
+          "evaluation": "Ranked Trump as the fourth-worst president in U.S. history, rating him lowest in moral authority and administrative skills."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.06",
+          "evaluator": "Siena College Research Institute",
+          "stance": "Negative",
+          "evaluation": "Ranked Trump third-worst president; near bottom in most categories."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.01",
+          "evaluator": "Gallup",
+          "stance": "Negative",
+          "evaluation": "Only president never to reach a 50% approval rating; record-low 41% average."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "evaluator": "Reuters polling",
+          "stance": "Negative",
+          "evaluation": "Approval rating dropped to 34% amid economic woes and inflation."
+        },
+        "source_url": "https://www.reuters.com/legal/government/trump-heads-florida-stronghold-first-public-event-since-foiled-attack-2026-05-01/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.01",
+          "evaluator": "Washington Post fact-checkers",
+          "stance": "Negative",
+          "evaluation": "Documented 30,573 false or misleading claims during his first presidency."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2016.11",
+          "evaluator": "Supporters / public opinion",
+          "stance": "Positive",
+          "evaluation": "Admired his outspokenness and business success; viewed as a political outsider."
+        },
+        "source_url": "https://www.history.com/articles/donald-trump",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": "Occupation Politician businessman media personality"
+      },
+      {
+        "value": "Businessman",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": "Occupation Politician businessman media personality"
+      },
+      {
+        "value": "Media personality",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": "Occupation Politician businessman media personality"
+      },
+      {
+        "value": "45th & 47th President of the United States",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": "45th & 47th President of the United States"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "2016 presidential election victory",
+          "time_range": "2016.11.08",
+          "role_in_event": "candidate/winner",
+          "organization": "Republican Party",
+          "notes": "Defeated Hillary Clinton in electoral college; won 304 electoral votes."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "First inauguration as 45th President",
+          "time_range": "2017.01.20",
+          "role_in_event": "participant",
+          "organization": "U.S. Government",
+          "notes": "Took presidential oath."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "First impeachment",
+          "time_range": "2019.12.18",
+          "role_in_event": "subject/defendant",
+          "organization": "U.S. House of Representatives",
+          "notes": "Impeached for abuse of power and obstruction of Congress; acquitted by Senate Feb 2020."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "January 6 Capitol attack",
+          "time_range": "2021.01.06",
+          "role_in_event": "initiator",
+          "organization": "U.S. Capitol",
+          "notes": "Held rally urging supporters to 'fight like hell'; mob stormed Capitol; second impeachment for incitement of insurrection."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2024 presidential election victory",
+          "time_range": "2024.11.05",
+          "role_in_event": "candidate/winner",
+          "organization": "Republican Party",
+          "notes": "Defeated Kamala Harris 312-226 electoral votes."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Second inauguration as 47th President",
+          "time_range": "2025.01.20",
+          "role_in_event": "participant",
+          "organization": "U.S. Government",
+          "notes": "Began second term; oldest president, first with felony conviction."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Operation Epic Fury (2026 Iran war)",
+          "time_range": "2026.02",
+          "role_in_event": "initiator",
+          "organization": "U.S. Government",
+          "notes": "Authorized joint U.S.-Israeli air strikes on Iran, killing Iranian supreme leader Khamenei."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Capture of Venezuelan President Nicolás Maduro",
+          "time_range": "2026.01",
+          "role_in_event": "initiator",
+          "organization": "U.S. Government",
+          "notes": "Ordered military raid into Venezuela to capture Maduro; charged with drug trafficking."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Trilateral summit with Xi Jinping and Vladimir Putin",
+          "time_range": "2026.11.19",
+          "role_in_event": "participant",
+          "organization": "China/Russia/US",
+          "notes": "First-ever trilateral summit in Shenzhen, China; released 'peace declaration'."
+        },
+        "source_url": "https://apnews.com/article/trump-xi-putin-china-apec-25e17ec8d9c55fbff960d5631eaba71d",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Ivana Trump (née Zelníčková)",
+          "notes": "Married 1977, divorced 1990"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Marla Maples",
+          "notes": "Married 1993, divorced 1999"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Melania Trump (née Knauss)",
+          "notes": "Married 2005"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Donald Trump Jr.",
+          "notes": "Son, born 1977"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Ivanka Trump",
+          "notes": "Daughter, born 1981"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Eric Trump",
+          "notes": "Son, born 1984"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Tiffany Trump",
+          "notes": "Daughter, born 1993"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Barron Trump",
+          "notes": "Son, born 2006"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Fred Trump",
+          "notes": "Father, real estate developer"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Mary Anne MacLeod Trump",
+          "notes": "Mother, Scottish immigrant"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Roy Cohn",
+          "notes": "Lawyer and mentor in 1970s-80s"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Norman Vincent Peale",
+          "notes": "Pastor and mentor"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Elon Musk",
+          "notes": "Special government employee, head of DOGE"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "JD Vance",
+          "notes": "Vice President"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Mike Pence",
+          "notes": "First-term Vice President"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Immigration",
+          "viewpoint": "Advocated building a wall on the U.S.-Mexico border, mass deportation of undocumented immigrants, and a travel ban on Muslim-majority countries.",
+          "time": "2016.06"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Trade",
+          "viewpoint": "Imposed protectionist tariffs on major trading partners, starting a trade war with China.",
+          "time": "2018.03"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Climate change",
+          "viewpoint": "Rejected the scientific consensus on climate change, withdrew from the Paris Agreement, and promoted fossil fuel production.",
+          "time": "2017.06"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Foreign policy",
+          "viewpoint": "Described himself as a nationalist and pursued an 'America First' foreign policy, criticizing NATO allies.",
+          "time": "2018.10"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Economy and housing",
+          "viewpoint": "At Davos 2026, called for banning institutional investors from buying single-family homes, capping credit card interest rates at 10%, and eliminating taxes on tips, overtime, and Social Security.",
+          "time": "2026.01"
+        },
+        "source_url": "https://www.whitehouse.gov/releases/2026/01/in-davos-president-trump-outlines-bold-vision-for-american-prosperity-transatlantic-strength/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Transgender rights",
+          "viewpoint": "Adopted restrictive policies against transgender people, including banning them from the military and restricting gender-affirming healthcare.",
+          "time": "2025.02"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "1968.01-1971.12",
+          "organization_name": "Trump Management",
+          "position_title": "Employee / Manager",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Worked on apartments, repairs, rent collection"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1971.01-2017.01",
+          "organization_name": "Trump Organization",
+          "position_title": "President",
+          "concurrent": "Yes",
+          "organization_type": "Private Sector",
+          "notes": "Renamed from father's company; real estate development"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.01-2015.12",
+          "organization_name": "NBC",
+          "position_title": "Host",
+          "concurrent": "Yes",
+          "organization_type": "Private Sector",
+          "notes": "Reality TV show The Apprentice"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2017.01.20-2021.01.20",
+          "organization_name": "U.S. Government",
+          "position_title": "President",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "45th President of the United States"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2021.01.20-2025.01.20",
+          "organization_name": "NA",
+          "position_title": "Former President",
+          "concurrent": "No",
+          "organization_type": "Unemployed",
+          "notes": "Between presidencies; resided at Mar-a-Lago"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2025.01.20-Present",
+          "organization_name": "U.S. Government",
+          "position_title": "President",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "47th President of the United States; second term"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1959.09-1964.05",
+          "organization_name": "New York Military Academy",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Graduated May 1964"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1964.09-1966.06",
+          "organization_name": "Fordham University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Economics",
+          "concurrent": "No",
+          "notes": "Transferred to Wharton"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1966.09-1968.05",
+          "organization_name": "University of Pennsylvania (Wharton School)",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Economics",
+          "concurrent": "No",
+          "notes": "Graduated May 1968 with BS in economics"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2025.12",
+          "activity": "Delivered year-end primetime address announcing $1,776 'Warrior Dividend' for 1.45 million service members",
+          "location": "White House"
+        },
+        "source_url": "https://www.whitehouse.gov/releases/2025/12/president-trump-highlights-americas-historic-comeback-in-year-end-address/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01.20",
+          "activity": "Held one-year-anniversary news conference; repeated racist remarks about Somali Americans, tossed papers, lashed out at Norway over Nobel",
+          "location": "White House"
+        },
+        "source_url": "https://www.reuters.com/world/us/mugshots-binder-clip-hells-angels-feature-trumps-one-year-anniversary-remarks-2026-01-20/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01.21",
+          "activity": "Addressed World Economic Forum in Davos, outlining economic initiatives",
+          "location": "Davos, Switzerland"
+        },
+        "source_url": "https://www.whitehouse.gov/releases/2026/01/in-davos-president-trump-outlines-bold-vision-for-american-prosperity-transatlantic-strength/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02.24",
+          "activity": "Delivered 2026 State of the Union address",
+          "location": "Washington, D.C."
+        },
+        "source_url": "https://apnews.com/article/donald-trump-transcript-state-of-union-2026-c13e2a07df999b464b733f4a6e84dbd4",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04.01",
+          "activity": "Delivered primetime address on Operation Epic Fury (Iran war) update",
+          "location": "White House"
+        },
+        "source_url": "https://www.whitehouse.gov/releases/2026/04/president-trump-delivers-powerful-primetime-address-on-operation-epic-fury/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05.01",
+          "activity": "First event outside White House since assassination attempt; speech at The Villages",
+          "location": "The Villages, Florida"
+        },
+        "source_url": "https://www.reuters.com/legal/government/trump-heads-florida-stronghold-first-public-event-since-foiled-attack-2026-05-01/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06.17",
+          "activity": "Hosted by French President Macron at Palace of Versailles",
+          "location": "Versailles, France"
+        },
+        "source_url": "https://www.reuters.com/world/frances-macron-hosts-trump-versailles-palace-2026-06-17/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07.27",
+          "activity": "Delivered remarks at GM Milford Proving Ground, called Democrats communists",
+          "location": "Milford, Michigan"
+        },
+        "source_url": "https://www.reuters.com/business/autos-transportation/trump-talk-up-economy-michigan-visit-amid-voter-concerns-ahead-congressional-2026-07-27/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.09",
+          "activity": "Headlined Republican Midterm Convention",
+          "location": "Dallas, Texas"
+        },
+        "source_url": "https://www.reuters.com/world/us/republicans-dallas-convention-is-both-rally-rescue-mission-2026-08-24/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.25",
+          "activity": "Intensified anti-Muslim rhetoric against Michigan Senate candidate Abdul El-Sayed",
+          "location": "Campaign trail"
+        },
+        "source_url": "https://apnews.com/live/trump-midterm-elections-news-updates-10-26-2026",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.26",
+          "activity": "Held rally in Mississippi",
+          "location": "Mississippi"
+        },
+        "source_url": "https://apnews.com/live/trump-midterm-elections-news-updates-10-26-2026",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.27",
+          "activity": "Third Texas trip; rally in Lubbock with Ken Paxton; floated Venezuela as 51st state",
+          "location": "Lubbock, Texas"
+        },
+        "source_url": "https://apnews.com/article/midterms-texas-trump-paxton-talarico-946cd856245c1776315f144a96a03b82",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.30",
+          "activity": "Rally at Ocean Center",
+          "location": "Daytona Beach, Florida"
+        },
+        "source_url": "https://apnews.com/article/trump-rallies-kansas-iowa-midterms-31b7ebe427306d192115e9282eabce48",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.02",
+          "activity": "Made final midterm pitch as administration appealed to Supreme Court over ~20,000 California mail ballots",
+          "location": "Washington, D.C."
+        },
+        "source_url": "https://apnews.com/article/midterm-elections-trump-democrats-republicans-7dcb866713d99a2f0beaa9c037d09ddd",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.19",
+          "activity": "Participated in first-ever trilateral summit with Xi Jinping and Vladimir Putin; released 'peace declaration'",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://apnews.com/article/trump-xi-putin-china-apec-25e17ec8d9c55fbff960d5631eaba71d",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.01.20",
+          "schedule": "One-year-anniversary news conference; wide-ranging remarks, paper tossing, Nobel criticism",
+          "location": "White House"
+        },
+        "source_url": "https://www.reuters.com/world/us/mugshots-binder-clip-hells-angels-feature-trumps-one-year-anniversary-remarks-2026-01-20/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01.21",
+          "schedule": "Address at World Economic Forum Davos",
+          "location": "Davos, Switzerland"
+        },
+        "source_url": "https://www.whitehouse.gov/releases/2026/01/in-davos-president-trump-outlines-bold-vision-for-american-prosperity-transatlantic-strength/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02.24",
+          "schedule": "State of the Union address",
+          "location": "Capitol, Washington, D.C."
+        },
+        "source_url": "https://apnews.com/article/donald-trump-transcript-state-of-union-2026-c13e2a07df999b464b733f4a6e84dbd4",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04.01",
+          "schedule": "Primetime address on Operation Epic Fury",
+          "location": "White House"
+        },
+        "source_url": "https://www.whitehouse.gov/releases/2026/04/president-trump-delivers-powerful-primetime-address-on-operation-epic-fury/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05.01",
+          "schedule": "Rally at The Villages",
+          "location": "The Villages, Florida"
+        },
+        "source_url": "https://www.reuters.com/legal/government/trump-heads-florida-stronghold-first-public-event-since-foiled-attack-2026-05-01/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06.17",
+          "schedule": "Dinner hosted by Macron at Versailles",
+          "location": "Versailles, France"
+        },
+        "source_url": "https://www.reuters.com/world/frances-macron-hosts-trump-versailles-palace-2026-06-17/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07.27",
+          "schedule": "Remarks at GM Milford Proving Ground",
+          "location": "Milford, Michigan"
+        },
+        "source_url": "https://www.reuters.com/business/autos-transportation/trump-talk-up-economy-michigan-visit-amid-voter-concerns-ahead-congressional-2026-07-27/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.27",
+          "schedule": "Campaign rally with Ken Paxton",
+          "location": "Lubbock, Texas"
+        },
+        "source_url": "https://apnews.com/article/midterms-texas-trump-paxton-talarico-946cd856245c1776315f144a96a03b82",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.30",
+          "schedule": "Campaign rally",
+          "location": "Daytona Beach, Florida"
+        },
+        "source_url": "https://apnews.com/article/trump-rallies-kansas-iowa-midterms-31b7ebe427306d192115e9282eabce48",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Trilateral summit with Xi and Putin",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://apnews.com/article/trump-xi-putin-china-apec-25e17ec8d9c55fbff960d5631eaba71d",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "1987.11",
+          "type": "Work",
+          "name": "The Art of the Deal",
+          "notes": "Memoir and business book, New York Times bestseller"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2007.01",
+          "type": "Award",
+          "name": "Hollywood Walk of Fame star",
+          "notes": "For work as producer of Miss Universe"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2013.04",
+          "type": "Award",
+          "name": "WWE Hall of Fame",
+          "notes": "Inducted for appearances in WWE"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2004.01",
+          "type": "Work",
+          "name": "The Apprentice",
+          "notes": "Reality TV show hosted 2004-2015"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Right-wing populism and nationalism (Trumpism)",
+        "description": "Populist, nationalist, America First agenda; protectionist trade policy; hardline immigration; opposition to climate science and transgender rights; expansion of presidential power under maximalist unitary executive theory.",
+        "evidence": [
+          "Promised to build a wall on the U.S.-Mexico border and deport millions of undocumented immigrants.",
+          "Imposed tariffs on nearly all countries at the highest level since the Great Depression.",
+          "Withdrew the U.S. from the Paris Agreement on climate change.",
+          "Adopted restrictive policies against transgender people, including banning them from the military.",
+          "At Davos 2026, called for banning institutional investors from single-family homes and capping credit card rates at 10%.",
+          "Described himself as a nationalist and pursued 'America First' foreign policy."
+        ]
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "evidence": "Trump's leadership style and political agenda— often referred to as Trumpism— have reshaped the Republican Party's identity."
+    }
+  }
+}

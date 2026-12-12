@@ -1,0 +1,946 @@
+{
+  "slug": "anutin",
+  "official_name": "Anutin Charnvirakul",
+  "position": "",
+  "document_count": 53,
+  "source_url_count": 48,
+  "profile_created_at": "2026-11-23 12:59:20",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 96,
+    "items_without_source": 0
+  },
+  "fields": {
+    "name": {
+      "value": "Anutin Charnvirakul",
+      "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+      "evidence": "Anutin Charnvirakul [a] (born 13 September 1966) is a Thai politician and businessman"
+    },
+    "aliases": [
+      {
+        "value": "Noo (หนู)",
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": "His nickname is \"Noo\" (Thai: หนู, lit. ' mouse' or lit. ' rat')"
+      },
+      {
+        "value": "Sia Noo",
+        "source_url": "https://www.nationthailand.com/news/politics/40054961",
+        "evidence": "affectionately known as \"Noo\" or \"Sia Noo\""
+      },
+      {
+        "value": "Ai Nu",
+        "source_url": "https://en.thairath.co.th/news/politic/2911191",
+        "evidence": "invited the crowd to shout, \"Ai Nu!\""
+      },
+      {
+        "value": "Chen Xiyao (陳錫堯 / 陈锡尧)",
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": "Chinese name | Traditional Chinese | 陳錫堯 | Simplified Chinese | 陈锡尧"
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+      "evidence": "Anutin Charnvirakul [a] (born 13 September 1966) is a Thai politician and businessman"
+    },
+    "birth_date": {
+      "value": "1966.09.13",
+      "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+      "evidence": "Date of Birth : 13 September 1966"
+    },
+    "native_place": {
+      "value": "Bangkok, Bangkok",
+      "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+      "evidence": "Born into a wealthy family in Bangkok"
+    },
+    "birth_place": {
+      "value": "Thailand, Bangkok, Bangkok",
+      "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+      "evidence": "Born | 13 September 1966 (age 60) Bangkok, Thailand"
+    },
+    "nationality": {
+      "value": "Thai",
+      "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+      "evidence": "Nationality : Thai"
+    },
+    "ethnicity": {
+      "value": "Thai-Chinese (Cantonese descent)",
+      "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+      "evidence": "born on 13 September 1966 in Bangkok into a Thai-Chinese family of Cantonese descent"
+    },
+    "religion": {
+      "value": "Buddhism (Theravada)",
+      "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+      "evidence": "Religious : Buddhism"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2021.04",
+          "evaluator": "Thai medical professionals (Mor Mai Thon campaign)",
+          "stance": "Negative",
+          "evaluation": "An online petition by doctors called for Anutin's resignation as Public Health Minister over his handling of the COVID-19 crisis, gathering over 200,000 signatures."
+        },
+        "source_url": "https://www.thaipbsworld.com/politics/anutin-charnvirakul-man-in-firing-line-for-thailands-covid-crisis",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.07",
+          "evaluator": "Opposition Pheu Thai Party (Sutin Klungsang)",
+          "stance": "Negative",
+          "evaluation": "Opposition chief whip Sutin Klungsang accused Anutin of causing social problems and violating local and international laws by decriminalising cannabis without proper controls."
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/2349248/opposition-slams-cannabis-decriminalisation-without-controls",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.09",
+          "evaluator": "Thai public opinion (Nation Poll)",
+          "stance": "Negative",
+          "evaluation": "A Nation Poll found that Anutin was rated among the weakest ministers in the policy announcement debate, and his cannabis policy was the most opposed government policy."
+        },
+        "source_url": "https://www.nationthailand.com/thailand/politics/40031173",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.09",
+          "evaluator": "Academic (Pavin Chachavalpongpun, 112Watch)",
+          "stance": "Negative",
+          "evaluation": "Academic Pavin Chachavalpongpun criticised Anutin's stance on the lèse-majesté law (Article 112), saying his refusal to reform it was a 'calculated commitment to the status quo' that traded democratic progress for political survival."
+        },
+        "source_url": "https://112watch.org/the-lese-majeste-law-under-anutin/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "evaluator": "The Diplomat (Mark S. Cogan)",
+          "stance": "Negative",
+          "evaluation": "The Diplomat criticised Anutin's handling of cannabis policy, saying he 'deserves considerable criticism for his role in creating the legislative and regulatory mess' and that shutting down the industry would be 'an act of a center-right politician confronting public criticism with only short-term gains in mind.'"
+        },
+        "source_url": "https://thediplomat.com/2026/07/is-thailands-pm-more-concerned-about-sound-cannabis-policy-or-political-optics/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "evaluator": "People's Party MP (Bhuntin Noumjerm)",
+          "stance": "Negative",
+          "evaluation": "People's Party MP Bhuntin Noumjerm pressed the government to accept policy responsibility for failures in cannabis controls, saying widespread illegal exports showed shortcomings in the regulatory framework."
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/general/3283604/anutin-under-fire-over-cannabis-policy-failures",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "evaluator": "Academic (Puangthong Pawakapan, ISEAS)",
+          "stance": "Negative",
+          "evaluation": "Academic Puangthong Pawakapan argued that the Anutin administration 'unilaterally abrogated the 2001 Memorandum of Understanding' and surrendered foreign policy to the military, leading to hardline militarisation in the Thai-Cambodian border conflict."
+        },
+        "source_url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-77-nationalism-and-militarisation-in-thai-cambodian-border-conflict-2025-26-by-puangthong-pawakapan/",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": "is a Thai politician and businessman"
+      },
+      {
+        "value": "Prime Minister of Thailand",
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": "has served as the 32nd prime minister of Thailand since September 2025"
+      },
+      {
+        "value": "Businessperson (construction heir)",
+        "source_url": "https://www.straitstimes.com/asia/se-asia/sax-playing-pilot-anutin-charnvirakul-plots-path-to-thai-premiership",
+        "evidence": "heir to a construction fortune"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Elected 32nd Prime Minister of Thailand",
+          "time_range": "2025.09.05",
+          "role_in_event": "participant",
+          "organization": "House of Representatives of Thailand",
+          "notes": "Elected with 311 votes out of 492 after the Constitutional Court dismissed Paetongtarn Shinawatra; royal endorsement on 7 September 2025."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Bhumjaithai withdrawal from Pheu Thai-led coalition",
+          "time_range": "2025.06.18",
+          "role_in_event": "initiator",
+          "organization": "Bhumjaithai Party",
+          "notes": "Anutin led the party's withdrawal from the coalition citing the leaked phone call between Paetongtarn Shinawatra and Hun Sen over a border dispute."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Thailand-Cambodia border conflict and militarisation",
+          "time_range": "2025.06-2026.10",
+          "role_in_event": "participant",
+          "organization": "Government of Thailand",
+          "notes": "As PM, Anutin affirmed the military had full authority in managing the border conflict, approved a border wall budget of 433 million baht, and abrogated MOU 2001 on May 5, 2026."
+        },
+        "source_url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-77-nationalism-and-militarisation-in-thai-cambodian-border-conflict-2025-26-by-puangthong-pawakapan/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Signing of expanded Thailand-Cambodia ceasefire agreement",
+          "time_range": "2025.10.26",
+          "role_in_event": "signatory",
+          "organization": "Government of Thailand",
+          "notes": "Anutin and Cambodian PM Hun Manet signed an expanded cease-fire agreement at the 47th ASEAN Summit in Kuala Lumpur, witnessed by Malaysian PM Anwar Ibrahim and US President Donald Trump."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2026 Thai general election and re-election as PM",
+          "time_range": "2026.02.08-2026.03.19",
+          "role_in_event": "participant",
+          "organization": "Bhumjaithai Party",
+          "notes": "Bhumjaithai won 193-194 seats in the 8 February 2026 election; Anutin was re-elected PM on 19 March 2026 with 293 votes and received royal appointment."
+        },
+        "source_url": "https://www.iseas.edu.sg/wp-content/uploads/2026/10/TRS28_26_compressed.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Cannabis decriminalisation in Thailand",
+          "time_range": "2022.06.09",
+          "role_in_event": "initiator",
+          "organization": "Ministry of Public Health",
+          "notes": "As Public Health Minister, Anutin led the campaign to remove cannabis from the narcotics list, decriminalising its use and possession."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Chavarat Charnvirakul",
+          "notes": "Founder of Sino-Thai Engineering and Construction (STECON); former acting Prime Minister and Minister of Interior; former leader of Bhumjaithai Party."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Tassanee Charnvirakul",
+          "notes": "Former director and chairwoman of Sino-Thai Engineering and Construction (STECON)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Thananon Niramit (née Jittrawadee Niramit)",
+          "notes": "Married on 13 February 2026; third marriage; businesswoman, owner of JaJaa Coffee."
+        },
+        "source_url": "https://theonlinecitizen.com/2026/02/14/anutin-charnvirakul-registers-marriage-ahead-of-valentine-s-day",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ex-spouse",
+          "full_name": "Sanongnuch Wattanawarangkul",
+          "notes": "First wife, married 1990, divorced 2013; mother of his two children."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ex-spouse",
+          "full_name": "Sasithorn Chandrasomboon",
+          "notes": "Second wife, married 2013, divorced January 2019."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Naiyaphak Charnvirakul",
+          "notes": "Daughter from first marriage."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Seranee Charnvirakul",
+          "notes": "Son from first marriage."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Masthawin Charnvirakul",
+          "notes": "Younger brother, director at Sino-Thai Engineering and Construction."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Anilrat Nitisaroj",
+          "notes": "Younger sister, director of ST Property and Logistics."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Newin Chidchob",
+          "notes": "Power broker and de facto leader of Bhumjaithai's Buriram faction; endorsed Anutin as his political successor in 2012."
+        },
+        "source_url": "https://www.straitstimes.com/asia/se-asia/who-is-thailands-new-prime-minister-anutin-charnvirakul",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Cannabis legalisation",
+          "viewpoint": "Advocated for the decriminalisation of cannabis, arguing a legal cannabis industry could reduce prison overcrowding and create a hemp industry projected to reach $9.6 billion by 2030, alleviating rural poverty.",
+          "time": "2022.05"
+        },
+        "source_url": "https://thediplomat.com/2026/07/is-thailands-pm-more-concerned-about-sound-cannabis-policy-or-political-optics/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Lèse-majesté law (Article 112)",
+          "viewpoint": "Opposed any reform or repeal of Article 112, stating 'Section 112: why change it? When people insult you, you sue and punish them... Rights exist but must not violate others' rights—whether of the people or the nation's sovereign.'",
+          "time": "2026.01"
+        },
+        "source_url": "https://en.thairath.co.th/news/politic/2911191",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Thailand-Cambodia border and national sovereignty",
+          "viewpoint": "Vowed not to open the Cambodian border checkpoint until Thai owners of the country order otherwise, and never to be under any foreign control that ignores Thai people's wishes. 'Cambodia says I'm inciting Thai nationalism, but if so, let Thai nationalism go wild.'",
+          "time": "2026.01"
+        },
+        "source_url": "https://en.thairath.co.th/news/politic/2911191",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Thailand-China relations",
+          "viewpoint": "Described China and Thailand as 'brothers' and 'siblings', saying 'I think 90% of Thai people have the roots from China back hundreds of years ago. We cannot live without each other.'",
+          "time": "2026.11"
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/3357616/for-anutin-apec-in-shenzhen-is-almost-home-ground",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Energy policy",
+          "viewpoint": "Stated that 'A transition that leaves people unable to pay their energy bills will not be sustainable. We must keep the system secure, the cost manageable, and the benefits widely shared.'",
+          "time": "2026.09"
+        },
+        "source_url": "https://www.nationthailand.com/business/economy/40070998",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "1996-1997",
+          "organization_name": "Ministry of Foreign Affairs",
+          "position_title": "Adviser to the Minister of Foreign Affairs",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Adviser to Foreign Minister Prachuap Chaiyasan."
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/3099333/anutin-charnvirakuls-29year-political-journey",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998-1999",
+          "organization_name": "Ministry of Commerce",
+          "position_title": "Adviser to Deputy Minister of Commerce",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "NA"
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/3099333/anutin-charnvirakuls-29year-political-journey",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2001",
+          "organization_name": "Ministry of Defence",
+          "position_title": "Advisory board member to Deputy Minister of Defence",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "NA"
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/3099333/anutin-charnvirakuls-29year-political-journey",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.06-2004.10",
+          "organization_name": "Ministry of Public Health",
+          "position_title": "Deputy Minister of Public Health",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "In Thaksin Shinawatra cabinet."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.10-2005.03",
+          "organization_name": "Ministry of Commerce",
+          "position_title": "Deputy Minister of Commerce",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "In Thaksin Shinawatra cabinet."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2005.03-2006.09",
+          "organization_name": "Ministry of Public Health",
+          "position_title": "Deputy Minister of Public Health",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "In Thaksin Shinawatra cabinet."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2007.05-2012.05",
+          "organization_name": "Unemployed",
+          "position_title": "Banned from politics",
+          "concurrent": "No",
+          "organization_type": "Unemployed",
+          "notes": "Disqualified from politics for 5 years due to dissolution of Thai Rak Thai Party; resumed work in family business."
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/3099333/anutin-charnvirakuls-29year-political-journey",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2012.10-Present",
+          "organization_name": "Bhumjaithai Party",
+          "position_title": "Leader",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected leader on 14 October 2012, succeeding his father Chavarat Charnvirakul."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.07-2023.09",
+          "organization_name": "Government of Thailand",
+          "position_title": "Deputy Prime Minister and Minister of Public Health",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "In the Prayut Chan-o-cha cabinet; oversaw COVID-19 response and cannabis decriminalisation."
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/3099333/anutin-charnvirakuls-29year-political-journey",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2023.09-2025.06",
+          "organization_name": "Government of Thailand",
+          "position_title": "Deputy Prime Minister and Minister of Interior",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "In the Srettha Thavisin and Paetongtarn Shinawatra cabinets; withdrew from coalition in June 2025."
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/3099333/anutin-charnvirakuls-29year-political-journey",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2025.09-Present",
+          "organization_name": "Government of Thailand",
+          "position_title": "Prime Minister and Minister of Interior",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected 32nd Prime Minister on 5 September 2025; re-elected on 19 March 2026 for a second term."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1972-1984",
+          "organization_name": "Assumption College",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Early education in Bangkok."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984-1985",
+          "organization_name": "Worcester Academy",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Massachusetts, U.S.A."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1985-1989",
+          "organization_name": "Hofstra University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Industrial Engineering",
+          "concurrent": "No",
+          "notes": "B.S. Industrial Engineering, New York, U.S.A."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1990",
+          "organization_name": "Thammasat University",
+          "education_level": "Master",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Business Administration (Mini MBA)",
+          "concurrent": "No",
+          "notes": "Mini MBA Program, Faculty of Commerce and Accountancy."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the 33rd APEC Economic Leaders' Meeting in Shenzhen, China; met with leaders of Hong Kong, New Zealand, and Russia; signed a free trade agreement with Peru.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.nationthailand.com/news/politics/40073636",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended Bhutan's royal Project 108 stupa ceremony in Gelephu as the only foreign leader invited; had an audience with Bhutan's King and Queen.",
+          "location": "Gelephu, Bhutan"
+        },
+        "source_url": "https://www.nationthailand.com/news/general/40073035",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Made first official visit to Bhutan in eight years, with bilateral talks and signing of three cooperation documents.",
+          "location": "Thimphu and Gelephu, Bhutan"
+        },
+        "source_url": "https://www.nationthailand.com/news/general/40072939",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Played saxophone at a government reception for approximately 3,000 guests during the IMF-World Bank Annual Meetings hosted by Thailand in Bangkok.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://www.nationthailand.com/news/general/40072389",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Delivered opening address at Gastech 2026 in Bangkok, announcing a 50 million baht rooftop solar support scheme and a three-point energy strategy.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://www.nationthailand.com/business/economy/40070998",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08",
+          "activity": "Made a four-day official visit to Australia focused on trade, clean energy, technology, and security; delivered an address at the Lowy Institute.",
+          "location": "Sydney, Australia"
+        },
+        "source_url": "https://www.nationthailand.com/news/general/40069924",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Made first official visit to China as Prime Minister, meeting Chinese President Xi Jinping in Shanghai.",
+          "location": "Shanghai, China"
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/3357616/for-anutin-apec-in-shenzhen-is-almost-home-ground",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "activity": "Participated in the ASEAN-Russia Commemorative Summit in Kazan, Russia; described Thailand as a gateway connecting Russia with Southeast Asian markets.",
+          "location": "Kazan, Russia"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Cabinet approved the revocation of the 2001 Memorandum of Understanding (MOU 44) with Cambodia over joint offshore energy exploration.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://thediplomat.com/2026/05/thailand-unilaterally-voids-maritime-boundary-agreement-with-cambodia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04",
+          "activity": "Led the new cabinet to take the oath before the King on 6 April 2026, after being re-elected Prime Minister on 19 March 2026.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://www.thaigov.go.th/en/news/162881",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "activity": "Registered marriage to Thananon Niramit on 13 February 2026 in Bangkok.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://theonlinecitizen.com/2026/02/14/anutin-charnvirakul-registers-marriage-ahead-of-valentine-s-day",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "activity": "Delivered first major speech in Bangkok at a Bhumjaithai Party rally at Lumpini Park, outlining four mandates from the people.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://en.thairath.co.th/news/politic/2911191",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12",
+          "activity": "Dissolved parliament on 12 December 2025, triggering a snap general election held on 8 February 2026.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11",
+          "activity": "Made first official visit to Singapore, marking 60th anniversary of diplomatic relations; an orchid hybrid was named in honor of Anutin and his wife.",
+          "location": "Singapore"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.10",
+          "activity": "Made first official overseas visit to Laos, marking 75 years of Thai-Lao diplomatic relations; witnessed signing of five agreements.",
+          "location": "Vientiane, Laos"
+        },
+        "source_url": "https://www.bangkokpost.com/thailand/politics/3121946/anutin-arrives-in-laos-on-first-trip-as-pm",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.18",
+          "schedule": "Arrived at Shenzhen Bao'an International Airport for the 33rd APEC Economic Leaders' Meeting; attended APEC CEO Summit at Qianhai International Convention Center.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.nationthailand.com/news/politics/40073636",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.01",
+          "schedule": "Attended the opening ceremony for Bhutan's royal Project 108 stupa build in Gelephu; had an audience with Bhutan's King and Queen before returning to Thailand.",
+          "location": "Gelephu, Bhutan"
+        },
+        "source_url": "https://www.nationthailand.com/news/general/40073035",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.30",
+          "schedule": "Arrived in Bhutan for first official visit; held bilateral talks with Bhutanese PM Tshering Tobgay at Gyalyong Tshogkhang and witnessed signing of three cooperation documents.",
+          "location": "Thimphu, Bhutan"
+        },
+        "source_url": "https://www.nationthailand.com/news/general/40072939",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.16",
+          "schedule": "Presided over the Thai Government Reception at One Bangkok Forum, playing saxophone for approximately 3,000 guests during the IMF-World Bank Annual Meetings.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://www.nationthailand.com/news/general/40072389",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.20",
+          "schedule": "Departed Thailand for Tokyo, Japan, en route to the 81st Session of the UN General Assembly in New York; scheduled to deliver general debate statement on September 24.",
+          "location": "Tokyo, Japan / New York, USA"
+        },
+        "source_url": "https://www.thaigov.go.th/en/news/168913",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.14",
+          "schedule": "Delivered opening address at Gastech 2026 at BITEC, announcing a rooftop solar support scheme and three-point energy strategy.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://www.nationthailand.com/business/economy/40070998",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08.18",
+          "schedule": "Arrived in Sydney for four-day official visit; programme included courtesy call on Governor of NSW, address at Lowy Institute, and meeting with Canva executives.",
+          "location": "Sydney, Australia"
+        },
+        "source_url": "https://www.nationthailand.com/news/general/40069924",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04.06",
+          "schedule": "Led new cabinet members to take the oath before the King at 1900hrs, followed by a special cabinet meeting at Government House.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://www.thaigov.go.th/en/news/162881",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03.20",
+          "schedule": "Attended ceremony at Bhumjaithai Party headquarters to receive the Royal Command on Appointment of the Prime Minister for his second term.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://www.thaigov.go.th/en/news/162464",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02.13",
+          "schedule": "Registered marriage to Thananon Niramit at his private residence, with officials from Dusit District Office officiating.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://theonlinecitizen.com/2026/02/14/anutin-charnvirakul-registers-marriage-ahead-of-valentine-s-day",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01.30",
+          "schedule": "Led Bhumjaithai Party's first large Bangkok rally at Lumpini Park, delivering a major speech on party policies and mandates.",
+          "location": "Bangkok, Thailand"
+        },
+        "source_url": "https://en.thairath.co.th/news/politic/2911191",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.10.16",
+          "schedule": "Arrived at Wattay International Airport in Vientiane for first official overseas visit; attended welcoming ceremony, bilateral talks, and witnessed signing of five agreements.",
+          "location": "Vientiane, Laos"
+        },
+        "source_url": "https://www.nationthailand.com/news/politics/40056858",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2024",
+          "type": "Award",
+          "name": "Knight Commander of the Most Illustrious Order of Chula Chom Klao",
+          "notes": "Royal decoration in the Honours System of Thailand."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024",
+          "type": "Award",
+          "name": "Honorary Doctorate Degree in Doctor of Public Health",
+          "notes": "From Praboromarajchanok Institute, Ministry of Public Health."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2018",
+          "type": "Award",
+          "name": "Honorary Doctorate Degree in Economics",
+          "notes": "From University of the Thai Chamber of Commerce."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017",
+          "type": "Award",
+          "name": "Honorary Doctorate Degree in Management",
+          "notes": "From Srinakharinwirot University."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017",
+          "type": "Award",
+          "name": "Honorary Doctorate Degree in Public Administration",
+          "notes": "From Western University."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2014",
+          "type": "Award",
+          "name": "Honorary Doctorate Degree in Management",
+          "notes": "From Suan Sunandha Rajabhat University, Bangkok Thailand."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2010",
+          "type": "Award",
+          "name": "Knight Grand Cordon of the Most Exalted Order of the White Elephant",
+          "notes": "Royal decoration in the Honours System of Thailand."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2008",
+          "type": "Award",
+          "name": "Knight Grand Cordon of The Most Noble Order of the Crown of Thailand",
+          "notes": "Royal decoration in the Honours System of Thailand."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2005",
+          "type": "Award",
+          "name": "Honorary Doctorate Degree in Civil Engineer",
+          "notes": "From Ramkhamhaeng University, Bangkok Thailand."
+        },
+        "source_url": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2003",
+          "type": "Award",
+          "name": "Silver Medalist (Seventh Class) of The Most Admirable Order of the Direkgunabhorn",
+          "notes": "Royal decoration in the Honours System of Thailand."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Conservative (royalist-military establishment)",
+        "description": "Anutin is a centre-right conservative politician who positions himself as a defender of the royalist-military order. He is a political pragmatist who has served in multiple coalitions across the political spectrum, but has consistently opposed reform of the lèse-majesté law and aligned with conservative establishment interests.",
+        "evidence": [
+          "Declared that amendments to Criminal Code Section 112 (lèse-majesté law) will never happen or succeed, stating 'Section 112: why change it? When people insult you, you sue and punish them... Rights exist but must not violate others' rights.' (January 2026, https://en.thairath.co.th/news/politic/2911191)",
+          "Refused to form a coalition with any party advocating amendments to Section 112, reaffirming his party's conservative stance after the 2023 election. (https://en.wikipedia.org/wiki/Anutin_Charnvirakul)",
+          "Adopted a new dark blue party logo, which Anutin framed as a display of loyalty to the monarchy: 'No matter how much time has changed, Bhumjaithai has never changed what we believe in and hold as our highest ideology... that is loyalty towards the [royal] institution.' (https://www.iseas.edu.sg/wp-content/uploads/2026/10/TRS28_26_compressed.pdf)",
+          "Academic Napon Jatusripitak notes that BJT 'actively and explicitly position themselves as defenders of the royalist-military order' and that Anutin was granted a royal audience the night before the 2026 election, 'widely seen as affirming his anointing as a conservative successor to Prayut.' (https://www.iseas.edu.sg/wp-content/uploads/2026/10/TRS28_26_compressed.pdf)"
+        ]
+      },
+      "source_url": "https://www.iseas.edu.sg/wp-content/uploads/2026/10/TRS28_26_compressed.pdf",
+      "evidence": "actively and explicitly position themselves as defenders of the royalist-military order"
+    }
+  }
+}

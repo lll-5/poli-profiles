@@ -1,0 +1,2183 @@
+{
+  "slug": "putin",
+  "official_name": "Vladimir Putin",
+  "position": "",
+  "document_count": 130,
+  "source_url_count": 90,
+  "profile_created_at": "2026-11-23 17:28:32",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 216,
+    "items_without_source": 0
+  },
+  "fields": {
+    "name": {
+      "value": "Vladimir Putin",
+      "source_url": "http://archive.premier.gov.ru/eng/premier/biography.html",
+      "evidence": "Prime Minister of the Russian Federation Vladimir Vladimirovich Putin"
+    },
+    "aliases": [
+      {
+        "value": "Vladimir Vladimirovich Putin",
+        "source_url": "http://archive.premier.gov.ru/eng/premier/biography.html",
+        "evidence": "Prime Minister of the Russian Federation Vladimir Vladimirovich Putin"
+      },
+      {
+        "value": "Владимир Владимирович Путин",
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": "name in native language  Владимир Владимирович Путин (Russian)"
+      },
+      {
+        "value": "President Putin",
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": "President Putin Vladimir Vladimirovich Putin"
+      },
+      {
+        "value": "Platov",
+        "source_url": "https://en.wikipedia.org/wiki/Intelligence_career_of_Vladimir_Putin",
+        "evidence": "assigned alias \"Vladimir Platov\""
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.nndb.com/people/693/000022627/",
+      "evidence": "Gender: Male"
+    },
+    "birth_date": {
+      "value": "1952.10.07",
+      "source_url": "http://archive.premier.gov.ru/eng/premier/biography.html",
+      "evidence": "Date of Birth: 7 October 1952"
+    },
+    "native_place": {
+      "value": "Leningrad, Soviet Union",
+      "source_url": "https://www.nndb.com/people/693/000022627/",
+      "evidence": "Birthplace: Leningrad, Soviet Union"
+    },
+    "birth_place": {
+      "value": "Soviet Union, Leningrad, Leningrad",
+      "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+      "evidence": "Born | 7 October 1952 (age 74) Leningrad, Russian SFSR, Soviet Union"
+    },
+    "nationality": {
+      "value": "Russian",
+      "source_url": "https://www.nndb.com/people/693/000022627/",
+      "evidence": "Nationality: Russia"
+    },
+    "ethnicity": {
+      "value": "Russian",
+      "source_url": "https://www.wikidata.org/wiki/Q7747",
+      "evidence": "ethnic group  Russians"
+    },
+    "religion": {
+      "value": "Russian Orthodox",
+      "source_url": "https://www.nndb.com/people/693/000022627/",
+      "evidence": "Religion: Russian Orthodox"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2026.11",
+          "evaluator": "Russian public opinion (VTsIOM)",
+          "stance": "Positive",
+          "evaluation": "77.5% of Russians trusted Putin in early November 2026, the highest trust reading since March, with 71.6% approving of his work."
+        },
+        "source_url": "https://www.intellinews.com/russia-s-putin-wins-back-just-three-of-13-approval-points-lost-since-2025-482735/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "evaluator": "Russian public opinion (Levada Center)",
+          "stance": "Positive",
+          "evaluation": "Levada's October 2026 poll showed 77% approving of Putin and 19% disapproving, recovering from a wartime low of 74% in June-July 2026."
+        },
+        "source_url": "https://www.intellinews.com/russia-s-putin-wins-back-just-three-of-13-approval-points-lost-since-2025-482735/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "evaluator": "Russian public opinion (VTsIOM)",
+          "stance": "Positive",
+          "evaluation": "Trust in Putin slipped to 74.6% in mid-November 2026, with 70.2% approving of his work, still elevated after a post-election rally."
+        },
+        "source_url": "https://www.intellinews.com/russia-s-vtsiom-shows-trust-in-putin-slipping-to-74-6-from-early-november-high-487196/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.03",
+          "evaluator": "US President Joe Biden",
+          "stance": "Negative",
+          "evaluation": "Biden called Putin a 'war criminal' and a 'murderous dictator' following the Russian invasion of Ukraine."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.03",
+          "evaluator": "International Criminal Court",
+          "stance": "Negative",
+          "evaluation": "The ICC issued an arrest warrant for Putin for war crimes related to illegal child abductions during the war in Ukraine."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2016.01",
+          "evaluator": "Alexei Navalny",
+          "stance": "Negative",
+          "evaluation": "Navalny described Putin as the 'Tsar of corruption'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2014.03",
+          "evaluator": "Henry Kissinger",
+          "stance": "Positive",
+          "evaluation": "Kissinger wrote that the West has demonized Putin."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2014.12",
+          "evaluator": "Mikhail Gorbachev",
+          "stance": "Positive",
+          "evaluation": "Gorbachev said Putin saved Russia from the beginning of a collapse and pulled Russia out of chaos at the end of the Yeltsin years."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2006.07",
+          "evaluator": "Carnegie Endowment (Maria Lipman)",
+          "stance": "Negative",
+          "evaluation": "Criticized for increasingly authoritarian policies, undermining separation of powers, independent judiciary, rule of law and press freedom, and using police-state practices against activists."
+        },
+        "source_url": "https://carnegieendowment.org/russia-eurasia/posts/2006/07/putins-sovereign-democracy",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.09",
+          "evaluator": "CSIS (Maria Snegovaya, Michael Kimmage, Jade McGlynn)",
+          "stance": "Negative",
+          "evaluation": "Described Putinism as an ideology of imperial-nationalist statism, anti-Westernism, and Russian exceptionalism, which is being entrenched through propaganda and indoctrination."
+        },
+        "source_url": "https://www.csis.org/analysis/ideology-putinism-it-sustainable",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.12",
+          "evaluator": "Carnegie Endowment (Andrei Kolesnikov)",
+          "stance": "Negative",
+          "evaluation": "Characterized Putin's regime as hybrid totalitarianism imposing nationalist-imperialist ideology, exploiting historical memories, and pursuing demodernization."
+        },
+        "source_url": "https://carnegieendowment.org/russia-eurasia/research/2023/11/blood-and-iron-how-nationalist-imperialism-became-russias-state-ideology",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.12",
+          "evaluator": "Academic (Matthew Blackburn, NUPI/Uppsala)",
+          "stance": "Negative",
+          "evaluation": "Analyzed Putinism as a thin ideology centered on securitization and culturalization, presenting Russia as a 'civilization-state' and justifying the war in Ukraine."
+        },
+        "source_url": "https://www.tandfonline.com/doi/full/10.1080/13569317.2024.2431864",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.03",
+          "evaluator": "US President Joe Biden",
+          "stance": "Negative",
+          "evaluation": "Biden affirmed that he considers Putin 'a killer' and said he told Putin he 'has no soul'."
+        },
+        "source_url": "https://www.osw.waw.pl/en/publikacje/analyses/2021-03-19/russias-reaction-to-president-bidens-assessment-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.02",
+          "evaluator": "US President Joe Biden",
+          "stance": "Negative",
+          "evaluation": "Biden called Putin a 'crazy S.O.B.' at a fundraiser, expressing concern about nuclear conflict."
+        },
+        "source_url": "https://www.nytimes.com/2024/02/22/us/politics/biden-putin-crazy-sob.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2020.11",
+          "evaluator": "Former US President Barack Obama",
+          "stance": "Negative",
+          "evaluation": "Obama described Putin as 'tough, street-smart, unsentimental' and compared him to a Chicago ward boss who views 'patronage, bribery, shakedowns, fraud, and occasional violence as legitimate tools of the trade.'"
+        },
+        "source_url": "https://www.bbc.com/news/world-us-canada-55009571",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.06",
+          "evaluator": "Former German Chancellor Angela Merkel",
+          "stance": "Negative",
+          "evaluation": "Merkel said Putin 'hated' the Western model of democracy and wanted to 'destroy' the European Union, and that 'military deterrence is the only language he understands.'"
+        },
+        "source_url": "https://www.dw.com/en/angela-merkel-opens-up-on-ukraine-putin-and-her-legacy/a-62052345",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2015.04",
+          "evaluator": "Former KGB colleague Yuri Shvets",
+          "stance": "Negative",
+          "evaluation": "Shvets said Putin's KGB career showed him to be 'below average in competence' and that his only desire is to remain in power for life, which threatens Russia's future."
+        },
+        "source_url": "https://euromaidanpress.com/2015/04/29/former-kgb-colleague-putin-isnt-going-to-start-a-nuclear-war-but-may-destroy-russia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.07",
+          "evaluator": "Former KGB colleague Jack Barsky",
+          "stance": "Negative",
+          "evaluation": "Barsky claimed Putin was 'not a top agent' and was relegated to unimportant work in East Germany, though he acknowledged Putin became a 'really good organiser' as a political leader."
+        },
+        "source_url": "https://www.dailystar.co.uk/news/world-news/putin-not-top-agent-relegated-27448257",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2006.03",
+          "evaluator": "Brookings Institution scholars Clifford Gaddy and Igor Danchenko",
+          "stance": "Negative",
+          "evaluation": "Scholars charged that Putin's 1997 economics dissertation contained over 16 pages of verbatim text plagiarized from a US management textbook, calling it 'poorly organized, poorly written, and poorly researched.'"
+        },
+        "source_url": "https://www.rferl.org/a/1067113.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.04",
+          "evaluator": "The Economist",
+          "stance": "Negative",
+          "evaluation": "The Economist described Putin as commanding 'a police state' and menacing his people and neighbours, referring to the poisoning and jailing of opposition leader Alexei Navalny."
+        },
+        "source_url": "https://www.economist.com/leaders/2021/04/23/russias-president-menaces-his-people-and-neighbours",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2013.03",
+          "evaluator": "Former KGB spy chief Oleg Gordievsky",
+          "stance": "Negative",
+          "evaluation": "Gordievsky likened Putin to Mussolini and warned that Russia operates as many spies in Britain as the USSR ever did."
+        },
+        "source_url": "https://www.theguardian.com/world/2013/mar/11/russian-spies-britain-oleg-gordievsky",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2007.12",
+          "evaluator": "Time Magazine",
+          "stance": "Positive",
+          "evaluation": "Time Magazine named Putin 'Person of the Year' for 2007."
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": "is a Russian politician and former intelligence officer"
+      },
+      {
+        "value": "President of Russia",
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": "has served as President of Russia since 2012"
+      },
+      {
+        "value": "Former intelligence officer",
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": "former intelligence officer"
+      },
+      {
+        "value": "Former Prime Minister of Russia",
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": "served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012"
+      },
+      {
+        "value": "Former intelligence officer (KGB)",
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": "worked as a KGB foreign intelligence officer for 16 years"
+      },
+      {
+        "value": "President of the Russian Federation",
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": "President of the Russian Federation"
+      },
+      {
+        "value": "Former Prime Minister of the Russian Federation",
+        "source_url": "https://www.nndb.com/people/693/000022627/",
+        "evidence": "Prime Minister of Russia (8-May-2008 to 7-May-2012)"
+      },
+      {
+        "value": "Former KGB intelligence officer",
+        "source_url": "https://www.nndb.com/people/693/000022627/",
+        "evidence": "KGB Agent (1975-91)"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Russian invasion of Ukraine / Special Military Operation",
+          "time_range": "2022.02.24-Present",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin announced the beginning of the special military operation in Donbass, citing the need to demilitarize and denazify Ukraine."
+        },
+        "source_url": "http://en.putin.kremlin.ru/bio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Annexation of Crimea",
+          "time_range": "2014.03.18",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin signed the agreement admitting Crimea to the Russian Federation after a referendum, calling Crimea an inseparable part of Russia."
+        },
+        "source_url": "http://en.putin.kremlin.ru/bio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Russian military intervention in Syria",
+          "time_range": "2015.09.30",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin ordered Russian intervention to support his ally Bashar al-Assad during the Syrian civil war."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2024 Russian presidential election",
+          "time_range": "2024.03.15-2024.03.17",
+          "role_in_event": "participant",
+          "organization": "Russian Federation",
+          "notes": "Putin was re-elected with 87.28% of the vote amid reports of fraud."
+        },
+        "source_url": "http://en.putin.kremlin.ru/bio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2020 Russian constitutional referendum",
+          "time_range": "2020.06.25-2020.07.01",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin initiated amendments to the Constitution, which were approved by the majority of Russians."
+        },
+        "source_url": "http://en.putin.kremlin.ru/bio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Sochi Winter Olympics 2014",
+          "time_range": "2014.02.07",
+          "role_in_event": "participant",
+          "organization": "Russian Federation",
+          "notes": "Putin declared the Sochi Winter Olympic Games open."
+        },
+        "source_url": "http://en.putin.kremlin.ru/bio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Munich Speech",
+          "time_range": "2007.02.10",
+          "role_in_event": "participant",
+          "organization": "Russian Federation",
+          "notes": "Putin criticized the United States' monopolistic dominance in global relations and its 'almost uncontained hyper use of force'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Second Chechen War",
+          "time_range": "1999.08-2009.04",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin led Russia in a conflict against Chechen separatists, re-establishing federal control over the region."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Annexation of Crimea",
+          "time_range": "2014.03",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin initiated the annexation of Crimea from Ukraine, citing historical unity and protection of Russian-speaking people."
+        },
+        "source_url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2014-03-27/putin-doctrine-formation-a-conceptual-framework-russian",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Launch of the Special Military Operation in Ukraine",
+          "time_range": "2022.02",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin ordered the full-scale invasion of Ukraine, justifying it as de-Nazification and de-militarization."
+        },
+        "source_url": "https://www.tandfonline.com/doi/full/10.1080/13569317.2024.2431864",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2020 Russian constitutional amendments",
+          "time_range": "2020.07",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin signed amendments that zeroed his previous presidential terms, allowing him to run again in 2024 and 2030."
+        },
+        "source_url": "https://blog-iacl-aidc.org/new-blog-1/2021/04/01-constitutional-amendments-in-russia-content",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Signing of the new Foreign Policy Concept",
+          "time_range": "2023.03.31",
+          "role_in_event": "signatory",
+          "organization": "Russian Federation",
+          "notes": "Putin signed the 2023 Foreign Policy Concept, positioning Russia as an anti-colonial force and prioritizing ties with China, India, and the Islamic world."
+        },
+        "source_url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2023-04-07/anti-colonial-alliance-global-south-new-foreign-policy-concept",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Russian invasion of Ukraine",
+          "time_range": "2022.02-Present",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin ordered the invasion of Ukraine in February 2022, which has been widely condemned internationally."
+        },
+        "source_url": "https://www.dailystar.co.uk/news/world-news/putin-not-top-agent-relegated-27448257",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Annexation of Crimea",
+          "time_range": "2014.03",
+          "role_in_event": "initiator",
+          "organization": "Russian Federation",
+          "notes": "Putin oversaw the annexation of Crimea from Ukraine in March 2014, leading to international sanctions."
+        },
+        "source_url": "https://www.osw.waw.pl/en/publikacje/analyses/2021-03-19/russias-reaction-to-president-bidens-assessment-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Poisoning and jailing of Alexei Navalny",
+          "time_range": "2020.08-2021.04",
+          "role_in_event": "participant",
+          "organization": "Russian government",
+          "notes": "The Economist reported that Navalny was poisoned and then jailed on 'bogus charges' and his organization branded 'extremist', with Putin seeking to change the subject."
+        },
+        "source_url": "https://www.economist.com/leaders/2021/04/23/russias-president-menaces-his-people-and-neighbours",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "G8 Summit in St. Petersburg",
+          "time_range": "2006.07",
+          "role_in_event": "host",
+          "organization": "Russian Federation",
+          "notes": "Putin selected higher education as an agenda item for the G8 Summit, which drew attention to his own dissertation plagiarism controversy."
+        },
+        "source_url": "https://www.rferl.org/a/1067113.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Fall of the Berlin Wall",
+          "time_range": "1989.11",
+          "role_in_event": "bystander",
+          "organization": "KGB",
+          "notes": "Putin was a KGB agent in East Germany at the time and witnessed the fall of the Berlin Wall, which former colleague Jack Barsky suggested shaped his desire to make Russia great again."
+        },
+        "source_url": "https://www.dailystar.co.uk/news/world-news/putin-not-top-agent-relegated-27448257",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "ex-spouse",
+          "full_name": "Lyudmila Putina (née Shkrebneva)",
+          "notes": "Married 28 July 1983, divorced finalized 1 April 2014."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "daughter",
+          "full_name": "Maria Putina (Vorontsova)",
+          "notes": "Born 28 April 1985 in Leningrad."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "daughter",
+          "full_name": "Katerina Putina (Tikhonova)",
+          "notes": "Born 31 August 1986 in Dresden, East Germany."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Vladimir Spiridonovich Putin",
+          "notes": "Born 1911, died 1999. Served in the Soviet Navy and NKVD destruction battalion."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Maria Ivanovna Putina (née Shelomova)",
+          "notes": "Born 1911, died 1998. Factory worker."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "unmarried partner",
+          "full_name": "Alina Kabaeva",
+          "notes": "Reported relationship since around 2000; alleged to have children with Putin, reports not officially confirmed."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Anatoly Sobchak",
+          "notes": "Putin's former professor and later mayor of Leningrad; influential in Putin's political career."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Dmitry Medvedev",
+          "notes": "Succeeded Putin as president (2008-2012) and served as prime minister under Putin."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "friend",
+          "full_name": "Sergei Roldugin",
+          "notes": "Putin's best friend, a musician who allegedly holds assets for Putin."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "friend",
+          "full_name": "Silvio Berlusconi",
+          "notes": "Former Italian prime minister; Putin described him as a 'true friend'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Anatoly Sobchak",
+          "notes": "Putin worked under Sobchak as deputy mayor of Saint Petersburg; Sobchak was his political mentor."
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/66181",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Xi Jinping",
+          "notes": "Xi Jinping described Putin as his 'best and closest friend' and awarded him the Order of Friendship."
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/57701",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "subordinate",
+          "full_name": "Dmitry Medvedev",
+          "notes": "Medvedev served as President while Putin was Prime Minister (2008-2012), and later as Prime Minister under Putin."
+        },
+        "source_url": "https://www.themoscowtimes.com/archive/putin-quits-united-russia-and-urges-medvedev-to-take-control",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Narendra Modi",
+          "notes": "Held talks with Modi ahead of the BRICS summit in New Delhi to strengthen ties."
+        },
+        "source_url": "https://apnews.com/article/india-russia-putin-modi-brics-summit-delhi-f7735ac233c7e8db8ac021c53a3eef8a",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Vladimir Spiridonovich Putin",
+          "notes": "Father, 1911-1999, participant in WWII, worked at a factory."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Maria Ivanovna Putina (Shelomova)",
+          "notes": "Mother, 1911-1998, survived the siege of Leningrad, worked as a cleaner."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "grandfather",
+          "full_name": "Spiridon Ivanovich Putin",
+          "notes": "Paternal grandfather, 1879-1965, a professional cook who served in elite Soviet establishments."
+        },
+        "source_url": "https://baza.vgd.ru/PUTIN/putin1.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "grandmother",
+          "full_name": "Olga Ivanovna Chursanova",
+          "notes": "Paternal grandmother, born 1886."
+        },
+        "source_url": "https://baza.vgd.ru/PUTIN/putin1.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ex-spouse",
+          "full_name": "Lyudmila Aleksandrovna Putina (Shkrebneva)",
+          "notes": "Married 1983-2013, divorced."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "daughter",
+          "full_name": "Mariya Vladimirovna Putina",
+          "notes": "Daughter, born 1985."
+        },
+        "source_url": "https://baza.vgd.ru/PUTIN/putin1.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "daughter",
+          "full_name": "Yekaterina Vladimirovna Putina",
+          "notes": "Daughter, born 1986."
+        },
+        "source_url": "https://baza.vgd.ru/PUTIN/putin1.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Anatoly Sobchak",
+          "notes": "Mayor of Leningrad/St. Petersburg; Putin served as his deputy and remained loyal to him."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2016/07/Download-remarks.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "advisor",
+          "full_name": "Vladimir Litvinenko",
+          "notes": "Director of the St. Petersburg Mining Institute, served as Putin's dissertation advisor and later as an informal advisor on mineral resource policies."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2016/07/Download-remarks.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Sergei Lavrov",
+          "notes": "Russian Foreign Minister, awarded the Order of St. Andrew by Putin in 2025."
+        },
+        "source_url": "https://iz.ru/en/node/1890800",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Alexei Navalny",
+          "notes": "Opposition leader who was poisoned and jailed; Putin fears him as Russia's most effective opposition leader."
+        },
+        "source_url": "https://www.economist.com/leaders/2021/04/23/russias-president-menaces-his-people-and-neighbours",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "colleague",
+          "full_name": "Yuri Shvets",
+          "notes": "Former KGB classmate at the Andropov Institute who became a critic of Putin."
+        },
+        "source_url": "https://euromaidanpress.com/2015/04/29/former-kgb-colleague-putin-isnt-going-to-start-a-nuclear-war-but-may-destroy-russia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "colleague",
+          "full_name": "Jack Barsky",
+          "notes": "Former KGB colleague who claimed Putin was not a top agent."
+        },
+        "source_url": "https://www.dailystar.co.uk/news/world-news/putin-not-top-agent-relegated-27448257",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Ukraine and Russia-Ukraine unity",
+          "viewpoint": "Putin stated that Russians and Ukrainians are 'practically one people' and that Ukraine's formation as a state hostile to Moscow was 'comparable in its consequences to the use of weapons of mass destruction against us'.",
+          "time": "2021.07"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "US foreign policy and international order",
+          "viewpoint": "In his Munich Speech, Putin criticized the United States for its 'almost uncontained hyper use of force in international relations' and its monopolistic dominance.",
+          "time": "2007.02"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Syria and foreign intervention",
+          "viewpoint": "Putin urged caution against US intervention in Syria, criticizing American exceptionalism, and opposed foreign intervention in the Syrian civil war.",
+          "time": "2013.09"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "NATO expansion",
+          "viewpoint": "Putin has repeatedly stated that the West lied about NATO non-expansion eastward and that NATO expansion provoked the current situation in Ukraine.",
+          "time": "2026.05"
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/79718",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Nuclear weapons",
+          "viewpoint": "Putin stated that Russia would not launch first in a nuclear conflict but that 'an aggressor should know that vengeance is inevitable, that he will be annihilated'.",
+          "time": "2018.10"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Family and demographics",
+          "viewpoint": "Putin urged Russian women to have 'seven, eight, or even more children' and said 'large families must become the norm'.",
+          "time": "2023.11"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Artificial intelligence",
+          "viewpoint": "Putin said 'Artificial intelligence is the future... Whoever becomes the leader in this sphere will become the ruler of the world'.",
+          "time": "2017.09"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Russian-Ukrainian unity",
+          "viewpoint": "Russians and Ukrainians are 'one people' and a 'single whole'; Ukraine's independence is a product of Soviet-era territorial gifts and Russia was 'robbed'.",
+          "time": "2021.07"
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/66181",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Eurasian integration",
+          "viewpoint": "Proposed a Eurasian Union as a supranational association capable of becoming one pole of the contemporary world, linking Europe and the Asia-Pacific.",
+          "time": "2011.10"
+        },
+        "source_url": "https://discovery.ucl.ac.uk/id/eprint/10064543/1/Duncan_PutinEurasch.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Traditional values and conservatism",
+          "viewpoint": "Russia must defend traditional spiritual and moral values against Western liberalism, which is 'rejecting its roots' and denying moral principles.",
+          "time": "2013.09"
+        },
+        "source_url": "https://www.osw.waw.pl/sites/default/files/pw_48_potemkin_conservatism_net.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "World War II memory",
+          "viewpoint": "The Soviet Union made the main and crucial contribution to defeating Nazism; Western attempts to equate the USSR with Nazi Germany are 'mean' and dangerous historical revisionism.",
+          "time": "2020.06"
+        },
+        "source_url": "https://nationalinterest.org/feature/vladimir-putin-real-lessons-75th-anniversary-world-war-ii-162982",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Ceasefire with Ukraine",
+          "viewpoint": "After Ukrainian strikes on the Crimean Bridge, Russia will not negotiate a ceasefire; Russia's response will be 'far more painful'.",
+          "time": "2026.11"
+        },
+        "source_url": "https://meduza.io/en/news/2026/11/19/putin-russia-refuses-to-negotiate-ceasefire-with-ukraine-after-strikes-on-crimean-bridge",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Collapse of the Soviet Union",
+          "viewpoint": "Putin told Angela Merkel that the collapse of the Soviet Union was 'the worst event of the 20th century.'",
+          "time": "2007"
+        },
+        "source_url": "https://www.dw.com/en/angela-merkel-opens-up-on-ukraine-putin-and-her-legacy/a-62052345",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Western democracy and the EU",
+          "viewpoint": "According to Angela Merkel, Putin 'hated' the Western model of democracy and wanted to 'destroy' the European Union.",
+          "time": "2022.06"
+        },
+        "source_url": "https://www.dw.com/en/angela-merkel-opens-up-on-ukraine-putin-and-her-legacy/a-62052345",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "US political culture",
+          "viewpoint": "Putin argued that the political culture of the American 'political establishment' carried criminal elements, citing the genocide of indigenous peoples and the US use of nuclear weapons against Japan.",
+          "time": "2021.03"
+        },
+        "source_url": "https://www.osw.waw.pl/en/publikacje/analyses/2021-03-19/russias-reaction-to-president-bidens-assessment-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Natural resources and state control",
+          "viewpoint": "In his dissertation, Putin argued that mineral resources should always remain at the ultimate disposal of the state, with heavy regulation and control, regardless of ownership.",
+          "time": "1996"
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2016/07/Download-remarks.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Strategic planning",
+          "viewpoint": "Putin defined strategic planning as 'planning for the future under conditions of change, especially rapid change caused by circumstances beyond one's own control.'",
+          "time": "1996"
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2016/07/Download-remarks.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Russia's great power status",
+          "viewpoint": "Putin intended to 'restore Russia's great power status' and called to 'double GDP in 10 years.'",
+          "time": "1999"
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2016/07/Download-remarks.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Terrorism and extremism",
+          "viewpoint": "Putin said the world community should not allow itself to be drawn into a conflict of faiths that terrorists are deliberately stoking, and called poverty and social despair a ready soil for fanaticism.",
+          "time": "2001.12"
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/26920",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Russian national identity",
+          "viewpoint": "Putin stated 'I am Russian, I am proud to be a representative of the Russian people' in a 2018 interview.",
+          "time": "2018"
+        },
+        "source_url": "https://ekspertnoe-pravovoe-reshenie.ru/vladimir-putin-biografiya-naczionalnaya-prinadlezhnost-kontakty.html",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "2012.05.07-Present",
+          "organization_name": "Russian Federation",
+          "position_title": "President of Russia",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Incumbent; assumed office 7 May 2012."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.05.08-2012.05.07",
+          "organization_name": "Russian Federation",
+          "position_title": "Prime Minister of Russia",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Served under President Dmitry Medvedev."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2000.05.07-2008.05.07",
+          "organization_name": "Russian Federation",
+          "position_title": "President of Russia",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First and second presidential terms."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1999.08.09-2000.05.07",
+          "organization_name": "Russian Federation",
+          "position_title": "Prime Minister of Russia",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Acting president from 31 December 1999 to 7 May 2000 while serving as prime minister."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1999.03.09-1999.08.09",
+          "organization_name": "Security Council of Russia",
+          "position_title": "Secretary of the Security Council",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Served concurrently with FSB directorship."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.07.25-1999.03.29",
+          "organization_name": "Federal Security Service (FSB)",
+          "position_title": "Director",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Appointed director of the FSB in July 1998."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1997.03.26-1998.05.24",
+          "organization_name": "Presidential Administration of Russia",
+          "position_title": "Deputy Chief of the Presidential Administration – Head of the Main Supervisory Department",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Served under President Boris Yeltsin."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1996.08-1997.03",
+          "organization_name": "Presidential Property Management Department",
+          "position_title": "Deputy Chief",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Moved to Moscow in 1996 after Sobchak's electoral defeat."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1994.06-1996.06",
+          "organization_name": "St Petersburg City Government",
+          "position_title": "First Deputy Chairman",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Concurrently held position with chairmanship of Committee for External Relations."
+        },
+        "source_url": "http://en.putin.kremlin.ru/bio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1991.06-1996.06",
+          "organization_name": "St Petersburg City Hall",
+          "position_title": "Chairman of the Committee for External Relations",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Oversaw international ties, foreign investment, and business registration."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1990.05-1991.06",
+          "organization_name": "Leningrad City Council / Leningrad State University",
+          "position_title": "Adviser to the Chairman / Assistant Rector for International Affairs",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Adviser to Anatoly Sobchak and assistant rector at Leningrad State University."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1985.09-1990.02",
+          "organization_name": "KGB (Dresden, East Germany)",
+          "position_title": "KGB Officer, Senior Assistant to the Head of Department",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Served in Dresden under cover as a translator; promoted to lieutenant colonel."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1975.08-1985.09",
+          "organization_name": "KGB (Leningrad and Moscow)",
+          "position_title": "KGB Officer",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Joined KGB in 1975; served in Leningrad and trained at Red Banner Institute in Moscow."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1999.08-1999.12",
+          "organization_name": "Government of the Russian Federation",
+          "position_title": "Prime Minister of Russia",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Acting Prime Minister from August 1999, appointed Prime Minister in August 1999."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2000.01-2008.05",
+          "organization_name": "Russian Federation",
+          "position_title": "President of Russia",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "First two presidential terms."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.04-2012.05",
+          "organization_name": "United Russia Party",
+          "position_title": "Party Chairman",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Agreed to lead United Russia without formally joining the party."
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/44138",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.05-2012.05",
+          "organization_name": "Government of the Russian Federation",
+          "position_title": "Prime Minister of Russia",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Served as Prime Minister during Medvedev's presidency."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2012.05-Present",
+          "organization_name": "Russian Federation",
+          "position_title": "President of Russia",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Third and fourth presidential terms; term limits zeroed by 2020 constitutional amendments."
+        },
+        "source_url": "https://blog-iacl-aidc.org/new-blog-1/2021/04/01-constitutional-amendments-in-russia-content",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2012.05-Present",
+          "organization_name": "Government of the Russian Federation",
+          "position_title": "President of the Russian Federation",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Current president since 2012."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.05-2012.05",
+          "organization_name": "Government of the Russian Federation",
+          "position_title": "Prime Minister of the Russian Federation",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Served as Prime Minister during Medvedev's presidency."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2000.05-2008.05",
+          "organization_name": "Government of the Russian Federation",
+          "position_title": "President of the Russian Federation",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First presidential term."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1999.12-2000.05",
+          "organization_name": "Government of the Russian Federation",
+          "position_title": "Acting President of the Russian Federation",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Acting president after Yeltsin's resignation."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1999.08-1999.12",
+          "organization_name": "Government of the Russian Federation",
+          "position_title": "Prime Minister of the Russian Federation",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Appointed Prime Minister by Yeltsin."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.07-1999.08",
+          "organization_name": "Federal Security Service of the Russian Federation (FSB)",
+          "position_title": "Director",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Director of the FSB."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.03-1998.07",
+          "organization_name": "Presidential Administration",
+          "position_title": "First Deputy Chief for Regions",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "First Deputy Chief for Regions of the Presidential Staff."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1997.03-1998.03",
+          "organization_name": "Presidential Administration",
+          "position_title": "Chief of the Main Control Directorate",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Chief of the Main Control Directorate, Presidential Property Management Department."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1997.03-1998.03",
+          "organization_name": "Presidential Administration",
+          "position_title": "Deputy Chief of Staff",
+          "concurrent": "Yes",
+          "organization_type": "State",
+          "notes": "Deputy Chief of Staff of the Presidential Staff."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1996.06-1997.03",
+          "organization_name": "Presidential Administration",
+          "position_title": "Deputy Chief of Presidential Property Management Department",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Deputy Chief of the Presidential Property Management Department."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1991.06-1996.06",
+          "organization_name": "City of Saint Petersburg",
+          "position_title": "Head of Mayor's Office, Committee for External Relations",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Deputy to Mayor Anatoly Sobchak, oversaw foreign economic relations."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1990.06-1991.06",
+          "organization_name": "Leningrad State University",
+          "position_title": "Assistant to the Rector in charge of international relations",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Advisor on international relations at Leningrad State University."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1985.10-1990.01",
+          "organization_name": "Committee for State Security (KGB)",
+          "position_title": "Intelligence Officer",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Stationed in Dresden, German Democratic Republic."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1975.07-1985.10",
+          "organization_name": "Committee for State Security (KGB)",
+          "position_title": "Intelligence Officer",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "First Chief Directorate, Leningrad."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1996.06-1996.12",
+          "organization_name": "Unemployed",
+          "position_title": "Unemployed",
+          "concurrent": "No",
+          "organization_type": "Unemployed",
+          "notes": "Brief period of unemployment after Sobchak's electoral defeat before moving to Moscow."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2016/07/Download-remarks.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2011.06-Present",
+          "organization_name": "People's Front for Russia",
+          "position_title": "Founder and Leader",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Founder and leader of the People's Front for Russia."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.05-2012.05",
+          "organization_name": "United Russia Political Party",
+          "position_title": "Chairman",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Chairman of United Russia party."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1999.01-2001.01",
+          "organization_name": "Unity Party",
+          "position_title": "Member",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Member of the Unity Party."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1995.01-1997.01",
+          "organization_name": "Our Home Is Russia Political Party",
+          "position_title": "Member",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Member of the Saint Petersburg branch."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1975.01-1991.08",
+          "organization_name": "Communist Party of the Soviet Union",
+          "position_title": "Member",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Member of the CPSU."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1997.06",
+          "organization_name": "Saint Petersburg Mining University",
+          "education_level": "Doctorate",
+          "enrollment_status": "Part-time",
+          "major_or_field": "Economics",
+          "concurrent": "Yes",
+          "notes": "Received Candidate of Economic Sciences degree for a thesis on energy dependencies and foreign policy."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984.09-1985.06",
+          "organization_name": "Yuri Andropov Red Banner Institute (KGB)",
+          "education_level": "Certificate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Foreign Intelligence",
+          "concurrent": "No",
+          "notes": "One-year training course for foreign intelligence; assigned alias 'Vladimir Platov'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1970.09-1975.06",
+          "organization_name": "Leningrad State University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Law",
+          "concurrent": "No",
+          "notes": "Graduated from the Law Department in 1975; thesis on 'The Most Favored Nation Trading Principle in International Law'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1968.09-1970.06",
+          "organization_name": "High School No. 281 (Leningrad)",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Chemistry-focused magnet school with German language immersion",
+          "concurrent": "No",
+          "notes": "Completed studies in 1970."
+        },
+        "source_url": "http://en.putin.kremlin.ru/bio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1960.09-1968.06",
+          "organization_name": "Primary School No. 193 (Leningrad)",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Attended from first to eighth grade."
+        },
+        "source_url": "http://en.putin.kremlin.ru/bio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1970.09-1975.06",
+          "organization_name": "Leningrad State University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Law",
+          "concurrent": "No",
+          "notes": "Graduated from the Law Faculty."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1970.09-1975.06",
+          "organization_name": "Leningrad State University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Law / International Law",
+          "concurrent": "No",
+          "notes": "Graduated from the Law Department in 1975 with a Doctor of Jurisprudence (equivalent to a bachelor's degree in the Russian system)."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1975.09-1976.06",
+          "organization_name": "401st KGB School, Okhta",
+          "education_level": "Certificate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Counter-intelligence",
+          "concurrent": "No",
+          "notes": "KGB counter-intelligence training."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984.09-1985.06",
+          "organization_name": "Andropov Red Banner Institute",
+          "education_level": "Certificate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Foreign Intelligence",
+          "concurrent": "No",
+          "notes": "KGB foreign intelligence training."
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1996.01-1997.06",
+          "organization_name": "St. Petersburg Mining Institute",
+          "education_level": "Doctorate",
+          "enrollment_status": "Part-time",
+          "major_or_field": "Economics",
+          "concurrent": "Yes",
+          "notes": "Received candidate of economic sciences degree (kandidat ekonomicheskikh nauk) in 1997; dissertation titled 'Strategic Planning of the Reproduction of the Mineral Resource Base of a Region under Conditions of the Formation of Market Relations.' The dissertation was later found to contain extensive plagiarism."
+        },
+        "source_url": "https://www.rferl.org/a/1067113.html",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended APEC Summit in Shenzhen, China; held bilateral meetings with Xi Jinping and Donald Trump, and participated in a trilateral Russia-China-US meeting.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "http://www.en.kremlin.ru/events/president/trips/81307",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Co-chaired the third Russia-Africa Summit in Moscow with African Union chair Evariste Ndayishimiye; adopted a joint declaration and AI cooperation declaration.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "https://rt-english.com/africa/648133-russia-africa-summit-key-takeaways/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Attended the 18th BRICS Summit in New Delhi; met with Indian Prime Minister Narendra Modi and visited the INNOPROM India exhibition.",
+          "location": "New Delhi, India"
+        },
+        "source_url": "https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-president-of-the-russian-federation-on-the-sidelines-of-brics-summit/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Attended the 25th SCO Summit in Bishkek, Kyrgyzstan; held nine bilateral meetings including with Xi Jinping, Narendra Modi, and Masoud Pezeshkian.",
+          "location": "Bishkek, Kyrgyzstan"
+        },
+        "source_url": "https://tass.com/politics/2179145",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Delivered a major speech at the plenary session of the 11th Eastern Economic Forum in Vladivostok.",
+          "location": "Vladivostok, Russia"
+        },
+        "source_url": "https://tass.com/politics/2179145",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Attended the Victory Day military parade on Red Square and delivered a speech; answered media questions about the ceasefire and Ukraine.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/79708",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Held a press conference on Victory Day, discussing the imminent end of the special military operation and readiness to meet Zelensky under conditions.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "https://rg.ru/2026/05/09/press-konferenciia-putina-v-den-pobedy-o-skorom-zavershenii-svo-i-ne-tolko.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Refused to negotiate a ceasefire with Ukraine after strikes on the Crimean Bridge, speaking after a trilateral meeting with Trump and Xi Jinping.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "https://meduza.io/en/news/2026/11/19/putin-russia-refuses-to-negotiate-ceasefire-with-ukraine-after-strikes-on-crimean-bridge",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Held talks with Indian Prime Minister Narendra Modi ahead of the BRICS summit in New Delhi.",
+          "location": "New Delhi, India"
+        },
+        "source_url": "https://apnews.com/article/india-russia-putin-modi-brics-summit-delhi-f7735ac233c7e8db8ac021c53a3eef8a",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Continued to serve as President of the Russian Federation, overseeing ongoing domestic and international affairs.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "https://whoswho.com/ru/vladimir-putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05",
+          "activity": "Presented the highest state awards to 26 outstanding Russians at the Kremlin, including Foreign Minister Sergei Lavrov who received the Order of St. Andrew.",
+          "location": "Moscow, Kremlin, Russia"
+        },
+        "source_url": "https://iz.ru/en/node/1890800",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.12",
+          "activity": "Presented state decorations at the Kremlin's St Catherine Hall on Constitution Day.",
+          "location": "Moscow, Kremlin, Russia"
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/75836",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.06",
+          "activity": "Received the Order of Kim Il Sung from North Korea.",
+          "location": "Pyongyang, North Korea"
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.09",
+          "activity": "Visited the village of Turginovo in the Tver Region, where his ancestors lived, and inspected a new monument to peasants of the Tver province.",
+          "location": "Turginovo, Tver Region, Russia"
+        },
+        "source_url": "https://tass.com/russia/1668869",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Met with US President Donald Trump and participated in a trilateral meeting with Trump and Xi Jinping at the APEC Summit.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "http://www.en.kremlin.ru/events/president/trips/81307",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.18",
+          "schedule": "Addressed the APEC CEO Summit; held Russian-Chinese talks with Xi Jinping; visited MSU-BIT joint university; met with President of Vietnam To Lam, President of Indonesia Prabowo Subianto, and Prime Minister of Thailand Anutin Charnvirakul.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "http://www.en.kremlin.ru/events/president/trips/81307",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.28",
+          "schedule": "Opened the Russia-Africa Economic and Humanitarian Forum at Gostiny Dvor with African Union chair Evariste Ndayishimiye.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "https://brics24.news/russia-africa-summit-moscow-2026-declaration-ai-action-plan/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.11",
+          "schedule": "Met with Indian Prime Minister Narendra Modi on the sidelines of the BRICS Summit; visited INNOPROM India exhibition.",
+          "location": "New Delhi, India"
+        },
+        "source_url": "https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-president-of-the-russian-federation-on-the-sidelines-of-brics-summit/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.03",
+          "schedule": "Delivered a major speech at the plenary session of the Eastern Economic Forum; held a business breakfast with Indonesian President Prabowo Subianto.",
+          "location": "Vladivostok, Russia"
+        },
+        "source_url": "https://tass.com/politics/2179145",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.01",
+          "schedule": "Met with Iranian President Masoud Pezeshkian and Turkish President Recep Tayyip Erdogan at the SCO Summit.",
+          "location": "Bishkek, Kyrgyzstan"
+        },
+        "source_url": "https://tass.com/politics/2179145",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08.31",
+          "schedule": "Attended the SCO Summit opening; met with Chinese President Xi Jinping, Indian PM Narendra Modi, and Kazakh President Kassym-Jomart Tokayev.",
+          "location": "Bishkek, Kyrgyzstan"
+        },
+        "source_url": "https://tass.com/politics/2179145",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05.09",
+          "schedule": "Attended the Victory Parade on Red Square and delivered a speech marking the 81st anniversary of Victory in the Great Patriotic War.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/79708",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05.09",
+          "schedule": "Participated in the Victory Day Parade and held a press conference with Kremlin pool journalists.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "https://rg.ru/2026/05/09/press-konferenciia-putina-v-den-pobedy-o-skorom-zavershenii-svo-i-ne-tolko.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Spoke to journalists after a trilateral meeting with U.S. President Donald Trump and Chinese leader Xi Jinping.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "https://meduza.io/en/news/2026/11/19/putin-russia-refuses-to-negotiate-ceasefire-with-ukraine-after-strikes-on-crimean-bridge",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05.22",
+          "schedule": "Presented the highest state awards to 26 outstanding Russians in the Catherine Hall of the Kremlin.",
+          "location": "Moscow, Kremlin, Russia"
+        },
+        "source_url": "https://iz.ru/en/node/1890800",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.12.12",
+          "schedule": "Presented state decorations at the Kremlin's St Catherine Hall on Constitution Day.",
+          "location": "Moscow, Kremlin, Russia"
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/75836",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.09.01",
+          "schedule": "Visited the community of Turginovo in the Tver Region where his family comes from, after attending the Senezh management workshop.",
+          "location": "Turginovo, Tver Region, Russia"
+        },
+        "source_url": "https://tass.com/russia/1668869",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2024.06",
+          "type": "Award",
+          "name": "Order of Kim Il Sung",
+          "notes": "Awarded by North Korea."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.05",
+          "type": "Award",
+          "name": "Order of Nazarbayev",
+          "notes": "Awarded by Kazakhstan."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2018.06",
+          "type": "Award",
+          "name": "Friendship Medal",
+          "notes": "Awarded by Vietnam."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2014.07",
+          "type": "Award",
+          "name": "Order of José Martí",
+          "notes": "Awarded by Cuba."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2013.10",
+          "type": "Award",
+          "name": "Grand Cross of the Order of Saint-Charles",
+          "notes": "Awarded by Monaco."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2013.02",
+          "type": "Award",
+          "name": "Order of the Republic of Serbia",
+          "notes": "Awarded by Serbia."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2011.11",
+          "type": "Award",
+          "name": "Confucius Peace Prize",
+          "notes": "Awarded in 2011."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2007",
+          "type": "Award",
+          "name": "Time Person of the Year",
+          "notes": "Named Time Person of the Year 2007."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2007",
+          "type": "Award",
+          "name": "King Abdulaziz Medal",
+          "notes": "Awarded by Saudi Arabia."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2006.09",
+          "type": "Award",
+          "name": "Grand Cross of the Legion of Honour",
+          "notes": "Conferred by French President Jacques Chirac."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2001",
+          "type": "Award",
+          "name": "Order of Hồ Chí Minh",
+          "notes": "Awarded by Vietnam."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q7747",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2000",
+          "type": "Work",
+          "name": "First Person: An Astonishingly Frank Self-Portrait by Russia's President",
+          "notes": "Autobiographical book co-authored with Nataliya Gevorkyan, Natalya Timakova, and Andrei Kolesnikov."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2004",
+          "type": "Work",
+          "name": "Judo: History, Theory, Practice",
+          "notes": "Co-authored book on judo."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2013.09",
+          "type": "Publication",
+          "name": "A Plea for Caution From Russia",
+          "notes": "Op-ed published in The New York Times urging caution against US intervention in Syria."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2020.06",
+          "type": "Publication",
+          "name": "The Real Lessons of the 75th Anniversary of World War II",
+          "notes": "Essay published in The National Interest criticizing Western historical view of the Molotov-Ribbentrop Pact."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.07",
+          "type": "Publication",
+          "name": "On the Historical Unity of Russians and Ukrainians",
+          "notes": "Article revisiting themes of Russian-Ukrainian unity; made mandatory reading for military-political training."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2001.03",
+          "type": "Award",
+          "name": "Order of Ho Chi Minh",
+          "notes": "Vietnam's second-highest distinction."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2006.09",
+          "type": "Award",
+          "name": "Légion d'honneur, Grand-Croix",
+          "notes": "Highest French decoration, awarded by President Chirac."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2007.12",
+          "type": "Award",
+          "name": "Time Person of the Year",
+          "notes": "Named Time magazine's Person of the Year 2007."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2011.11",
+          "type": "Award",
+          "name": "Confucius Peace Prize",
+          "notes": "Awarded by China International Peace Research Centre."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2018.06",
+          "type": "Award",
+          "name": "Order of Friendship of the People's Republic of China",
+          "notes": "First foreign leader to receive China's highest state decoration."
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/57701",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.04",
+          "type": "Award",
+          "name": "Honorary Doctorate from Tsinghua University",
+          "notes": "Received honorary doctorate at Tsinghua University in Beijing."
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/60380",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2020.01",
+          "type": "Award",
+          "name": "Ig Nobel Prize in Medical Information",
+          "notes": "Satirical award shared with several world leaders for COVID-19 pandemic response."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Vladimir_Putin",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.06",
+          "type": "Award",
+          "name": "Order of Kim Il Sung",
+          "notes": "Highest state award of North Korea, received from Kim Jong Un."
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.07",
+          "type": "Award",
+          "name": "Order of the Holy Prince Alexander Nevsky (ROC)",
+          "notes": "Awarded by the Russian Orthodox Church in connection with the return of the icon of the Holy Trinity."
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.01",
+          "type": "Award",
+          "name": "Order of the Republic of Srpska on a chain",
+          "notes": "Awarded by Republika Srpska, Bosnia and Herzegovina."
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.10",
+          "type": "Award",
+          "name": "Order 'Oliy Darajali Dustlik'",
+          "notes": "Awarded by Uzbekistan on his 70th birthday."
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.04",
+          "type": "Award",
+          "name": "Order of Agostinho Neto",
+          "notes": "Awarded by Angola."
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2018.06",
+          "type": "Award",
+          "name": "Order of Friendship (China)",
+          "notes": "Awarded by China in recognition of friendship between the peoples."
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2007.12",
+          "type": "Award",
+          "name": "Person of the Year (Time Magazine)",
+          "notes": "Named Person of the Year by Time Magazine."
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2006.09",
+          "type": "Award",
+          "name": "Grand-Croix de la Légion d'honneur",
+          "notes": "Awarded by France."
+        },
+        "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4_%D0%B8_%D0%BF%D0%BE%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85_%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2001.12",
+          "type": "Award",
+          "name": "Honorary Doctorate in Economics, Athens University",
+          "notes": "Awarded an honorary doctorate in economics at Athens University; later revoked in 2022."
+        },
+        "source_url": "http://en.kremlin.ru/events/president/news/26920",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1997",
+          "type": "Work",
+          "name": "Dissertation: 'Strategic Planning of the Reproduction of the Mineral Resource Base of a Region under Conditions of the Formation of Market Relations'",
+          "notes": "Candidate of Economic Sciences dissertation, later found to contain extensive plagiarism from a US management textbook."
+        },
+        "source_url": "https://www.rferl.org/a/1067113.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1999",
+          "type": "Publication",
+          "name": "Article: 'Mineral Resources in the Development Strategy of the Russian Economy'",
+          "notes": "Published in Zapiski Gornogo Instituta (Transactions of the Mining Institute)."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2016/07/Download-remarks.pdf",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Nationalist / Russian Conservatism",
+        "description": "Putin promotes Russian conservatism, nationalism, traditional values, and a strong centralized state. He has attacked globalism and neoliberalism, promoted the Russian Orthodox Church, and pursued a foreign policy based on restoring Russia's historical greatness and opposing Western liberal hegemony.",
+        "evidence": [
+          "Putin has promoted explicitly conservative policies in social, cultural, and political matters, both at home and abroad, and is identified by scholars with Russian conservatism.",
+          "Putin supported the 2020 Russian constitutional referendum, which defined marriage as a relationship between one man and one woman.",
+          "Putin stated that Russians and Ukrainians are 'practically one people' and that Ukraine's formation as a state hostile to Moscow was 'comparable in its consequences to the use of weapons of mass destruction against us'.",
+          "Putin criticized the United States for its 'almost uncontained hyper use of force in international relations' in his 2007 Munich Speech.",
+          "Putin has promoted new think tanks like the Izborsky Club, which stresses Russian nationalism, restoration of Russia's historical greatness, and systematic opposition to liberal ideas.",
+          "Putin declared that Russians and Ukrainians are 'one people' and that Ukraine is a product of Soviet-era territorial gifts, justifying intervention in Ukraine (2021).",
+          "Putin signed the 2023 Foreign Policy Concept positioning Russia as an anti-colonial force against Western hegemony and prioritizing ties with China, India, and the Islamic world.",
+          "Putin advocated for a Eurasian Union as a geopolitical project to maintain the identity of peoples in the historical Eurasian space (2011).",
+          "Putin described Russia as a defender of traditional spiritual and moral values against Western liberalism, which he accused of 'rejecting its roots' (2013).",
+          "Putin's regime introduced the 'Fundamentals of Russian Statehood' course and new history textbooks promoting nationalist-imperialist ideology (2023).",
+          "Putin told Angela Merkel that the collapse of the Soviet Union was 'the worst event of the 20th century.'",
+          "In his dissertation, Putin argued that mineral resources should always remain at the ultimate disposal of the state, with heavy regulation and control.",
+          "Putin intended to 'restore Russia's great power status' and called to 'double GDP in 10 years.'",
+          "According to Angela Merkel, Putin 'hated' the Western model of democracy and wanted to 'destroy' the European Union.",
+          "Putin stated 'I am Russian, I am proud to be a representative of the Russian people.'"
+        ]
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+      "evidence": "Russian conservatism in the Putin presidency: The dispersion of a hegemonic discourse."
+    }
+  }
+}

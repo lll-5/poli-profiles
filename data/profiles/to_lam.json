@@ -1,0 +1,870 @@
+{
+  "slug": "to_lam",
+  "official_name": "Tô Lâm",
+  "position": null,
+  "document_count": null,
+  "source_url_count": null,
+  "profile_created_at": null,
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 88,
+    "items_without_source": 1
+  },
+  "fields": {
+    "name": {
+      "value": "Tô Lâm",
+      "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+      "evidence": "Tô Lâm (Vietnamese: [tō lʌ̄m] ⓘ; born 10 July 1957) is a Vietnamese politician"
+    },
+    "aliases": [
+      {
+        "value": "To Lam",
+        "source_url": "https://www.wikidata.org/wiki/Q10831196",
+        "evidence": "Tô Lâm (Q10831196)"
+      },
+      {
+        "value": "Gen. To Lam",
+        "source_url": "https://www.wikidata.org/wiki/Q10831196",
+        "evidence": "Gen. To Lam General Secretary To Lam"
+      },
+      {
+        "value": "General Secretary To Lam",
+        "source_url": "https://www.wikidata.org/wiki/Q10831196",
+        "evidence": "Gen. To Lam General Secretary To Lam"
+      },
+      {
+        "value": "His Excellency General Tô Lâm",
+        "source_url": null,
+        "evidence": null
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.wikidata.org/wiki/Q10831196",
+      "evidence": "sex or gender male"
+    },
+    "birth_date": {
+      "value": "1957.07.10",
+      "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+      "evidence": "Born | 10 July 1957 (age 69)"
+    },
+    "native_place": {
+      "value": "Hưng Yên Province, Nghĩa Trụ Commune",
+      "source_url": "https://vietnamembassy-usa.org/news/2024/08/president-lam-elected-party-general-secretary",
+      "evidence": "Native place: Nghia Tru commune, Van Giang district, Hung Yen province"
+    },
+    "birth_place": {
+      "value": "Vietnam, Hưng Yên Province, Văn Giang District",
+      "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+      "evidence": "Born | 10 July 1957 (age 69) Văn Giang, Hưng Yên, North Vietnam"
+    },
+    "nationality": {
+      "value": "Vietnamese",
+      "source_url": "https://simple.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+      "evidence": "Nationality | Vietnamese"
+    },
+    "ethnicity": {
+      "value": "Kinh",
+      "source_url": "https://worldleaders.columbia.edu/directory/to-lam",
+      "evidence": "Ethnicity: Kinh"
+    },
+    "religion": {
+      "value": "None",
+      "source_url": "https://religionstars.com/en/star/to-lam/",
+      "evidence": "His official biographies list his religion as “none,”"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2026.01",
+          "evaluator": "The Diplomat (international media)",
+          "stance": "Mixed",
+          "evaluation": "Described Tô Lâm as 'a veritable strongman, the most powerful single leader Vietnam has seen in decades', noting he survived the Salt Bae gold steak scandal and is poised to cement control for another five years."
+        },
+        "source_url": "https://thediplomat.com/2026/01/to-lam-the-spectacular-rise-of-vietnams-new-strongman/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.08",
+          "evaluator": "The Diplomat (David Hutt)",
+          "stance": "Negative",
+          "evaluation": "Argued Lâm has the potential to become a dictator, used anti-corruption to eliminate rivals, and that the party is now in the hands of 'securocrats'."
+        },
+        "source_url": "https://thediplomat.com/2024/08/the-eighteenth-brumaire-of-to-lam/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "evaluator": "Council on Foreign Relations (Joshua Kurlantzick and Annabel Richter)",
+          "stance": "Negative",
+          "evaluation": "Said the Congress was cut short for de facto one-man rule, that Lâm is extremely tough on dissent with Chinese-style surveillance, and that his 'Streamlining Revolution' targets 10% growth but faces credibility risks."
+        },
+        "source_url": "https://www.cfr.org/articles/vietnams-most-important-party-congress-in-years-entrenches-repression-but-is-unclear-how-to-boost-growth",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "evaluator": "BBC News Tiếng Việt (analysts)",
+          "stance": "Mixed",
+          "evaluation": "Analysts said Lâm could become the most powerful figure in Vietnam in decades; power concentration breaks collective leadership, but also noted repression of dissent and Chinese-style surveillance."
+        },
+        "source_url": "https://www.bbc.com/vietnamese/articles/cy9y11qzvp9o",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04",
+          "evaluator": "Associated Press/The Hill",
+          "stance": "Mixed",
+          "evaluation": "Noted the election of Lâm as president consolidates control over party and state, echoing China's power structure; quoted analyst Nguyễn Khắc Giang saying concentration of power gave Lâm a stronger mandate but risk that power can move faster than institutional reform."
+        },
+        "source_url": "https://thehill.com/homenews/ap/ap-international/ap-vietnam-elects-communist-party-chief-as-president-echoing-chinas-power-structure/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "evaluator": "Asia Today (Korean media)",
+          "stance": "Mixed",
+          "evaluation": "Evaluated governance style as strong control and swift execution; first leader since Hồ Chí Minh to launch concurrent leadership model from start of term; warned strong authority cannot command productivity/innovation."
+        },
+        "source_url": "https://en.asiatoday.co.kr/view.php?key=20260901001018268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2011",
+          "evaluator": "US Ambassador Ted Osius",
+          "stance": "Positive",
+          "evaluation": "Lâm is a tough character, but intelligent and interested in strengthening cooperation with the United States."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": "is a Vietnamese politician and former police officer"
+      },
+      {
+        "value": "State leader",
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": "general secretary of the Communist Party of Vietnam (CPV), the highest-ranked position"
+      },
+      {
+        "value": "Former police general",
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": "former police officer"
+      },
+      {
+        "value": "General Secretary of the Communist Party of Vietnam",
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": "served as the general secretary of the Communist Party of Vietnam"
+      },
+      {
+        "value": "President of Vietnam",
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": "current President of Vietnam since 2026"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Election as President of Vietnam (first term)",
+          "time_range": "2024.05.22",
+          "role_in_event": "participant",
+          "organization": "National Assembly of Vietnam",
+          "notes": "Elected with 472/473 votes; took oath of office."
+        },
+        "source_url": "https://vietnamnet.vn/en/general-to-lam-elected-new-state-president-of-vietnam-2283223.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Election as General Secretary of the Communist Party of Vietnam",
+          "time_range": "2024.08.03",
+          "role_in_event": "participant",
+          "organization": "Communist Party of Vietnam Central Committee",
+          "notes": "Elected with 100% approval votes."
+        },
+        "source_url": "https://vietnamembassy-usa.org/news/2024/08/president-lam-elected-party-general-secretary",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Re-election as General Secretary at 14th National Congress",
+          "time_range": "2026.01.23",
+          "role_in_event": "participant",
+          "organization": "Communist Party of Vietnam",
+          "notes": "Unanimous vote by 180 party officials."
+        },
+        "source_url": "https://www.straitstimes.com/asia/se-asia/vietnam-communist-party-confirms-to-lam-as-leader-for-next-5-years",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Election as President of Vietnam (full term)",
+          "time_range": "2026.04.07",
+          "role_in_event": "participant",
+          "organization": "National Assembly of Vietnam",
+          "notes": "Elected with 100% votes; consolidated control over party and state."
+        },
+        "source_url": "https://thehill.com/homenews/ap/ap-international/ap-vietnam-elects-communist-party-chief-as-president-echoing-chinas-power-structure/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Leadership of anti-corruption campaign ('Blazing Furnace')",
+          "time_range": "2016-2024",
+          "role_in_event": "initiator",
+          "organization": "Ministry of Public Security",
+          "notes": "Oversaw investigations into Trịnh Xuân Thanh, Đinh La Thăng, Nguyễn Bắc Son, Nguyễn Đức Chung, Việt Á test-kit scandal, COVID repatriation-flights scandal."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Administrative and bureaucratic restructuring ('Streamlining Revolution')",
+          "time_range": "2024.11-2025.03",
+          "role_in_event": "initiator",
+          "organization": "Government of Vietnam",
+          "notes": "Cut central ministries from 18 to 14, provinces from 63 to 34, eliminated district level."
+        },
+        "source_url": "https://www.cfr.org/articles/vietnams-most-important-party-congress-in-years-entrenches-repression-but-is-unclear-how-to-boost-growth",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "State visit to China",
+          "time_range": "2024.08.18-2024.08.20",
+          "role_in_event": "participant",
+          "organization": "Government of Vietnam",
+          "notes": "First overseas visit as leader; met Xi Jinping in Beijing."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Joining Gaza Board of Peace",
+          "time_range": "2026.01.18-2026.02.20",
+          "role_in_event": "participant",
+          "organization": "US-led Board of Peace",
+          "notes": "Accepted invitation as founding member; attended inaugural meeting in Washington and met President Trump at White House."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Tô Quyền",
+          "notes": "Colonel, Hero of the People's Armed Forces, former Director of Police for Hải Hưng province."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Đặng Thị Cam",
+          "notes": "Mother."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Ngô Phương Ly",
+          "notes": "Second wife, TV producer and painter."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally/subordinate",
+          "full_name": "Lương Tam Quang",
+          "notes": "Childhood friend, Minister of Public Security; father served as bodyguard of Lam's father."
+        },
+        "source_url": "https://thediplomat.com/2024/08/the-eighteenth-brumaire-of-to-lam/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Nguyễn Duy Ngọc",
+          "notes": "Head of Central Committee Office, from home province Hưng Yên."
+        },
+        "source_url": "https://thediplomat.com/2024/08/the-eighteenth-brumaire-of-to-lam/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Phạm Minh Chính",
+          "notes": "Prime Minister, weakened and absent from new Politburo."
+        },
+        "source_url": "https://thediplomat.com/2024/08/the-eighteenth-brumaire-of-to-lam/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Phan Văn Giang",
+          "notes": "Defence Minister, military faction, widely seen as second-most powerful."
+        },
+        "source_url": "https://www.straitstimes.com/asia/se-asia/vietnam-communist-party-confirms-to-lam-as-leader-for-next-5-years",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Economic growth and development model",
+          "viewpoint": "Vietnam must pursue a 'new model' to reach 10% annual growth, led by innovation, technology, private sector, and digital economy, moving beyond cheap labour and exports.",
+          "time": "2026.01"
+        },
+        "source_url": "https://www.bloomberg.com/news/articles/2026-01-19/vietnam-s-lam-takes-spotlight-as-party-selects-new-leadership",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Foreign direct investment (FDI)",
+          "viewpoint": "Shift from attracting capital at all costs to proactively selecting high-quality investment that strengthens internal capabilities; success measured by technology quality, spillover effects, linkages with domestic enterprises, not number of projects.",
+          "time": "2026.06"
+        },
+        "source_url": "https://english.vov.vn/en/politics/domestic/vietnam-to-prioritise-high-quality-fdi-over-investment-quantity-top-leader-to-lam-post1310960.vov",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Science, technology and digital transformation",
+          "viewpoint": "Resolution 57 sets goals for digital competitiveness, AI research, technological self-reliance in strategic technologies, and digital economy share of GDP.",
+          "time": "2024.12"
+        },
+        "source_url": "https://en.vtcnews.vn/tong-bi-thu-to-lam-lam-truong-ban-chi-dao-tu-phat-trien-khoa-hoc-cong-nghe-va-chuyen-doi-so-ar916031.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Anti-corruption",
+          "viewpoint": "The fight against corruption must be relentless with no exceptions, no forbidden zones; prevention is the primary focus, with asset declaration and wealth monitoring.",
+          "time": "2025.12"
+        },
+        "source_url": "https://english.vov.vn/en/politics/domestic/party-chief-to-lam-stresses-unwavering-resolve-in-combating-corruption-post1253036.vov",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Foreign policy",
+          "viewpoint": "Expanding cooperation must go hand in hand with consolidating strategic autonomy, internal strength and resilience; deep integration must not lead to dependency, openness must preserve autonomy.",
+          "time": "2026.08"
+        },
+        "source_url": "https://en.baochinhphu.vn/keynote-speech-by-general-secretary-and-president-to-lam-at-33rd-diplomatic-conference-111260802211249492.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "National governance",
+          "viewpoint": "Top priority is maintaining peace and stability as foundation for fast and sustainable growth; aim to improve people's livelihoods so all can share benefits of development.",
+          "time": "2026.04"
+        },
+        "source_url": "https://thehill.com/homenews/ap/ap-international/ap-vietnam-elects-communist-party-chief-as-president-echoing-chinas-power-structure/",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "1979.10-1988.12",
+          "organization_name": "Ministry of Public Security",
+          "position_title": "Officer, Political Protection Department I",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Cán bộ Cục Bảo vệ chính trị I"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1988.12-1993",
+          "organization_name": "Ministry of Public Security",
+          "position_title": "Deputy Chief then Chief of Division, Political Protection Department I",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Phó Trưởng phòng, rồi Trưởng phòng"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1993-2006",
+          "organization_name": "Ministry of Public Security",
+          "position_title": "Deputy Director then Director, Political Protection Departments I and III",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Phó Cục trưởng, rồi Cục trưởng"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2006-2009",
+          "organization_name": "Ministry of Public Security",
+          "position_title": "Deputy Director General, General Security Department",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Phó Tổng cục trưởng Tổng cục An ninh; promoted to Major-General in 2007"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2009-2010.08",
+          "organization_name": "Ministry of Public Security",
+          "position_title": "Director General, General Security Department I",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Tổng cục trưởng Tổng cục An ninh I; promoted to Lieutenant-General in July 2010"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2010.08-2016.04",
+          "organization_name": "Ministry of Public Security",
+          "position_title": "Deputy Minister of Public Security",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Thứ trưởng Bộ Công an; promoted to Colonel General in September 2014"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2016.04-2024.05",
+          "organization_name": "Ministry of Public Security",
+          "position_title": "Minister of Public Security",
+          "concurrent": "Yes",
+          "organization_type": "State",
+          "notes": "Also Deputy Head of Central Steering Committee on Anti-corruption (from 27 Apr 2016); promoted to General in January 2019"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2016.07-2017.10",
+          "organization_name": "Central Highlands Steering Committee",
+          "position_title": "Head",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Position abolished in October 2017"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2024.05-2024.10",
+          "organization_name": "Socialist Republic of Vietnam",
+          "position_title": "President",
+          "concurrent": "Yes",
+          "organization_type": "State",
+          "notes": "First term; also General Secretary from August 2024"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2024.08-Present",
+          "organization_name": "Communist Party of Vietnam",
+          "position_title": "General Secretary",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also President from April 2026; re-elected at 14th Congress"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2026.04-Present",
+          "organization_name": "Socialist Republic of Vietnam",
+          "position_title": "President",
+          "concurrent": "Yes",
+          "organization_type": "State",
+          "notes": "Full term; holds both General Secretary and President posts"
+        },
+        "source_url": "https://vpctn.gov.vn/danh-muc-trang-chu/lanh-dao-nha-nuoc/chu-tich-pho-chu-tich-nuoc-duong-nhiem/chu-tich-nuoc-to-lam.html",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1974.10-1979.10",
+          "organization_name": "Vietnam People's Security Academy",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Security",
+          "concurrent": "No",
+          "notes": "Also attended Central Public Security School in 1974; graduated with a degree in security."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2025.12",
+          "activity": "Chaired national anti-corruption conference in Hanoi.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://english.vov.vn/en/politics/domestic/party-chief-to-lam-stresses-unwavering-resolve-in-combating-corruption-post1253036.vov",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "activity": "Accepted US invitation to join Gaza Board of Peace as founding member.",
+          "location": "Vietnam"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "activity": "Re-elected General Secretary at 14th National Congress; delivered closing remarks on 'new growth model' and 10% growth target.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://www.straitstimes.com/asia/se-asia/vietnam-communist-party-confirms-to-lam-as-leader-for-next-5-years",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "activity": "Attended inaugural Gaza Board meeting in Washington and met President Trump at White House.",
+          "location": "Washington D.C., USA"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04",
+          "activity": "Elected President for full term and sworn in; addressed National Assembly.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://thehill.com/homenews/ap/ap-international/ap-vietnam-elects-communist-party-chief-as-president-echoing-chinas-power-structure/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "activity": "Chaired national conference on Politburo Resolution No. 10 on foreign-invested economy.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://en.baochinhphu.vn/to-lams-full-remarks-at-conference-to-disseminate-politburos-resolution-no-10-on-development-of-foreign-invested-economy-111260630161723221.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Held video conference with local authorities on 10% growth target; ordered special action plan.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://en.asiatoday.co.kr/view.php?key=20260901001018268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08",
+          "activity": "Delivered keynote speech at 33rd Diplomatic Conference.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://en.baochinhphu.vn/keynote-speech-by-general-secretary-and-president-to-lam-at-33rd-diplomatic-conference-111260802211249492.htm",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2024.05.22",
+          "schedule": "Elected President and took oath of office; delivered inaugural address.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://vietnamnet.vn/en/general-to-lam-elected-new-state-president-of-vietnam-2283223.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.08.14",
+          "schedule": "Presided over 26th session of Central Steering Committee on Anti-Corruption.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://vietnamnet.vn/en/new-momentum-from-anti-corruption-message-by-general-secretary-to-lam-2312379.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.08.18",
+          "schedule": "Arrived in China for state visit; met Xi Jinping in Beijing.",
+          "location": "Beijing, China"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.10.02",
+          "schedule": "State visit to Ireland; met President Michael D. Higgins at Áras an Uachtaráin.",
+          "location": "Dublin, Ireland"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05.10",
+          "schedule": "Met Russian President Vladimir Putin in Moscow.",
+          "location": "Moscow, Russia"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12.11",
+          "schedule": "Chaired national anti-corruption conference.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://english.vov.vn/en/politics/domestic/party-chief-to-lam-stresses-unwavering-resolve-in-combating-corruption-post1253036.vov",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02.19",
+          "schedule": "Attended inaugural Gaza Board of Peace meeting and met President Trump at White House.",
+          "location": "Washington D.C., USA"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04.07",
+          "schedule": "Sworn in as President; addressed National Assembly.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://thehill.com/homenews/ap/ap-international/ap-vietnam-elects-communist-party-chief-as-president-echoing-chinas-power-structure/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06.30",
+          "schedule": "Delivered remarks at national conference on Politburo Resolution No. 10.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://en.baochinhphu.vn/to-lams-full-remarks-at-conference-to-disseminate-politburos-resolution-no-10-on-development-of-foreign-invested-economy-111260630161723221.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07.04",
+          "schedule": "Video conference with local authorities on 10% growth target.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://en.asiatoday.co.kr/view.php?key=20260901001018268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08.01",
+          "schedule": "Keynote speech at 33rd Diplomatic Conference.",
+          "location": "Hanoi, Vietnam"
+        },
+        "source_url": "https://en.baochinhphu.vn/keynote-speech-by-general-secretary-and-president-to-lam-at-33rd-diplomatic-conference-111260802211249492.htm",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2015",
+          "type": "Work",
+          "name": "Ho Chi Minh's Thought on the People's Public Security",
+          "notes": "Published book"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017",
+          "type": "Work",
+          "name": "Ho Chi Minh's ideology on cadres and cadre work of the People's Public Security",
+          "notes": "Published book"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017",
+          "type": "Work",
+          "name": "The masses - the decisive factor in winning the struggle to protect security and order",
+          "notes": "Published book"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2018",
+          "type": "Work",
+          "name": "Vietnam People's Police with Ho Chi Minh's works as a revolutionary policeman",
+          "notes": "Published book"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021",
+          "type": "Award",
+          "name": "Order of Friendship (Russia)",
+          "notes": "Awarded by Russia"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024",
+          "type": "Award",
+          "name": "Order of José Martí (Cuba)",
+          "notes": "Awarded by Cuba"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025",
+          "type": "Award",
+          "name": "Order of Friendship of Peoples (Belarus)",
+          "notes": "Awarded by Belarus"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025",
+          "type": "Award",
+          "name": "Order of Friendship 1st class (Kazakhstan)",
+          "notes": "Awarded by Kazakhstan"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025",
+          "type": "Award",
+          "name": "National Gold Medal (Laos)",
+          "notes": "Awarded by Laos"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026",
+          "type": "Award",
+          "name": "Knight of the Order of the Elephant (Denmark)",
+          "notes": "Awarded by Denmark"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026",
+          "type": "Award",
+          "name": "Grand Cross of the Legion of Honour (France)",
+          "notes": "Awarded by France"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026",
+          "type": "Award",
+          "name": "Lev N. Tolstoy International Peace Prize",
+          "notes": "International peace prize"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Marxism-Leninism and Hồ Chí Minh thought",
+        "description": "Communist Party ideology with socialist orientation; emphasis on Party leadership, anti-corruption, economic reform while maintaining socialist law-governed state and 'era of national resurgence'.",
+        "evidence": [
+          "Party membership since 1981; full member 1982.",
+          "Inaugural address (22 May 2024) invoked Marxism-Leninism, Hồ Chí Minh's thoughts and the Party's reforms policy.",
+          "Published works on Hồ Chí Minh's thought on public security.",
+          "Signed Resolution 57 on science, technology, innovation and digital transformation.",
+          "Anti-corruption stance: 'no exceptions, no forbidden zones' (Dec 2025)."
+        ]
+      },
+      "source_url": "https://vietnamnet.vn/en/general-to-lam-elected-new-state-president-of-vietnam-2283223.html",
+      "evidence": "steadfast, innovative application and development of Marxism-Leninism, Hồ Chí Minh's thoughts and the Party's reforms policy"
+    }
+  }
+}

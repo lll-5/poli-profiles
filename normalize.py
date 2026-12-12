@@ -1,18 +1,14 @@
 import re
 
-
 def value_of(item):
-    """取 value，兼容裸值写法。"""
     if isinstance(item, dict) and 'value' in item:
         return item['value']
     return item
-
 
 def url_of(item):
     if isinstance(item, dict):
         return item.get('source_url') or None
     return None
-
 
 def as_text(node):
     if node is None:
@@ -33,10 +29,8 @@ def as_text(node):
         return ' — '.join(parts)
     return str(node)
 
-
 def scalar(value):
     return as_text(value_of(value)) if isinstance(value, (dict, list)) else as_text(value)
-
 
 def row_list(field, keys, limit=None):
     out = []
@@ -53,7 +47,6 @@ def row_list(field, keys, limit=None):
         out = out[:limit]
     return out
 
-
 def clean_url(u):
     if not u:
         return None
@@ -62,9 +55,7 @@ def clean_url(u):
         return None
     return u
 
-
 YEAR = re.compile(r'(\d{4})(?:[.\-/年](\d{1,2}))?')
-
 
 def ypos(s):
     m = YEAR.search(str(s or ''))
@@ -73,7 +64,6 @@ def ypos(s):
     y = int(m.group(1))
     mo = int(m.group(2)) if m.group(2) else 1
     return y + (max(1, min(12, mo)) - 1) / 12.0
-
 
 def time_span(s, now_year=2026.92):
     s = str(s or '')

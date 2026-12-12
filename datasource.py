@@ -6,7 +6,6 @@ import re
 import config
 import normalize as nz
 
-
 def read_readme_table(path=None):
     path = path or config.README_PATH
     out = {}
@@ -30,11 +29,9 @@ def read_readme_table(path=None):
             }
     return out
 
-
 def load_profile(path):
     with open(path, encoding='utf-8') as f:
         return json.load(f)
-
 
 def load_all(profiles_dir=None):
     d = profiles_dir or config.PROFILES_DIR
@@ -48,13 +45,12 @@ def load_all(profiles_dir=None):
         slug = os.path.splitext(os.path.basename(f))[0]
         try:
             raw = load_profile(f)
-        except Exception as e: 
+        except Exception as e:
             print('[skip]', f, e)
             continue
         records.append({'slug': slug, 'raw': raw, 'meta': meta.get(slug, {})})
     records.sort(key=lambda r: order.get(r['slug'], 999))
     return records
-
 
 def coverage_of(raw):
     c = raw.get('coverage')
@@ -71,7 +67,6 @@ def coverage_of(raw):
         except (TypeError, ValueError):
             pass
     return None, None
-
 
 def count_sources(raw):
     seen = set()

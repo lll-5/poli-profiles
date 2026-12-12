@@ -1,0 +1,1004 @@
+{
+  "slug": "anwar_ibrahim",
+  "official_name": "Anwar Ibrahim",
+  "position": "",
+  "document_count": 67,
+  "source_url_count": 62,
+  "profile_created_at": "2026-11-23 13:01:29",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 97,
+    "items_without_source": 3
+  },
+  "fields": {
+    "name": {
+      "value": "Anwar Ibrahim",
+      "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+      "evidence": "YAB Dato’ Seri Anwar bin Ibrahim Prime Minister of Malaysia"
+    },
+    "aliases": [
+      {
+        "value": "Anwar bin Ibrahim",
+        "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+        "evidence": "YAB Dato’ Seri Anwar bin Ibrahim"
+      },
+      {
+        "value": "Dato' Seri Anwar bin Ibrahim",
+        "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+        "evidence": "YAB Dato’ Seri Anwar bin Ibrahim"
+      },
+      {
+        "value": "Datuk Seri Anwar Ibrahim",
+        "source_url": "https://www.pmo.gov.my/en/news-en/anwar-ibrahim-sworn-in-as-10th-prime-minister-of-malaysia/",
+        "evidence": "Datuk Seri Anwar Ibrahim has been sworn in"
+      },
+      {
+        "value": "DSAI",
+        "source_url": null,
+        "evidence": null
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+      "evidence": "YAB Dato’ Seri Anwar bin Ibrahim"
+    },
+    "birth_date": {
+      "value": "1947.08.10",
+      "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+      "evidence": "born on August 10, 1947"
+    },
+    "native_place": {
+      "value": "Penang, Bukit Mertajam",
+      "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+      "evidence": "in Cherok Tok Kun, Bukit Mertajam, Penang"
+    },
+    "birth_place": {
+      "value": "Malaysia, Penang, Cherok Tok Kun",
+      "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+      "evidence": "born on August 10, 1947, in Cherok Tok Kun, Bukit Mertajam, Penang"
+    },
+    "nationality": {
+      "value": "Malaysian",
+      "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+      "evidence": "Prime Minister of Malaysia"
+    },
+    "ethnicity": {
+      "value": "Malay",
+      "source_url": null,
+      "evidence": null
+    },
+    "religion": {
+      "value": "Islam",
+      "source_url": "https://www.journalofdemocracy.org/the-final-rise-of-anwar-ibrahim/",
+      "evidence": "leader of the country’s largest Islamist organization"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2022.12",
+          "evaluator": "Sophie Lemière, Journal of Democracy",
+          "stance": "Mixed",
+          "evaluation": "Described Anwar as the icon of the reformasi movement and a democratic icon, but noted his success may not usher in political reform due to compromises made to form a fragile coalition with UMNO, and that a more Malay ethno-religious conservatism is ascendant."
+        },
+        "source_url": "https://www.journalofdemocracy.org/the-final-rise-of-anwar-ibrahim/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.12",
+          "evaluator": "The Economist",
+          "stance": "Negative",
+          "evaluation": "Argued that Anwar Ibrahim, having sought the top job for decades, is 'wasting his opportunity' and 'making a hash of it', questioning what he stands for and what he will do with power."
+        },
+        "source_url": "https://www.economist.com/asia/2023/12/31/anwar-ibrahim-malaysias-prime-minister-is-wasting-his-opportunity",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.11",
+          "evaluator": "James Chin, Professor of Asian Studies, University of Tasmania (CNA commentary)",
+          "stance": "Mixed",
+          "evaluation": "Noted Anwar has outlasted his predecessors but questioned whether he is a reformer, a closet Islamist, or an opportunist, citing his strong stances on Palestine, support for the Mufti Bill, and political maneuvering for survival."
+        },
+        "source_url": "https://www.channelnewsasia.com/commentary/malaysia-pm-anwar-ibrahim-two-years-government-reform-4764666",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.11",
+          "evaluator": "Mahathir Mohamad, former Prime Minister",
+          "stance": "Negative",
+          "evaluation": "Opined that Anwar has become 'worse than the people he wanted to reform', citing his alliance with UMNO and the DNAA granted to Ahmad Zahid Hamidi."
+        },
+        "source_url": "https://www.malaysiakini.com/news/686447",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.12",
+          "evaluator": "Mahathir Mohamad, former Prime Minister",
+          "stance": "Negative",
+          "evaluation": "Expressed lack of confidence in Anwar's leadership, claiming he failed to solve the country's economic problems in the 1990s and was too keen to follow World Bank and IMF opinions."
+        },
+        "source_url": "https://www.freemalaysiatoday.com/category/nation/2022/12/25/dr-m-says-he-lacks-confidence-in-anwars-leadership",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.11",
+          "evaluator": "Merdeka Center for Opinion Research poll",
+          "stance": "Negative",
+          "evaluation": "Anwar's approval rating dropped to 50 percent from 68 percent in December, indicating voters' impatience with the government's handling of the economy."
+        },
+        "source_url": "https://businessmirror.com.ph/2023/11/25/malaysias-anwar-ibrahim-faces-hard-policy-decisions-as-his-popularity-dips/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.05",
+          "evaluator": "Sharifah Munirah Alatas, daughter of Syed Hussein Alatas",
+          "stance": "Negative",
+          "evaluation": "Expressed disappointment over the commutation of Najib Razak's sentence, feeling it made a mockery of the judicial system and that Anwar's long conversations on graft with her father seemed in vain."
+        },
+        "source_url": "https://m.aliran.com/web-specials/were-anwars-long-conversations-on-graft-with-his-mentor-all-in-vain",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://www.britannica.com/biography/Anwar-Ibrahim",
+        "evidence": "prominent Malaysian politician"
+      },
+      {
+        "value": "Prime Minister of Malaysia",
+        "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+        "evidence": "sworn in as the Tenth Prime Minister of Malaysia"
+      },
+      {
+        "value": "Former Minister of Finance",
+        "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+        "evidence": "Minister of Finance (1990-1998)"
+      },
+      {
+        "value": "Former Deputy Prime Minister",
+        "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+        "evidence": "appointed as the Deputy Prime Minister of Malaysia"
+      },
+      {
+        "value": "Public Intellectual",
+        "source_url": null,
+        "evidence": null
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Sworn in as 10th Prime Minister of Malaysia",
+          "time_range": "2022.11.24",
+          "role_in_event": "participant",
+          "organization": "Government of Malaysia",
+          "notes": "Took oath of office before the Yang di-Pertuan Agong after being appointed to form a unity government following a hung parliament."
+        },
+        "source_url": "https://www.pmo.gov.my/en/news-en/anwar-ibrahim-sworn-in-as-10th-prime-minister-of-malaysia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Sacked as Deputy Prime Minister and arrested",
+          "time_range": "1998.09",
+          "role_in_event": "opponent",
+          "organization": "Government of Malaysia",
+          "notes": "Sacked by Mahathir Mohamad, expelled from UMNO, and charged with corruption and sodomy, which he maintained were politically motivated, sparking the Reformasi movement."
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/anwar-ibrahim-malaysia-prime-minister-government-pakatan-harapan-3098256",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "First imprisonment for corruption and sodomy",
+          "time_range": "1999-2004",
+          "role_in_event": "bystander",
+          "organization": "Malaysian Judiciary",
+          "notes": "Sentenced to six years for corruption in 1999 and nine years for sodomy in 2000, running consecutively. Released in 2004 when the sodomy conviction was overturned."
+        },
+        "source_url": "https://www.france24.com/en/asia-pacific/20221124-anwar-ibrahim-from-political-prisoner-to-malaysian-pm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Second imprisonment for sodomy",
+          "time_range": "2015-2018",
+          "role_in_event": "bystander",
+          "organization": "Malaysian Judiciary",
+          "notes": "Jailed for five years for sodomy in 2015. Received a full royal pardon from King Sultan Muhammad V on 16 May 2018."
+        },
+        "source_url": "https://www.mstar.com.my/lokal/semasa/2022/11/24/kenali-siapa-anwar-ibrahim-ini-fakta-yang-anda-perlu-tahu-tentang-pm-ke-10",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2018 General Election victory and alliance with Mahathir",
+          "time_range": "2018.05",
+          "role_in_event": "negotiator",
+          "organization": "Pakatan Harapan",
+          "notes": "Formed an unlikely alliance with Mahathir to oust the Barisan Nasional government. After the victory, Anwar was pardoned and designated 'Prime Minister in waiting'."
+        },
+        "source_url": "https://www.france24.com/en/asia-pacific/20221124-anwar-ibrahim-from-political-prisoner-to-malaysian-pm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2022 General Election and formation of unity government",
+          "time_range": "2022.11",
+          "role_in_event": "negotiator",
+          "organization": "Pakatan Harapan",
+          "notes": "PH won the most seats (82) but fell short of a majority. Anwar was appointed by the King and formed a unity government with support from UMNO and other parties."
+        },
+        "source_url": "https://www.pmo.gov.my/en/news-en/anwar-ibrahim-sworn-in-as-10th-prime-minister-of-malaysia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "APEC Economic Leaders' Week 2026",
+          "time_range": "2026.11.18-2026.11.20",
+          "role_in_event": "participant",
+          "organization": "APEC",
+          "notes": "Led Malaysia's delegation to the 33rd APEC Summit in Shenzhen, delivered a keynote address, and held bilateral meetings including with Chinese President Xi Jinping."
+        },
+        "source_url": "https://newmalaysiatimes.com/pm-anwar-to-lead-malaysian-delegation-to-apec-economic-leaders-week-in-shenzhen-from-nov-18-20/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "18th BRICS Summit",
+          "time_range": "2026.09.13",
+          "role_in_event": "participant",
+          "organization": "BRICS",
+          "notes": "Delivered Malaysia's intervention as a Partner Country, calling for reform of global financial systems and condemning Israeli aggression in the Middle East."
+        },
+        "source_url": "https://www.pmo.gov.my/en/speeches-en/intervention-by-the-honourable-dato-seri-anwar-ibrahim-prime-minister-of-malaysia-at-the-18th-brics-summit-new-delhi-india-13-september-2026/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "49th ASEAN Summit and Related Summits",
+          "time_range": "2026.11.15-2026.11.17",
+          "role_in_event": "participant",
+          "organization": "ASEAN",
+          "notes": "Led Malaysia's delegation to the summit in Manila, addressing Myanmar crisis, South China Sea tensions, and other regional issues."
+        },
+        "source_url": "https://www.bernama.com/en/news.php?id=2634525",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Wan Azizah Wan Ismail",
+          "notes": "Married on 26 February 1980. She is a trained ophthalmologist and former Deputy Prime Minister of Malaysia."
+        },
+        "source_url": "https://www.anwaribrahim.com/About",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Ibrahim Abdul Rahman",
+          "notes": "Former Member of Parliament for Seberang Tengah (1959-1964) and Parliamentary Secretary at the Ministry of Health."
+        },
+        "source_url": "https://www.anwaribrahim.com/About",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Che Yan Abdul Hamid Hussein",
+          "notes": "Homemaker and grassroots politician in Penang, head of UMNO Women for the Bukit Mertajam division."
+        },
+        "source_url": "https://www.anwaribrahim.com/About",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Nurul Izzah Anwar",
+          "notes": "Eldest daughter, former Member of Parliament for Lembah Pantai and Permatang Pauh, former Vice President and Deputy President of PKR."
+        },
+        "source_url": "https://familyrootapp.com/blog/prominent-political-family-with-current-prime-minister-anwar-ibrahim-family-tree",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Nurul Nuha Anwar",
+          "notes": "Daughter, involved in activism and media, led the 'March to Freedom' campaign for her father's release."
+        },
+        "source_url": "https://familyrootapp.com/blog/prominent-political-family-with-current-prime-minister-anwar-ibrahim-family-tree",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Nurul Iman Anwar",
+          "notes": "Daughter, known for involvement in humanitarian efforts and social causes."
+        },
+        "source_url": "https://familyrootapp.com/blog/prominent-political-family-with-current-prime-minister-anwar-ibrahim-family-tree",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Nurul Ilham Anwar",
+          "notes": "Daughter, engaged in social initiatives and promoting civil rights."
+        },
+        "source_url": "https://familyrootapp.com/blog/prominent-political-family-with-current-prime-minister-anwar-ibrahim-family-tree",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Nurul Hana Anwar",
+          "notes": "Daughter, maintains a private life with limited public political involvement."
+        },
+        "source_url": "https://familyrootapp.com/blog/prominent-political-family-with-current-prime-minister-anwar-ibrahim-family-tree",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Mohd Ihsan Anwar",
+          "notes": "Only son, maintains a low public profile."
+        },
+        "source_url": "https://familyrootapp.com/blog/prominent-political-family-with-current-prime-minister-anwar-ibrahim-family-tree",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Idrus Ibrahim",
+          "notes": "Elder brother, passed away on 24 September 2026 at age 83."
+        },
+        "source_url": "https://www.malaymail.com/news/malaysia/2026/09/25/on-trip-to-china-anwar-mourns-death-of-elder-brother-idrus-at-home/236400",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Mahathir Mohamad",
+          "notes": "Former mentor who recruited Anwar into UMNO in 1982, later became a bitter rival after sacking him in 1998. They briefly allied in 2018 before falling out again."
+        },
+        "source_url": "https://www.aljazeera.com/news/2020/2/24/timeline-mahathir-and-anwars-turbulent-relationship",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Syed Hussein Alatas",
+          "notes": "Intellectual mentor whose ideas on corruption and social justice Anwar has frequently cited and honored."
+        },
+        "source_url": "https://m.aliran.com/web-specials/were-anwars-long-conversations-on-graft-with-his-mentor-all-in-vain",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Taiwan and One-China policy",
+          "viewpoint": "In an interview with Al Jazeera, Anwar said 'I see Taiwan as part of China, period,' and appeared to accept Beijing's argument that force could be necessary to prevent secession.",
+          "time": "2026.08"
+        },
+        "source_url": "https://www.dw.com/en/malaysias-middle-path-between-china-and-us-faces-new-tests/a-78865212",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "UN Security Council reform",
+          "viewpoint": "Called for the abolition of veto powers and significant structural reforms within the UN Security Council at the 16th ASEAN-UN Summit in Manila, emphasizing the need for a more equitable global governance system.",
+          "time": "2026.11"
+        },
+        "source_url": "https://malaysiafeed.com/article/979595/anwar-urges-un-to-scrap-veto-power-undertake-bolder-reforms",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Israel-Palestine conflict",
+          "viewpoint": "At the 18th BRICS Summit, stated 'Malaysia's position is clear. Sovereignty must be respected, civilians protected and the arteries of the global economy kept out of the battlefield,' and called on BRICS to say plainly that 'occupation, or settler colonialism or even more in point 'settler terrorism' cannot become destiny'.",
+          "time": "2026.09"
+        },
+        "source_url": "https://www.pmo.gov.my/en/speeches-en/intervention-by-the-honourable-dato-seri-anwar-ibrahim-prime-minister-of-malaysia-at-the-18th-brics-summit-new-delhi-india-13-september-2026/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Malaysia-China relations",
+          "viewpoint": "Stated that Malaysia is looking to elevate diplomatic relations with China by expanding high-level ministerial cooperation to include defence and home ministries under a '3+3' arrangement, and that 'Our relationship with China has reached a rather optimal level'.",
+          "time": "2026.11"
+        },
+        "source_url": "https://www.nst.com.my/news/nation/2026/11/1581898/anwar-concludes-three-day-china-visit-push-stronger-bilateral-ties",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "MA63 (Malaysia Agreement 1963)",
+          "viewpoint": "Described MA63 as 'a national wa'ad (promise) and responsibility that must be upheld collectively,' stating 'Under my leadership, MA63 is a national wa'ad, a national responsibility, which must be answered nationally.'",
+          "time": "2026.09"
+        },
+        "source_url": "https://www.sarawaktribune.com/pm-anwar-ma63-is-a-national-responsibility/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Economic policy and Madani Economy",
+          "viewpoint": "Launched the Ekonomi MADANI framework, stating 'The Rakyat's economy caters to every segment of society... ensuring that everyone can enjoy the benefits of the country's economic development comprehensively.'",
+          "time": "2023.07"
+        },
+        "source_url": "https://www.pmo.gov.my/en/speeches-en/teks-ucapan-ekonomi-madani-memperkasa-rakyat/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Civilisational dialogue",
+          "viewpoint": "Championed civilisational dialogue, particularly between Islam and Confucianism, as a counter to the 'Clash of Civilizations' thesis, advocating for mutual respect and coexistence of diverse civilisations.",
+          "time": "2025.01"
+        },
+        "source_url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2025-1-anwar-ibrahims-championing-of-civilisational-dialogue-continues-balancing-ideals-and-realities-by-peter-t-c-chang/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "National unity and independence",
+          "viewpoint": "In his National Day address, urged Malaysians to unite, stating 'This is the greatest obstacle and challenge. That is why, to rebuild from the ruins, we must instil the spirit of independence in our hearts and minds. Therefore, we must unite.'",
+          "time": "2026.08"
+        },
+        "source_url": "https://theedgemalaysia.com/node/816291",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "2022.11-Present",
+          "organization_name": "Government of Malaysia",
+          "position_title": "Prime Minister",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "10th Prime Minister of Malaysia, also holds the Finance portfolio."
+        },
+        "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2022.12-Present",
+          "organization_name": "Government of Malaysia",
+          "position_title": "Minister of Finance",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Serves concurrently as Finance Minister."
+        },
+        "source_url": "https://www.anwaribrahim.com/About",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2020.11-2022.11",
+          "organization_name": "Malaysian Parliament",
+          "position_title": "Leader of the Opposition",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "16th Leader of the Opposition."
+        },
+        "source_url": "https://www.anwaribrahim.com/About",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2018.10-2022.11",
+          "organization_name": "Malaysian Parliament",
+          "position_title": "Member of Parliament for Port Dickson",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Won the Port Dickson by-election in October 2018."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.08-2015.03",
+          "organization_name": "Malaysian Parliament",
+          "position_title": "Leader of the Opposition",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "12th Leader of the Opposition."
+        },
+        "source_url": "https://www.anwaribrahim.com/About",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.08-2015.03",
+          "organization_name": "Malaysian Parliament",
+          "position_title": "Member of Parliament for Permatang Pauh",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Returned to Parliament after regaining political eligibility."
+        },
+        "source_url": "https://www.anwaribrahim.com/About",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1993.12-1998.09",
+          "organization_name": "Government of Malaysia",
+          "position_title": "Deputy Prime Minister",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Appointed after winning the UMNO Deputy Presidency. Also served as Acting Prime Minister in 1997."
+        },
+        "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1991.03-1998.09",
+          "organization_name": "Government of Malaysia",
+          "position_title": "Minister of Finance",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Held concurrently with Deputy Prime Ministership from 1993. Recognized as top finance minister by Euromoney and Asiamoney."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1987.01-1990.12",
+          "organization_name": "Government of Malaysia",
+          "position_title": "Minister of Education",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Introduced several education policies including UPSR and KBSR/KBSM."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984.01-1986.12",
+          "organization_name": "Government of Malaysia",
+          "position_title": "Minister of Agriculture",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Released National Agricultural Policies."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1983.01-1984.12",
+          "organization_name": "Government of Malaysia",
+          "position_title": "Minister of Culture, Youth and Sports",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Conceptualised SUKMA in 1983."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1982.01-1983.12",
+          "organization_name": "Government of Malaysia",
+          "position_title": "Deputy Minister in the Prime Minister's Department",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Facilitated the establishment of Bank Islam Malaysia."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1982.03-1999.04",
+          "organization_name": "Malaysian Parliament",
+          "position_title": "Member of Parliament for Permatang Pauh",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First term as MP."
+        },
+        "source_url": "https://www.anwaribrahim.com/About",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1982.01-1998.09",
+          "organization_name": "United Malays National Organisation (UMNO)",
+          "position_title": "Member",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Joined UMNO in 1982. Served as UMNO Youth Leader (1982-1987), Vice President (1987-1990), and Deputy President (1990-1998). Expelled in 1998."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2018.01-Present",
+          "organization_name": "Parti Keadilan Rakyat (PKR)",
+          "position_title": "President",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "President since 2018, previously De Facto Leader from 2005."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2020.01-Present",
+          "organization_name": "Pakatan Harapan (PH)",
+          "position_title": "Chairman",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Chairman since 2020, previously De Facto Leader from 2017."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1972.01-1982.03",
+          "organization_name": "Angkatan Belia Islam Malaysia (ABIM)",
+          "position_title": "President",
+          "concurrent": "No",
+          "organization_type": "Third Sector",
+          "notes": "Founder of ABIM in 1972. Served as Secretary-General from 1972-1974 and President from 1974-1982."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.01-Present",
+          "organization_name": "Centre for Islam in the Contemporary World (CICW)",
+          "position_title": "Chairman of the Board",
+          "concurrent": "Yes",
+          "organization_type": "Third Sector",
+          "notes": "Chairman of the Board since 2019."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.01-2010.12",
+          "organization_name": "St. Antony's College, Oxford University",
+          "position_title": "Senior Associate Member",
+          "concurrent": "No",
+          "organization_type": "Liberal Professions",
+          "notes": "Academic position after release from prison."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2006.01-2008.12",
+          "organization_name": "Georgetown University",
+          "position_title": "Guest Lecturer (Professor)",
+          "concurrent": "No",
+          "organization_type": "Liberal Professions",
+          "notes": "Guest Lecturer at the Al-Waleed Centre for Muslim Christian Understanding."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2006.01-2008.12",
+          "organization_name": "Johns Hopkins University",
+          "position_title": "Distinguished Visiting Fellow",
+          "concurrent": "No",
+          "organization_type": "Liberal Professions",
+          "notes": "Distinguished Visiting Fellow at the School of Advanced International Studies."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1968.01-1971.12",
+          "organization_name": "University of Malaya",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Malay Studies",
+          "concurrent": "No",
+          "notes": "Obtained a Bachelor of Arts in Malay Studies."
+        },
+        "source_url": "https://www.anwaribrahim.com/About",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1960.01-1966.12",
+          "organization_name": "Malay College Kuala Kangsar (MCKK)",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Secondary schooling at the prestigious Malay College Kuala Kangsar."
+        },
+        "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1953.01-1959.12",
+          "organization_name": "Bukit Mertajam Boys School",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Early education at Bukit Mertajam Boys School."
+        },
+        "source_url": "https://www.pmo.gov.my/en/profile-pm/",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Led Malaysia's delegation to the 49th ASEAN Summit in Manila, addressing Myanmar crisis and South China Sea tensions.",
+          "location": "Manila, Philippines"
+        },
+        "source_url": "https://www.bernama.com/en/news.php?id=2634525",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the 33rd APEC Economic Leaders' Meeting in Shenzhen, delivered a keynote address at the APEC CEO Summit, and held bilateral meetings with Xi Jinping and other leaders.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://newmalaysiatimes.com/pm-anwar-to-lead-malaysian-delegation-to-apec-economic-leaders-week-in-shenzhen-from-nov-18-20/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Met with Egyptian President Abdel Fattah El-Sisi at Seri Perdana in Putrajaya, witnessing the exchange of memoranda of understanding.",
+          "location": "Putrajaya, Malaysia"
+        },
+        "source_url": "https://www.presidency.eg/en/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/news10102026-1/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Delivered Malaysia's intervention at the 18th BRICS Summit in New Delhi, calling for reform of global financial systems and condemning Israeli aggression.",
+          "location": "New Delhi, India"
+        },
+        "source_url": "https://www.pmo.gov.my/en/speeches-en/intervention-by-the-honourable-dato-seri-anwar-ibrahim-prime-minister-of-malaysia-at-the-18th-brics-summit-new-delhi-india-13-september-2026/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Announced an interim payment of RM1.5 billion for Sarawak during the national-level Malaysia Day celebration, describing MA63 as a 'national pact'.",
+          "location": "Kuching, Sarawak, Malaysia"
+        },
+        "source_url": "https://www.theborneopost.com/2026/09/16/ma63-pm-anwar-announces-rm1-5bln-interim-payment-for-sarawak/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08",
+          "activity": "Led Malaysia's 69th National Day celebrations in Putrajaya alongside the Yang di-Pertuan Agong.",
+          "location": "Putrajaya, Malaysia"
+        },
+        "source_url": "https://www.businesstoday.com.my/2026/08/31/king-and-prime-minister-take-stage-at-this-years-merdeka-celebration-at-putrajaya/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08",
+          "activity": "Delivered the National Day address at the Putrajaya International Convention Centre, urging Malaysians to unite and instil the spirit of independence.",
+          "location": "Putrajaya, Malaysia"
+        },
+        "source_url": "https://theedgemalaysia.com/node/816291",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "activity": "Announced the expansion of free education initiatives for low-income families and students with disabilities at universities, polytechnics, and community colleges.",
+          "location": "Putrajaya, Malaysia"
+        },
+        "source_url": "https://www.malaymail.com/news/malaysia/2026/01/20/college-university-and-polytechnic-now-free-for-low-income-and-disabled-students-says-pm/206102",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.20",
+          "schedule": "Held a bilateral meeting with Chinese President Xi Jinping at the Qilin Villa State Guest House in Shenzhen, discussing economic and geopolitical ties.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.nst.com.my/news/nation/2026/11/1581898/anwar-concludes-three-day-china-visit-push-stronger-bilateral-ties",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.18",
+          "schedule": "Attended the opening ceremony of the APEC CEO Summit and delivered a keynote address titled 'Rethinking Openness: Building Shared Prosperity in the Asia-Pacific'.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.bernamabiz.com/news.php?id=2635004",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.15",
+          "schedule": "Attended the opening ceremony of the 49th ASEAN Summit at the Philippine International Convention Center, followed by plenary and leaders' retreat sessions.",
+          "location": "Manila, Philippines"
+        },
+        "source_url": "https://www.bernama.com/en/news.php?id=2634525",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.13",
+          "schedule": "Delivered Malaysia's intervention at the 18th BRICS Summit.",
+          "location": "New Delhi, India"
+        },
+        "source_url": "https://www.pmo.gov.my/en/speeches-en/intervention-by-the-honourable-dato-seri-anwar-ibrahim-prime-minister-of-malaysia-at-the-18th-brics-summit-new-delhi-india-13-september-2026/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.16",
+          "schedule": "Spoke at the national-level Malaysia Day celebration at the Borneo Convention Centre Kuching, announcing RM1.5 billion interim payment for Sarawak.",
+          "location": "Kuching, Sarawak, Malaysia"
+        },
+        "source_url": "https://www.theborneopost.com/2026/09/16/ma63-pm-anwar-announces-rm1-5bln-interim-payment-for-sarawak/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08.31",
+          "schedule": "Led Malaysia's 69th National Day celebrations at Dataran Putrajaya alongside the Yang di-Pertuan Agong.",
+          "location": "Putrajaya, Malaysia"
+        },
+        "source_url": "https://www.businesstoday.com.my/2026/08/31/king-and-prime-minister-take-stage-at-this-years-merdeka-celebration-at-putrajaya/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08.30",
+          "schedule": "Delivered the National Day address at the Putrajaya International Convention Centre.",
+          "location": "Putrajaya, Malaysia"
+        },
+        "source_url": "https://theedgemalaysia.com/node/816291",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2025.10",
+          "type": "Work",
+          "name": "Rethinking Ourselves: Justice, Reform and Ignorance in Postnormal Times",
+          "notes": "Book published by Hurst Publishers exploring justice, democracy, and Islamophobia."
+        },
+        "source_url": "https://hurstpublishers.com/book/rethinking-ourselves/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.10",
+          "type": "Award",
+          "name": "Honorary Doctor of Philosophy (PhD)",
+          "notes": "Conferred by the National University of Sciences & Technology (NUST) in Islamabad, Pakistan."
+        },
+        "source_url": "https://nust.edu.pk/news/nust-confers-honorary-phd-degree-upon-malaysias-prime-minister/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.03",
+          "type": "Award",
+          "name": "Honorary Degree",
+          "notes": "Conferred by the University of the Philippines during a ceremony at UP Diliman."
+        },
+        "source_url": "https://up.edu.ph/welcome-and-introduction-by-president-jimenez-of-malaysian-prime-minister-anwar-ibrahim/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1996.01",
+          "type": "Work",
+          "name": "The Asian Renaissance",
+          "notes": "Book published in 1996 offering a non-Western response to the Clash of Civilizations thesis."
+        },
+        "source_url": "https://api.pageplace.de/preview/DT0400.9781453911266_A25608995/preview-9781453911266_A25608995.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1996.01",
+          "type": "Award",
+          "name": "Finance Minister of the Year",
+          "notes": "Named by Asiamoney."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1993.01",
+          "type": "Award",
+          "name": "Top 4 Finance Minister of the Year",
+          "notes": "Named by Euromoney."
+        },
+        "source_url": "https://static.cfr.org/sites/default/files/pdf/CV_YAB-PM-DS-Anwar_Ibrahim-05012023-Final.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1998.01",
+          "type": "Award",
+          "name": "Asian of the Year",
+          "notes": "Voted by Newsweek."
+        },
+        "source_url": "https://up.edu.ph/welcome-and-introduction-by-president-jimenez-of-malaysian-prime-minister-anwar-ibrahim/",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Muslim Democrat / Reformist",
+        "description": "Anwar Ibrahim is a moderate Islamist and reformist who advocates for a progressive interpretation of Islam compatible with democracy, pluralism, and human rights. His ideology blends Islamic values with social justice, good governance, and anti-corruption, embodied in his 'Malaysia Madani' framework.",
+        "evidence": [
+          "Founded ABIM, the Muslim Youth Movement of Malaysia, in 1972, championing Islamic values, social justice, and educational reform.",
+          "In a 2010 Foreign Policy interview, he stated 'What we need is credible voice in the Muslim world, independent... Americans need to appreciate the fact that I am a Muslim, there don't need to be apologies for that. But at the same time we must have the courage to address the inherent weaknesses within Muslim societies.'",
+          "His book 'The Asian Renaissance' (1996) promotes civilisational dialogue and cooperation, rejecting the Clash of Civilizations thesis.",
+          "As Prime Minister, he launched the 'Ekonomi MADANI' framework, which he described as aiming to 'elevate the dignity and status of our nation by restructuring the economy towards making Malaysia a leader in the Southeast Asian region' with a focus on equitable distribution.",
+          "He has consistently advocated for multiethnic politics and opposed ethnic discrimination, stating 'Non-discrimination is central to the position that my party takes in promoting justice' and pledging 'to demonstrate that affirmative-action policies can be premised on need... not race or religion'."
+        ]
+      },
+      "source_url": "https://www.channelnewsasia.com/commentary/malaysia-pm-anwar-ibrahim-two-years-government-reform-4764666",
+      "evidence": "he is often presented as a \"Muslim democrat\""
+    }
+  }
+}

@@ -1,0 +1,1011 @@
+{
+  "slug": "carney",
+  "official_name": "Mark Carney",
+  "position": "",
+  "document_count": 69,
+  "source_url_count": 54,
+  "profile_created_at": "2026-11-23 13:03:46",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 101,
+    "items_without_source": 0
+  },
+  "fields": {
+    "name": {
+      "value": "Mark Carney",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+      "evidence": "Mark Joseph Carney, OC, 24th Prime Minister of Canada, leader of the Liberal Party of Canada, banker, economist, civil servant"
+    },
+    "aliases": [
+      {
+        "value": "Mark Joseph Carney",
+        "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+        "evidence": "Mark Joseph Carney, OC, 24th Prime Minister of Canada"
+      },
+      {
+        "value": "The Right Honourable Mark Carney",
+        "source_url": "https://www.wikipedia.org/wiki/Mark_Carney",
+        "evidence": "The Right Honourable Mark Carney PC OC MP"
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+      "evidence": "Mark Joseph Carney, OC, 24th Prime Minister of Canada"
+    },
+    "birth_date": {
+      "value": "1965.03.16",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+      "evidence": "born 16 March 1965 in Fort Smith, NWT"
+    },
+    "native_place": {
+      "value": "Northwest Territories, Fort Smith",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+      "evidence": "Mark Carney was born in Fort Smith, Northwest Territories"
+    },
+    "birth_place": {
+      "value": "Canada, Northwest Territories, Fort Smith",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+      "evidence": "born 16 March 1965 in Fort Smith, NWT"
+    },
+    "nationality": {
+      "value": "Canadian",
+      "source_url": "https://de.wikipedia.org/wiki/Mark_Carney",
+      "evidence": "ist ein kanadischer Politiker der Liberalen Partei Kanadas"
+    },
+    "ethnicity": {
+      "value": "Irish",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+      "evidence": "Carney is of Irish background"
+    },
+    "religion": {
+      "value": "Catholic",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+      "evidence": "is a practicing Catholic"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2026.11",
+          "evaluator": "Public opinion (Poliwave polling average)",
+          "stance": "Positive",
+          "evaluation": "62.1% approve of the job Mark Carney is doing as Prime Minister of Canada and 30.1% disapprove, a net rating of +32.0."
+        },
+        "source_url": "https://www.poliwave.com/ca/approval/mark-carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04",
+          "evaluator": "Christine Lagarde, President of the European Central Bank (TIME 100)",
+          "stance": "Positive",
+          "evaluation": "Nicknamed the George Clooney of finance, this rock-star central-bank governor is now turning heads as a Prime Minister. He was the first central banker to identify the financial-stability risks of climate change and the first to conceptualize the breaking point of multilateralism."
+        },
+        "source_url": "https://time.com/collection/100-most-influential-people/2026/mark-carney/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04",
+          "evaluator": "Sir Jacob Rees-Mogg, former Conservative minister (UK)",
+          "stance": "Negative",
+          "evaluation": "Called Carney a 'dreadful governor' of the Bank of England who 'besmirched the reputation of the Bank by involving himself in politics' and was 'the patsy of the government on Brexit.'"
+        },
+        "source_url": "https://www.telegraph.co.uk/news/2025/01/23/mark-carneys-bid-rule-canada-may-be-over-before-its-begun/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.03",
+          "evaluator": "Pierre Poilievre, Conservative Party leader",
+          "stance": "Negative",
+          "evaluation": "Said Carney should have been fired when he was governor of the Bank of England, arguing that the new Canadian prime minister's economic record isn't as strong as he presents it, and called him an 'unreliable boyfriend.'"
+        },
+        "source_url": "https://www.bloomberg.com/news/articles/2025-03-14/poilievre-takes-shot-at-carney-s-record-saying-he-failed-at-bank-of-england",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04",
+          "evaluator": "David Moscrop, political commentator (The Walrus)",
+          "stance": "Positive",
+          "evaluation": "Called Carney's ability to convert what was likely to be a devastating defeat into a fourth consecutive Liberal government 'one of the most remarkable comebacks in Canadian history — maybe the most remarkable.'"
+        },
+        "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://www.wikipedia.org/wiki/Mark_Carney",
+        "evidence": "is a Canadian politician and economist"
+      },
+      {
+        "value": "Prime Minister of Canada",
+        "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+        "evidence": "24th Prime Minister of Canada"
+      },
+      {
+        "value": "Economist",
+        "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+        "evidence": "banker, economist, civil servant"
+      },
+      {
+        "value": "Central Banker",
+        "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+        "evidence": "second-youngest person to assume the top job at the Bank of Canada"
+      },
+      {
+        "value": "Civil Servant",
+        "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+        "evidence": "banker, economist, civil servant"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "2008 Global Financial Crisis",
+          "time_range": "2008.02-2010.06",
+          "role_in_event": "participant",
+          "organization": "Bank of Canada",
+          "notes": "As Governor of the Bank of Canada, Carney cut the overnight rate by 50 basis points in March 2008 and introduced a 'conditional commitment' in April 2009 to hold the policy rate for at least one year, helping Canada avoid the worst impacts of the crisis."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Brexit Referendum and its Aftermath",
+          "time_range": "2016.06-2020.03",
+          "role_in_event": "participant",
+          "organization": "Bank of England",
+          "notes": "As Governor of the Bank of England, Carney warned that leaving the EU could cause a recession, and after the result, he announced the financial system would operate normally and cut interest rates in half."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2025 Liberal Party Leadership Election",
+          "time_range": "2025.01.16-2025.03.09",
+          "role_in_event": "participant",
+          "organization": "Liberal Party of Canada",
+          "notes": "Carney announced his candidacy on January 16, 2025, and won on the first ballot with over 85.9% of the vote, making him the leader of the Liberal Party."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2025 Canadian Federal Election",
+          "time_range": "2025.03.23-2025.04.28",
+          "role_in_event": "participant",
+          "organization": "Liberal Party of Canada",
+          "notes": "Carney called a snap election for April 28, 2025, and led the Liberals to a minority government, winning 169 seats and falling 3 seats short of a majority."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Canada-US Trade War and Tariff Dispute",
+          "time_range": "2025.01-2026.09",
+          "role_in_event": "negotiator",
+          "organization": "Government of Canada",
+          "notes": "Carney led Canada's response to US President Donald Trump's tariffs and annexation threats, including imposing retaliatory 'dollar for dollar' tariffs in September 2026 after trade talks collapsed."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Recognition of Palestinian Statehood",
+          "time_range": "2025.07.30-2025.09.21",
+          "role_in_event": "initiator",
+          "organization": "Government of Canada",
+          "notes": "Carney announced in July 2025 that Canada would officially recognize a Palestinian state, becoming the first G7 nation to do so in September 2025."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Canada-China Strategic Partnership",
+          "time_range": "2026.01.13-2026.01.17",
+          "role_in_event": "negotiator",
+          "organization": "Government of Canada",
+          "notes": "Carney made an official visit to China and met with Chinese leader Xi Jinping, agreeing to lower tariffs on Canadian canola oil and Chinese electric vehicles, and announced a 'new strategic partnership' with China."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Canada-EU Alliance for the Future",
+          "time_range": "2026.09.17-2026.10.30",
+          "role_in_event": "initiator",
+          "organization": "Government of Canada",
+          "notes": "Carney addressed the European Parliament in September 2026 calling for an 'alliance for the future' and hosted the Canada-EU Summit in Montreal in October 2026, launching the Alliance for the Future and working toward Canada becoming the EU's first Associate Member."
+        },
+        "source_url": "https://www.pm.gc.ca/en/news/news-releases/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Diana Fox Carney",
+          "notes": "Married in July 1994. Met at Oxford University. She is an economist and environmental advocate."
+        },
+        "source_url": "https://globalnews.ca/news/11156931/diana-fox-carney-prime-minister-wife-canada/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Robert J. Carney",
+          "notes": "High school principal and Professor of Educational Foundations at the University of Alberta. Ran as Liberal candidate in 1980 federal election."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Verlie Margaret Carney",
+          "notes": "Stay-at-home mother who later became a teacher."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Cleo Carney",
+          "notes": "One of four daughters. Studies at Harvard University and introduced her father at the Liberal leadership victory speech in March 2025."
+        },
+        "source_url": "https://people.com/who-is-diana-fox-carney-mark-carney-wife-11694717",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Tess Carney",
+          "notes": "One of four daughters."
+        },
+        "source_url": "https://people.com/who-is-diana-fox-carney-mark-carney-wife-11694717",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Amelia Carney",
+          "notes": "One of four daughters."
+        },
+        "source_url": "https://people.com/who-is-diana-fox-carney-mark-carney-wife-11694717",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Sasha Carney",
+          "notes": "One of four daughters."
+        },
+        "source_url": "https://people.com/who-is-diana-fox-carney-mark-carney-wife-11694717",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Sean Carney",
+          "notes": "Older brother."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Brenda Carney",
+          "notes": "Older sister."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Brian Carney",
+          "notes": "Younger brother."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Chrystia Freeland",
+          "notes": "Close friend and Liberal MP and cabinet minister. Carney is the godfather of Freeland's son. She ran against him in the 2025 Liberal Party leadership election."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Peter Sutherland",
+          "notes": "Early mentor at Goldman Sachs. Former BP chairman and WTO director-general."
+        },
+        "source_url": "https://www.telegraph.co.uk/finance/economics/10136676/The-making-of-the-boy-from-Fort-Smith.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "friend",
+          "full_name": "Peter Chiarelli",
+          "notes": "College roommate at Harvard, future NHL executive. Predicted Carney would become prime minister."
+        },
+        "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "friend",
+          "full_name": "Angus Taylor",
+          "notes": "Close personal friend and Australia's Opposition leader. They attended post-graduate studies at Oxford University together."
+        },
+        "source_url": "https://www.cbc.ca/news/politics/carney-parliament-address-australia-9.7115104",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Global order and middle powers",
+          "viewpoint": "Declared that the world is 'in the midst of a rupture, not a transition' and that the time of the rules-based global order is over. Called for middle powers to act together to avoid being victimized by American hegemony.",
+          "time": "2026.01"
+        },
+        "source_url": "https://www.cbc.ca/news/politics/mark-carney-speech-davos-rules-based-order-9.7053350",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Canada-EU relations",
+          "viewpoint": "Proposed a sweeping strategic alliance with the European Union, including joint efforts on critical minerals, AI, defence and trade, and welcomed the prospect of Canada becoming the EU's first associate member.",
+          "time": "2026.09"
+        },
+        "source_url": "https://www.europarl.europa.eu/news/en/press-room/20260911IPR47460/mark-carney-calls-for-an-alliance-for-the-future-between-the-eu-and-canada",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Monetary policy and US dollar dominance",
+          "viewpoint": "Urged central banks to collaborate in replacing the US dollar as reserve currency, suggesting a 'new Synthetic Hegemonic Currency' (SHC) to decrease the US dollar's 'domineering influence' on trade worldwide.",
+          "time": "2019.08"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Wealth inequality",
+          "viewpoint": "Warned of the societal risk of 'staggering wealth inequalities', noting that the share of wealth held by the richest 1% in the world rose from one-third in 2000 to one-half in 2010.",
+          "time": "2016.12"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Climate change and financial stability",
+          "viewpoint": "Delivered the 'tragedy of the horizon' speech, becoming the first central banker to identify the financial-stability risks of climate change.",
+          "time": "2015.09"
+        },
+        "source_url": "https://www.bankofengland.co.uk/speech/2015/breaking-the-tragedy-of-the-horizon-climate-change-and-financial-stability",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Brexit",
+          "viewpoint": "Warned many times that Brexit was expected to negatively influence the UK economy, and stated that it was his 'duty' to speak up on such issues.",
+          "time": "2016.04"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Immigration",
+          "viewpoint": "Promised to reduce the number of temporary migrants and international students to less than 5% of the Canadian population by the end of 2027, saying 'It's a sharp drop from the recent high of 7.3 per cent. This will help ease strains on housing, on public infrastructure and social services.'",
+          "time": "2025.03"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "China relations",
+          "viewpoint": "Stated 'I believe the progress we have made, and the partnership, sets us up well for the new world order.' When asked about human rights in China, Carney responded, 'We take the world as it is, not as we wish it to be.'",
+          "time": "2026.01"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "2025.03.14-Present",
+          "organization_name": "Government of Canada",
+          "position_title": "Prime Minister of Canada",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "24th Prime Minister of Canada, sworn in on March 14, 2025."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2025.03.09-Present",
+          "organization_name": "Liberal Party of Canada",
+          "position_title": "Leader of the Liberal Party",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected leader on March 9, 2025."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2025.04.28-Present",
+          "organization_name": "House of Commons of Canada",
+          "position_title": "Member of Parliament for Nepean",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected in the 2025 federal election."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2024.09-2025.01",
+          "organization_name": "Liberal Party of Canada",
+          "position_title": "Special Adviser and Chair of the Task Force on Economic Growth",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Appointed by Justin Trudeau on September 9, 2024. Stepped down in January 2025 to run for leadership."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2023.08-2025.01",
+          "organization_name": "Bloomberg L.P.",
+          "position_title": "Chair of the Board of Directors",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Named by Michael Bloomberg in August 2023. Stepped down in January 2025 to run for leadership."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2020.10-2025.01",
+          "organization_name": "Brookfield Asset Management",
+          "position_title": "Vice Chairman and Head of Transition Investing",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Led the firm's ESG and impact fund investment strategy. Stepped down in January 2025 to run for leadership."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.12-2025.01",
+          "organization_name": "United Nations",
+          "position_title": "Special Envoy for Climate Action and Finance",
+          "concurrent": "No",
+          "organization_type": "Third Sector",
+          "notes": "Appointed by UN Secretary-General António Guterres. Stepped down in January 2025 to run for leadership."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2013.07.01-2020.03.15",
+          "organization_name": "Bank of England",
+          "position_title": "Governor of the Bank of England",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "120th Governor, first non-British governor since the bank was founded in 1694."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2011.11.04-2018.11.26",
+          "organization_name": "Financial Stability Board",
+          "position_title": "Chairman",
+          "concurrent": "Yes",
+          "organization_type": "Third Sector",
+          "notes": "Part-time commitment while serving as Governor of the Bank of Canada and then Bank of England."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.02.01-2013.06.03",
+          "organization_name": "Bank of Canada",
+          "position_title": "Governor of the Bank of Canada",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "8th Governor, second-youngest person to assume the top job."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.11.15-2007.10",
+          "organization_name": "Department of Finance Canada",
+          "position_title": "Senior Associate Deputy Minister of Finance",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Also served as G7 and G20 deputy."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2003.08-2004.11.15",
+          "organization_name": "Bank of Canada",
+          "position_title": "Deputy Governor",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "One of four deputy governors."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2000-2003",
+          "organization_name": "Goldman Sachs",
+          "position_title": "Managing Director, Investment Banking",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Toronto-based Managing Director, appointed in 2002."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1995-2000",
+          "organization_name": "Goldman Sachs",
+          "position_title": "Co-Head of Sovereign Risk / Vice President, Corporate Finance",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Returned to Goldman in London in 1995 as co-head of sovereign risk, transferred to New York in 1998."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1988-1991",
+          "organization_name": "Goldman Sachs",
+          "position_title": "Analyst, Credit Risk Department",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Started in London in 1988, transferred to Tokyo in 1990."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1993-1995",
+          "organization_name": "University of Oxford (Nuffield College)",
+          "education_level": "Doctorate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Economics",
+          "concurrent": "No",
+          "notes": "DPhil in Economics. Thesis titled 'The dynamic advantage of competition'. Doctoral advisor was Margaret Meyer."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1991-1993",
+          "organization_name": "University of Oxford (St Peter's College)",
+          "education_level": "Master",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Economics",
+          "concurrent": "No",
+          "notes": "MPhil in Economics. Thesis titled 'Competitive advantage and the advantage of competition: a theoretical analysis of national champions, learning-by-doing and spillovers'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984-1988",
+          "organization_name": "Harvard University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Economics",
+          "concurrent": "No",
+          "notes": "Graduated magna cum laude with a Bachelor of Arts in Economics in 1988. Initially planned to study English literature and math."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1978-1983",
+          "organization_name": "St. Francis Xavier Catholic High School",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Graduated as valedictorian in the class of 1983."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Traveled to Ireland, the Philippines, Cambodia, and China from November 11 to 19, 2026, to attend four international summits: the European Political Community Summit, ASEAN Summit, Sommet de la Francophonie, and APEC Economic Leaders' Meeting.",
+          "location": "Dublin, Ireland; Manila, Philippines; Phnom Penh, Cambodia; Shenzhen, China"
+        },
+        "source_url": "https://speechbrief.com/canada/pmo-news-release/2026-11-04/prime-minister-mark-carney-announces-international-travel-schedule-canada_pmo_news:b7c831d79b6426c224aea2d7",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the 2026 Commonwealth Heads of Government Meeting in St. John's, Antigua and Barbuda, from November 2 to 4.",
+          "location": "St. John's, Antigua and Barbuda"
+        },
+        "source_url": "https://canadanewsmedia.ca/carney-to-attend-first-commonwealth-summit-in-antigua/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Hosted the Canada-EU Summit in Montréal, Québec, from October 29 to 30, launching the Alliance for the Future and announcing more than twenty new measures.",
+          "location": "Montréal, Québec, Canada"
+        },
+        "source_url": "https://www.pm.gc.ca/en/news/news-releases/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Addressed the European Parliament in Strasbourg, France, on September 17, calling for an 'alliance for the future' between the EU and Canada.",
+          "location": "Strasbourg, France"
+        },
+        "source_url": "https://www.europarl.europa.eu/news/en/press-room/20260911IPR47460/mark-carney-calls-for-an-alliance-for-the-future-between-the-eu-and-canada",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "activity": "Attended the 2026 G7 Leaders' Summit in Évian, France, from June 15 to 17, securing new partnerships in defence and critical minerals.",
+          "location": "Évian-les-Bains, France"
+        },
+        "source_url": "https://www.pm.gc.ca/en/news/news-releases/2026/06/17/prime-minister-carney-secures-new-partnerships-defence-and-critical",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03",
+          "activity": "Delivered an address to both Houses of Australia's Parliament in Canberra, Australia, on March 5, 2026, calling for closer ties between the two Commonwealth realms.",
+          "location": "Canberra, Australia"
+        },
+        "source_url": "https://www.pm.gc.ca/en/news/speeches/2026/03/05/prime-minister-carney-delivers-address-both-houses-australias-parliament",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03",
+          "activity": "Paid an official visit to India from February 27 to March 2, 2026, meeting with Prime Minister Narendra Modi and announcing a myriad of new deals.",
+          "location": "Mumbai and New Delhi, India"
+        },
+        "source_url": "https://www.pm.gc.ca/en/news/statements/2026/03/02/joint-statement-prime-minister-carney-and-prime-minister-modi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "activity": "Spoke at the World Economic Forum's annual meeting in Davos, Switzerland, on January 20, 2026, declaring that the time of the rules-based global order was over.",
+          "location": "Davos, Switzerland"
+        },
+        "source_url": "https://www.weforum.org/stories/forum-in-focus/davos-2026-special-address-by-mark-carney-prime-minister-of-canada",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.14",
+          "schedule": "Attended the 49th ASEAN Summit and Related Summits in Metro Manila, Philippines, and met with President Bongbong Marcos.",
+          "location": "Metro Manila, Philippines"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.12",
+          "schedule": "Participated in the 9th European Political Community Summit in Dublin, Ireland.",
+          "location": "Dublin, Ireland"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.03",
+          "schedule": "Attended the 2026 Commonwealth Heads of Government Meeting in St. John's, Antigua and Barbuda.",
+          "location": "St. John's, Antigua and Barbuda"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10.22",
+          "schedule": "Met with President Recep Tayyip Erdoğan in Ankara, Turkey, for the first bilateral visit by an incumbent Canadian prime minister to the country.",
+          "location": "Ankara, Turkey"
+        },
+        "source_url": "https://www.turkiyetoday.com/nation/carney-to-make-first-ever-canadian-prime-ministerial-visit-to-turkiye-3229795",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.17",
+          "schedule": "Addressed the European Parliament in Strasbourg, France, at the invitation of Parliament President Roberta Metsola.",
+          "location": "Strasbourg, France"
+        },
+        "source_url": "https://www.europarl.europa.eu/news/en/press-room/20260911IPR47460/mark-carney-calls-for-an-alliance-for-the-future-between-the-eu-and-canada",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07.07",
+          "schedule": "Attended the 2026 NATO summit in Ankara, Turkey.",
+          "location": "Ankara, Turkey"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06.15",
+          "schedule": "Attended the 52nd G7 summit in Évian-les-Bains, France.",
+          "location": "Évian-les-Bains, France"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03.05",
+          "schedule": "Delivered an address to both Houses of Australia's Parliament in Canberra, Australia.",
+          "location": "Canberra, Australia"
+        },
+        "source_url": "https://www.pm.gc.ca/en/news/speeches/2026/03/05/prime-minister-carney-delivers-address-both-houses-australias-parliament",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2026.04",
+          "type": "Award",
+          "name": "TIME 100 Most Influential People of 2026",
+          "notes": "Listed by Time magazine as one of the 100 most influential people of 2026."
+        },
+        "source_url": "https://time.com/collection/100-most-influential-people/2026/mark-carney/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "type": "Award",
+          "name": "Democracy Medal",
+          "notes": "Awarded by a global group of political strategists."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022",
+          "type": "Award",
+          "name": "George Wise Medal, Tel Aviv University",
+          "notes": "NA"
+        },
+        "source_url": "https://thecanadianencyclopedia.ca/en/article/mark-carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.12",
+          "type": "Award",
+          "name": "National Business Book Award",
+          "notes": "Co-winner for Value(s): Building a Better World for All."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Values:_Building_a_Better_World_for_All",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021",
+          "type": "Work",
+          "name": "Value(s): Building a Better World for All",
+          "notes": "Non-fiction book published by Signal Books in 2021."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Values:_Building_a_Better_World_for_All",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.07.16",
+          "type": "Award",
+          "name": "Honorary Degree, London Business School",
+          "notes": "NA"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2018.06.18",
+          "type": "Award",
+          "name": "Honorary Doctor of Laws, University of Toronto",
+          "notes": "NA"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2016",
+          "type": "Award",
+          "name": "Honorary Doctor of Laws, University of Alberta",
+          "notes": "NA"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2014.11.20",
+          "type": "Award",
+          "name": "Officer of the Order of Canada",
+          "notes": "Awarded for his leadership in the development of financial policy in Canada and around the world."
+        },
+        "source_url": "https://www.gg.ca/en/honours/recipients/146-10936",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2013.04.05",
+          "type": "Award",
+          "name": "Honorary Doctor of Laws, University of Manitoba",
+          "notes": "NA"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2012",
+          "type": "Award",
+          "name": "Queen Elizabeth II Diamond Jubilee Medal",
+          "notes": "NA"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2012.10",
+          "type": "Award",
+          "name": "Central Bank Governor of the Year 2012",
+          "notes": "Named by the editors of Euromoney magazine."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2011.05",
+          "type": "Award",
+          "name": "Most Trusted Canadian",
+          "notes": "Named 'Editor's Choice for Most Trusted Canadian' by Reader's Digest."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2010.04",
+          "type": "Award",
+          "name": "TIME 100",
+          "notes": "Named one of Time magazine's 100 most influential people in the world."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2009.03",
+          "type": "Award",
+          "name": "Fifty who will frame the way forward",
+          "notes": "Named by the Financial Times as one of the 50 international figures who would 'frame the way forward.'"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Carney",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Centrist / Blue Grit Liberal",
+        "description": "Carney is ideologically characterized as a centrist, technocrat, and a Blue Grit Liberal. As prime minister, he has moved the Liberals towards the political centre. He is described as economically liberal and socially liberal, and defends a realpolitik approach in foreign policy.",
+        "evidence": [
+          "Carney is ideologically characterized as a member of the Blue Grits faction of the Liberal Party of Canada, being described as economically liberal and socially liberal.",
+          "As prime minister, he reversed the Trudeau government's capital gains tax increase and promised to implement a middle-class tax cut, indicating a centrist fiscal approach.",
+          "He eliminated the federal consumer carbon tax in his first act as prime minister, a move that moved the Liberals towards the political centre.",
+          "In foreign policy, he defends a realpolitik approach, stating 'We take the world as it is, not as we wish it to be.'",
+          "He has been described as moderate, centrist, and technocratic by multiple media outlets."
+        ]
+      },
+      "source_url": "https://www.wikipedia.org/wiki/Mark_Carney",
+      "evidence": "Carney is ideologically characterized as a centrist, technocrat, and a Blue Grit Liberal"
+    }
+  }
+}

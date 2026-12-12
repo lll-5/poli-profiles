@@ -1,4 +1,3 @@
-/* 政要情报驾驶舱 web_v0 —— 前端只消费 window.PAYLOAD（后端从 profiles/*.json 组装） */
 (function () {
   var DATA = window.PAYLOAD || { people: [], stats: {} };
   var P = DATA.people || [];
@@ -24,14 +23,12 @@
     return P[0];
   }
 
-  /* 时钟 */
   function tick() {
     var el = document.getElementById('clock');
     if (el) el.textContent = new Date().toLocaleTimeString('zh-CN', { hour12: false });
   }
   tick(); setInterval(tick, 1000);
 
-  /* 左侧列表：全名 + 中文职务（职务来自 profiles/README.md 人员表） */
   function renderList(kw) {
     kw = (kw || '').toLowerCase();
     var h = '';
@@ -50,7 +47,6 @@
     });
   }
 
-  /* hero */
   function renderHero(p) {
     var pills = [];
     if (p.attrs.length) {
@@ -65,10 +61,10 @@
       '<h1 class="hname">' + esc(p.name) + '</h1>' +
       '<div class="hpos"><div class="pt">' + esc(p.title_zh || '—') + '</div>' +
       (p.title_en ? '<div class="en">' + esc(p.title_en) + '</div>' : '') + '</div>' +
-      '<div class="hmix">' + pills.join('') + '</div></div>';
+      '<div class="hmix">' + pills.join('') + '</div></div>' +
+      '<button class="pe-open" type="button" data-slug="' + escA(p.slug) + '">编辑档案</button>';
   }
 
-  /* 身份档案 */
   function renderId(p) {
     var h = '<div class="fgrid">';
     p.attrs.forEach(function (a) {
@@ -84,7 +80,6 @@
     document.getElementById('idbody').innerHTML = h;
   }
 
-  /* 家庭关系环 */
   function ellSlots(cx, cy, a, b, n) {
     var S = [], tot = 0, px = null, py = null;
     for (var i = 0; i <= 720; i++) {
@@ -153,7 +148,6 @@
     el.innerHTML = out;
   }
 
-  /* 时间线 */
   function renderTL(p) {
     var box = document.getElementById('tl');
     var rows = p.timeline || [];
@@ -169,7 +163,6 @@
     box.innerHTML = h;
   }
 
-  /* 地理分布：地点文本来自 JSON 的 location 字段，经纬度取 static/vendor/cities.json 的坐标索引 */
   var mapChart = null, mapState = { ready: false, loading: false, queue: [] };
   function loadScript(src, cb) {
     var s = document.createElement('script');
@@ -279,8 +272,6 @@
     });
   }
 
-  /* 舆情立场（纯 SVG 甜甜圈） */
-  /* 舆情立场：分布环 + 具体评价条目（规则与后端 derive.stance_of 一致） */
   var STK = { p: ['POS', '#34d399'], n: ['NEG', '#f87171'], m: ['MIX', '#fbbf24'], u: ['—', '#6b7d92'] };
   function sk(s) {
     var t = String(s == null ? '' : s).trim().toLowerCase();
@@ -351,7 +342,6 @@
       '<div class="stlist">' + (list || '<div class="r3" style="color:#5b6b80">无条目</div>') + '</div>';
   }
 
-  /* 甘特 */
   function gantt(rows, axis, c1, c2) {
     if (!rows.length || !axis) return '<div class="r3">无时间数据</div>';
     var lo = axis.lo, hi = axis.hi, sp = (hi - lo) || 1;
@@ -382,7 +372,6 @@
     document.getElementById('eduN').textContent = (p.edu || []).length + ' 段';
   }
 
-  /* 奖项 / 作品 行列表 */
   function rowList(rows) {
     if (!rows.length) return '<div class="r3" style="color:#5b6b80">无记录</div>';
     var h = '<div class="rlist">';
@@ -401,7 +390,6 @@
     document.getElementById('wrkN').textContent = (p.works || []).length + ' 项';
   }
 
-  /* 意识形态：独立卡片，放在「主要观点」前面 */
   function ensureIdeoCard() {
     if (document.getElementById('ideoCard')) return;
     var v = document.getElementById('viewCard');
@@ -423,7 +411,6 @@
     if (body) body.innerHTML = h || '<div class="r3" style="color:#5b6b80">无记录</div>';
   }
 
-  /* 主要观点：主话题 + 详细论述 */
   function renderViews(p) {
     var h = '';
     (p.views || []).slice().sort(function (a, b) {
@@ -439,17 +426,302 @@
     document.getElementById('viewN').textContent = (p.views || []).length + ' 条';
   }
 
+  function fmtClock(s) {
+    s = Math.max(0, Math.round(s || 0));
+    var m = Math.floor(s / 60), sec = s % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (sec < 10 ? '0' : '') + sec;
+  }
+  function toSec(v) {
+    if (typeof v === 'number') return v;
+    if (v == null) return 0;
+    var parts = String(v).split(':');
+    if (parts.length === 3) return (+parts[0]) * 3600 + (+parts[1]) * 60 + (+parts[2] || 0);
+    if (parts.length === 2) return (+parts[0]) * 60 + (+parts[1] || 0);
+    return Number(v) || 0;
+  }
+  function fmtInt(n) {
+    if (n === null || n === undefined || n === '') return '—';
+    var s = String(Math.round(Number(n) || 0));
+    return s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function renderClips(p) {
+    var card = document.getElementById('clipCard');
+    var body = document.getElementById('clipBody');
+    if (!card || !body) return;
+    var clips = p.clips || [];
+    if (!clips.length) {
+      card.hidden = true;
+      body.innerHTML = '';
+      return;
+    }
+    card.hidden = false;
+
+    var h = '';
+    clips.forEach(function (c, i) {
+      var issue = c.issue ? '<span class="vc-issue">' + esc(c.issue) + '</span>' : '';
+      var lineHtml = (c.lines || []).map(function (L) {
+        var t = Math.floor(toSec(L.t));
+        return '<div class="vc-line" data-t="' + t + '"><b>' + fmtClock(t) + '</b>' +
+          esc(L.text || '') + '</div>';
+      }).join('');
+      h += '<div class="vclip" data-i="' + i + '" data-v="' + escA(c.video_id) +
+        '" data-s="' + (c.start || 0) + '" data-e="' + (c.end || 0) + '">' +
+        '<div class="vc-body">' +
+          '<div class="vc-th">' +
+            '<img loading="lazy" src="/static/' + escA(c.frame) + '" alt="">' +
+            '<span class="vc-play">▶</span>' +
+            '<span class="vc-len">' + fmtClock(c.clip_seconds) + '</span>' +
+          '</div>' +
+          '<div class="vc-info">' +
+            '<div class="vc-hd">' + issue +
+              '<span class="vc-topic">' + esc(c.topic) + '</span></div>' +
+            (c.title ? '<div class="vc-title">' + esc(c.title) + '</div>' : '') +
+            '<div class="vc-vp">' + esc(c.viewpoint) + '</div>' +
+            '<div class="vc-stat">' +
+              '<span class="vc-src">YouTube · ' + esc(c.channel) + '</span>' +
+              '<span>播放 ' + fmtInt(c.views) + '</span>' +
+              '<span>点赞 ' + fmtInt(c.likes) + '</span>' +
+              '<span>评论 ' + fmtInt(c.comments) + '</span>' +
+            '</div>' +
+            '<div class="vc-meta">' + esc(c.date) +
+              ' · 全长 ' + fmtClock(c.duration) + ' · ' +
+              fmtClock(c.start) + '–' + fmtClock(c.end) + '</div>' +
+            '<div class="vc-act"><button class="vc-tr">转写 ▾</button>' +
+              '<a href="' + escA(c.webpage_url) + '#t=' + Math.floor(c.start || 0) +
+              '" target="_blank" rel="noopener">原视频 ↗</a></div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="vc-trans" hidden>' + (lineHtml || '<div class="vc-line">无转写</div>') + '</div>' +
+        '</div>';
+    });
+    body.innerHTML = h;
+    document.getElementById('clipN').textContent = clips.length + ' 段';
+
+    function openPlayer(wrap, at) {
+      var v = wrap.dataset.v, e = Math.floor(parseFloat(wrap.dataset.e) || 0);
+      var url = 'https://www.youtube.com/embed/' + encodeURIComponent(v) +
+        '?start=' + Math.floor(at || 0) + '&end=' + e + '&autoplay=1&mute=0&rel=0&modestbranding=1&playsinline=1';
+      var th = wrap.querySelector('.vc-th');
+      if (!th) {
+        var ifr = wrap.querySelector('.vc-frame iframe');
+        if (ifr) ifr.src = url;
+        return;
+      }
+      th.outerHTML = '<div class="vc-frame"><iframe src="' + escA(url) +
+        '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" ' +
+        'allowfullscreen frameborder="0"></iframe></div>';
+    }
+
+    Array.prototype.forEach.call(body.querySelectorAll('.vclip'), function (wrap) {
+      var th = wrap.querySelector('.vc-th');
+      if (th) th.onclick = function () { openPlayer(wrap, parseFloat(wrap.dataset.s)); };
+
+      var btn = wrap.querySelector('.vc-tr');
+      var tr = wrap.querySelector('.vc-trans');
+      if (btn && tr) btn.onclick = function () {
+        tr.hidden = !tr.hidden;
+        btn.textContent = tr.hidden ? '转写 ▾' : '转写 ▴';
+      };
+
+      Array.prototype.forEach.call(wrap.querySelectorAll('.vc-line'), function (ln) {
+        ln.onclick = function () { openPlayer(wrap, parseFloat(ln.dataset.t) || 0); };
+      });
+    });
+  }
+
+  var PE_LONG = { viewpoint: 1, description: 1, evaluation: 1, notes: 1, activity: 1, schedule: 1, event_name: 1 };
+
+  function toast(msg) {
+    var t = document.getElementById('peToast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = 'peToast';
+      t.className = 'pe-toast';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.className = 'pe-toast on';
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.className = 'pe-toast'; }, 2600);
+  }
+
+  function closePe() {
+    ['peDrawer', 'peMask'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el && el.parentNode) el.parentNode.removeChild(el);
+    });
+  }
+
+  function openPe(slug) {
+    fetch('/api/profile/' + encodeURIComponent(slug) + '/panel')
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (!res || !res.ok) { toast((res && res.error) || '档案加载失败'); return; }
+        renderPe(slug, res.panel);
+      })
+      .catch(function () { toast('档案加载失败'); });
+  }
+
+  function peField(path, val, key) {
+    var v = val == null ? '' : String(val);
+    var long = PE_LONG[key] || v.length > 56 || v.indexOf('\n') >= 0;
+    var box = 'data-p="' + escA(path) + '" data-old="' + escA(v) + '"';
+    return long
+      ? '<textarea ' + box + ' rows="2">' + esc(v) + '</textarea>'
+      : '<input ' + box + ' value="' + escA(v) + '">';
+  }
+
+  function renderPe(slug, panel) {
+    closePe();
+
+    var mask = document.createElement('div');
+    mask.id = 'peMask';
+    mask.className = 'pe-mask';
+    mask.onclick = closePe;
+    document.body.appendChild(mask);
+
+    var h = '<div class="pe-hd"><div><b>编辑档案</b>' +
+      '<span class="pe-sub">改动只落到覆盖层，原 JSON 不动</span></div>' +
+      '<button class="pe-x" type="button" title="关闭">✕</button></div><div class="pe-main">';
+
+    panel.groups.forEach(function (g) {
+      var cols = [];
+      if (g.kind === 'scalar') cols.push([g.key, g.label, g.value, g.key]);
+      else if (g.kind === 'list') {
+        (g.items || []).forEach(function (it) {
+          cols.push([g.key + '.' + it.idx, '#' + (it.idx + 1), it.value, g.key]);
+        });
+      } else if (g.kind === 'object') {
+        (g.cells || []).forEach(function (c) { cols.push([c.path, c.label, c.value, c.col]); });
+      }
+      var rows = g.kind === 'rows' ? (g.items || []) : [];
+
+      var body = '';
+      if (g.kind === 'scalar') {
+        cols.forEach(function (f) {
+          body += '<label class="pe-f"><span>' + esc(f[1]) + '</span>' + peField(f[0], f[2], f[3]) + '</label>';
+        });
+      } else if (g.kind === 'list' || g.kind === 'object') {
+        cols.forEach(function (f) {
+          body += '<label class="pe-f"><span>' + esc(f[1]) + '</span>' + peField(f[0], f[2], f[3]) + '</label>';
+        });
+      } else {
+        body += '<div class="pe-table">';
+        if (!rows.length) body += '<div class="pe-empty">无条目</div>';
+        rows.forEach(function (it, ri) {
+          body += '<div class="pe-trow"><div class="pe-tno">' + (ri + 1) + '</div><div class="pe-tcells">';
+          (it.cells || []).forEach(function (c) {
+            body += '<label class="pe-f"><span>' + esc(c.label) + '</span>' +
+              peField(c.path, c.value, c.col) + (c.edited ? '<i class="pe-mark">已改</i>' : '') + '</label>';
+          });
+          body += '</div></div>';
+        });
+        body += '</div>';
+      }
+
+      var n = g.kind === 'rows' ? rows.length : (g.kind === 'scalar' ? 0 : cols.length);
+      h += '<section class="pe-grp"><div class="pe-gh">' + esc(g.label) +
+        (n ? '<em>' + n + (g.kind === 'rows' ? ' 条' : ' 项') + '</em>' : '') +
+        '</div><div class="pe-gb">' + body + '</div></section>';
+    });
+
+    h += '</div><div class="pe-ft"><span class="pe-msg"></span>' +
+      '<button class="pe-undo" type="button">撤销上一次</button>' +
+      '<button class="pe-revert" type="button">还原全部</button>' +
+      '<button class="pe-cancel" type="button">取消</button>' +
+      '<button class="pe-save" type="button">保存修改</button></div>';
+
+    var box = document.createElement('div');
+    box.id = 'peDrawer';
+    box.className = 'pe-drawer';
+    box.innerHTML = h;
+    document.body.appendChild(box);
+
+    box.querySelector('.pe-x').onclick = closePe;
+    box.querySelector('.pe-cancel').onclick = closePe;
+    box.querySelector('.pe-undo').onclick = function () { undoPe(slug); };
+    box.querySelector('.pe-revert').onclick = function () { revertPe(slug); };
+    box.querySelector('.pe-save').onclick = function () { savePe(slug, box); };
+    box.querySelector('.pe-main').scrollTop = 0;
+  }
+
+  function savePe(slug, box) {
+    var changes = {};
+    Array.prototype.forEach.call(box.querySelectorAll('[data-p]'), function (el) {
+      var k = el.getAttribute('data-p');
+      var old = el.getAttribute('data-old') || '';
+      if (el.value !== old) changes[k] = el.value;
+    });
+    if (!Object.keys(changes).length) { closePe(); toast('没有改动'); return; }
+    var msg = box.querySelector('.pe-msg');
+    msg.textContent = '保存中…';
+    fetch('/api/profile/' + encodeURIComponent(slug) + '/edit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ changes: changes })
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (!res || !res.ok) { msg.textContent = (res && res.error) || '保存失败'; return; }
+      closePe();
+      toast('已保存 ' + (res.count || 0) + ' 处修改');
+      refreshPerson(slug);
+    }).catch(function () { msg.textContent = '网络错误'; });
+  }
+
+  function undoPe(slug) {
+    fetch('/api/profile/' + encodeURIComponent(slug) + '/undo', { method: 'POST' })
+      .then(function (r) { return r.json(); }).then(function (res) {
+        if (!res || !res.ok) { toast('撤销失败'); return; }
+        if (!res.changed || !res.changed.length) { toast('没有可撤销的修改'); return; }
+        closePe();
+        toast('已撤销上一次的 ' + res.changed.length + ' 处修改');
+        refreshPerson(slug);
+      }).catch(function () { toast('撤销失败'); });
+  }
+
+  function revertPe(slug) {
+    if (!confirm('把这个人的档案全部还原成原始抽取值？还原会记入修改记录。')) return;
+    fetch('/api/profile/' + encodeURIComponent(slug) + '/revert', { method: 'POST' })
+      .then(function (r) { return r.json(); }).then(function (res) {
+        if (!res || !res.ok) { toast('还原失败'); return; }
+        closePe();
+        toast(res.count ? '已还原 ' + res.count + ' 处' : '没有需要还原的修改');
+        refreshPerson(slug);
+      }).catch(function () { toast('还原失败'); });
+  }
+
+  function refreshPerson(slug) {
+    fetch('/api/person/' + encodeURIComponent(slug))
+      .then(function (r) { return r.json(); })
+      .then(function (p) {
+        if (!p || p.error) return;
+        for (var i = 0; i < P.length; i++) if (P[i].slug === slug) { P[i] = p; break; }
+        var q = document.getElementById('q');
+        renderList(q ? q.value : '');
+        if (cur === slug) select(slug);
+      });
+  }
+
+  function bindPeOpen() {
+    var b = document.querySelector('#hero .pe-open');
+    if (b) b.onclick = function () { openPe(b.getAttribute('data-slug')); };
+  }
+
   function select(slug) {
     cur = slug;
     var p = personBy(slug);
     renderList(document.getElementById('q').value);
     renderHero(p); renderId(p); renderFam(p); renderTL(p);
     renderStance(p); renderOccEdu(p); renderAwdWrk(p);
-    renderIdeology(p); renderViews(p);
+    renderIdeology(p); renderViews(p); renderClips(p);
+    bindPeOpen();
   }
 
   var q = document.getElementById('q');
   if (q) q.oninput = function () { renderList(this.value); };
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closePe();
+  });
 
   var rt;
   window.addEventListener('resize', function () {
@@ -460,7 +732,6 @@
     }, 180);
   });
 
-  /* 旧版残留清理：地图卡、顶栏统计、档案卡 meta、页脚注脚均已下线 */
   var staleMap = document.getElementById('mapCard');
   if (staleMap && staleMap.parentNode) staleMap.parentNode.removeChild(staleMap);
   ['.stats', '#idmeta', '.foot'].forEach(function (sel) {
@@ -470,14 +741,6 @@
 
   renderList('');
   if (cur) select(cur);
-  if (!P.length) {
-    var main = document.querySelector('main');
-    if (main) {
-      main.insertAdjacentHTML('afterbegin',
-        '<section class="card"><div class="body" style="padding:24px 28px;line-height:1.8;color:#4b5563">' +
-        '<b>data/profiles 里还没有画像 JSON。</b><br>' +
-        '把一个 <code>&lt;slug&gt;.json</code> 放进该目录（并在同目录 README.md 的人员表里加一行），刷新本页即可。' +
-        '字段格式见 <code>data/profiles/README.md</code>。</div></section>');
-    }
-  }
+
+  if (location.hash === '#edit' && cur) setTimeout(function () { openPe(cur); }, 250);
 })();

@@ -1,0 +1,1141 @@
+{
+  "slug": "lee_jae_myung",
+  "official_name": "Lee Jae Myung",
+  "position": "",
+  "document_count": 113,
+  "source_url_count": 80,
+  "profile_created_at": "2026-11-23 13:09:01",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 117,
+    "items_without_source": 1
+  },
+  "fields": {
+    "name": {
+      "value": "Lee Jae Myung",
+      "source_url": "https://www.bbc.com/news/articles/c4gepwxzeqgo",
+      "evidence": "Who is Lee Jae-myung, South Korea's new president?"
+    },
+    "aliases": [
+      {
+        "value": "Lee Jae-myung",
+        "source_url": "https://www.bbc.com/news/articles/c4gepwxzeqgo",
+        "evidence": "Who is Lee Jae-myung, South Korea's new president?"
+      },
+      {
+        "value": "이재명",
+        "source_url": "https://en.president.go.kr/president",
+        "evidence": "Full Name Lee Jae Myung (Hangul: 이재명 / Hanja: 李在明)"
+      },
+      {
+        "value": "I Jaemyeong",
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": "RR | I Jaemyeong"
+      },
+      {
+        "value": "I Chaemyŏng",
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": "MR | I Chaemyŏng"
+      },
+      {
+        "value": "Lee Jae Myung",
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": "Lee Jae Myung [c] (Korean: 이재명; pronounced [i.dʑɛ.mjʌŋ]; born c. 8 December 1963)"
+      },
+      {
+        "value": "Lee Jaemyung",
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85/%EB%B3%84%EB%AA%85",
+        "evidence": "Jaemyung Lee / Nickname - NamuWiki"
+      },
+      {
+        "value": "Lee Jaemyeong",
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": "Lee Jae Myung [c] (Korean: 이재명; pronounced [i.dʑɛ.mjʌŋ]; born c. 8 December 1963)"
+      },
+      {
+        "value": "Lee Jae-myeong",
+        "source_url": "https://www.koreatimes.co.kr/southkorea/politics/20250510/profile-who-is-lee-jae-myung",
+        "evidence": "[PROFILE] Who is Lee Jae-myung? - The Korea Times"
+      },
+      {
+        "value": "Jaemyung Lee",
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85/%EB%B3%84%EB%AA%85",
+        "evidence": "Jaemyung Lee / Nickname - NamuWiki"
+      },
+      {
+        "value": "Yi, Chae-myŏng",
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": "MR | I Chaemyŏng"
+      },
+      {
+        "value": "李在明",
+        "source_url": "https://en.president.go.kr/president",
+        "evidence": "Full Name Lee Jae Myung (Hangul: 이재명 / Hanja: 李在明)"
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.bbc.com/news/articles/c4gepwxzeqgo",
+      "evidence": "Born in 1963 in a mountain village in Andong, Gyeongbuk Province, he was the fifth of five sons and two daughters"
+    },
+    "birth_date": {
+      "value": "1963.12.08",
+      "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+      "evidence": "Born | c. 8 December 1963 (age 62) [b] Andong, North Gyeongsang, South Korea"
+    },
+    "native_place": {
+      "value": "North Gyeongsang, Andong",
+      "source_url": "https://www.bbc.com/news/articles/c4gepwxzeqgo",
+      "evidence": "Born in 1963 in a mountain village in Andong, Gyeongbuk Province"
+    },
+    "birth_place": {
+      "value": "South Korea, North Gyeongsang, Andong",
+      "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+      "evidence": "Born | c. 8 December 1963 (age 62) [b] Andong, North Gyeongsang, South Korea"
+    },
+    "nationality": {
+      "value": "South Korean",
+      "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+      "evidence": "is a South Korean politician and lawyer"
+    },
+    "ethnicity": {
+      "value": "NA",
+      "source_url": null,
+      "evidence": null
+    },
+    "religion": {
+      "value": "Protestant Christianity",
+      "source_url": "https://www.cidob.org/lider-politico/lee-jae-myung",
+      "evidence": "es un abogado de 61 años bregado en la defensa de los derechos cívic"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2025.06",
+          "evaluator": "BBC News",
+          "stance": "Mixed",
+          "evaluation": "Described as a divisive figure with a rags-to-riches origin story and bullish political style; some strongly support him while others distrust or dislike him. Credited with leveraging the martial law crisis to win the presidency, but noted for ongoing legal cases and scandals."
+        },
+        "source_url": "https://www.bbc.com/news/articles/c4gepwxzeqgo",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05",
+          "evaluator": "Carnegie Endowment for International Peace (Darcie Draudt-Véjares)",
+          "stance": "Neutral",
+          "evaluation": "Analyzed Lee's shift to the political center as a 'right-clicking' strategy, noting his campaign emphasizes economic growth and national resilience. Raised questions about whether his pragmatic repositioning is genuine or a temporary campaign tactic, with skeptics unconvinced."
+        },
+        "source_url": "https://carnegieendowment.org/emissary/2025/05/south-korea-election-lee-pragmatist-foreign-policy",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "evaluator": "Gallup Korea poll / public opinion",
+          "stance": "Mixed",
+          "evaluation": "Approval rating at 40% with 49% disapproval. Diplomacy cited as top reason for approval (24%), while economic and livelihood issues became the leading reason for disapproval (18%), followed by moral issues and attempts to evade personal legal proceedings (13%)."
+        },
+        "source_url": "https://www.koreatimes.co.kr/southkorea/politics/20261120/lees-approval-rating-rises-to-40-percent",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11",
+          "evaluator": "The Diplomat (Khang Vu)",
+          "stance": "Negative",
+          "evaluation": "Criticized Lee's North Korea policy (END initiative) as built on outdated assumptions—that North Korea is isolated, desires unification, and will give up nuclear weapons—arguing these no longer hold true and the policy will likely fail."
+        },
+        "source_url": "https://thediplomat.com/2025/11/lee-jae-myungs-north-korea-policy-is-built-on-outdated-assumptions/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06",
+          "evaluator": "Ian Bremmer (TIME)",
+          "stance": "Positive",
+          "evaluation": "Described Lee's election as a 'resounding triumph' and a 'veteran center-left politician' who will govern as a progressive with a strong mandate, ushering in a 'dramatic reorientation' of domestic and foreign policy."
+        },
+        "source_url": "https://time.com/7290682/lee-jae-myung-south-korea-election-win/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06",
+          "evaluator": "Arius Derr (East Asia Forum)",
+          "stance": "Mixed",
+          "evaluation": "Characterized Lee as a 'progressive-turned-pragmatic centrist' whose centrism may be a tactical campaign move rather than a lasting transformation, with foreign policy under scrutiny by Washington and Tokyo."
+        },
+        "source_url": "https://eastasiaforum.org/2025/06/08/is-lee-jae-myung-south-koreas-latest-liberal-firebrand-or-a-pragmatic-centrist/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06",
+          "evaluator": "The Korea Herald",
+          "stance": "Mixed",
+          "evaluation": "Cast Lee's victory as a 'win for those who are not part of the establishment,' describing him as 'more like a villain, albeit a popular villain, than a hero' who 'may not play nice' but 'you can count on him to get things done.'"
+        },
+        "source_url": "https://www.koreaherald.com/article/10501734",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "evaluator": "Gallup Korea poll",
+          "stance": "Mixed",
+          "evaluation": "Approval rating at 40% with 49% disapproval; positive assessments cite diplomacy (24%) while negative assessments cite economic and livelihood issues (18%) and moral issues/attempts to evade legal proceedings (13%)."
+        },
+        "source_url": "https://en.yna.co.kr/view/AEN20261120005700315",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": "is a South Korean politician and lawyer"
+      },
+      {
+        "value": "President of South Korea",
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": "has served as the 14th President of South Korea since 2025"
+      },
+      {
+        "value": "Lawyer",
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": "is a South Korean politician and lawyer"
+      },
+      {
+        "value": "Author",
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": "Occupation | Politician lawyer author"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "2024 martial law crisis and impeachment of Yoon Suk Yeol",
+          "time_range": "2024.12.03-2025.04.04",
+          "role_in_event": "initiator",
+          "organization": "Democratic Party of Korea / National Assembly",
+          "notes": "Climbed the National Assembly fence to enter the building, livestreamed the event, called citizens to protest, and led the charge to impeach President Yoon Suk Yeol, who was removed by the Constitutional Court on 4 April 2025."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Assassination attempt in Busan",
+          "time_range": "2024.01.02",
+          "role_in_event": "participant",
+          "organization": "NA",
+          "notes": "Stabbed in the neck by an assailant while answering questions at a planned airport construction site in Busan; survived after surgery on his jugular vein."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2025 South Korean presidential election",
+          "time_range": "2025.06.03",
+          "role_in_event": "participant",
+          "organization": "Democratic Party of Korea",
+          "notes": "Won the presidential election with 49.42% of the votes, defeating People Power Party candidate Kim Moon-soo, and was sworn in as the 14th President of South Korea on 4 June 2025."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2022 South Korean presidential election",
+          "time_range": "2022.03.09",
+          "role_in_event": "participant",
+          "organization": "Democratic Party of Korea",
+          "notes": "Lost the presidential election to Yoon Suk Yeol by a narrow margin of 0.73 percentage points (47.83% vs 48.56%)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2025 South Korean presidential election",
+          "time_range": "2025.06.03",
+          "role_in_event": "participant",
+          "organization": "Democratic Party of Korea",
+          "notes": "Won the election with 49.42% of the vote (17,287,513 votes), defeating Kim Moon-soo; highest number of votes in a presidential election in South Korean history."
+        },
+        "source_url": "https://en.yna.co.kr/view/AEN20250602004961315",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "December 2024 martial law crisis",
+          "time_range": "2024.12.03-2024.12.04",
+          "role_in_event": "opponent",
+          "organization": "Democratic Party of Korea",
+          "notes": "As opposition leader, Lee livestreamed his journey to the National Assembly, climbed over the wall, and led the party in passing a resolution to lift martial law declared by President Yoon Suk Yeol."
+        },
+        "source_url": "https://www.koreaherald.com/article/10012370",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Stabbing of Lee Jae-myung",
+          "time_range": "2024.01.02",
+          "role_in_event": "bystander",
+          "organization": "NA",
+          "notes": "Lee was stabbed in the neck during a visit to Busan; the attacker was sentenced to 15 years in prison. Lee was hospitalized for eight days."
+        },
+        "source_url": "https://en.yna.co.kr/view/AEN20240705002500315",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2022 South Korean presidential election",
+          "time_range": "2022.03.09",
+          "role_in_event": "participant",
+          "organization": "Democratic Party of Korea",
+          "notes": "Lost to Yoon Suk Yeol by a margin of 0.73%, the closest presidential election in South Korean history."
+        },
+        "source_url": "https://www.upi.com/Top_News/World-News/2025/05/28/korea-election-Lee-Jae-myung-candidate-profile-Democratic-Party/1221748419284/",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Kim Hea Kyung",
+          "notes": "Married in 1991; they have two sons."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Lee Kyung-hee",
+          "notes": "Father, born 1931, died 1986."
+        },
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Koo Hyo-myung",
+          "notes": "Mother, born 1931, died 2020."
+        },
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Lee Dong-ho",
+          "notes": "Eldest son, born 1992."
+        },
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Lee Yun-ho",
+          "notes": "Second son, born 1993."
+        },
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "brother",
+          "full_name": "Lee Jae-sun",
+          "notes": "Third brother, born 1959, died 2017; subject of a forced hospitalization controversy."
+        },
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Yoon Suk Yeol",
+          "notes": "Political rival; Lee lost the 2022 presidential election to Yoon and later led the impeachment against him following the martial law crisis."
+        },
+        "source_url": "https://www.bbc.com/news/articles/c4gepwxzeqgo",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Roh Moo-hyun",
+          "notes": "Inspired by a lecture from Roh Moo-hyun to become a human rights and labour lawyer."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Kim Hye-kyung",
+          "notes": "Married in March 1991; pianist; first lady of South Korea since 2025."
+        },
+        "source_url": "https://www.koreaherald.com/article/10502264",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Lee Dong-ho",
+          "notes": "Eldest son, born 1992; graduated from Korea University."
+        },
+        "source_url": "https://www.mk.co.kr/en/politics/11333786",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Lee Yoon-ho",
+          "notes": "Second son, born 1993; studied public administration at Korea University."
+        },
+        "source_url": "https://www.mk.co.kr/en/politics/11333786",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Lee Kyung-hee",
+          "notes": "Labourer/cleaner; died 1986."
+        },
+        "source_url": "https://familyrootapp.com/blog/lee-jae-myung-family-tree-the-story-behind-south-koreas-new-president",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Ku Ho-myung",
+          "notes": "Homemaker; died 2020."
+        },
+        "source_url": "https://familyrootapp.com/blog/lee-jae-myung-family-tree-the-story-behind-south-koreas-new-president",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Lee Jae-sun",
+          "notes": "Elder brother; died 2017; relationship was strained."
+        },
+        "source_url": "https://www.mk.co.kr/en/politics/11333786",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Roh Moo-hyun",
+          "notes": "Former President; Lee was inspired by Roh's lecture as a human rights lawyer to pursue that career path."
+        },
+        "source_url": "https://biz.chosun.com/en/en-policy/2025/05/23/TDL2FFMNWJGSNIRWE4CZA4KJNM/",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Universal basic income",
+          "viewpoint": "Pledged to introduce a universal basic income scheme at the national level, distributing 1,000,000 won per year to every citizen and 2,000,000 won to youth aged 19-29, financed by land value tax and carbon tax.",
+          "time": "2022.03"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "North Korea policy",
+          "viewpoint": "Proposed the 'END' initiative centered on 'Exchange,' 'Normalization,' and 'Denuclearization' to end confrontation and open a new era of peaceful coexistence; respects North Korea's system and will not pursue unification by absorption.",
+          "time": "2025.09"
+        },
+        "source_url": "https://en.yna.co.kr/view/AEN20250924000500315",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "US-China relations",
+          "viewpoint": "Stated that the US is Korea's only ally and friendly relations with the US are most important, but China is also a strategic partner; 'There is no reason to narrow our range of movement by choosing one or the other side.'",
+          "time": "2022.02"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Economic policy",
+          "viewpoint": "Advocated for 'Transformative and Fair Growth' and state-led economic revival, saying 'I'll learn from Roosevelt, who overcame the Great Depression with left-wing policy.'",
+          "time": "2021.10"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Japan relations",
+          "viewpoint": "In 2016 said Japan is South Korea's de facto 'enemy country' and argued that if Japan increases its military power, it will be the first to invade South Korea; as president, shifted to focusing on improved ties and shuttle diplomacy.",
+          "time": "2016.12"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "AI and basic income",
+          "viewpoint": "In an Economist interview, said a new mechanism such as 'basic income' is needed to distribute part of the 'excess profits' from the AI boom to the public to sustain the capitalist market order.",
+          "time": "2026.06"
+        },
+        "source_url": "https://biz.chosun.com/en/en-policy/2026/06/10/HGDE3CLN3ZFBPLROA6NJRJI3LY/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "North Korea relations",
+          "viewpoint": "Pledged to pursue dialogue, communication and coexistence with North Korea, seeking cooperation and shared prosperity, and to stabilize the Korean Peninsula quickly to minimize 'Korea risk.'",
+          "time": "2025.06"
+        },
+        "source_url": "https://time.com/7290682/lee-jae-myung-south-korea-election-win/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Constitutional reform",
+          "viewpoint": "Proposed transitioning to a two-term, four-year presidency in 2030, introducing a runoff election system, and allowing parliamentary nomination for prime minister to decentralize presidential powers.",
+          "time": "2025.05"
+        },
+        "source_url": "https://www.upi.com/Top_News/World-News/2025/05/28/korea-election-Lee-Jae-myung-candidate-profile-Democratic-Party/1221748419284/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "US-China relations",
+          "viewpoint": "Stated that the United States is South Korea's only ally, but China is also a strategic partner; said he would encourage the U.S. and China to cooperate rather than choosing one side.",
+          "time": "2025.05"
+        },
+        "source_url": "https://www.upi.com/Top_News/World-News/2025/05/28/korea-election-Lee-Jae-myung-candidate-profile-Democratic-Party/1221748419284/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Universal basic income",
+          "viewpoint": "Advocated for a universal basic income, proposing to expand the youth dividend policy to the national level starting with 250,000 won per year to all citizens, gradually increasing to one million won.",
+          "time": "2022.03"
+        },
+        "source_url": "https://www.koreajoongangdaily.com/korea/dps-lee-bet-big-on-universal-basic-income-pledge-before-backing-off/10691646",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "North Korea denuclearization",
+          "viewpoint": "Argued that any solution for North Korea's denuclearization must be peaceful, advocating a phased approach with partial rewards for meaningful denuclearization steps rather than a 'Big Deal' approach.",
+          "time": "2022.02"
+        },
+        "source_url": "https://www.foreignaffairs.com/articles/east-asia/2022-02-23/practical-vision-south-korea",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "2025.06-Present",
+          "organization_name": "Republic of Korea",
+          "position_title": "President of South Korea",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "14th President, sworn in 4 June 2025."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2022.08-2025.04",
+          "organization_name": "Democratic Party of Korea",
+          "position_title": "Leader of the Democratic Party",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Served as 6th and 7th party leader; suspended from 24 June to 18 August 2024 when he stepped down to run for re-election."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2022.06-2025.06",
+          "organization_name": "National Assembly of South Korea",
+          "position_title": "Member of the National Assembly for Incheon Gyeyang B",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "21st and 22nd National Assembly member."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2018.07-2021.10",
+          "organization_name": "Gyeonggi Province",
+          "position_title": "Governor of Gyeonggi Province",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "35th Governor, 7th popularly elected term; resigned to focus on presidential bid."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2010.07-2018.03",
+          "organization_name": "Seongnam City",
+          "position_title": "Mayor of Seongnam",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "19th and 20th Mayor, 5th and 6th popularly elected terms; resigned to run for governor."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2005.08-2010.06",
+          "organization_name": "Uri Party / Democratic Party",
+          "position_title": "Party member / Deputy Spokesperson",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Joined Uri Party in August 2005; served as Democratic Party deputy spokesperson after 2008 election."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1989.05-2005.08",
+          "organization_name": "Private law practice / Minbyun (Lawyers for a Democratic Society)",
+          "position_title": "Human rights and labour lawyer",
+          "concurrent": "No",
+          "organization_type": "Liberal Professions",
+          "notes": "Opened law firm in 1989; worked with Minbyun; led labor counseling centers in Incheon and Gwangju; founded Seongnam Citizens' Association in 1995."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2025.06-Present",
+          "organization_name": "Republic of Korea",
+          "position_title": "President of South Korea",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "21st President, inaugurated 4 June 2025."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2022.08-2025.04",
+          "organization_name": "Democratic Party of Korea",
+          "position_title": "Leader of the Democratic Party",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Served as 6th and 7th party leader; resigned to run for president."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2022.06-2025.06",
+          "organization_name": "National Assembly of South Korea",
+          "position_title": "Member of the National Assembly",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Represented Incheon Gyeyang B; re-elected in 2024; automatically retired upon election as president."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2018.07-2021.10",
+          "organization_name": "Gyeonggi Province",
+          "position_title": "Governor of Gyeonggi Province",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Resigned to run in the 20th presidential election."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2010.07-2018.03",
+          "organization_name": "Seongnam City",
+          "position_title": "Mayor of Seongnam",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Served two consecutive terms; resigned to run for governor."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1989.05-2005.08",
+          "organization_name": "Law Office in Seongnam",
+          "position_title": "Human Rights Lawyer",
+          "concurrent": "No",
+          "organization_type": "Liberal Professions",
+          "notes": "Opened law office in Seongnam; worked on labor and human rights cases."
+        },
+        "source_url": "https://english.hani.co.kr/arti/english_edition/e_national/1014696.html",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "2003.03-2005.08",
+          "organization_name": "Kyungwon University (now Gachon University)",
+          "education_level": "Master",
+          "enrollment_status": "Part-time",
+          "major_or_field": "Public Administration",
+          "concurrent": "Yes",
+          "notes": "Master of Public Administration degree, completed 2005."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1982.03-1986.02",
+          "organization_name": "Chung-Ang University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Law",
+          "concurrent": "No",
+          "notes": "LLB in Law, graduated February 1986 on a full scholarship."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1978.01-1981.12",
+          "organization_name": "Equivalency examination (self-study)",
+          "education_level": "Diploma",
+          "enrollment_status": "Part-time",
+          "major_or_field": "NA",
+          "concurrent": "Yes",
+          "notes": "Passed middle school equivalency exam in 1978 and high school equivalency exam in 1981 while working in factories."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2005.01-2005.12",
+          "organization_name": "Gachon University (Kyungwon University)",
+          "education_level": "Master",
+          "enrollment_status": "Part-time",
+          "major_or_field": "Public Administration",
+          "concurrent": "Yes",
+          "notes": "Master of Public Administration; thesis on overcoming local political corruption."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1982.03-1986.02",
+          "organization_name": "Chung-Ang University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Law",
+          "concurrent": "No",
+          "notes": "Bachelor of Law; attended on scholarship."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1980.04-1980.05",
+          "organization_name": "NA",
+          "education_level": "Certificate",
+          "enrollment_status": "Part-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Passed the university entrance qualification examination."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1978.08-1978.09",
+          "organization_name": "NA",
+          "education_level": "Certificate",
+          "enrollment_status": "Part-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Passed the high school entrance qualification examination."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Visited Ulsan traditional markets to check on livelihoods and grocery prices, and visited the SK AI data center construction site, emphasizing investment in advanced industries and balanced regional development.",
+          "location": "Ulsan, South Korea"
+        },
+        "source_url": "https://www.ajupress.com/view/20261121175670128",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the APEC summit in Shenzhen, China, where he proposed a 'jointly prosperous Asia-Pacific community' with three pillars: innovation, resilience, and inclusion, and met with Chinese President Xi Jinping.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://en.sedaily.com/politics/2026/11/19/lee-proposes-ai-basic-society-supply-chain-stability-at",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Delivered a policy speech to the National Assembly calling for bipartisan support for the 2027 budget bill proposing 820.9 trillion won in spending.",
+          "location": "Seoul, South Korea"
+        },
+        "source_url": "https://www.koreatimes.co.kr/southkorea/politics/20261102/lee-to-address-national-assembly-on-next-years-govt-budget",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Attended the 81st UN General Assembly in New York, delivered a keynote address, and made a state visit to Mexico, meeting with President Claudia Sheinbaum.",
+          "location": "New York, USA / Mexico City, Mexico"
+        },
+        "source_url": "https://www.koreajoongangdaily.com/korea/lee-to-embark-on-weeklong-trip-to-us-for-un-general-assembly-state-visit-to-mexico/12884964",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08",
+          "activity": "Delivered the 81st Liberation Day address, laying out a roadmap for peaceful coexistence with North Korea and calling for a 'liberation of hope, opportunity, balance, and peace.'",
+          "location": "Seoul, South Korea"
+        },
+        "source_url": "https://en.president.go.kr/president/statements-remarks/MK8xT9SG",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "activity": "Attended the 52nd G7 summit in Évian-les-Bains, France, where he asked US President Donald Trump to play a 'peacemaker' role on the Korean Peninsula and shared his AI vision.",
+          "location": "Évian-les-Bains, France"
+        },
+        "source_url": "https://www.koreajoongangdaily.com/korea/lee-joins-world-leaders-at-g7-summit-in-france-has-brief-encounter-with-trump/12726889",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the APEC summit in China and ASEAN summits in the Philippines; met with leaders of major countries.",
+          "location": "China, Philippines"
+        },
+        "source_url": "https://en.yna.co.kr/view/AEN20261120005700315",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "State visit to France; received the Grand Cross of the Legion of Honor from President Macron.",
+          "location": "Paris, France"
+        },
+        "source_url": "https://www.ajupress.com/view/20260909103670765",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "activity": "State visit to Italy; received the Knight Grand Cross of the Order of Merit of the Italian Republic.",
+          "location": "Rome, Italy"
+        },
+        "source_url": "https://www.mk.co.kr/en/politics/12072301",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11",
+          "activity": "Announced conclusion of a joint fact sheet with the United States covering trade and security agreements, including nuclear-powered submarine construction.",
+          "location": "Seoul, South Korea"
+        },
+        "source_url": "https://www.koreajoongangdaily.com/korea/the-korea-us-fact-sheet-and-what-it-means-for-tariffs-troops-and-submarines/12259051",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.09",
+          "activity": "Delivered keynote speech at the United Nations General Assembly, announcing the 'E.N.D. Initiative' (Exchange, Normalization and Denuclearization) for inter-Korean relations.",
+          "location": "New York, USA"
+        },
+        "source_url": "https://www.korea.net/NewsFocus/policies/view?articleId=279646",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.21",
+          "schedule": "Visited the SK AI data center construction site in Ulsan, then visited Dong Ulsan Comprehensive Market and Hogye Public Market to check on livelihoods.",
+          "location": "Ulsan, South Korea"
+        },
+        "source_url": "https://www.ajupress.com/view/20261121175670128",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.18",
+          "schedule": "Held a bilateral summit with Chinese President Xi Jinping at Qilin Mountain Villa on the margins of the APEC summit.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.koreajoongangdaily.com/korea/lee-tells-xi-thatnbsppeace-on-korean-peninsula-serves-shared-interestsnbsp/12978564",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.21",
+          "schedule": "Departed from Seoul Air Base for a seven-day trip to New York for the UN General Assembly and Mexico for a state visit.",
+          "location": "Seongnam, South Korea"
+        },
+        "source_url": "https://www.koreajoongangdaily.com/korea/lee-to-embark-on-weeklong-trip-to-us-for-un-general-assembly-state-visit-to-mexico/12884964",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06.16",
+          "schedule": "Attended the G7 summit in Évian-les-Bains, France, including a gala dinner where he conversed with US President Donald Trump for around two hours.",
+          "location": "Évian-les-Bains, France"
+        },
+        "source_url": "https://www.koreajoongangdaily.com/korea/lee-asks-trump-to-play-peacemaker-role-on-north-korea-lauds-iran-peace-deal-at-g7-summitnbsp/12728915",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05.19",
+          "schedule": "Held a bilateral summit with Japanese Prime Minister Sanae Takaichi in Andong, his hometown, as part of shuttle diplomacy.",
+          "location": "Andong, South Korea"
+        },
+        "source_url": "https://www.mofa.go.jp/a_o/na/kr/pageite_000001_01649.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Returned to Seoul Air Base in Seongnam after attending the APEC summit in China.",
+          "location": "Seongnam, South Korea"
+        },
+        "source_url": "https://en.yna.co.kr/view/AEN20261120005700315",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.08",
+          "schedule": "Attended state dinner hosted by French President Emmanuel Macron at the Elysee Palace; received the Grand Cross of the Legion of Honor.",
+          "location": "Paris, France"
+        },
+        "source_url": "https://www.ajupress.com/view/20260909103670765",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06.11",
+          "schedule": "Attended state dinner hosted by Italian President Sergio Mattarella at the Quirinal Palace; received the Knight Grand Cross of the Order of Merit.",
+          "location": "Rome, Italy"
+        },
+        "source_url": "https://www.mk.co.kr/en/politics/12072301",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11.14",
+          "schedule": "Held a press conference at the Yongsan presidential office announcing the conclusion of the Korea-U.S. joint fact sheet.",
+          "location": "Seoul, South Korea"
+        },
+        "source_url": "https://www.koreajoongangdaily.com/korea/the-korea-us-fact-sheet-and-what-it-means-for-tariffs-troops-and-submarines/12259051",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.09.23",
+          "schedule": "Delivered keynote speech at the United Nations General Assembly.",
+          "location": "New York, USA"
+        },
+        "source_url": "https://www.korea.net/NewsFocus/policies/view?articleId=279646",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2026.09",
+          "type": "Award",
+          "name": "Grand Cross of the Legion of Honour",
+          "notes": "Conferred by France for promoting bilateral ties."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "type": "Award",
+          "name": "Knight Grand Cross with Collar of the Order of Merit of the Italian Republic",
+          "notes": "Received from Italy for promoting bilateral ties."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06",
+          "type": "Award",
+          "name": "Grand Order of Mugunghwa",
+          "notes": "Received as President of South Korea."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04",
+          "type": "Award",
+          "name": "Time 100 Most Influential People",
+          "notes": "Named by Time magazine as one of the 100 most influential people of 2025."
+        },
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.01",
+          "type": "Work",
+          "name": "In the End, the People Do It (결국 국민이 합니다)",
+          "notes": "Authored book published by OhmyBook."
+        },
+        "source_url": "https://en.president.go.kr/president",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2018.10",
+          "type": "Work",
+          "name": "A Factory Boy's Diary (나의 소년공 다이어리)",
+          "notes": "Authored book co-written with Cho Jung-mi, published by Fandom Books."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "type": "Award",
+          "name": "Grand Cross of the Legion of Honor",
+          "notes": "France's highest honor, awarded by President Macron during state visit."
+        },
+        "source_url": "https://www.ajupress.com/view/20260909103670765",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "type": "Award",
+          "name": "Knight Grand Cross of the Order of Merit of the Italian Republic",
+          "notes": "Italy's highest honor for foreign heads of state, awarded by President Mattarella."
+        },
+        "source_url": "https://www.mk.co.kr/en/politics/12072301",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06",
+          "type": "Award",
+          "name": "Grand Order of Mugunghwa",
+          "notes": "South Korea's highest medal, received upon becoming president."
+        },
+        "source_url": "https://starsunfolded.com/lee-jae-myung/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06",
+          "type": "Award",
+          "name": "TIME 100",
+          "notes": "Named one of the 100 Most Influential People of 2025 by TIME magazine."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q12612463",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04",
+          "type": "Work",
+          "name": "After all, the people do it",
+          "notes": "Book published in April 2025."
+        },
+        "source_url": "https://en.namu.wiki/w/%EC%9D%B4%EC%9E%AC%EB%AA%85",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Centre-left / Social Liberal / Moderate Progressive",
+        "description": "Lee Jae Myung runs a policy platform close to the centre-left in the Democratic Party of Korea, advocating for New Deal liberalism economically, universal basic income, and welfare expansion, while also showing economic liberal tendencies such as real estate tax cuts and partial corporate deregulation. His foreign policy has been described as related to Korean nationalism and pragmatic, national interest-focused diplomacy.",
+        "evidence": [
+          "On 10 October 2021, Lee said 'We will change the graph of economic growth upward with a strong state-led economic revival policy. I'll learn from Roosevelt, who overcame the Great Depression with left-wing policy.'",
+          "Lee pledged to introduce a universal basic income scheme at the national level, distributing 1,000,000 won per year to every citizen and 2,000,000 won to youth aged 19-29.",
+          "Lee's overall policy stance is described as close to social liberalism and moderate progressivism, but with economic liberal tendencies such as real estate tax cuts and partial corporate deregulation.",
+          "Lee's foreign policy has been described as related to Korean nationalism, and he has emphasized 'pragmatic diplomacy centered on national interests.'",
+          "Lee stated 'the US is Korea's only ally and that friendly relations with the US are the most important,' while also calling China a strategic partner, reflecting a pragmatic balancing approach.",
+          "Advocated for a universal basic income, proposing to expand the youth dividend policy to the national level starting with 250,000 won per year to all citizens, gradually increasing to one million won.",
+          "His main economic plan is called 'Transformative and Fair Growth,' focusing on reducing inequality between large and small businesses, supporting platform workers, and expanding social safety networks.",
+          "Lee has long advocated for a stronger state role in redistributing economic gains and curbing the excesses of South Korea's powerful conglomerates.",
+          "His representative policy idea, 'Basic Society,' originated from the belief that the state should actively ensure that all citizens can enjoy a minimum humane life through basic income, basic housing, and basic finance."
+        ]
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+      "evidence": "Lee tends to run a policy platform close to the centre-left in the Democratic Party of Korea."
+    }
+  }
+}

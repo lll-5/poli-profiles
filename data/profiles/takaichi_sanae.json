@@ -1,0 +1,941 @@
+{
+  "slug": "takaichi_sanae",
+  "official_name": "Takaichi Sanae",
+  "position": "",
+  "document_count": 66,
+  "source_url_count": 25,
+  "profile_created_at": "2026-11-23 16:46:38",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 91,
+    "items_without_source": 2
+  },
+  "fields": {
+    "name": {
+      "value": "Takaichi Sanae",
+      "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+      "evidence": "Sanae Takaichi (高市 早苗, Takaichi Sanae; born 7 March 1961)"
+    },
+    "aliases": [
+      {
+        "value": "高市 早苗",
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": "Kanji | 高市 早苗"
+      },
+      {
+        "value": "たかいち さなえ",
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": "Kana | たかいち さなえ"
+      },
+      {
+        "value": "Sanae Takaichi",
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": "Sanae Takaichi (高市 早苗, Takaichi Sanae; born 7 March 1961)"
+      },
+      {
+        "value": "Takaichi Sanae",
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": "Revised Hepburn | Takaichi Sanae"
+      }
+    ],
+    "gender": {
+      "value": "Female",
+      "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+      "evidence": "She is the first woman to hold either of these positions in Japanese history."
+    },
+    "birth_date": {
+      "value": "1961.03.07",
+      "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+      "evidence": "Born | 7 March 1961 (age 65) Tenri, Nara, Japan"
+    },
+    "native_place": {
+      "value": "Nara, Yamatokoriyama",
+      "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+      "evidence": "Sanae Takaichi was born on 7 March 1961 in Yamatokōriyama, Nara Prefecture"
+    },
+    "birth_place": {
+      "value": "Japan, Nara Prefecture, Tenri",
+      "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+      "evidence": "Born | 7 March 1961 (age 65) Tenri, Nara, Japan"
+    },
+    "nationality": {
+      "value": "Japanese",
+      "source_url": "https://hamariweb.com/profiles/sanae-takaichi_20644",
+      "evidence": "Nationality Japanese"
+    },
+    "ethnicity": {
+      "value": "NA",
+      "source_url": null,
+      "evidence": null
+    },
+    "religion": {
+      "value": "NA",
+      "source_url": null,
+      "evidence": null
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2025.10",
+          "evaluator": "International media (BBC, Reuters, The Guardian, Politico, PBS, etc.)",
+          "stance": "Mixed",
+          "evaluation": "Described as ultraconservative, far-right, or ultranationalist by various outlets; also praised as a historic first female prime minister and compared to Margaret Thatcher as Japan's 'Iron Lady'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11",
+          "evaluator": "Public opinion polls (Jiji Press, etc.)",
+          "stance": "Positive",
+          "evaluation": "Approval ratings between 65% and 83% in late October–early November 2025, among the highest for any government in twenty years."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "evaluator": "Jiji Press opinion poll",
+          "stance": "Negative",
+          "evaluation": "Approval rating dropped to 49% citing delay in high price measures, the 'slander video' issue, the 2026 Imperial Household Law amendment, the 'vice-capital plan', and the flag desecration law."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "evaluator": "Japanese and international media (Nikkei, Reuters, etc.)",
+          "stance": "Negative",
+          "evaluation": "Criticised for 'fiscal populism' and 'Sanae Shock' risk over expansionary fiscal policy, yen depreciation, and 'Takaichi Tumble' market turmoil."
+        },
+        "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "evaluator": "Young voters / public opinion",
+          "stance": "Positive",
+          "evaluation": "Historic landslide victory in the 2026 general election; especially popular among young voters with 84% of respondents in their 20s backing her cabinet."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": "is a Japanese politician who has served as Prime Minister of Japan"
+      },
+      {
+        "value": "Prime Minister of Japan",
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": "Prime Minister of Japan | Incumbent | Assumed office 21 October 2025"
+      },
+      {
+        "value": "President of the Liberal Democratic Party",
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": "President of the Liberal Democratic Party | Incumbent | Assumed office 4 October 2025"
+      },
+      {
+        "value": "Member of the House of Representatives",
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": "Member of the House of Representatives | Incumbent | Assumed office 11 September 2005"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Elected as 104th Prime Minister of Japan (first female PM)",
+          "time_range": "2025.10.21",
+          "role_in_event": "participant",
+          "organization": "National Diet of Japan",
+          "notes": "Nominated and appointed as the first female Prime Minister in Japanese constitutional history."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2026 snap general election landslide victory",
+          "time_range": "2026.02.08",
+          "role_in_event": "initiator",
+          "organization": "Liberal Democratic Party",
+          "notes": "Dissolved the House of Representatives and led the LDP to a historic two-thirds supermajority, the largest number of seats ever won in postwar Japanese electoral history."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Imperial Household Law amendment",
+          "time_range": "2026.07",
+          "role_in_event": "initiator",
+          "organization": "Government of Japan",
+          "notes": "Oversaw amendments keeping the prohibition on female successors to the emperor while allowing adoption of distant male relatives."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Flag desecration law passage",
+          "time_range": "2026.07",
+          "role_in_event": "initiator",
+          "organization": "National Diet of Japan",
+          "notes": "Oversaw passage of the Law Concerning the Punishment of Damage to the National Flag, criminalizing desecration of the Japanese flag."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Creation of National Intelligence Bureau and National Disaster Management Agency",
+          "time_range": "2026.07",
+          "role_in_event": "initiator",
+          "organization": "Government of Japan",
+          "notes": "Oversaw the creation of the National Intelligence Council and National Intelligence Bureau."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Diplomatic crisis with China over Taiwan remarks",
+          "time_range": "2025.11",
+          "role_in_event": "participant",
+          "organization": "Government of Japan",
+          "notes": "Stated that a Chinese attack on Taiwan could constitute an 'existential crisis situation' for Japan, leading to a diplomatic row with China."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2025 LDP leadership election victory",
+          "time_range": "2025.10.04",
+          "role_in_event": "participant",
+          "organization": "Liberal Democratic Party",
+          "notes": "Won both rounds, defeating Shinjirō Koizumi, becoming the first female president of the LDP."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Taku Yamamoto (Taku Takaichi)",
+          "notes": "Married 2004, divorced July 2017, remarried December 2021; husband legally took her surname."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Daikyū Takaichi",
+          "notes": "Worked for an automotive firm affiliated with Toyota; died 2013."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Kazuko Takaichi",
+          "notes": "Served in the Nara Prefectural Police; died 2018."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Shinzo Abe",
+          "notes": "Protégé of former Prime Minister Abe; endorsed her in the 2021 LDP leadership election."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Yoshihiko Noda",
+          "notes": "Senior at the Matsushita Institute; friends despite being from opposing parties."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Three stepchildren (names not specified)",
+          "notes": "Adopted her husband's three children from a previous marriage."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Constitutional revision (Article 9)",
+          "viewpoint": "Supports revising Article 9 to explicitly mention the Japan Self-Defence Forces and re-position them as a 'National Army'.",
+          "time": "2021.09"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Taiwan and China policy",
+          "viewpoint": "Repeated Shinzo Abe's statement that 'a Taiwan emergency is a Japan emergency'; stated a Chinese attack on Taiwan could constitute an 'existential crisis situation' for Japan.",
+          "time": "2025.11"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Immigration",
+          "viewpoint": "Called for a 'crackdown' on illegal migration, emphasized that 'foreigners must strictly obey' Japanese law, and stated that those claiming refugee status for financial motives should be sent home.",
+          "time": "2025.09"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Same-sex marriage",
+          "viewpoint": "Opposes legalization of same-sex marriage, but said 'there should be no prejudice against sexual orientation or gender identity'.",
+          "time": "2023.02"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Separate surnames for married couples",
+          "viewpoint": "Opposes recognition of separate surnames for spouses, saying it could 'destroy the social structure based on family units'.",
+          "time": "2020.12"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Female succession to the throne",
+          "viewpoint": "Opposes revising the Imperial Household Law to allow women to ascend the Chrysanthemum Throne; supports male-line succession.",
+          "time": "2021.12"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Economic policy (Abenomics)",
+          "viewpoint": "Supports maintaining Shinzo Abe's Abenomics policy; proposed 'New Abenomics' or 'Sanaenomics' with expansionary monetary policy, flexible fiscal spending, and bold investment in crisis management and growth.",
+          "time": "2021.09"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Nuclear weapons policy",
+          "viewpoint": "Said 'It is contradictory to say that we will adhere to the Three Non-Nuclear Principles while gaining deterrence under the US nuclear umbrella'; argued for considering allowing US nuclear weapons into Japanese territory in an emergency.",
+          "time": "2025.10"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Japanese war history",
+          "viewpoint": "Holds revisionist views of Japan's conduct during WWII; criticised the Murayama and Kono Statements; said war crimes have been exaggerated.",
+          "time": "2021.09"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Globalization",
+          "viewpoint": "Stated that 'globalization has contributed to the development of the world economy' in response to criticism of excessive globalism.",
+          "time": "2025.11"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "2025.10-Present",
+          "organization_name": "Government of Japan",
+          "position_title": "Prime Minister (104th and 105th)",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First female Prime Minister of Japan; formed First Takaichi Cabinet, Second Takaichi Cabinet, and Second Takaichi Reshuffled Cabinet."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2025.10-Present",
+          "organization_name": "Liberal Democratic Party",
+          "position_title": "President (29th)",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "First female president of the LDP."
+        },
+        "source_url": "https://www.jimin.jp/english/profile/profiles/202299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2022.08-2024.10",
+          "organization_name": "Government of Japan",
+          "position_title": "Minister of State for Economic Security",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Also Minister of State for Intellectual Property Strategy, Science and Technology Policy, Space Policy, and Cool Japan Strategy."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2021.10-2022.08",
+          "organization_name": "Liberal Democratic Party",
+          "position_title": "Chairperson, Policy Research Council",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "60th Chairperson."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.09-2020.09",
+          "organization_name": "Government of Japan",
+          "position_title": "Minister for Internal Affairs and Communications",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Also Minister of State for the Social Security and Tax Number System."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2018.10-2019.09",
+          "organization_name": "House of Representatives",
+          "position_title": "Chair, Committee on Rules and Administration",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First woman to serve as Chair of the House Steering Committee."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2017.11-2019.09",
+          "organization_name": "Liberal Democratic Party",
+          "position_title": "Chairperson, Headquarters for Cybersecurity Measures",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Served three terms."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2014.09-2017.08",
+          "organization_name": "Government of Japan",
+          "position_title": "Minister for Internal Affairs and Communications",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Record-breaking tenure; also Minister of State for the Social Security and Tax Number System from Aug 2016."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2012.12-2014.09",
+          "organization_name": "Liberal Democratic Party",
+          "position_title": "Chairperson, Policy Research Council",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First woman to serve as Chairperson of the Policy Research Council."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2012.10-2012.12",
+          "organization_name": "Liberal Democratic Party",
+          "position_title": "Chairperson, Public Relations Headquarters",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "NA"
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.08-2009.09",
+          "organization_name": "Government of Japan",
+          "position_title": "State Minister of Economy, Trade and Industry",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Served in Fukuda Reshuffled Cabinet and Aso Cabinet."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2006.09-2007.08",
+          "organization_name": "Government of Japan",
+          "position_title": "Minister of State for Okinawa and Northern Territories Affairs, Science and Technology Policy, Innovation, Declining Birthrate and Gender Equality, and Food Safety",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First Abe Cabinet."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.04-2005.09",
+          "organization_name": "Kinki University",
+          "position_title": "Professor, Faculty of Economics",
+          "concurrent": "No",
+          "organization_type": "Liberal Professions",
+          "notes": "Taught Industrial Policy and Small and Medium Enterprise Theory."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2002.10-2003.09",
+          "organization_name": "Government of Japan",
+          "position_title": "Senior Vice Minister of Economy, Trade and Industry",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First Koizumi Reshuffled Cabinet."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2001.01-2002.10",
+          "organization_name": "House of Representatives",
+          "position_title": "Chair, Committee on Education, Culture, Sports, Science and Technology",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "NA"
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.07-1999.10",
+          "organization_name": "Government of Japan",
+          "position_title": "Parliamentary Vice Minister for International Trade and Industry",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Obuchi Cabinet."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1993.07-Present",
+          "organization_name": "House of Representatives",
+          "position_title": "Member of the House of Representatives",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected 11 times; represents Nara 2nd District (with periods in Nara at-large, Nara 1st, and Kinki PR)."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1989.10-1993.07",
+          "organization_name": "Nihon Junior College of Economics",
+          "position_title": "Lecturer / Full-time Instructor",
+          "concurrent": "No",
+          "organization_type": "Liberal Professions",
+          "notes": "Assistant in international business administration."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1989.04-1990.10",
+          "organization_name": "TV Asahi / Fuji Television",
+          "position_title": "Presenter / Anchor",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Co-hosted Kodawari TV Pre-Stage on TV Asahi; later anchor of Asa Da! Dō Naru on Fuji Television."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1987.12-1989.03",
+          "organization_name": "U.S. Congress (Office of Rep. Patricia Schroeder)",
+          "position_title": "Congressional Fellow",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Worked as a Matsushita Institute Congressional Fellow in the U.S. House of Representatives."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1984.04-1989.03",
+          "organization_name": "Matsushita Institute of Government and Management",
+          "education_level": "Certificate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Government and Management",
+          "concurrent": "No",
+          "notes": "Fifth cohort; graduated March 1989."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1980.04-1984.03",
+          "organization_name": "Kobe University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Business Administration (Management Mathematics)",
+          "concurrent": "No",
+          "notes": "Graduated from the Faculty of Business Administration."
+        },
+        "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1976.04-1979.03",
+          "organization_name": "Nara Prefectural Unebi High School",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Graduated from Nara Prefectural Unebi High School."
+        },
+        "source_url": "https://www.sanae.gr.jp/profile.html",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Held talks with Russian President Putin during APEC summit in Shenzhen, China; agreed to maintain communication at various levels.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.sankei.com/article/20261119-5ZRR4IMP4NNURKABX2KU3U4THI/?outputType=asynd",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended ASEAN-related Summit Meetings in Manila, Philippines; held brief talk with US President Trump at dinner hosted by Philippine President Marcos.",
+          "location": "Manila, Philippines"
+        },
+        "source_url": "https://japan.kantei.go.jp/105/diplomatic/202611/1117us.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Attended UN General Assembly in New York; held Japan-US Summit Meeting with President Trump and met with UN Secretary-General Guterres to discuss UN Security Council reform.",
+          "location": "New York, USA"
+        },
+        "source_url": "https://japan.kantei.go.jp/105/diplomatic/202609/22usa.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Reshuffled the cabinet, launching the Second Takaichi Reshuffled Cabinet.",
+          "location": "Tokyo, Japan"
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Oversaw passage of the Imperial Household Law amendment and the Law Concerning the Punishment of Damage to the National Flag.",
+          "location": "Tokyo, Japan"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "activity": "Attended G7 Evian Summit in France/Italy; held bilateral meetings with various leaders.",
+          "location": "France / Italy"
+        },
+        "source_url": "https://www.mofa.go.jp/mofaj/kaidan/s_takaichi/index.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Visited Vietnam and Australia; held bilateral meetings with Vietnamese and Australian leaders.",
+          "location": "Vietnam / Australia"
+        },
+        "source_url": "https://www.mofa.go.jp/mofaj/kaidan/s_takaichi/index.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03",
+          "activity": "Visited Washington D.C.; held Japan-US Summit Meeting with President Trump and signed agreements on critical minerals and nuclear technology.",
+          "location": "Washington D.C., USA"
+        },
+        "source_url": "https://japan.kantei.go.jp/105/diplomatic/202603/20usa.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "activity": "Won historic landslide victory in the 2026 general election; inaugurated as 105th Prime Minister and formed Second Takaichi Cabinet.",
+          "location": "Japan"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "activity": "Hosted South Korean President Lee Jae Myung in Nara; held Japan-Korea summit meeting and performed drums together.",
+          "location": "Nara, Japan"
+        },
+        "source_url": "https://www.mofa.go.jp/mofaj/kaidan/s_takaichi/index.html",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Held press conference in Shenzhen, China after APEC summit; discussed talks with Putin and Xi Jinping.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.sankei.com/article/20261119-5ZRR4IMP4NNURKABX2KU3U4THI/?outputType=asynd",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.17",
+          "schedule": "Attended ASEAN-related Summit Meetings in Manila; held brief talk with US President Trump at dinner hosted by Philippine President Marcos.",
+          "location": "Manila, Philippines"
+        },
+        "source_url": "https://japan.kantei.go.jp/105/diplomatic/202611/1117us.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.22",
+          "schedule": "Held Japan-US Summit Meeting with President Trump during UN General Assembly visit to New York.",
+          "location": "New York, USA"
+        },
+        "source_url": "https://japan.kantei.go.jp/105/diplomatic/202609/22usa.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03.19",
+          "schedule": "Held Japan-US Summit Meeting with President Trump in Washington D.C. and attended dinner reception.",
+          "location": "Washington D.C., USA"
+        },
+        "source_url": "https://japan.kantei.go.jp/105/diplomatic/202603/20usa.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02.20",
+          "schedule": "Delivered policy speech at the 221st National Diet session as Prime Minister.",
+          "location": "Tokyo, Japan"
+        },
+        "source_url": "https://www.sanae.gr.jp/kaiken_detail751.html",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2026.04",
+          "type": "Award",
+          "name": "Time Magazine's 100 Most Influential People in the World (Time 100)",
+          "notes": "Selected for the 2026 list."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12",
+          "type": "Award",
+          "name": "Forbes' The World's 100 Most Powerful Women",
+          "notes": "Ranked 3rd."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12",
+          "type": "Award",
+          "name": "New Words and Buzzwords Awards Annual Grand Prize",
+          "notes": "Won for 'I will work, work, work, work, and work'."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.04",
+          "type": "Award",
+          "name": "World Leader in AIWS Award",
+          "notes": "Awarded by the Boston Global Forum."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2008",
+          "type": "Award",
+          "name": "Young Global Leader",
+          "notes": "Selected by the World Economic Forum (Davos)."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024",
+          "type": "Work",
+          "name": "Japan's Economic Security: The Golden Rule for Protecting the Nation and Its People",
+          "notes": "Published by Asuka Shinsha."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022",
+          "type": "Work",
+          "name": "The Lies of the Doves",
+          "notes": "Co-authored; published by Sankei Shimbun Publications."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.09",
+          "type": "Work",
+          "name": "Toward a Beautiful, Strong, and Growing Nation: My Plan for Strengthening the Japanese Economy",
+          "notes": "Published by WAC."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2018",
+          "type": "Work",
+          "name": "Protecting Daily Life from Cyber Attacks",
+          "notes": "Edited and published through PHP Institute."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1992",
+          "type": "Work",
+          "name": "30th Birthday: That Morning, Something About a Woman Changes",
+          "notes": "Published by Yamato Shuppan."
+        },
+        "source_url": "https://sokuran.com/member/TAKAICHI_Sanae_276d",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Ultraconservative / Nationalist",
+        "description": "Hard-line conservative and Japanese nationalist; member of Nippon Kaigi; supports constitutional revision, hawkish foreign policy, traditional social values, and revisionist views of WWII history.",
+        "evidence": [
+          "Member of the far-right Nippon Kaigi organisation.",
+          "Supports revising Article 9 of the Constitution to rename the Self-Defence Forces as a 'National Army'.",
+          "Opposes same-sex marriage, separate surnames for spouses, and female succession to the throne.",
+          "Holds revisionist views of Japan's WWII conduct; criticised the Murayama and Kono Statements.",
+          "Made regular visits to the controversial Yasukuni Shrine prior to her premiership.",
+          "Described as 'far-right' by Deutsche Welle, Tokyo Review, Carnegie Endowment for International Peace, and South China Morning Post.",
+          "Described as 'ultraconservative' by Time, Los Angeles Times, The New York Times, The Guardian, Politico, Foreign Policy, and PBS."
+        ]
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+      "evidence": "Takaichi has been described as holding hard-line conservative and Japanese nationalist views"
+    }
+  }
+}

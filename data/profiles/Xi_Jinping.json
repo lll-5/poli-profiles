@@ -1,0 +1,881 @@
+{
+  "slug": "Xi_Jinping",
+  "official_name": "Xi Jinping",
+  "position": "",
+  "document_count": 36,
+  "source_url_count": 36,
+  "profile_created_at": "2026-11-23 14:30:28",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 85,
+    "items_without_source": 1
+  },
+  "fields": {
+    "name": {
+      "value": "Xi Jinping",
+      "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+      "evidence": "Xi Jinping, male, Han ethnicity, was born in June 1953 and is from Fuping, Shaanxi Province."
+    },
+    "aliases": [
+      {
+        "value": "习近平",
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": "Xi Jinping 习近平"
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+      "evidence": "Xi Jinping, male, Han ethnicity"
+    },
+    "birth_date": {
+      "value": "1953.06.15",
+      "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+      "evidence": "Xi Jinping was born on June 15, 1953, in Beijing."
+    },
+    "native_place": {
+      "value": "Shaanxi, Fuping",
+      "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+      "evidence": "is from Fuping, Shaanxi Province"
+    },
+    "birth_place": {
+      "value": "China, Beijing",
+      "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+      "evidence": "Xi Jinping was born on June 15, 1953, in Beijing."
+    },
+    "nationality": {
+      "value": "Chinese",
+      "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+      "evidence": "Xi Jinping, male, Han ethnicity, was born in June 1953 and is from Fuping, Shaanxi Province."
+    },
+    "ethnicity": {
+      "value": "Han",
+      "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+      "evidence": "Xi Jinping, male, Han ethnicity"
+    },
+    "religion": {
+      "value": "NA",
+      "source_url": null,
+      "evidence": null
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2022.10",
+          "evaluator": "The Standard (AFP)",
+          "stance": "Mixed",
+          "evaluation": "Described as cementing his position as the nation's most influential leader since Mao Zedong, achieving a concentration of power like no modern Chinese ruler other than Mao, while facing huge challenges including a debt-ridden economy and growing US rivalry."
+        },
+        "source_url": "https://www.thestandard.com.hk/china/article/196210/Chinas-Xi-secures-historic-third-term-in-office",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.10",
+          "evaluator": "Brookings Institution (Cheng Li)",
+          "stance": "Mixed",
+          "evaluation": "Proven to be China's strongest leader since Deng Xiaoping, with achievements in anti-graft, military reform, poverty elimination and proactive foreign policy, but criticized for politically conservative governance, ideological oversight, media censorship, and regression in rule of law."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "evaluator": "AP News",
+          "stance": "Positive",
+          "evaluation": "Reinforced his image as a central player in global diplomacy and demonstrated the nation's superpower status by hosting the APEC summit and convening the first formal gathering of the three biggest nuclear powers."
+        },
+        "source_url": "https://apnews.com/article/china-apec-summit-trump-xi-putin-influence-1537a3c561e41a1f8545490a3d29d376",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": "Xi is currently General Secretary of the CPC Central Committee, Chairman of the CPC Central Military Commission, President of the People's Republic of China (PRC), and Chairman of the PRC Central Military Commission."
+      },
+      {
+        "value": "General Secretary of the Chinese Communist Party",
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": "Xi is currently General Secretary of the CPC Central Committee"
+      },
+      {
+        "value": "President of the People's Republic of China",
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": "President of the People's Republic of China (PRC)"
+      },
+      {
+        "value": "Chairman of the Central Military Commission",
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": "Chairman of the CPC Central Military Commission"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Election as General Secretary of the CPC and Chairman of the Central Military Commission",
+          "time_range": "2012.11",
+          "role_in_event": "participant",
+          "organization": "Chinese Communist Party",
+          "notes": "Elected at the 18th Party Congress."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Election as President of the People's Republic of China",
+          "time_range": "2013.03",
+          "role_in_event": "participant",
+          "organization": "National People's Congress",
+          "notes": "Elected at the 12th NPC."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2018 constitutional amendment removing presidential term limits",
+          "time_range": "2018.03.11",
+          "role_in_event": "initiator",
+          "organization": "Chinese Communist Party / National People's Congress",
+          "notes": "Xi chaired the Politburo meeting that launched the constitutional amendment work; the amendment removed the two-term limit, allowing him to serve indefinitely."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/2018_amendment_to_the_Constitution_of_China",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Reelection for unprecedented third term as President",
+          "time_range": "2023.03.10",
+          "role_in_event": "participant",
+          "organization": "National People's Congress",
+          "notes": "Unanimously elected for a third term at the first session of the 14th NPC."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/2018_amendment_to_the_Constitution_of_China",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Hosting the 33rd APEC Economic Leaders' Meeting and China-Russia-US trilateral summit",
+          "time_range": "2026.11.19",
+          "role_in_event": "initiator",
+          "organization": "APEC / People's Republic of China",
+          "notes": "Xi chaired the APEC meeting in Shenzhen and hosted the first trilateral meeting with the heads of state of Russia and the US."
+        },
+        "source_url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261119_12063183.html",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Xi Zhongxun",
+          "notes": "Revolutionary and former vice premier, one of the architects of China's Special Economic Zones."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Qi Xin",
+          "notes": "Mother of Xi Jinping."
+        },
+        "source_url": "https://www.cnn.com/world/asia/xi-jinping-fast-facts",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Peng Liyuan",
+          "notes": "Married in 1987; famous Chinese folk singer, former PLA major general."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ex-spouse",
+          "full_name": "Ke Lingling",
+          "notes": "First wife, divorced; daughter of Ke Hua, former PRC ambassador to the UK."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Xi Mingze",
+          "notes": "Daughter with Peng Liyuan; studied psychology at Harvard University."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Jiang Zemin",
+          "notes": "Widely considered a protégé of former PRC president Jiang Zemin."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Zeng Qinghong",
+          "notes": "Widely considered a protégé of former PRC vice president Zeng Qinghong."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Wang Qishan",
+          "notes": "Principal political ally in the PSC, 'anti-corruption czar'."
+        },
+        "source_url": "https://www.brookings.edu/wp-content/uploads/2022/10/20thpartycongress_xi_jinping.pdf",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "China-US relations",
+          "viewpoint": "Advocated building a constructive China-US relationship of strategic stability based on respect, fairness and reciprocity; stressed the need to manage differences constructively and prevent escalation.",
+          "time": "2026.11"
+        },
+        "source_url": "https://www.fmprc.gov.cn/mfa%5feng/zy/jj/xjpcxytjhshsldrfzshy/202611/t20261119_12063139.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Asia-Pacific cooperation",
+          "viewpoint": "Called for building an Asia-Pacific community characterized by solidarity, openness, innovation and inclusive development; proposed four pillars of economy and trade, connectivity, innovation, and development.",
+          "time": "2026.11"
+        },
+        "source_url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261119_12063183.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Taiwan",
+          "viewpoint": "Stated that the reunification of the motherland is a trend of the times and is unstoppable; called for the US to keep doing the right thing on the Taiwan question.",
+          "time": "2025.12"
+        },
+        "source_url": "https://english.news.cn/20251231/6df33f2b24d545f28138477a3c713f3d/c.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Poverty alleviation",
+          "viewpoint": "Advocated that impoverished regions should not have impoverished ideas; stressed the need to free minds, update thinking, and pursue development through reform and opening up.",
+          "time": "1988.09"
+        },
+        "source_url": "https://www.chinatoday.com.cn/ctenglish/2018/br/202001/t20200114_800189809.html",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "1969.01-1975.00",
+          "organization_name": "Liangjiahe Brigade, Wen'anyi Commune, Yanchuan County, Shaanxi Province",
+          "position_title": "Educated youth and Party branch secretary",
+          "concurrent": "No",
+          "organization_type": "Other",
+          "notes": "Sent-down youth during the Cultural Revolution."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1979.00-1982.00",
+          "organization_name": "General Office of the State Council / General Office of the Central Military Commission",
+          "position_title": "Office secretary",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Served as personal secretary (mishu) to Geng Biao, then minister of defense."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1982.00-1983.00",
+          "organization_name": "CPC Zhengding County Committee, Hebei Province",
+          "position_title": "Deputy Secretary",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "NA"
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1983.00-1985.00",
+          "organization_name": "CPC Zhengding County Committee, Hebei Province",
+          "position_title": "Secretary",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also First Political Commissar and Party Committee First Secretary, Zhengding County Military Affairs Department."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1985.00-1988.00",
+          "organization_name": "CPC Xiamen Municipal Committee, Fujian Province",
+          "position_title": "Member, Standing Committee; Vice Mayor",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Executive vice mayor of Xiamen City."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1988.00-1990.00",
+          "organization_name": "CPC Ningde Prefectural Committee, Fujian Province",
+          "position_title": "Secretary",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also First Secretary, Party Committee of the Ningde Military Sub-region."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1990.00-1996.00",
+          "organization_name": "CPC Fuzhou Municipal Committee, Fujian Province",
+          "position_title": "Secretary",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Chairman, Standing Committee of the Fuzhou Municipal People's Congress; First Secretary, Party Committee of the Fuzhou Military Sub-region."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1996.00-1999.00",
+          "organization_name": "CPC Fujian Provincial Committee",
+          "position_title": "Deputy Secretary",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also First Political Commissar, Fujian Provincial Anti-aircraft Artillery Reserve Division."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1999.00-2000.00",
+          "organization_name": "Fujian Province",
+          "position_title": "Acting Governor",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Deputy Secretary, CPC Fujian Provincial Committee; Vice Chairman, National Defense Mobilization Committee of the Nanjing Military Area Command; Chairman, Fujian Provincial National Defense Mobilization Committee."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2000.00-2002.00",
+          "organization_name": "Fujian Province",
+          "position_title": "Governor",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Deputy Secretary, CPC Fujian Provincial Committee; Vice Chairman, National Defense Mobilization Committee of the Nanjing Military Area Command; Chairman, Fujian Provincial National Defense Mobilization Committee; First Political Commissar, Fujian Provincial Anti-aircraft Artillery Reserve Division."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2002.00-2002.00",
+          "organization_name": "CPC Zhejiang Provincial Committee / Zhejiang Province",
+          "position_title": "Deputy Secretary; Acting Governor",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Vice Chairman, National Defense Mobilization Committee of the Nanjing Military Area Command; Chairman, Zhejiang Provincial National Defense Mobilization Committee."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2002.00-2003.00",
+          "organization_name": "CPC Zhejiang Provincial Committee / Zhejiang Province",
+          "position_title": "Secretary; Acting Governor",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also First Secretary, Party Committee of the Zhejiang Provincial Military Region; Vice Chairman, National Defense Mobilization Committee of the Nanjing Military Area Command; Chairman, Zhejiang Provincial National Defense Mobilization Committee."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2003.00-2007.00",
+          "organization_name": "CPC Zhejiang Provincial Committee",
+          "position_title": "Secretary",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Chairman, Standing Committee of the Zhejiang Provincial People's Congress; First Secretary, Party Committee of the Zhejiang Provincial Military Region."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2007.00-2007.00",
+          "organization_name": "CPC Shanghai Municipal Committee",
+          "position_title": "Secretary",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also First Secretary, Party Committee of the Shanghai Garrison Command."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2007.00-2008.00",
+          "organization_name": "CPC Central Committee",
+          "position_title": "Member, Standing Committee of the Political Bureau; Member, CPC Central Committee Secretariat; President, Central Party School",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "NA"
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.00-2010.00",
+          "organization_name": "People's Republic of China / CPC Central Committee",
+          "position_title": "Vice President, PRC; Member, Standing Committee of the Political Bureau; Member, CPC Central Committee Secretariat; President, Central Party School",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "In charge of preparations for the 2008 Summer Olympics."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2010.00-2012.00",
+          "organization_name": "People's Republic of China / CPC Central Committee",
+          "position_title": "Vice President, PRC; Vice Chairman, CPC Central Military Commission; Vice Chairman, PRC Central Military Commission; President, Central Party School",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Appointed CPC Central Military Commission Vice Chairman at the Fifth Plenary Session of the 17th CPC Central Committee; appointed PRC Central Military Commission Vice Chairman at the 17th Meeting of the Standing Committee of the 11th NPC."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2012.00-2013.00",
+          "organization_name": "Chinese Communist Party / People's Republic of China",
+          "position_title": "General Secretary, CPC Central Committee; Chairman, CPC Central Military Commission; Vice President, PRC; Vice Chairman, PRC Central Military Commission",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected General Secretary and CMC Chairman at the 18th Party Congress in November 2012."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2013.00-2018.00",
+          "organization_name": "Chinese Communist Party / People's Republic of China",
+          "position_title": "General Secretary, CPC Central Committee; Chairman, CPC Central Military Commission; President, PRC; Chairman, PRC Central Military Commission",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected PRC President and PRC CMC Chairman at the First Session of the 12th NPC."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2018.00-Present",
+          "organization_name": "Chinese Communist Party / People's Republic of China",
+          "position_title": "General Secretary, CPC Central Committee; Chairman, CPC Central Military Commission; President, PRC; Chairman, PRC Central Military Commission",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Reelected at the 19th Party Congress and 13th NPC; elected to unprecedented third term in 2023."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1975.00-1979.00",
+          "organization_name": "Tsinghua University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Chemical Engineering (basic organic synthesis)",
+          "concurrent": "No",
+          "notes": "Undergraduate education in chemical engineering."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.00-2002.00",
+          "organization_name": "Tsinghua University, School of Humanities and Social Sciences",
+          "education_level": "Doctorate",
+          "enrollment_status": "Part-time",
+          "major_or_field": "Marxist theory and ideological and political education",
+          "concurrent": "Yes",
+          "notes": "In-service graduate program; awarded Doctor of Law degree."
+        },
+        "source_url": "http://eng.mod.gov.cn/xb/Leadership/XiJinping/4888299.html",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Visited Zhongshan, Guangdong Province, inspecting the Shenzhen-Zhongshan Link and the Future Technology Center of the Bay Area; called for further development of the Greater Bay Area.",
+          "location": "Zhongshan, Guangdong, China"
+        },
+        "source_url": "https://regional.chinadaily.com.cn/guangdong/gdfao/2026-11/17/c_1228947.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Chaired the 33rd APEC Economic Leaders' Meeting in Shenzhen and delivered remarks titled 'Building an Asia-Pacific Community and Writing a New Chapter of the Asia-Pacific Miracle'.",
+          "location": "Shenzhen, Guangdong, China"
+        },
+        "source_url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261119_12063183.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Met with US President Donald Trump in Shenzhen; discussed building a constructive China-US relationship of strategic stability.",
+          "location": "Shenzhen, Guangdong, China"
+        },
+        "source_url": "https://www.fmprc.gov.cn/mfa%5feng/zy/jj/xjpcxytjhshsldrfzshy/202611/t20261119_12063139.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Met with ROK President Lee Jae Myung in Shenzhen; discussed bilateral relations and the second phase of the free trade agreement.",
+          "location": "Shenzhen, Guangdong, China"
+        },
+        "source_url": "https://www.fmprc.gov.cn/mfa%5feng/xw/zyxw/202611/t20261118_12062076.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Met with Indonesian President Prabowo Subianto; jointly announced launch of negotiations for a bilateral comprehensive economic partnership agreement.",
+          "location": "Shenzhen, Guangdong, China"
+        },
+        "source_url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261120_12064207.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03",
+          "activity": "Attended the second plenary meeting of the fourth session of the 14th National People's Congress.",
+          "location": "Beijing, China"
+        },
+        "source_url": "https://en.people.cn/n3/2026/0309/c98389-20433733.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03",
+          "activity": "Took part in a deliberation with the Jiangsu Province delegation at the fourth session of the 14th NPC; urged major provincial economies to gain experience in solving new problems.",
+          "location": "Beijing, China"
+        },
+        "source_url": "https://english.www.gov.cn/news/202603/05/content_WS69a9968dc6d00ca5f9a09955.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "activity": "Took part in a Spring Festival gathering with non-CPC members at the Great Hall of the People.",
+          "location": "Beijing, China"
+        },
+        "source_url": "https://english.news.cn/20260213/da1ae89220ab40a0b5bf0d365a0f2f5b/c.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "activity": "Delivered a speech at a reception to usher in the Chinese New Year (Year of the Horse) at the Great Hall of the People.",
+          "location": "Beijing, China"
+        },
+        "source_url": "https://english.www.gov.cn/news/202602/14/content_WS69900c51c6d00ca5f9a09269.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Presided over a group study session of the Political Bureau of the CPC Central Committee on military modernization; urged strengthening political guidance and innovation.",
+          "location": "Beijing, China"
+        },
+        "source_url": "https://english.www.gov.cn/news/202607/31/content_WS6a6c275ac6d00ca5f9a0c7eb.html",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Chaired the 33rd APEC Economic Leaders' Meeting at the Shenzhen International Communication Center and delivered important remarks.",
+          "location": "Shenzhen, Guangdong, China"
+        },
+        "source_url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261119_12063183.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Met with US President Donald J. Trump in Shenzhen.",
+          "location": "Shenzhen, Guangdong, China"
+        },
+        "source_url": "https://www.fmprc.gov.cn/mfa%5feng/zy/jj/xjpcxytjhshsldrfzshy/202611/t20261119_12063139.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.18",
+          "schedule": "Met with ROK President Lee Jae Myung in Shenzhen.",
+          "location": "Shenzhen, Guangdong, China"
+        },
+        "source_url": "https://www.fmprc.gov.cn/mfa%5feng/xw/zyxw/202611/t20261118_12062076.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.20",
+          "schedule": "Met with Indonesian President Prabowo Subianto in Shenzhen.",
+          "location": "Shenzhen, Guangdong, China"
+        },
+        "source_url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261120_12064207.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.16",
+          "schedule": "Visited the Future Technology Center of the Bay Area in Zhongshan during an inspection tour.",
+          "location": "Zhongshan, Guangdong, China"
+        },
+        "source_url": "https://regional.chinadaily.com.cn/guangdong/gdfao/2026-11/17/c_1228947.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02.11",
+          "schedule": "Took part in a Spring Festival gathering with non-CPC members at the Great Hall of the People.",
+          "location": "Beijing, China"
+        },
+        "source_url": "https://english.news.cn/20260213/da1ae89220ab40a0b5bf0d365a0f2f5b/c.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02.14",
+          "schedule": "Delivered a speech at a reception to usher in the Chinese New Year at the Great Hall of the People.",
+          "location": "Beijing, China"
+        },
+        "source_url": "https://english.www.gov.cn/news/202602/14/content_WS69900c51c6d00ca5f9a09269.html",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2014.09",
+          "type": "Work",
+          "name": "The Governance of China (Volume I)",
+          "notes": "Collection of speeches and writings; first volume published September 2014."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/The_Governance_of_China",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017.00",
+          "type": "Work",
+          "name": "The Governance of China (Volume II)",
+          "notes": "Second volume published 2017."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/The_Governance_of_China",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2020.00",
+          "type": "Work",
+          "name": "The Governance of China (Volume III)",
+          "notes": "Third volume published 2020."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/The_Governance_of_China",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.00",
+          "type": "Work",
+          "name": "The Governance of China (Volume IV)",
+          "notes": "Fourth volume published 2022."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/The_Governance_of_China",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.07",
+          "type": "Work",
+          "name": "The Governance of China (Volume V)",
+          "notes": "Fifth volume published July 2025, containing 91 pieces from May 27, 2022 to Dec. 20, 2024."
+        },
+        "source_url": "https://english.news.cn/20250730/2c674836be71419885082918101653b6/c.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1992.07",
+          "type": "Work",
+          "name": "Up and Out of Poverty",
+          "notes": "Compilation of Xi's speeches and articles from 1988-1990 while Party chief of Ningde; first published July 1992."
+        },
+        "source_url": "https://www.chinatoday.com.cn/ctenglish/2018/br/202001/t20200114_800189809.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.06.13",
+          "type": "Award",
+          "name": "Manas Order of the First Degree",
+          "notes": "Highest national prize of Kyrgyzstan, awarded by President Sooronbay Jeenbekov."
+        },
+        "source_url": "https://www.xinhuanet.com/english/2019-06/13/c_138140500.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2013.11.19",
+          "type": "Award",
+          "name": "Golden Olympic Order",
+          "notes": "Highest award of the Olympic movement, from the International Olympic Committee."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Xi_Jinping",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2014.03.30",
+          "type": "Award",
+          "name": "Grand Cordon of the Order of Leopold",
+          "notes": "Highest order of Belgium."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Xi_Jinping",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2015.04.21",
+          "type": "Award",
+          "name": "Nishan-e-Pakistan",
+          "notes": "Highest civilian award of Pakistan."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Xi_Jinping",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017.07.03",
+          "type": "Award",
+          "name": "Order of Saint Andrew",
+          "notes": "Highest order of Russia."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Xi_Jinping",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.08.22",
+          "type": "Award",
+          "name": "Order of South Africa",
+          "notes": "State award of South Africa."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Xi_Jinping",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04.17",
+          "type": "Award",
+          "name": "Medal of the National Order of Independence",
+          "notes": "Order of Cambodia."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_awards_and_honours_received_by_Xi_Jinping",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Marxist-Leninist / Socialist with Chinese characteristics",
+        "description": "Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era; emphasizes Party leadership, Chinese modernization, national rejuvenation, common prosperity, and a community with a shared future for humanity.",
+        "evidence": [
+          "The 2018 constitutional amendment codified 'Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era' and the leadership of the Chinese Communist Party into the constitution.",
+          "The party constitution describes Xi Jinping Thought as 'the Marxism of contemporary China and of the 21st century'.",
+          "Xi's 'ten clarifications' and 'fourteen persistences' emphasize Party leadership, people-centered development, comprehensive rule of law, and building a community with a shared future for humanity.",
+          "Xi launched the anti-graft campaign, military reform, and 'precision poverty alleviation' as core policy initiatives.",
+          "Xi advocated building an Asia-Pacific community and a community with a shared future for humanity in his 2026 APEC remarks."
+        ]
+      },
+      "source_url": "https://en.wikipedia.org/wiki/2018_amendment_to_the_Constitution_of_China",
+      "evidence": "The preamble of the constitution was expanded to include the phrases ... 'Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era'"
+    }
+  }
+}

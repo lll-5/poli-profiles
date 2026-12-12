@@ -1,0 +1,2250 @@
+{
+  "slug": "prabowo",
+  "official_name": "Prabowo Subianto",
+  "position": "",
+  "document_count": 119,
+  "source_url_count": 88,
+  "profile_created_at": "2026-11-23 16:35:15",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 222,
+    "items_without_source": 0
+  },
+  "fields": {
+    "name": {
+      "value": "Prabowo Subianto",
+      "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+      "evidence": "Prabowo Subianto, (born October 17, 1951, Jakarta, Indonesia) is a former general of the Indonesian army and businessman who is now president of Indonesia (2024– )."
+    },
+    "aliases": [
+      {
+        "value": "Prabowo Soebianto",
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": "Prabowo Soebianto"
+      },
+      {
+        "value": "Prabowo Subianto Djojohadikusumo",
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": "Prabowo Subianto Djojohadikusumo"
+      },
+      {
+        "value": "Prabowo",
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": "Prabowo Subianto"
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.wikidata.org/wiki/Q2107268",
+      "evidence": "sex or gender  male"
+    },
+    "birth_date": {
+      "value": "1951.10.17",
+      "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+      "evidence": "born October 17, 1951"
+    },
+    "native_place": {
+      "value": "Jakarta, Jakarta",
+      "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+      "evidence": "born October 17, 1951, Jakarta, Indonesia"
+    },
+    "birth_place": {
+      "value": "Indonesia, Jakarta, Jakarta",
+      "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+      "evidence": "born October 17, 1951, Jakarta, Indonesia"
+    },
+    "nationality": {
+      "value": "Indonesian",
+      "source_url": "https://www.wikidata.org/wiki/Q2107268",
+      "evidence": "country of citizenship  Indonesia"
+    },
+    "ethnicity": {
+      "value": "Javanese",
+      "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+      "evidence": "Sumitro Djojohadikusumo, a Javanese economist"
+    },
+    "religion": {
+      "value": "Islam",
+      "source_url": "https://www.wikidata.org/wiki/Q2107268",
+      "evidence": "religion or worldview  Islam"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2024.02",
+          "evaluator": "John Muhammad, activist",
+          "stance": "Negative",
+          "evaluation": "Said Prabowo's presidency would embolden people to commit human rights abuses and that Indonesia would become a 'very dark democracy' under him."
+        },
+        "source_url": "https://www.aljazeera.com/news/2024/2/16/who-is-prabowo-subianto-the-man-likely-to-be-indonesias-next",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.02",
+          "evaluator": "Ian Wilson, lecturer at Murdoch University",
+          "stance": "Negative",
+          "evaluation": "Said Prabowo is hostile to the democratic process and sees democracy as a means to an end; as president he would likely shrink the space for conversation."
+        },
+        "source_url": "https://www.aljazeera.com/news/2024/2/16/who-is-prabowo-subianto-the-man-likely-to-be-indonesias-next",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.02",
+          "evaluator": "Bertrand Silverius Sitohang, lecturer at Santo Thomas Catholic University",
+          "stance": "Positive",
+          "evaluation": "Said allegations of human rights violations against Prabowo are 'just opinions' and that no legal or disciplinary process proved he was the perpetrator."
+        },
+        "source_url": "https://www.aljazeera.com/news/2024/2/16/who-is-prabowo-subianto-the-man-likely-to-be-indonesias-next",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.02",
+          "evaluator": "Beni Sukadis, military expert",
+          "stance": "Negative",
+          "evaluation": "Questioned the honorary four-star general rank awarded to Prabowo, saying it should be reviewed because many civilians still consider him responsible for alleged human rights abuses at the end of the New Order."
+        },
+        "source_url": "https://www.tempo.co/politik/kilas-balik-karier-militer-prabowo-dari-yang-cemerlang-hingga-dipecat-dari-tni-82601",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.06",
+          "evaluator": "Yoes Kenawas, expert on dynasty politics at Atma Jaya University",
+          "stance": "Negative",
+          "evaluation": "Warned that the potential for abuse of power is very high with Prabowo's family business empire, saying business intertwined with politics will usually create an oligarchy."
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-subianto-family-business-hashim-djojohadikusumo-4437506",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.06",
+          "evaluator": "Nicky Fahrizal, political analyst at CSIS",
+          "stance": "Neutral",
+          "evaluation": "Compared the Djojohadikusumo family to the Kennedy and Bush families in the US, calling them political aristocrats."
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-subianto-family-business-hashim-djojohadikusumo-4437506",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2015.04",
+          "evaluator": "Edward Aspinall (academic, Australian National University)",
+          "stance": "Negative",
+          "evaluation": "Characterized Prabowo as an 'oligarchic populist' representing a classically authoritarian-populist challenge to Indonesian democracy, with a platform implying rolling back key democratic reforms."
+        },
+        "source_url": "https://hdl.handle.net/1813/54664",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.02",
+          "evaluator": "The Guardian (media outlet)",
+          "stance": "Negative",
+          "evaluation": "Quoted Maria Catarina Sumarsih, whose son was killed in the Semanggi shootings, saying Prabowo was responsible for the tragedy, and described his election as 'a betrayal'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "evaluator": "Lowy Institute (think tank)",
+          "stance": "Negative",
+          "evaluation": "Argued that under Prabowo Indonesia's foreign policy is 'more active than ever – but less free', with growing China dependence narrowing Jakarta's options and eroding its non-aligned posture."
+        },
+        "source_url": "https://www.lowyinstitute.org/the-interpreter/under-prabowo-indonesia-is-more-active-than-ever-but-less-free",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.08",
+          "evaluator": "Kunto Adi Wibowo (political expert, Padjadjaran University)",
+          "stance": "Negative",
+          "evaluation": "Criticized Prabowo's State of the Nation address on 'greednomics' and corruption, saying his speech appeared to shift blame for economic woes onto businesses and corrupt officials rather than government mismanagement."
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-corruption-greednomics-first-state-union-address-5294321",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.02",
+          "evaluator": "The Star (media outlet)",
+          "stance": "Positive",
+          "evaluation": "Reported that Prabowo, an alumnus of Kuala Lumpur's Victoria Institution, was poised to lead Indonesia, noting his victory in the 2024 presidential election with more than 58% of the vote."
+        },
+        "source_url": "https://www.thestar.com.my/news/nation/2024/02/16/vi-old-boy-poised-to-lead-indonesia",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.02",
+          "evaluator": "BBC News",
+          "stance": "Mixed",
+          "evaluation": "Described as a 'cuddly grandpa' with a bloody past; acknowledged his popular makeover among young voters while noting his alleged human rights abuses and disappearances."
+        },
+        "source_url": "https://www.bbc.com/news/world-asia-68028295",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.11",
+          "evaluator": "Amnesty International USA",
+          "stance": "Negative",
+          "evaluation": "Criticized his dark past, including alleged war crimes, enforced disappearances, and human rights abuses, casting a pall over his presidency."
+        },
+        "source_url": "https://www.amnestyusa.org/blog/in-indonesia-prabowos-dark-past-casts-a-pall-over-his-presidency/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.09",
+          "evaluator": "The Diplomat",
+          "stance": "Negative",
+          "evaluation": "Argued that the Prabowo administration is cementing impunity for past human rights abuses, limiting justice for victim-survivors, and obscuring past abuses."
+        },
+        "source_url": "https://thediplomat.com/2025/09/cementing-impunity-the-prabowo-administration-and-past-human-rights-abuses-in-indonesia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "evaluator": "ANTARA News",
+          "stance": "Positive",
+          "evaluation": "Reported Prabowo reaffirming commitment to the Free Nutritious Meals (MBG) program to combat poverty and stunting, defending it as a strategic and legitimate initiative."
+        },
+        "source_url": "https://en.antaranews.com/news/404282/indonesia-bets-on-free-meals-to-combat-poverty-stunting-prabowo",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": "occupation  businessperson  politician  military personnel"
+      },
+      {
+        "value": "President of Indonesia",
+        "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+        "evidence": "now president of Indonesia (2024– )"
+      },
+      {
+        "value": "Former military general",
+        "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+        "evidence": "former general of the Indonesian army"
+      },
+      {
+        "value": "Businessperson",
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": "occupation  businessperson"
+      },
+      {
+        "value": "Former Minister of Defence",
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": "He previously served as the 26th minister of defence under President Joko Widodo from 2019 to 2024."
+      },
+      {
+        "value": "Retired military officer (General)",
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": "retired military officer"
+      },
+      {
+        "value": "Businessman",
+        "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+        "evidence": "businessman who is now president of Indonesia"
+      },
+      {
+        "value": "Former Minister of Defense",
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": "26th minister of defence under President Joko Widodo from 2019 to 2024"
+      },
+      {
+        "value": "Former Military General",
+        "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+        "evidence": "former general of the Indonesian army"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Inauguration as 8th President of Indonesia",
+          "time_range": "2024.10.20",
+          "role_in_event": "participant",
+          "organization": "People's Consultative Assembly (MPR RI)",
+          "notes": "Sworn in as President of the Republic of Indonesia for the 2024-2029 term alongside Vice President Gibran Rakabuming Raka."
+        },
+        "source_url": "https://presidenri.go.id/siaran-pers/prabowo-subianto-dan-gibran-rakabuming-raka-resmi-dilantik-sebagai-presiden-dan-wakil-presiden-ri/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2024 Indonesian presidential election victory",
+          "time_range": "2024.02-2024.04",
+          "role_in_event": "participant",
+          "organization": "Gerindra Party-led Onward Indonesia Coalition",
+          "notes": "Won the presidential election with 96,214,691 votes (58.59%) in the first round, defeating Anies Baswedan and Ganjar Pranowo."
+        },
+        "source_url": "https://www.bbc.com/indonesia/articles/c9w41pjew0zo",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Dishonorable discharge from the military",
+          "time_range": "1998.08",
+          "role_in_event": "opponent",
+          "organization": "Indonesian Armed Forces (ABRI)",
+          "notes": "Dismissed from military service following the Officers' Honorary Council (DKP) investigation into the kidnapping of pro-democracy activists and other actions deemed insubordinate."
+        },
+        "source_url": "https://www.kompas.id/artikel/en-prabowo-subianto-dari-diberhentikan-hingga-jadi-jenderal-kehormatan",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Removal as Kostrad Commander",
+          "time_range": "1998.05.22",
+          "role_in_event": "opponent",
+          "organization": "Indonesian Armed Forces (ABRI)",
+          "notes": "Removed as Commander of the Army Strategic Reserve Command (Kostrad) by President Habibie amid suspicions of mobilizing troops without the knowledge of ABRI chief Wiranto."
+        },
+        "source_url": "https://www.kompas.id/artikel/prabowo-subianto-dicopot",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Co-founded Gerindra Party",
+          "time_range": "2008.02.06",
+          "role_in_event": "initiator",
+          "organization": "Great Indonesia Movement Party (Gerindra)",
+          "notes": "Co-founded Gerindra with his brother Hashim Djojohadikusumo, Fadli Zon, and Muchdi Purwoprandjono."
+        },
+        "source_url": "https://tirto.id/riwayat-pendidikan-prabowo-subianto-pernah-sekolah-di-mana-gTkx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Appointed Defense Minister",
+          "time_range": "2019.10-2024.10",
+          "role_in_event": "participant",
+          "organization": "Government of Indonesia",
+          "notes": "Served as Minister of Defense under President Joko Widodo after joining the cabinet."
+        },
+        "source_url": "https://www.thejakartapost.com/indonesia/2023/11/24/candidate-profile-prabowo-subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Awarded honorary four-star general rank",
+          "time_range": "2024.02.28",
+          "role_in_event": "participant",
+          "organization": "Indonesian National Armed Forces (TNI)",
+          "notes": "Received honorary promotion to full general by President Joko Widodo at TNI Headquarters, Cilangkap, Jakarta."
+        },
+        "source_url": "https://www.kompas.id/artikel/en-prabowo-subianto-dari-diberhentikan-hingga-jadi-jenderal-kehormatan",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2024 Indonesian presidential election",
+          "time_range": "2024.02.14-2024.10.20",
+          "role_in_event": "participant",
+          "organization": "Gerindra Party / Coalition of 8 parties",
+          "notes": "Won the election with 58.59% of the vote; sworn in as 8th President of Indonesia on 20 October 2024."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Indonesia-China Joint Statement on overlapping claims in the South China Sea",
+          "time_range": "2024.11.09",
+          "role_in_event": "signatory",
+          "organization": "Government of Indonesia / Government of China",
+          "notes": "Signed a joint statement with President Xi Jinping agreeing to joint development in areas of 'overlapping claims', which analysts saw as a concession to China's nine-dash line claim."
+        },
+        "source_url": "https://rsis.edu.sg/rsis-publication/idss/ip24101-prabowos-international-tour-economic-gains-and-maritime-controversy/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Indonesia's entry into BRICS",
+          "time_range": "2025.01",
+          "role_in_event": "initiator",
+          "organization": "Government of Indonesia / BRICS",
+          "notes": "Indonesia officially became a member of BRICS under Prabowo's administration, a departure from Jokowi's stance."
+        },
+        "source_url": "https://www.chathamhouse.org/2025/03/competing-visions-international-order/08-continuity-and-non-alignment-shape-indonesias",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Fall of Suharto and Prabowo's dismissal from the military",
+          "time_range": "1998.05-1998.08",
+          "role_in_event": "participant",
+          "organization": "Indonesian Armed Forces (ABRI)",
+          "notes": "Following Suharto's resignation, Prabowo was dismissed from his Kostrad command and later discharged from the military after being found guilty of 'misinterpreting orders' in the kidnapping of activists."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Operation Mapenduma (hostage rescue in Papua)",
+          "time_range": "1996",
+          "role_in_event": "participant",
+          "organization": "Kopassus (Indonesian Special Forces)",
+          "notes": "Led the operation to release 11 scientific researchers taken hostage by the Free Papua Movement (OPM)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Inauguration as Indonesia's eighth president",
+          "time_range": "2024.10.20",
+          "role_in_event": "participant",
+          "organization": "Government of Indonesia",
+          "notes": "Sworn in as president, vowing to tackle corruption and achieve food self-sufficiency."
+        },
+        "source_url": "https://www.reuters.com/world/asia-pacific/former-special-forces-commander-prabowo-take-up-indonesian-presidency-2024-10-19/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Indonesia-China joint development agreement on overlapping claims",
+          "time_range": "2024.11.09",
+          "role_in_event": "signatory",
+          "organization": "Government of Indonesia",
+          "notes": "Signed a joint statement with China on joint development in areas of overlapping claims, sparking domestic and international criticism."
+        },
+        "source_url": "https://en.chinadiplomacy.org.cn/2024-11/10/content_117537149.shtml",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Indonesia joins BRICS as full member",
+          "time_range": "2025.01.06",
+          "role_in_event": "initiator",
+          "organization": "BRICS",
+          "notes": "Formalized Indonesia's entry into BRICS under Prabowo's administration, marking a shift in foreign policy."
+        },
+        "source_url": "https://www.gov.br/planalto/en/latest-news/2025/01/brazil-announces-indonesia-as-full-member-of-brics",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Defence modernisation and procurement surge",
+          "time_range": "2024.10-2026.07",
+          "role_in_event": "initiator",
+          "organization": "Government of Indonesia",
+          "notes": "Oversaw the largest defence spending increase in over a decade, including Rafale jets, Scorpene submarines, and diversified defence partnerships."
+        },
+        "source_url": "https://isafis.or.id/2026/07/26/joint-research-3-from-stagnation-to-modernisation-indonesias-defence-shift-under-prabowo-subianto/",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Sumitro Djojohadikusumo",
+          "notes": "Prominent Indonesian economist and politician who served as minister under presidents Sukarno and Suharto."
+        },
+        "source_url": "https://www.bbc.com/indonesia/articles/cm2klyk113ro",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Dora Marie Sigar",
+          "notes": "Minahasan woman from Langowan, North Sulawesi; a Protestant Christian."
+        },
+        "source_url": "https://kids.britannica.com/scholars/article/Prabowo-Subianto/641666",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "brother",
+          "full_name": "Hashim Djojohadikusumo",
+          "notes": "Younger brother, businessman, owner of Arsari Group, deputy chairman of Gerindra's board of trustees."
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-subianto-family-business-hashim-djojohadikusumo-4437506",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sister",
+          "full_name": "Biantiningsih Miderawati Djiwandono",
+          "notes": "Elder sister."
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-subianto-family-business-hashim-djojohadikusumo-4437506",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sister",
+          "full_name": "Maryani Ekowati Lemaistre",
+          "notes": "Elder sister."
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-subianto-family-business-hashim-djojohadikusumo-4437506",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ex-spouse",
+          "full_name": "Siti Hediati Hariyadi (Titiek Soeharto)",
+          "notes": "Daughter of former president Soeharto; married in 1983, divorced in 1998."
+        },
+        "source_url": "https://www.aljazeera.com/news/2024/2/16/who-is-prabowo-subianto-the-man-likely-to-be-indonesias-next",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "son",
+          "full_name": "Ragowo Hediprasetyo (Didit) Djojohadikusumo",
+          "notes": "Son, a fashion designer based in Paris, France."
+        },
+        "source_url": "https://www.thejakartapost.com/indonesia/2023/11/24/candidate-profile-prabowo-subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "grandfather",
+          "full_name": "Margono Djojohadikusumo",
+          "notes": "Founder of Bank Negara Indonesia (BNI) and first head of the Supreme Advisory Council."
+        },
+        "source_url": "https://www.thejakartapost.com/indonesia/2023/11/24/candidate-profile-prabowo-subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "former father-in-law",
+          "full_name": "Soeharto",
+          "notes": "Second president of Indonesia; Prabowo married his daughter Titiek Soeharto."
+        },
+        "source_url": "https://www.thejakartapost.com/news/2019/05/27/prabowo-visits-soehartos-grave-with-son",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "nephew",
+          "full_name": "Thomas Djiwandono",
+          "notes": "Nephew, appointed Second Deputy Minister for Finance in Prabowo's government."
+        },
+        "source_url": "https://www.insideindonesia.org/editions/edition-158-oct-dec-2024/a-dynastic-dream-comes-true",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "nephew",
+          "full_name": "Budi Djiwandono",
+          "notes": "Nephew, Gerindra politician and member of parliament."
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-subianto-family-business-hashim-djojohadikusumo-4437506",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "niece",
+          "full_name": "Rahayu Saraswati Djojohadikusumo",
+          "notes": "Niece, Gerindra politician and member of parliament."
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-subianto-family-business-hashim-djojohadikusumo-4437506",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Joko Widodo",
+          "notes": "Outgoing president who implicitly supported Prabowo's 2024 candidacy; appointed him defense minister in 2019."
+        },
+        "source_url": "https://www.aljazeera.com/news/2024/2/16/who-is-prabowo-subianto-the-man-likely-to-be-indonesias-next",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "running mate",
+          "full_name": "Gibran Rakabuming Raka",
+          "notes": "Son of Joko Widodo; served as Prabowo's vice-presidential running mate in the 2024 election and became Vice President."
+        },
+        "source_url": "https://www.bbc.com/indonesia/articles/c9w41pjew0zo",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse (separated)",
+          "full_name": "Siti Hediati Hariyadi (Titiek Suharto)",
+          "notes": "Married 8 May 1983; separated in 1998; daughter of President Suharto."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Ragowo Hediprasetyo (Didit Hediprasetyo)",
+          "notes": "Son, born March 1984; fashion designer based in Paris."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Sumitro Djojohadikusumo",
+          "notes": "Father (1917-2001); prominent economist and minister under Sukarno and Suharto."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Dora Marie Sigar",
+          "notes": "Mother (1919-2008); Protestant Christian of Minahasan and German descent."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "brother",
+          "full_name": "Hashim Djojohadikusumo",
+          "notes": "Younger brother; wealthy businessman, co-founder of Gerindra Party."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father-in-law",
+          "full_name": "Suharto",
+          "notes": "Former President of Indonesia (1967-1998); Prabowo was married to his daughter Titiek."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Joko Widodo (Jokowi)",
+          "notes": "Former President; appointed Prabowo as Minister of Defence in 2019; later supported Prabowo's 2024 presidential bid."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Wiranto",
+          "notes": "Former Armed Forces Commander; Prabowo was dismissed from Kostrad after a confrontation with Habibie and Wiranto in 1998."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Sumitro Djojohadikusumo",
+          "notes": "Renowned economist who served in the Indonesian cabinet; Prabowo followed him into exile in 1957."
+        },
+        "source_url": "https://www.bbc.com/news/world-asia-68028295",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "brother",
+          "full_name": "Hashim Djojohadikusumo",
+          "notes": "Younger brother, co-founder of Gerindra party."
+        },
+        "source_url": "https://nasional.kompas.com/copy/2026/02/06/12585151/sejarah-berdirinya-gerindra-pimpinan-prabowo-yang-peringati-hut-ke-18-hari",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "former father-in-law",
+          "full_name": "Suharto",
+          "notes": "Prabowo married one of Suharto's daughters and was in the dictator's inner circle."
+        },
+        "source_url": "https://www.bbc.com/news/world-asia-68028295",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Sjafrie Sjamsoeddin",
+          "notes": "Longtime friend and fellow military academy cadet; appointed as defense minister by Prabowo."
+        },
+        "source_url": "https://www.amnestyusa.org/blog/in-indonesia-prabowos-dark-past-casts-a-pall-over-his-presidency/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "running mate",
+          "full_name": "Gibran Rakabuming Raka",
+          "notes": "Son of Joko Widodo; ran as vice-presidential candidate with Prabowo in 2024 election."
+        },
+        "source_url": "https://jakartaglobe.id/news/prabowo-declared-as-elected-president-after-final-vote-count",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Food and energy self-sufficiency",
+          "viewpoint": "Stated that a nation's survival depends on its ability to produce its own food, energy, and water; emphasized achieving food self-sufficiency and energy independence, including the B50 biodiesel mandate.",
+          "time": "2026.07"
+        },
+        "source_url": "https://presidenri.go.id/transkrip/peluncuran-mandatori-biodiesel-b50/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Poverty eradication",
+          "viewpoint": "Declared eradicating extreme poverty and hunger as his life's mission, saying 'I want to cut the chain of poverty' and that the son of the poorest should not be poor.",
+          "time": "2026.01"
+        },
+        "source_url": "https://www.weforum.org/stories/2026/01/davos-2026-special-address-prabowo-subianto-indonesia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Corruption",
+          "viewpoint": "Labeled corruption as 'greedonomics' and vowed to confront it directly, firmly and openly, saying the rule of law must prevail over vested interests.",
+          "time": "2026.01"
+        },
+        "source_url": "https://www.weforum.org/stories/2026/01/davos-2026-special-address-prabowo-subianto-indonesia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "ASEAN unity and centrality",
+          "viewpoint": "Called for ASEAN unity and centrality, urging members to work in concert and support one candidate for positions in the UN to show ASEAN is a truly cohesive bloc.",
+          "time": "2026.11"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-calls-for-more-solid-influential-asean/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Foreign policy",
+          "viewpoint": "Affirmed Indonesia's consistency in carrying out an independent and active foreign policy while strengthening partnerships with countries outside Southeast Asia.",
+          "time": "2026.11"
+        },
+        "source_url": "https://en.antaranews.com/news/444371/national-resilience-as-key-message-at-asean-apec-summits-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Human rights abuses during Soeharto era",
+          "viewpoint": "Admitted in 2014 that he helped abduct activists during the Soeharto era, saying he was following orders and that the kidnappings were legal; he denied involvement in the 1998 riots.",
+          "time": "2014.02"
+        },
+        "source_url": "https://www.aljazeera.com/news/2024/2/16/who-is-prabowo-subianto-the-man-likely-to-be-indonesias-next",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Economic system (Pancasila economy / Third Way)",
+          "viewpoint": "Advocated a middle way between capitalism and socialism, a 'Pancasila economy', and rejected neoliberalism, stating 'for the past 30 years, we have seen neoliberal and free-market thinking dominate … and yet many Indonesians have not enjoyed equal opportunity.'",
+          "time": "2023.11"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Foreign policy rebalancing toward China and India",
+          "viewpoint": "Called for 'rebalancing' Indonesia's foreign relations, learning from the East (China, India, Japan, South Korea) rather than continuing to look to the West.",
+          "time": "2023.11"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Gaza-Israel conflict / Western double standards",
+          "viewpoint": "In an op-ed for The Economist, criticized the West for double standards, writing 'How is killing Palestinian civilians less worthy of denunciation than the killing of Ukrainian civilians?' and called Western stances 'a moral crisis'.",
+          "time": "2024.04"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Russia-Ukraine peace plan",
+          "viewpoint": "Proposed a peace plan at the Shangri-La Dialogue including immediate ceasefire, demilitarized zones, and UN referendums on disputed territories; plan was dismissed by Ukraine as 'a Russian plan'.",
+          "time": "2023.06"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Israel-Palestine two-state solution",
+          "viewpoint": "Advocated a two-state solution and stated Indonesia would recognize Israel only after Palestine is fully independent; 'Palestine's independence is the only solution for a long lasting peace in the Middle East.'",
+          "time": "2025.05"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Corruption and 'Greedonomics'",
+          "viewpoint": "At the 2026 World Economic Forum, introduced the term 'Greedonomics' to describe exploitative business practices, vowing to fight corruption and stating 'no investment climate can be created without certainty in the fair enforcement of the law.'",
+          "time": "2026.01"
+        },
+        "source_url": "https://en.antaranews.com/news/401218/prabowo-introduces-greedonomics-at-wef-vows-to-fight-corruption",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Food self-sufficiency",
+          "viewpoint": "Indonesia must achieve food self-sufficiency within four to five years and become a global food estate.",
+          "time": "2024.10"
+        },
+        "source_url": "https://setkab.go.id/en/remarks-of-president-prabowo-subianto-before-the-plenary-session-of-the-peoples-consultative-assembly-of-the-republic-of-indonesia-on-the-occasion-of-the-inauguration-of-the-president-elect-a/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Energy self-sufficiency",
+          "viewpoint": "Indonesia must be self-sufficient in energy, using its natural resources like oil palm, geothermal, coal, and hydro power.",
+          "time": "2024.10"
+        },
+        "source_url": "https://setkab.go.id/en/remarks-of-president-prabowo-subianto-before-the-plenary-session-of-the-peoples-consultative-assembly-of-the-republic-of-indonesia-on-the-occasion-of-the-inauguration-of-the-president-elect-a/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Foreign policy",
+          "viewpoint": "Indonesia chooses a 'free and active', non-aligned approach, seeking friendship with all countries and avoiding military pacts.",
+          "time": "2024.10"
+        },
+        "source_url": "https://setkab.go.id/en/remarks-of-president-prabowo-subianto-before-the-plenary-session-of-the-peoples-consultative-assembly-of-the-republic-of-indonesia-on-the-occasion-of-the-inauguration-of-the-president-elect-a/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Defence and sovereignty",
+          "viewpoint": "Indonesia must have a strong defence to remain sovereign and independent; military strength, economic resilience, and national sovereignty are mutually reinforcing.",
+          "time": "2024.09"
+        },
+        "source_url": "https://isafis.or.id/2026/07/26/joint-research-3-from-stagnation-to-modernisation-indonesias-defence-shift-under-prabowo-subianto/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Human rights",
+          "viewpoint": "Described himself as a 'staunch defender of human rights' during the 2023 election campaign.",
+          "time": "2023.01"
+        },
+        "source_url": "https://thediplomat.com/2025/09/cementing-impunity-the-prabowo-administration-and-past-human-rights-abuses-in-indonesia/",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "2024.10-Present",
+          "organization_name": "Republic of Indonesia",
+          "position_title": "President of the Republic of Indonesia",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "8th President of Indonesia, inaugurated on 20 October 2024."
+        },
+        "source_url": "https://presidenri.go.id/siaran-pers/prabowo-subianto-dan-gibran-rakabuming-raka-resmi-dilantik-sebagai-presiden-dan-wakil-presiden-ri/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.10-2024.10",
+          "organization_name": "Government of Indonesia",
+          "position_title": "Minister of Defense",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Served as Defense Minister under President Joko Widodo."
+        },
+        "source_url": "https://www.thejakartapost.com/indonesia/2023/11/24/candidate-profile-prabowo-subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2014.01-Present",
+          "organization_name": "Great Indonesia Movement Party (Gerindra)",
+          "position_title": "Chairman",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected as Gerindra chairman in 2014."
+        },
+        "source_url": "https://www.thejakartapost.com/indonesia/2023/11/24/candidate-profile-prabowo-subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.02-2014.01",
+          "organization_name": "Great Indonesia Movement Party (Gerindra)",
+          "position_title": "Co-founder",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Co-founded Gerindra on 6 February 2008."
+        },
+        "source_url": "https://tirto.id/riwayat-pendidikan-prabowo-subianto-pernah-sekolah-di-mana-gTkx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2001.01-2019.10",
+          "organization_name": "Nusantara Group",
+          "position_title": "Businessman / Founder",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Set up pulp and paper company Nusantara Energy and later founded the Nusantara Group, a conglomerate with businesses in palm oil, coal and gas, mining, agriculture and fishery."
+        },
+        "source_url": "https://www.thejakartapost.com/indonesia/2023/11/24/candidate-profile-prabowo-subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.03-1998.05",
+          "organization_name": "Indonesian Armed Forces (ABRI)",
+          "position_title": "Commander of Army Strategic Reserve Command (Kostrad)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Appointed 20 March 1998, removed 22 May 1998."
+        },
+        "source_url": "https://www.kompas.id/artikel/prabowo-subianto-dicopot",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1995.12-1998.03",
+          "organization_name": "Indonesian Armed Forces (ABRI)",
+          "position_title": "Commander General of Kopassus",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Commander of the special forces Kopassus with rank of Major General, later Lieutenant General."
+        },
+        "source_url": "https://www.kompas.id/artikel/prabowo-subianto-dicopot",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1993.01-1995.12",
+          "organization_name": "Indonesian Armed Forces (ABRI)",
+          "position_title": "Commander of Group 3 Kopassus",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Returned to Kopassus in 1993 to lead a unit running clandestine operations."
+        },
+        "source_url": "https://www.thejakartapost.com/indonesia/2023/11/24/candidate-profile-prabowo-subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1991.01-1993.01",
+          "organization_name": "Indonesian Armed Forces (ABRI)",
+          "position_title": "Chief of Staff, Airborne Infantry Brigade 17",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Based in Cijantung."
+        },
+        "source_url": "https://www.kompas.id/artikel/en-prabowo-subianto-dari-diberhentikan-hingga-jadi-jenderal-kehormatan",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1985.01-1991.01",
+          "organization_name": "Indonesian Armed Forces (ABRI)",
+          "position_title": "Deputy Commander, Airborne Infantry Battalion 328",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Unit of the Army Strategic Reserves Command (Kostrad)."
+        },
+        "source_url": "https://www.kompas.id/artikel/en-prabowo-subianto-dari-diberhentikan-hingga-jadi-jenderal-kehormatan",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1976.01-1985.01",
+          "organization_name": "Indonesian Armed Forces (ABRI)",
+          "position_title": "Officer, Kopassandha (Special Forces Command)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Served in the elite special forces unit, including as platoon commander in East Timor."
+        },
+        "source_url": "https://www.tempo.co/politik/kilas-balik-karier-militer-prabowo-dari-yang-cemerlang-hingga-dipecat-dari-tni-82601",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1974.01-1976.01",
+          "organization_name": "Indonesian Armed Forces (ABRI)",
+          "position_title": "Second Lieutenant",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Graduated from AKABRI in 1974 and began military career."
+        },
+        "source_url": "https://www.tempo.co/politik/kilas-balik-karier-militer-prabowo-dari-yang-cemerlang-hingga-dipecat-dari-tni-82601",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2024.10-Present",
+          "organization_name": "Republic of Indonesia",
+          "position_title": "President of Indonesia",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "8th President; assumed office 20 October 2024."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.10-2024.10",
+          "organization_name": "Ministry of Defence, Republic of Indonesia",
+          "position_title": "Minister of Defence",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Appointed by President Joko Widodo on 23 October 2019."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2014.09-Present",
+          "organization_name": "Gerindra Party (Great Indonesia Movement Party)",
+          "position_title": "General Chairman",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Assumed chairmanship on 20 September 2014; co-founded the party in 2008."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.02-2014.09",
+          "organization_name": "Gerindra Party (Great Indonesia Movement Party)",
+          "position_title": "Chairman of the Board of Trustees",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Co-founded the party in February 2008; served as chairman of the Board of Trustees until becoming General Chairman in 2014."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.07-2008.07",
+          "organization_name": "Golkar Party",
+          "position_title": "Member of the Advisory Council",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Joined Golkar in 2004; resigned on 12 July 2008."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.12-2015",
+          "organization_name": "HKTI (Indonesian Farmers' Association)",
+          "position_title": "President (Ketua Umum)",
+          "concurrent": "Yes",
+          "organization_type": "Third Sector",
+          "notes": "Elected President on 5 December 2004; reappointed in 2010 for a second term (2004-2009 & 2010-2015)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008-2012",
+          "organization_name": "APPSI (Indonesian Traditional Market Traders Association)",
+          "position_title": "President",
+          "concurrent": "Yes",
+          "organization_type": "Third Sector",
+          "notes": "Elected president in 2008."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004-2012",
+          "organization_name": "IPSI (Indonesian Pencak Silat Association)",
+          "position_title": "President (Ketua Umum)",
+          "concurrent": "Yes",
+          "organization_type": "Third Sector",
+          "notes": "Elected president in 2004; re-elected in 2012 for a third consecutive term."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.08-2001",
+          "organization_name": "Self-imposed exile in Jordan",
+          "position_title": "Businessman / Exile",
+          "concurrent": "No",
+          "organization_type": "Unemployed",
+          "notes": "After dismissal from the military, lived in exile in Jordan, representing his brother's business interests."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.03-1998.05",
+          "organization_name": "Kostrad (Army Strategic Reserve Command)",
+          "position_title": "Commander (Panglima)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Appointed 20 March 1998; dismissed 22 May 1998 following Suharto's resignation."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1995.12-1998.03",
+          "organization_name": "Kopassus (Special Forces Command)",
+          "position_title": "Commandant General",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Commandant General of Kopassus from 1 December 1995 to 20 March 1998."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1994-1995",
+          "organization_name": "Kopassus (Special Forces Command)",
+          "position_title": "Deputy Commander",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Deputy Commander of Kopassus in 1994-1995."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1993-1995",
+          "organization_name": "Kopassus Group 3 / Pusat Pendidikan Pasukan Khusus",
+          "position_title": "Commander (Komandan Group-3)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Commander of Group 3, a special forces training unit in Batujajar, West Java."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1991-1993",
+          "organization_name": "Brigade Infanteri Lintas Udara 17/Kujang I/Kostrad",
+          "position_title": "Chief of Staff (Kepala Staf)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Chief of Staff of the Airborne Infantry Brigade 17."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1987-1991",
+          "organization_name": "Batalyon Infanteri Lintas Udara 328 Kostrad",
+          "position_title": "Commander (Komandan Batalyon)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Commander of Airborne Infantry Battalion 328."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1985-1987",
+          "organization_name": "Batalyon Infanteri Lintas Udara 328 Kostrad",
+          "position_title": "Deputy Commander (Wakil Komandan)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Deputy Commander of Airborne Infantry Battalion 328."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1983-1985",
+          "organization_name": "Detasemen-81 Kopassus",
+          "position_title": "Deputy Commander (Wakil Komandan)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Deputy Commander of Detachment 81 (anti-terror unit)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1977-1983",
+          "organization_name": "Kopassandha Group-1",
+          "position_title": "Company Commander (Komandan Kompi)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Commander of Para Commando Company Group-1 Kopassandha from 1977."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1976-1977",
+          "organization_name": "Kopassandha Group-1",
+          "position_title": "Platoon Commander (Komandan Peleton)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Commander of Para Commando Platoon Group-1 Kopassandha from 1976."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1974-1976",
+          "organization_name": "Indonesian Army",
+          "position_title": "Officer (First Lieutenant)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Graduated from AKABRI in 1974; began military career."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2024.10-Present",
+          "organization_name": "Government of Indonesia",
+          "position_title": "President of the Republic of Indonesia",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Eighth president of Indonesia, inaugurated on October 20, 2024."
+        },
+        "source_url": "https://www.reuters.com/world/asia-pacific/former-special-forces-commander-prabowo-take-up-indonesian-presidency-2024-10-19/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.10-2024.10",
+          "organization_name": "Ministry of Defense of the Republic of Indonesia",
+          "position_title": "Minister of Defense",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Appointed by President Joko Widodo; promoted to honorary four-star general in 2024."
+        },
+        "source_url": "https://www.amnesty.id/kabar-terbaru/siaran-pers/prabowos-appointment-sends-chilling-message-on-human-rights/10/2019/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.02-Present",
+          "organization_name": "Partai Gerakan Indonesia Raya (Gerindra)",
+          "position_title": "Chairman of the Board of Patrons / Ketua Dewan Pembina",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Co-founded Gerindra; served as chairman and later chairman of the board of patrons."
+        },
+        "source_url": "https://gerindra.id/profil-partai-gerindra/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.08-1998.08",
+          "organization_name": "Indonesian National Armed Forces (TNI)",
+          "position_title": "Commander of Kopassus (Special Forces Command)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Dishonorably discharged in August 1998 for his role in the abduction of activists."
+        },
+        "source_url": "https://indonesiaatmelbourne.unimelb.edu.au/indonesias-human-rights-movement-sinks-deeper-into-disarray-as-prabowo-rises/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1974.01-1998.08",
+          "organization_name": "Indonesian National Armed Forces (TNI)",
+          "position_title": "Military Officer (rose to Lieutenant General)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Served in Kopassus, including tours in East Timor and West Papua; reached rank of Lieutenant General."
+        },
+        "source_url": "https://www.amnestyusa.org/blog/in-indonesia-prabowos-dark-past-casts-a-pall-over-his-presidency/",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1970.01-1974.06",
+          "organization_name": "Indonesian Military Academy (AKABRI), Magelang",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Military",
+          "concurrent": "No",
+          "notes": "Graduated in 1974."
+        },
+        "source_url": "https://tirto.id/riwayat-pendidikan-prabowo-subianto-pernah-sekolah-di-mana-gTkx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1966.01-1968.06",
+          "organization_name": "The American School in London",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Completed senior high school in two years."
+        },
+        "source_url": "https://factcheck.afp.com/no-indonesian-presidential-candidate-prabowo-subianto-was-not-academic-prodigy-who-attended",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1964.01-1966.06",
+          "organization_name": "American International School of Zurich",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Junior high school (SMP) level."
+        },
+        "source_url": "https://tirto.id/riwayat-pendidikan-prabowo-subianto-pernah-sekolah-di-mana-gTkx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1962.01-1964.06",
+          "organization_name": "Victoria Institution, Kuala Lumpur",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Junior high school (SMP) level."
+        },
+        "source_url": "https://tirto.id/riwayat-pendidikan-prabowo-subianto-pernah-sekolah-di-mana-gTkx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1960.01-1962.06",
+          "organization_name": "Glenealy Junior School, Hong Kong",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Elementary school (SD) level."
+        },
+        "source_url": "https://tirto.id/riwayat-pendidikan-prabowo-subianto-pernah-sekolah-di-mana-gTkx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1957.01-1960.06",
+          "organization_name": "The Dean School, Singapore",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Elementary school (SD) level."
+        },
+        "source_url": "https://tirto.id/riwayat-pendidikan-prabowo-subianto-pernah-sekolah-di-mana-gTkx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1970.01-1974.06",
+          "organization_name": "AKABRI (Indonesian Armed Forces Academy), Magelang",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Military",
+          "concurrent": "No",
+          "notes": "Graduated in 1974; had a one-year delay due to disciplinary action."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1966.01-1968.12",
+          "organization_name": "The American School in London",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Graduated from high school in London, England."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1964.01-1966.12",
+          "organization_name": "Zurich International School",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Attended middle school in Zurich, Switzerland."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1962.01-1964.12",
+          "organization_name": "Victoria Institution, Kuala Lumpur",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Attended middle school in Kuala Lumpur, Malaysia (1962-1964)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1960.01-1962.12",
+          "organization_name": "Glenealy Junior School, Hong Kong",
+          "education_level": "Primary school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Attended primary school in Hong Kong."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1957.01-1960.12",
+          "organization_name": "The Dean School, Singapore",
+          "education_level": "Primary school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Attended primary school in Singapore."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1956.01-1957.12",
+          "organization_name": "Sekolah Sumbangsih, Jakarta",
+          "education_level": "Kindergarten",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Attended kindergarten in Jakarta."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1970.01-1974.01",
+          "organization_name": "Indonesian Military Academy (Akabri) Magelang",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Military",
+          "concurrent": "No",
+          "notes": "Graduated in 1974 alongside Ryamizard Ryachudu and Sjafrie Sjamsoeddin."
+        },
+        "source_url": "https://tirto.id/prabowo-subianto-dan-barisan-purnawirawan-di-partai-gerindra-edWg",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the 49th ASEAN Summit in Manila and the 33rd APEC Summit in Shenzhen, holding bilateral meetings with various leaders including Chinese President Xi Jinping.",
+          "location": "Manila, Philippines; Shenzhen, China"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-subianto-joins-asean-leaders-at-the-49th-asean-summit-opening-in-manila/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Led a limited cabinet meeting discussing economic stability, inflation, manufacturing sector, and state budget efficiency.",
+          "location": "Jakarta, Indonesia"
+        },
+        "source_url": "https://presidenri.go.id/siaran-pers/pimpin-rapat-terbatas-presiden-prabowo-bahas-stabilitas-ekonomi-hingga-efisiensi-apbn/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Led the Full Cabinet Meeting marking two years of his administration, thanking the cabinet for their work and teamwork.",
+          "location": "Jakarta, Indonesia"
+        },
+        "source_url": "https://presidenri.go.id/siaran-pers/presiden-prabowo-pimpin-sidang-kabinet-paripurna-dua-tahun-pemerintahan-kerja-nyata-untuk-negeri/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Officially launched the Mandatory B50 Biodiesel program, making Indonesia the first country in the world to implement it.",
+          "location": "Karawang, West Java, Indonesia"
+        },
+        "source_url": "https://presidenri.go.id/transkrip/peluncuran-mandatori-biodiesel-b50/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "activity": "Met with US President Donald Trump in Washington D.C., signing an agreement on reciprocal trade and discussing a 'New Golden Age' for the US-Indonesian alliance.",
+          "location": "Washington, D.C., United States"
+        },
+        "source_url": "https://www.whitehouse.gov/briefings-statements/2026/02/implementation-of-the-agreement-toward-a-new-golden-age-for-the-u-s-indonesian-alliance/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "activity": "Delivered a special address at the World Economic Forum Annual Meeting in Davos, highlighting social policies, the Danantara sovereign wealth fund, and anti-corruption efforts.",
+          "location": "Davos, Switzerland"
+        },
+        "source_url": "https://www.weforum.org/stories/2026/01/davos-2026-special-address-prabowo-subianto-indonesia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Reaffirmed commitment to food sovereignty and preventing losses of state wealth during a shrimp harvest event in Kebumen, Central Java.",
+          "location": "Kebumen, Central Java, Indonesia"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-reaffirms-food-sovereignty-safeguarding-state-wealth/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Announced that Danantara sovereign wealth fund manages assets worth $1 trillion, placing it among the world's largest sovereign funds.",
+          "location": "Nganjuk, East Java, Indonesia"
+        },
+        "source_url": "https://jakartaglobe.id/business/prabowo-says-danantara-assets-reach-1-trillion-among-worlds-largest-sovereign-funds",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "activity": "Introduced the term 'Greedonomics' at the World Economic Forum 2026, vowing to fight corruption and illegal business practices.",
+          "location": "Davos, Switzerland"
+        },
+        "source_url": "https://en.antaranews.com/news/401218/prabowo-introduces-greedonomics-at-wef-vows-to-fight-corruption",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.08",
+          "activity": "Delivered his first State of the Nation address, vowing a crackdown on 'greednomics' and corruption, and outlining the 2026 government budget.",
+          "location": "Jakarta, Indonesia"
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-corruption-greednomics-first-state-union-address-5294321",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06",
+          "activity": "Attended the St. Petersburg International Economic Forum as guest of honour, met President Putin, and signed a strategic partnership agreement.",
+          "location": "St. Petersburg, Russia"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.01",
+          "activity": "Attended India's Republic Day celebration as chief guest, strengthening strategic partnership with India.",
+          "location": "New Delhi, India"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.11",
+          "activity": "Undertook his inaugural overseas tour as president, visiting China, the United States, the UK, and South America, securing about US$18.5 billion in investment commitments.",
+          "location": "China, United States, United Kingdom, Peru, Brazil, UAE"
+        },
+        "source_url": "https://rsis.edu.sg/rsis-publication/idss/ip24101-prabowos-international-tour-economic-gains-and-maritime-controversy/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02",
+          "activity": "Inaugurated and broke ground on 1,179 police-run MBG kitchens and food security warehouses in Jakarta.",
+          "location": "Jakarta, Indonesia"
+        },
+        "source_url": "https://en.antaranews.com/news/404282/indonesia-bets-on-free-meals-to-combat-poverty-stunting-prabowo",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04",
+          "activity": "Received South Korea's highest honorary award, the Grand Order of Mugunghwa, in Seoul.",
+          "location": "Seoul, South Korea"
+        },
+        "source_url": "https://en.antaranews.com/news/410733/president-prabowo-receives-south-koreas-top-honorary-award",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.08",
+          "activity": "Hosted General Bryan Fenton, Commander of USSOCOM, and received the USSOCOM Medal.",
+          "location": "Jakarta, Indonesia"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-receives-honorary-medal-from-us-special-operations-command-at-merdeka-palace/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05",
+          "activity": "Received the Grand Croix de la Légion d'Honneur from French President Emmanuel Macron at the Indonesian Military Academy.",
+          "location": "Magelang, Indonesia"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-awarded-the-grand-croix-de-la-legion-dhonneur-by-president-macron/",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.15",
+          "schedule": "Attended the Opening Ceremony of the 49th ASEAN Summit at the Philippine International Convention Center.",
+          "location": "Pasay, Manila, Philippines"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-subianto-joins-asean-leaders-at-the-49th-asean-summit-opening-in-manila/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Attended the 33rd APEC Economic Leaders' Meeting at the Shenzhen International Communication Center.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-joins-2026-apec-summit-to-strengthen-economic-partnerships-in-asia-pacific-region/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.20",
+          "schedule": "Held a bilateral meeting with Chinese President Xi Jinping at Kylin Villa in Shenzhen.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://en.tempo.co/read/2124022/prabowo-xi-jinping-hold-bilateral-meeting-in-shenzhen",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07.09",
+          "schedule": "Officially launched the Mandatory B50 Biodiesel program at Rest Area KM 5.7.",
+          "location": "Karawang, West Java, Indonesia"
+        },
+        "source_url": "https://presidenri.go.id/transkrip/peluncuran-mandatori-biodiesel-b50/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02.19",
+          "schedule": "Met with US President Donald Trump in Washington D.C. and signed the Agreement Toward a New Golden Age for the U.S.-Indonesian Alliance.",
+          "location": "Washington, D.C., United States"
+        },
+        "source_url": "https://www.whitehouse.gov/briefings-statements/2026/02/implementation-of-the-agreement-toward-a-new-golden-age-for-the-u-s-indonesian-alliance/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01.22",
+          "schedule": "Delivered a special address at the 56th World Economic Forum Annual Meeting.",
+          "location": "Davos, Switzerland"
+        },
+        "source_url": "https://www.weforum.org/stories/2026/01/davos-2026-special-address-prabowo-subianto-indonesia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05.23",
+          "schedule": "Delivered remarks at a major shrimp harvest event and inspection of post-harvest sorting activities at the Area-Based Shrimp Aquaculture (BUBK) estate.",
+          "location": "Kebumen, Central Java, Indonesia"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-reaffirms-food-sovereignty-safeguarding-state-wealth/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05.16",
+          "schedule": "Symbolically launched more than 1,000 rural cooperatives and announced Danantara assets reached $1 trillion.",
+          "location": "Nganjuk, East Java, Indonesia"
+        },
+        "source_url": "https://jakartaglobe.id/business/prabowo-says-danantara-assets-reach-1-trillion-among-worlds-largest-sovereign-funds",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01.22",
+          "schedule": "Delivered a special address at the World Economic Forum Annual Meeting 2026, introducing the term 'Greedonomics'.",
+          "location": "Davos, Switzerland"
+        },
+        "source_url": "https://en.antaranews.com/news/401218/prabowo-introduces-greedonomics-at-wef-vows-to-fight-corruption",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.08.15",
+          "schedule": "Delivered his first State of the Nation address at the parliament complex, followed by a separate speech outlining the 2026 government budget.",
+          "location": "Jakarta, Indonesia"
+        },
+        "source_url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-corruption-greednomics-first-state-union-address-5294321",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06.19",
+          "schedule": "Attended the St. Petersburg International Economic Forum as guest of honour and met with Russian President Vladimir Putin.",
+          "location": "St. Petersburg, Russia"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.01.26",
+          "schedule": "Attended India's Republic Day celebration as chief guest, receiving a ceremonial welcome at Rashtrapati Bhavan.",
+          "location": "New Delhi, India"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.02.13",
+          "schedule": "Spoke at the inauguration and groundbreaking of 1,179 police-run MBG kitchens and food security warehouses.",
+          "location": "Jakarta, Indonesia"
+        },
+        "source_url": "https://en.antaranews.com/news/404282/indonesia-bets-on-free-meals-to-combat-poverty-stunting-prabowo",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04.01",
+          "schedule": "Attended a Friendship Event at the Presidential Palace in Seoul to receive the Grand Order of Mugunghwa.",
+          "location": "Seoul, South Korea"
+        },
+        "source_url": "https://en.antaranews.com/news/410733/president-prabowo-receives-south-koreas-top-honorary-award",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.08.04",
+          "schedule": "Welcomed USSOCOM Commander General Bryan Fenton at Merdeka Palace and received the USSOCOM Medal.",
+          "location": "Jakarta, Indonesia"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-receives-honorary-medal-from-us-special-operations-command-at-merdeka-palace/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05.29",
+          "schedule": "Attended a ceremony at Pancasila Field, Military Academy, where French President Macron conferred the Grand Croix de la Légion d'Honneur.",
+          "location": "Magelang, Indonesia"
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-awarded-the-grand-croix-de-la-legion-dhonneur-by-president-macron/",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2026.04",
+          "type": "Award",
+          "name": "Grand Order of Mugunghwa",
+          "notes": "Awarded by South Korean President Lee Jae Myung in recognition of efforts to foster cordial ties between the two nations."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05",
+          "type": "Award",
+          "name": "Family Order of Laila Utama",
+          "notes": "Honorary title given by Sultan Hassanal Bolkiah of Brunei in recognition of efforts to improve bilateral ties."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.01",
+          "type": "Award",
+          "name": "Most Esteemed Royal Family Order of Johor",
+          "notes": "Bestowed by Sultan Ibrahim of Malaysia during state visit."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.02",
+          "type": "Award",
+          "name": "Honorary Four-Star General Rank",
+          "notes": "Awarded by President Joko Widodo at TNI Headquarters, Cilangkap, Jakarta."
+        },
+        "source_url": "https://www.kompas.id/artikel/en-prabowo-subianto-dari-diberhentikan-hingga-jadi-jenderal-kehormatan",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.10",
+          "type": "Award",
+          "name": "Star of the Republic of Indonesia, First class",
+          "notes": "Awarded on 20 October 2024."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.10",
+          "type": "Award",
+          "name": "Bintang Mahaputera Adipradana",
+          "notes": "Awarded on 20 October 2024."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.10",
+          "type": "Award",
+          "name": "Bintang Mahaputera Adipurna",
+          "notes": "Awarded on 20 October 2024."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.10",
+          "type": "Award",
+          "name": "Bintang Jasa Utama",
+          "notes": "Awarded on 20 October 2024."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.10",
+          "type": "Award",
+          "name": "Star of the Upholder of Democracy",
+          "notes": "Awarded on 20 October 2024."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.10",
+          "type": "Award",
+          "name": "Star of Humanities",
+          "notes": "Awarded on 20 October 2024."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.10",
+          "type": "Award",
+          "name": "Cultural Merit Star",
+          "notes": "Awarded on 20 October 2024."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.05",
+          "type": "Award",
+          "name": "Order of Zayed",
+          "notes": "Awarded on 13 May 2024."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.11",
+          "type": "Award",
+          "name": "Order of Distinguished Military Service",
+          "notes": "Awarded on 21 November 2023."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.11",
+          "type": "Award",
+          "name": "Asia's Most Influential Indonesia",
+          "notes": "Awarded on 3 November 2022."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.01",
+          "type": "Award",
+          "name": "Bintang Yudha Dharma",
+          "notes": "Awarded in 2022."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.01",
+          "type": "Award",
+          "name": "Bintang Swa Bhuwana Paksa Utama",
+          "notes": "Awarded in 2022."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.01",
+          "type": "Award",
+          "name": "Star of Jalasena",
+          "notes": "Awarded in 2022."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.01",
+          "type": "Award",
+          "name": "Tatler 500 Indonesia",
+          "notes": "Awarded in 2021."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1997.01",
+          "type": "Award",
+          "name": "Commander of the National Order of Merit",
+          "notes": "Awarded in 1997."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q2107268",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04",
+          "type": "Award",
+          "name": "Grand Order of Mugunghwa",
+          "notes": "Highest South Korean order, awarded during a summit."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12",
+          "type": "Award",
+          "name": "Grand Cross with Collar of the Order of Pakistan (NPk)",
+          "notes": "Awarded during official visit to Pakistan."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11",
+          "type": "Award",
+          "name": "Grand Cordon with Brilliants of the Supreme Order of the Renaissance",
+          "notes": "Jordan's highest honour, received at Merdeka Palace."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.08",
+          "type": "Award",
+          "name": "United States Special Operations Command Medal",
+          "notes": "Received at Merdeka Palace."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05",
+          "type": "Award",
+          "name": "Grand Cross of the National Order of the Legion of Honour",
+          "notes": "Awarded by French President Emmanuel Macron."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05",
+          "type": "Award",
+          "name": "Member 1st Class of the Most Esteemed Family Order of Laila Utama (DK I)",
+          "notes": "Brunei's highest honour, received during state visit."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.01",
+          "type": "Award",
+          "name": "Grand Commander of the Most Esteemed Royal Family Order of Johor (DK I)",
+          "notes": "Received from Malaysia."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.11",
+          "type": "Award",
+          "name": "Grand Collar of the Order of the Sun of Peru",
+          "notes": "Received during APEC summit in Peru."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.05",
+          "type": "Award",
+          "name": "Collar of the Order of Zayed",
+          "notes": "Awarded by UAE President."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.02",
+          "type": "Award",
+          "name": "Honorary four-star general rank",
+          "notes": "Awarded by President Joko Widodo on 28 February 2024."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.11",
+          "type": "Award",
+          "name": "Distinguished Service Order (Military)",
+          "notes": "Received from Singapore."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.07",
+          "type": "Award",
+          "name": "Grand Commander of the Exalted Order of Malacca (Datuk Seri) (DGSM)",
+          "notes": "Received from Melaka Yang di-Pertua Negeri."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.08",
+          "type": "Award",
+          "name": "Star of Yudha Dharma, 1st Class; Star of Kartika Eka Paksi, 1st Class; Star of Jalasena, 1st Class; Star of Swa Bhuwana Paksa, 1st Class",
+          "notes": "Received four main honours while serving as Minister of Defence."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021",
+          "type": "Work",
+          "name": "Kepemimpinan Militer (On the Art of Military Leadership)",
+          "notes": "Book on military leadership styles."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019",
+          "type": "Work",
+          "name": "Bangkitlah Indonesiaku (Rise, My Indonesia)",
+          "notes": "Collection of speeches and ideological positions."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2014",
+          "type": "Work",
+          "name": "Strategi Transformasi Bangsa (A Strategy for National Transformation)",
+          "notes": "Outlines political and economic reform strategies."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2009",
+          "type": "Work",
+          "name": "Paradoks Indonesia (The Indonesia Paradox)",
+          "notes": "Political manifesto discussing national inequality, sovereignty, and leadership."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2004",
+          "type": "Work",
+          "name": "Kembalikan Indonesia! (Restore Indonesia!)",
+          "notes": "Book published while beginning his political revival, emphasizing economic nationalism."
+        },
+        "source_url": "https://hdl.handle.net/1813/54664",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04",
+          "type": "Award",
+          "name": "Grand Order of Mugunghwa",
+          "notes": "South Korea's highest national award, received for contributions to enhancing bilateral relations."
+        },
+        "source_url": "https://en.antaranews.com/news/410733/president-prabowo-receives-south-koreas-top-honorary-award",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.08",
+          "type": "Award",
+          "name": "USSOCOM Medal",
+          "notes": "First Indonesian to receive this medal, for advocacy for enhancing security measures."
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-receives-honorary-medal-from-us-special-operations-command-at-merdeka-palace/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05",
+          "type": "Award",
+          "name": "Grand Croix de la Légion d'Honneur",
+          "notes": "France's highest decoration, conferred by President Macron."
+        },
+        "source_url": "https://setkab.go.id/en/president-prabowo-awarded-the-grand-croix-de-la-legion-dhonneur-by-president-macron/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.01",
+          "type": "Work",
+          "name": "Kepemimpinan Militer (On the Art of Military Leadership)",
+          "notes": "Two-volume work combining autobiography, military theory, and cultural-political commentary."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/On_the_Art_of_Military_Leadership",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017.01",
+          "type": "Work",
+          "name": "Paradoks Indonesia: Pandangan Strategis Prabowo Subianto",
+          "notes": "Book revealing the condition of the nation and two major challenges to face."
+        },
+        "source_url": "https://openlibrary.telkomuniversity.ac.id/pustaka/154550/paradoks-indonesia-pandangan-strategis-prabowo-subianto.html",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Nationalist",
+        "description": "Prabowo Subianto's ideology is characterized by strong nationalism, emphasis on national resilience and self-sufficiency, and a focus on Indonesia's sovereignty and dignity. His political narrative draws heavily on family legacy of patriotism and service to the nation.",
+        "evidence": [
+          "Stated that a nation's survival depends on its ability to produce its own food, energy, and water, emphasizing self-sufficiency.",
+          "Affirmed Indonesia's consistency in carrying out an independent and active foreign policy.",
+          "His political narrative consistently highlights family legacy of patriotism and sacrifice for the nation, as noted by analyst Jemma Purdey.",
+          "Called for ASEAN unity and centrality, emphasizing Indonesia's role in shaping regional and global decisions.",
+          "In his November 2023 speech at INDEF, Prabowo said Indonesia needs a middle way between capitalism and socialism, which would be a Pancasila economy.",
+          "At the 2025 St. Petersburg International Economic Forum, he asserted: 'for the past 30 years, we have seen neoliberal and free-market thinking dominate … and yet many Indonesians have not enjoyed equal opportunity.'",
+          "In November 2023, Prabowo called for 'rebalancing' Indonesia's foreign relations, learning from the East (China, India, Japan, South Korea) rather than continuing to look to the West.",
+          "In his 2004 book Kembalikan Indonesia!, he wrote: 'The domination of foreign powers over the national economic interest has made the Indonesian Nation lose its independence.'",
+          "In 2014 campaign speeches, he condemned the entire political elite, saying 'All are corrupted! All are bribed! All our leaders are willing to be bought and willing to be bribed!'",
+          "In 2014, he called for a return to the original text of the 1945 constitution and described direct elections as 'un-Indonesian'.",
+          "In his 2026 WEF speech, he introduced the term 'Greedonomics' to describe exploitative business practices and vowed to fight corruption.",
+          "In his inauguration speech, he declared Indonesia must achieve food self-sufficiency within four to five years and become a global food estate.",
+          "He stated Indonesia must be self-sufficient in energy, using its natural resources.",
+          "He emphasized Indonesia chooses a 'free and active', non-aligned approach, seeking friendship with all countries and avoiding military pacts.",
+          "He argued that Indonesia must have a strong defence to remain sovereign and independent.",
+          "His book 'Paradoks Indonesia' discusses the nation's condition and challenges, reflecting his strategic worldview."
+        ]
+      },
+      "source_url": "https://en.antaranews.com/news/444371/national-resilience-as-key-message-at-asean-apec-summits-minister",
+      "evidence": "Prabowo affirmed Indonesia’s consistency in carrying out an independent and active foreign policy"
+    }
+  }
+}

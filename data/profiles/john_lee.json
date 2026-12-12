@@ -1,0 +1,632 @@
+{
+  "slug": "john_lee",
+  "official_name": "John Lee Ka-chiu",
+  "position": "",
+  "document_count": 56,
+  "source_url_count": 27,
+  "profile_created_at": "2026-11-23 13:06:12",
+  "merged_at": "2026-11-23 20:03:14",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 63,
+    "items_without_source": 1
+  },
+  "fields": {
+    "name": {
+      "value": "John Lee Ka-chiu",
+      "source_url": "https://www.wikidata.org/wiki/Q9051824",
+      "evidence": "John Lee - Wikidata # John Lee (Q9051824) Chief Executive of Hong Kong and former police officer - Lee Ka Chiu John - John Lee Ka-chiu"
+    },
+    "aliases": [
+      {
+        "value": "John KC Lee",
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": "John KC Lee"
+      },
+      {
+        "value": "Lee Ka Chiu John",
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": "Lee Ka Chiu John"
+      },
+      {
+        "value": "John LEE Ka-chiu",
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": "John LEE Ka-chiu"
+      },
+      {
+        "value": "李家超",
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": "李家超 John Lee Ka-chiu 20"
+      },
+      {
+        "value": "Pikachu",
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": "nickname 比卡超 (Traditional Chinese) Pikachu"
+      },
+      {
+        "value": "沙塵超",
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": "沙塵超 (Traditional Chinese)"
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.wikidata.org/wiki/Q9051824",
+      "evidence": "sex or gender male"
+    },
+    "birth_date": {
+      "value": "1957.12.07",
+      "source_url": "https://www.wikidata.org/wiki/Q9051824",
+      "evidence": "date of birth 7 December 1957"
+    },
+    "native_place": {
+      "value": "Guangdong, Panyu",
+      "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+      "evidence": "Lee was born on 7 December 1957 in Hong Kong, with ancestral roots from Panyu, Guangzhou."
+    },
+    "birth_place": {
+      "value": "British Hong Kong",
+      "source_url": "https://www.wikidata.org/wiki/Q9051824",
+      "evidence": "place of birth British Hong Kong"
+    },
+    "nationality": {
+      "value": "Chinese (Hong Kong)",
+      "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+      "evidence": "Citizenship China (Hong Kong) (since 1997) United Kingdom (until 2012)"
+    },
+    "ethnicity": {
+      "value": "NA",
+      "source_url": null,
+      "evidence": null
+    },
+    "religion": {
+      "value": "Catholicism",
+      "source_url": "https://www.wikidata.org/wiki/Q9051824",
+      "evidence": "religion or worldview Catholicism"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2026.06",
+          "evaluator": "Sing Tao News Group survey",
+          "stance": "Positive",
+          "evaluation": "69.4% of over 9,000 respondents expressed satisfaction with Chief Executive John Lee's overall performance, up from 69% the previous year."
+        },
+        "source_url": "https://www.stheadline.com/politics/3586890/%E6%98%9F%E5%B3%B6%E5%95%8F%E5%8D%B7%E8%AA%BF%E6%9F%A5%E9%80%BE67%E5%8F%97%E8%A8%AA%E5%B8%82%E6%B0%91%E6%BB%BF%E6%84%8F%E6%94%BF%E5%BA%9C%E8%A1%A8%E7%8F%BE-%E7%89%B9%E9%A6%96%E6%BB%BF%E6%84%8F%E5%BA%A6%E9%81%9469-%E4%BF%9D%E9%9A%9C%E6%9C%AC%E5%9C%B0%E4%BA%BA%E5%B0%B1%E6%A5%AD%E6%88%BF%E5%B1%8B%E5%B7%A5%E4%BD%9C%E7%8D%B2%E6%94%AF%E6%8C%81",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.08",
+          "evaluator": "Public Opinion Research Project for Domestic and Overseas Hongkongers (led by sociologist Chung Kim-wah)",
+          "stance": "Negative",
+          "evaluation": "In a survey of 735 overseas and local Hongkongers, Chief Executive John Lee's support rating averaged only 0.3 out of 10, with 88% giving 0 points and 95% saying they would vote to remove him."
+        },
+        "source_url": "https://www.hkerpoll.com/zh-tw/20260817-4th-poll-chi/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05",
+          "evaluator": "Hong Kong Institute of Asia-Pacific Studies, Chinese University of Hong Kong",
+          "stance": "Neutral",
+          "evaluation": "Chief Executive John Lee's performance rating averaged 46.1 out of 100 in May 2025, below the pass mark of 50, and statistically significantly lower than the 49.9 recorded in May 2024."
+        },
+        "source_url": "https://www.hkiaps.cuhk.edu.hk/wp-content/uploads/2025/07/PR20250529.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.11",
+          "evaluator": "Hong Kong Public Opinion Research Institute (HKPORI)",
+          "stance": "Neutral",
+          "evaluation": "Chief Executive John Lee's rating was 50.8 out of 100 in November 2024, with a support rate of 55% and an opposition rate of 34%, giving a net popularity of +21 percentage points."
+        },
+        "source_url": "https://www.hk01.com/%E6%94%BF%E6%83%85/1076069/%E6%B0%91%E7%A0%94-%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%B0%91%E6%9C%9B%E5%BE%AE%E5%8D%87%E8%87%B350-8%E5%88%86-%E4%BA%94%E5%A4%A7%E6%94%BF%E7%AD%96%E7%AF%84%E7%95%86%E8%A1%A8%E7%8F%BE%E5%9D%87%E8%BC%83%E5%8E%BB%E5%B9%B4%E5%BA%95%E4%B8%8B%E8%B7%8C",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.05",
+          "evaluator": "Hong Kong media and commentators",
+          "stance": "Negative",
+          "evaluation": "Criticised for his English slogan 'We and Us, A New Chapter Together' being grammatically incorrect, and for saying '大家是几咁深愛香港呢個國家' (everyone loves Hong Kong this country), which drew ridicule."
+        },
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E8%B6%85",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": "is a Hong Kong politician and former police officer"
+      },
+      {
+        "value": "Chief Executive of Hong Kong",
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": "Chief Executive of Hong Kong and former police officer"
+      },
+      {
+        "value": "Former police officer",
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": "Chief Executive of Hong Kong and former police officer"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "2022 Hong Kong Chief Executive election",
+          "time_range": "2022.04.06-2022.05.08",
+          "role_in_event": "candidate",
+          "organization": "Hong Kong Special Administrative Region",
+          "notes": "Resigned as Chief Secretary on 6 April 2022, announced candidacy on 9 April, and won with 1,416 votes (99.44%) on 8 May as the sole approved candidate."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Enactment of the Safeguarding National Security Ordinance (Article 23 legislation)",
+          "time_range": "2024.03.23",
+          "role_in_event": "signatory",
+          "organization": "Hong Kong Special Administrative Region Government",
+          "notes": "As Chief Executive, Lee signed the Safeguarding National Security Ordinance into law on 23 March 2024, fulfilling obligations under Hong Kong Basic Law Article 23."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "COVID-19 pandemic response and border reopening",
+          "time_range": "2022.07-2023.01",
+          "role_in_event": "initiator",
+          "organization": "Hong Kong Special Administrative Region Government",
+          "notes": "As Chief Executive, Lee led the city's pandemic response, including the '0+3' scheme, the 'reverse quarantine' proposal, and the eventual reopening of the border with mainland China in January 2023."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2019 Hong Kong extradition bill and anti-extradition protests",
+          "time_range": "2019.06-2020.01",
+          "role_in_event": "participant",
+          "organization": "Hong Kong Security Bureau",
+          "notes": "As Secretary for Security, Lee played a key role in the push for the 2019 extradition bill and in the government's response to the subsequent protests."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "US sanctions on Hong Kong officials",
+          "time_range": "2020.08.07",
+          "role_in_event": "target",
+          "organization": "United States Department of the Treasury",
+          "notes": "Lee was one of 11 officials sanctioned by the US under Executive Order 13936 for undermining Hong Kong's autonomy."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Janet Lee Lam Lai-sim (李林麗嬋)",
+          "notes": "Married in 1980; they met at a school dance."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Gilbert Lee Man-lung (李文龍)",
+          "notes": "Elder son; born before his parents' marriage; has business relationships with Election Committee members."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Jacky Lee Man-chun (李文駿)",
+          "notes": "Younger son; business partner of Li Sing-tui, an ex-officio member of the Election Committee."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "predecessor",
+          "full_name": "Carrie Lam",
+          "notes": "Preceded Lee as Chief Executive; Lee served under her as Secretary for Security and Chief Secretary for Administration."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Xi Jinping",
+          "notes": "General Secretary of the Chinese Communist Party; Lee has shown public displays of loyalty to Xi and was sworn in by him on 1 July 2022."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "National security legislation",
+          "viewpoint": "Lee defended the need for the Safeguarding National Security Ordinance, stating that '不犯法不代表不破壞國安' (not breaking the law does not mean not undermining national security) and that the 2019 protests were '香港永遠的警號' (Hong Kong's eternal warning).",
+          "time": "2023.06"
+        },
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E8%B6%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "District councils and democracy",
+          "viewpoint": "Lee said 'I do not agree that pure[ly] counting election votes means democracy' when announcing the reduction of directly elected district council seats.",
+          "time": "2023.05"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "COVID-19 restrictions",
+          "viewpoint": "Lee said 'Everyone has a different understanding of 0+0. Therefore, I am not going to describe whether we are in [a stage] of zero-plus-what' when asked about dropping the '0+3' scheme.",
+          "time": "2022.11"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Press freedom",
+          "viewpoint": "Lee said there was no need to defend freedom of the press, claiming that it already exists, and later told 'patriotic' journalists to 'deliver Hong Kong's latest developments and correct message'.",
+          "time": "2022.04"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Housing policy",
+          "viewpoint": "Lee pledged to build 30,000 Light Public Housing units within five years and to reduce the public housing wait from 6 years to 4.5 years, saying the measures were not meant to 'dress up' waiting time statistics.",
+          "time": "2022.10"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "2022.07.01-Present",
+          "organization_name": "Hong Kong Special Administrative Region",
+          "position_title": "Chief Executive",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Sixth-term Chief Executive; also chairs the Committee for Safeguarding National Security."
+        },
+        "source_url": "https://www.ceo.gov.hk/en/biography.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2021.06.25-2022.04.07",
+          "organization_name": "Hong Kong Special Administrative Region",
+          "position_title": "Chief Secretary for Administration",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First disciplined services officer to hold this post; also served as first chairman of the Candidate Qualification Review Committee from 6 July 2021."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2017.07.01-2021.06.25",
+          "organization_name": "Hong Kong Special Administrative Region",
+          "position_title": "Secretary for Security",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First police officer to serve as Secretary for Security since the handover."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2012.10.01-2017.06.30",
+          "organization_name": "Hong Kong Special Administrative Region",
+          "position_title": "Under Secretary for Security",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Appointed by Chief Executive Leung Chun-ying; relinquished British citizenship to take up the post."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2010.03-2012.10.01",
+          "organization_name": "Hong Kong Police Force",
+          "position_title": "Deputy Commissioner of Police (Management)",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Second-highest position in the force."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2007.01-2010.03",
+          "organization_name": "Hong Kong Police Force",
+          "position_title": "Senior Assistant Commissioner of Police",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Served as Director of Crime and Security."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2003-2007.01",
+          "organization_name": "Hong Kong Police Force",
+          "position_title": "Assistant Commissioner of Police",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Served as Commander of Kowloon West Region and Assistant Commissioner (Crime)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1997-2003",
+          "organization_name": "Hong Kong Police Force",
+          "position_title": "Chief Superintendent",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Promoted to Chief Superintendent in 1997."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1977.08.15-1997",
+          "organization_name": "Royal Hong Kong Police Force",
+          "position_title": "Probationary Inspector of Police",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Joined on 15 August 1977; became Chief Inspector on 11 May 1984."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "NA-NA",
+          "organization_name": "Charles Sturt University",
+          "education_level": "Master",
+          "enrollment_status": "Part-time",
+          "major_or_field": "Public Policy and Management",
+          "concurrent": "Yes",
+          "notes": "Obtained a Master of Public Policy and Management through a programme sponsored by the Hong Kong Police Force while serving as a police officer."
+        },
+        "source_url": "https://www.ceo.gov.hk/en/biography.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "NA-NA",
+          "organization_name": "Wah Yan College, Kowloon",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Secondary school run by the Roman Catholic Jesuit order; obtained 4A in HKCEE and 1A in HKALE."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "NA-NA",
+          "organization_name": "五邑工商總會學校 (Five Districts Business Welfare Association School)",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Primary school in Sham Shui Po; graduated in 1970."
+        },
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E8%B6%85",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the APEC summit in Shenzhen, meeting leaders from Malaysia, Vietnam, Brunei, Thailand, Chile, Peru and Singapore; witnessed signing of a working holiday agreement with Chile.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1878430-20261119.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Apologised for the Tai Po fire and unveiled reforms as housing chief Winnie Ho resigned; also urged voters to 'turn out in force' for the Election Committee poll.",
+          "location": "Hong Kong"
+        },
+        "source_url": "https://www.scmp.com/topics/john-lee",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Met with government leaders from Uzbekistan, Laos, Kazakhstan and others at the Belt and Road Summit; announced the upcoming release of Hong Kong's First Five-Year Plan.",
+          "location": "Hong Kong"
+        },
+        "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1869453-20260909.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Led a trade delegation to Kazakhstan and Uzbekistan, the largest delegation of his government, to strengthen economic ties with Central Asia.",
+          "location": "Kazakhstan and Uzbekistan"
+        },
+        "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1856652-20260531.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Announced his fifth Policy Address, 'A Strategic Vision for a Bright New Era', taking Hong Kong's First Five-Year Plan (2026-2030) as its blueprint.",
+          "location": "Hong Kong"
+        },
+        "source_url": "https://www.info.gov.hk/gia/general/202609/16/P2026091600573.htm",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Met with leaders from Malaysia, Vietnam, Brunei, Thailand and Chile at the APEC summit in Shenzhen; later scheduled to meet Peru and Singapore leaders.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1878430-20261119.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.09",
+          "schedule": "Met with Uzbekistan's Prime Minister, Laos' Deputy Prime Minister, Kazakhstan's Trade Minister and Qatar's Minister of State for Foreign Trade at Government House during the Belt and Road Summit.",
+          "location": "Hong Kong, Government House"
+        },
+        "source_url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60388494/%E4%B8%80%E5%B8%A6%E4%B8%80%E8%B7%AF%E9%AB%98%E5%B3%B0%E8%AB%96%E5%A3%87-%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%A6%8B%E5%A4%9A%E5%9C%8B%E6%94%BF%E5%BA%9C%E9%AB%98%E5%B1%A4-%E6%80%92%E8%88%87%E5%90%84%E5%9C%8B%E5%8A%A0%E5%BC%B7%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05.31",
+          "schedule": "Departed with a trade delegation for Kazakhstan and Uzbekistan, with plans to move to Uzbekistan on 3 June.",
+          "location": "Kazakhstan and Uzbekistan"
+        },
+        "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1856652-20260531.htm",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.16",
+          "schedule": "Announced his fifth Policy Address in the Legislative Council.",
+          "location": "Hong Kong, Legislative Council"
+        },
+        "source_url": "https://www.info.gov.hk/gia/general/202609/16/P2026091600573.htm",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2022.07",
+          "type": "Award",
+          "name": "Grand Bauhinia Medal (GBM)",
+          "notes": "Awarded by the Hong Kong government."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017.07",
+          "type": "Award",
+          "name": "Silver Bauhinia Star (SBS)",
+          "notes": "Awarded by the Hong Kong government."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2008.07",
+          "type": "Award",
+          "name": "Hong Kong Police Medal for Distinguished Service (PDSM)",
+          "notes": "Awarded for distinguished service in the police force."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q9051824",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2000.07",
+          "type": "Award",
+          "name": "Hong Kong Police Medal for Meritorious Service (PMSM)",
+          "notes": "Awarded for meritorious service in the police force."
+        },
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E8%B6%85",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.05",
+          "type": "Work",
+          "name": "Election manifesto for 2022 Chief Executive election",
+          "notes": "Four policy platforms: strengthening governance, providing more housing, enhancing competitiveness, and building a caring and inclusive society."
+        },
+        "source_url": "https://www.locpg.gov.cn/jsdt/2022-05/09/c_1211645105.htm",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Pro-Beijing / Nationalist",
+        "description": "A pro-Beijing hardliner who prioritises national security, supports the 'one country, two systems' framework, and advocates 'patriots administering Hong Kong'.",
+        "evidence": [
+          "Lee was the sole candidate approved by the central government of China in the 2022 Chief Executive election.",
+          "Lee signed the Safeguarding National Security Ordinance into law in 2024, fulfilling Article 23 obligations.",
+          "Lee said 'I do not agree that pure[ly] counting election votes means democracy' when cutting directly elected district council seats.",
+          "Lee said the 2019 protests should be referred to as 'black violence'.",
+          "Lee said '不犯法不代表不破壞國安' (not breaking the law does not mean not undermining national security)."
+        ]
+      },
+      "source_url": "https://en.wikipedia.org/wiki/John_Lee_Ka-chiu",
+      "evidence": "A pro-Beijing politician, Lee is known as being a hardliner against the pro-democracy camp in Hong Kong"
+    }
+  }
+}

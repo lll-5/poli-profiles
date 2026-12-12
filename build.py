@@ -8,11 +8,41 @@ import datasource as ds
 import derive
 import geocities as gc
 import normalize as nz
+import profile_edits
 
 _cache = {'key': None, 'payload': None}
 
 AVATAR_DIR = os.path.join(config.BASE_DIR, 'static', 'avatars')
+CLIP_FILE = os.path.join(config.BASE_DIR, 'data', 'typical_clips.json')
 
+_clip_cache = {'sig': None, 'data': {}}
+
+CLIP_LIMIT = 10
+
+def top_clips(clips, limit=CLIP_LIMIT):
+    best = {}
+    for c in clips:
+        vid = c.get('video_id') or c.get('webpage_url') or c.get('opinion_id')
+        cur = best.get(vid)
+        if cur is None or (c.get('score') or 0) > (cur.get('score') or 0):
+            best[vid] = c
+    rows = sorted(best.values(), key=lambda c: -(c.get('score') or 0))
+    return rows[:limit]
+
+def load_clips():
+    try:
+        sig = '%d:%d' % (os.path.getsize(CLIP_FILE), int(os.path.getmtime(CLIP_FILE)))
+    except OSError:
+        return {}
+    if _clip_cache['sig'] == sig:
+        return _clip_cache['data']
+    try:
+        raw = json.load(open(CLIP_FILE, encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    data = {k: v for k, v in raw.items() if not k.startswith('_') and isinstance(v, list)}
+    _clip_cache.update({'sig': sig, 'data': data})
+    return data
 
 def _avatar_url(slug):
     for ext in ('.jpg', '.png', '.webp', '.jpeg'):
@@ -20,10 +50,8 @@ def _avatar_url(slug):
             return '/static/avatars/' + slug + ext
     return ''
 
-
 def _geo_home(slug):
     return gc.home_of(slug)
-
 
 def _dir_key(d=None):
     d = d or config.PROFILES_DIR
@@ -41,8 +69,19 @@ def _dir_key(d=None):
         sig.append('avatar:%d' % len(avatars))
     except OSError:
         pass
+    try:
+        sig.append('clips:%d:%d' % (os.path.getsize(CLIP_FILE), int(os.path.getmtime(CLIP_FILE))))
+    except OSError:
+        pass
+    try:
+        sig.append('edits:%s' % profile_edits.signature())
+    except Exception:
+        pass
     return '|'.join(sig)
 
+def invalidate():
+    _cache.update({'key': None, 'payload': None})
+    _clip_cache.update({'sig': None, 'data': {}})
 
 def cached_payload():
     key = _dir_key()
@@ -51,7 +90,6 @@ def cached_payload():
     payload = build_payload()
     _cache.update({'key': key, 'payload': payload})
     return payload
-
 
 def _current_title(raw):
     pos = (raw.get('position') or '').strip()
@@ -65,7 +103,6 @@ def _current_title(raw):
             if t:
                 return t
     return ''
-
 
 def _attrs(fields):
     spec = [
@@ -95,7 +132,6 @@ def _attrs(fields):
                     'url': names[0]['url'], 'list': names})
     return out
 
-
 def _awards_split(rows):
     award, work = [], []
     for r in rows:
@@ -106,10 +142,10 @@ def _awards_split(rows):
             award.append(r)
     return award, work
 
-
 def _person(rec):
     raw, meta, slug = rec['raw'], rec['meta'], rec['slug']
     fields = raw.get('fields') or {}
+    clips = top_clips(load_clips().get(slug) or [])
 
     name = nz.scalar(fields.get('name')) or raw.get('official_name') or slug
     aliases = fields.get('aliases') or []
@@ -172,8 +208,6 @@ def _person(rec):
     src_total = ds.count_sources(raw)
 
     occ_g = derive.merge_tenure(derive.gantt_rows(occ, ['position_title'], org_keys=['organization_name']))
-    # 教育经历：学校已在 label 里，副行只放「专业 · 学历」；NA / General 是占位，丢掉。
-    # 起止完全相同的两条（同一学校英/西双写、Institute/University 改名）直接并成一条
     edu_g = derive.merge_tenure(derive.gantt_rows(
         edu, ['organization_name'], org_keys=['major_or_field', 'education_level'],
         skip_values=('na', 'n/a', 'none', 'unknown', 'general', 'n.a.', '-')),
@@ -222,11 +256,12 @@ def _person(rec):
         'file': meta.get('file') or (slug + '.json'),
         'occ_axis': derive.gantt_axis(occ_g),
         'edu_axis': derive.gantt_axis(edu_g),
+        'clips': clips,
     }
-
 
 def build_payload():
     recs = ds.load_all()
+    profile_edits.apply_all(recs)
     people = [_person(r) for r in recs]
     scores = derive.norm_scores([p['kpi'] for p in people])
     for p, s in zip(people, scores):
@@ -246,7 +281,6 @@ def build_payload():
         'generated_at': datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
         'profiles_dir': config.PROFILES_DIR,
     }
-
 
 if __name__ == '__main__':
     data = build_payload()

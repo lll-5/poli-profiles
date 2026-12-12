@@ -1,0 +1,761 @@
+{
+  "slug": "albanese",
+  "official_name": "Anthony Albanese",
+  "position": "",
+  "document_count": 74,
+  "source_url_count": 65,
+  "profile_created_at": "2026-11-23 12:57:27",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 73,
+    "items_without_source": 0
+  },
+  "fields": {
+    "name": {
+      "value": "Anthony Albanese",
+      "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+      "evidence": "Anthony Norman Albanese (born 2 March 1963) is an Australian politician"
+    },
+    "aliases": [
+      {
+        "value": "Anthony Norman Albanese",
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": "Anthony Norman Albanese (born 2 March 1963)"
+      },
+      {
+        "value": "Albo",
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": "Nickname | Albo"
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.aph.gov.au/a_albanese_mp",
+      "evidence": "Gender: Male"
+    },
+    "birth_date": {
+      "value": "1963.03.02",
+      "source_url": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/anthony-albanese/fast-facts",
+      "evidence": "2 March 1963, Darlinghurst, New South Wales"
+    },
+    "native_place": {
+      "value": "New South Wales, Sydney",
+      "source_url": "https://kids.britannica.com/kids/article/Anthony-Albanese/634509",
+      "evidence": "Albanese was born on March 2, 1963, in Sydney, New South Wales, Australia."
+    },
+    "birth_place": {
+      "value": "Australia, New South Wales, Darlinghurst",
+      "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+      "evidence": "Anthony Norman Albanese was born on 2 March 1963 at St Margaret's Hospital in the Sydney suburb of Darlinghurst."
+    },
+    "nationality": {
+      "value": "Australian",
+      "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+      "evidence": "is an Australian politician"
+    },
+    "ethnicity": {
+      "value": "Italian (father), Irish, English, Scottish (mother)",
+      "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+      "evidence": "His mother was Australian, while his father was from Barletta in Italy."
+    },
+    "religion": {
+      "value": "Non-practising Catholic",
+      "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+      "evidence": "a \"non-practising Catholic\""
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2022.08",
+          "evaluator": "Newspoll (public opinion)",
+          "stance": "Positive",
+          "evaluation": "Record-breaking satisfaction rating for a new prime minister at 61%, the highest in a first post-election poll since 1985, with a net approval of +35."
+        },
+        "source_url": "https://thewest.com.au/politics/anthony-albanese/newspoll-anthony-albanese-scores-record-approval-rating-for-a-new-pm-c-7707644",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.03",
+          "evaluator": "Guardian Essential poll (public opinion)",
+          "stance": "Positive",
+          "evaluation": "Albanese's approval rating increased to 46%, his highest level in almost 18 months, with more Australians approving than disapproving for the first time since the Voice referendum."
+        },
+        "source_url": "https://www.theguardian.com/australia-news/2025/mar/18/guardian-essential-poll-albanese-approval-rating-increases-dutton-slips-labor-coalition",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.05",
+          "evaluator": "Julian Assange (WikiLeaks founder)",
+          "stance": "Positive",
+          "evaluation": "Assange endorsed Albanese for a second term, stating 'Albo did more to secure my freedom than any other politician or public figure' and that 'he kept his word'."
+        },
+        "source_url": "https://www.smh.com.au/politics/federal/he-did-right-by-me-julian-assange-endorses-anthony-albanese-20250502-p5lw1r.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "evaluator": "Guardian Essential poll (public opinion)",
+          "stance": "Negative",
+          "evaluation": "Albanese's disapproval rating increased to 56%, the equal highest in Essential polls since he took office in 2022, with One Nation's primary vote on par with Labor."
+        },
+        "source_url": "https://www.theguardian.com/australia-news/2026/oct/28/guardian-essential-poll-labor-albanese-one-nation-hanson-coalition-ntwnfb",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "evaluator": "Michelle Grattan (political commentator, The Conversation)",
+          "stance": "Negative",
+          "evaluation": "Grattan wrote that 'the shine has well and truly disappeared from Albanese's leadership', citing broken promises on negative gearing and capital gains tax, and a trust problem worsened by the budget's 'exploding cigar'."
+        },
+        "source_url": "https://www.abc.net.au/news/2026-11-13/michelle-grattan-anthony-albanese-leadership-woes/107377538",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "evaluator": "Resolve Political Monitor (public opinion)",
+          "stance": "Negative",
+          "evaluation": "Voters marked Albanese down on trust, with only one in five saying they still trust him, and his likeability score at minus 19 percentage points."
+        },
+        "source_url": "https://www.smh.com.au/politics/federal/albanese-doesn-t-need-to-be-liked-he-needs-to-be-trusted-20261109-p61cbq.html",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": "is an Australian politician"
+      },
+      {
+        "value": "Prime Minister of Australia",
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": "31st prime minister of Australia since 2022"
+      },
+      {
+        "value": "Leader of the Australian Labor Party",
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": "He has been the leader of the Labor Party since 2019"
+      },
+      {
+        "value": "Member of Parliament (MP)",
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": "member of Parliament (MP) for the New South Wales division of Grayndler since 1996"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "2022 Australian federal election",
+          "time_range": "2022.05.21",
+          "role_in_event": "participant",
+          "organization": "Australian Labor Party",
+          "notes": "Led the Labor Party to victory, becoming the 31st Prime Minister of Australia."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2023 Australian Indigenous Voice referendum",
+          "time_range": "2023.10.14",
+          "role_in_event": "initiator",
+          "organization": "Government of Australia",
+          "notes": "Held the referendum to enshrine an Indigenous Voice to Parliament in the Constitution, which was rejected by a majority of voters."
+        },
+        "source_url": "https://www.abc.net.au/news/2023-10-15/no-has-won-voice-parliament-what-happens-next/102967600",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "AUKUS security pact commencement",
+          "time_range": "2023.03.13",
+          "role_in_event": "signatory",
+          "organization": "Government of Australia",
+          "notes": "Travelled to San Diego to officially commence the AUKUS security pact with US President Biden and UK Prime Minister Sunak."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2025 Australian federal election",
+          "time_range": "2025.05.03",
+          "role_in_event": "participant",
+          "organization": "Australian Labor Party",
+          "notes": "Led Labor to a landslide victory, gaining 17 seats to hold 94 seats, the joint most ever held by a party."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2025 Bondi Beach shooting response",
+          "time_range": "2025.12-2026.01",
+          "role_in_event": "initiator",
+          "organization": "Government of Australia",
+          "notes": "In response to the antisemitic terrorist attack, convened National Cabinet, established a National Gun Buyback Scheme, and announced a Royal Commission on Antisemitism and Social Cohesion."
+        },
+        "source_url": "https://www.pm.gov.au/media/albanese-labor-government-will-establish-national-gun-buyback-scheme",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Australia-EU Free Trade Agreement",
+          "time_range": "2026.03.24",
+          "role_in_event": "signatory",
+          "organization": "Government of Australia",
+          "notes": "Finalised a free trade agreement with the European Union, concluding negotiations that had been ongoing since June 2018."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Maryanne Ellery",
+          "notes": "Raised Albanese as a single mother in public housing; a powerful influence on his values of social justice and fairness."
+        },
+        "source_url": "https://anthonyalbanese.com.au/anthonys-story",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Carlo Albanese",
+          "notes": "Italian father from Barletta; Albanese did not meet him until 2009, discovering he had two half-siblings."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ex-spouse",
+          "full_name": "Carmel Tebbutt",
+          "notes": "Married in 2000, divorced in 2019. Former Deputy Premier of New South Wales."
+        },
+        "source_url": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/anthony-albanese/fast-facts",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Jodie Haydon",
+          "notes": "Engaged in February 2024, married on 29 November 2025 at The Lodge. Financial services professional."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Nathan Albanese",
+          "notes": "Son, born in 2000."
+        },
+        "source_url": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/anthony-albanese/fast-facts",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Tom Uren",
+          "notes": "Albanese worked as a research officer to Uren, who became a mentor to him."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Climate change and renewable energy",
+          "viewpoint": "Stated that Australia's 'long-term future lies in renewable energy sources' and pledged to 'end the climate wars'.",
+          "time": "2020.09"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Indigenous recognition",
+          "viewpoint": "Committed to implementing the Uluru Statement from the Heart in full, including an Indigenous Voice to Parliament enshrined in the Constitution.",
+          "time": "2022.05"
+        },
+        "source_url": "https://www.abc.net.au/news/2022-05-24/federal-election-anthony-albanese-indigenous-uluru-statement/101092816",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Social media regulation",
+          "viewpoint": "Referred to social media as a 'scourge' and supported raising the minimum age for social media accounts to 16, citing concerns over the mental health of young people.",
+          "time": "2024.05"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Israel-Palestine conflict",
+          "viewpoint": "Called Israel's bombardment of Gaza during the 2014 war a 'collective punishment' that was 'completely unacceptable'.",
+          "time": "2014.08"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Australia-China relations",
+          "viewpoint": "Said Australia's relationship with China would remain 'a difficult one', while also stating 'dialogue is a good thing' and seeking to improve relations.",
+          "time": "2022.05"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Republicanism",
+          "viewpoint": "Stated 'You can be a republican, as I am, and still have the deepest respect for the Queen'.",
+          "time": "2022.02"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "1980.01-1981.12",
+          "organization_name": "Commonwealth Bank",
+          "position_title": "Bank Officer",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Worked briefly at the bank before enrolling in university."
+        },
+        "source_url": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/anthony-albanese/fast-facts",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1985.01-1989.12",
+          "organization_name": "Australian Government (Minister for Local Government and Administrative Services)",
+          "position_title": "Research Officer",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Worked for the Hon. T Uren, MP."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1989.01-1995.12",
+          "organization_name": "Australian Labor Party (NSW)",
+          "position_title": "Assistant General Secretary",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Party official."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1995.01-1996.12",
+          "organization_name": "New South Wales Government (Premier's Office)",
+          "position_title": "Senior Policy Adviser",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Adviser to the Hon. R Carr, Premier of NSW."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1996.03-Present",
+          "organization_name": "Australian Parliament (Grayndler)",
+          "position_title": "Member of Parliament",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected to the House of Representatives for Grayndler, re-elected at every election since."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1998.10-2001.11",
+          "organization_name": "Australian Labor Party (Shadow Ministry)",
+          "position_title": "Shadow Parliamentary Secretary to the Shadow Minister for Family and Community Services",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First parliamentary party position."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2001.11-2002.08",
+          "organization_name": "Australian Labor Party (Shadow Ministry)",
+          "position_title": "Shadow Minister for Ageing and Seniors",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First frontbench appointment."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2002.08-2004.10",
+          "organization_name": "Australian Labor Party (Shadow Ministry)",
+          "position_title": "Shadow Minister for Employment Services and Training",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": ""
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.10-2006.12",
+          "organization_name": "Australian Labor Party (Shadow Ministry)",
+          "position_title": "Shadow Minister for Environment and Heritage",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Deputy Manager of Opposition Business in the House from 2004 to 2006."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2005.06-2006.12",
+          "organization_name": "Australian Labor Party (Shadow Ministry)",
+          "position_title": "Shadow Minister for Water",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Additional role alongside Environment and Heritage."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2006.12-2007.12",
+          "organization_name": "Australian Labor Party (Shadow Ministry)",
+          "position_title": "Shadow Minister for Water and Infrastructure",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Manager of Opposition Business in the House."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2007.12-2010.09",
+          "organization_name": "Government of Australia",
+          "position_title": "Minister for Infrastructure, Transport, Regional Development and Local Government",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Cabinet Minister; also Leader of the House from 2008."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2010.09-2013.09",
+          "organization_name": "Government of Australia",
+          "position_title": "Minister for Infrastructure and Transport",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Cabinet Minister; also Leader of the House."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2013.03-2013.07",
+          "organization_name": "Government of Australia",
+          "position_title": "Minister for Regional Development and Local Government",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Cabinet Minister."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2013.06-2013.09",
+          "organization_name": "Government of Australia",
+          "position_title": "Deputy Prime Minister",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Minister for Broadband, Communications and the Digital Economy from 1 July 2013."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2013.10-2016.07",
+          "organization_name": "Australian Labor Party (Shadow Ministry)",
+          "position_title": "Shadow Minister for Infrastructure and Transport",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Shadow Minister for Tourism from 2013 to 2019."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2014.09-2016.07",
+          "organization_name": "Australian Labor Party (Shadow Ministry)",
+          "position_title": "Shadow Minister for Cities",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": ""
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2016.07-2019.06",
+          "organization_name": "Australian Labor Party (Shadow Ministry)",
+          "position_title": "Shadow Minister for Infrastructure, Transport, Cities and Regional Development",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Shadow Minister for Tourism."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.05-2022.05",
+          "organization_name": "Australian Labor Party",
+          "position_title": "Leader of the Opposition",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Leader of the Federal Parliamentary Australian Labor Party from 27 May 2019."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2022.05-Present",
+          "organization_name": "Government of Australia",
+          "position_title": "Prime Minister",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "31st Prime Minister of Australia; also Leader of the Australian Labor Party."
+        },
+        "source_url": "https://www.aph.gov.au/a_albanese_mp",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1968.01-1975.12",
+          "organization_name": "St Joseph's Primary School",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Primary school in Camperdown."
+        },
+        "source_url": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/anthony-albanese/fast-facts",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1976.01-1980.12",
+          "organization_name": "St Mary's Cathedral College",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Catholic secondary school in Sydney."
+        },
+        "source_url": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/anthony-albanese/fast-facts",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1981.01-1984.12",
+          "organization_name": "University of Sydney",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Economics",
+          "concurrent": "No",
+          "notes": "Graduated with a Bachelor of Economics in 1984. First in his family to finish university."
+        },
+        "source_url": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/anthony-albanese/fast-facts",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Announced $60 million more in support for Ukraine during an emotional meeting with President Zelenskyy on the sidelines of the UN General Assembly in New York.",
+          "location": "New York, USA"
+        },
+        "source_url": "https://www.theguardian.com/australia-news/2026/sep/23/my-friend-anthony-albanese-announces-60m-more-for-ukraine-at-zelenskyy-meeting",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Delivered a major UN speech lamenting the 'breakdown of international rules' and pitching for a non-permanent seat on the UN Security Council.",
+          "location": "New York, USA"
+        },
+        "source_url": "https://www.abc.net.au/news/2026-09-25/anthony-albanese-gives-speech-at-un-general-assembly/107194592",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Attended the Quad leaders' summit in Manila, where he was praised by US President Donald Trump and signed defence and critical minerals agreements.",
+          "location": "Manila, Philippines"
+        },
+        "source_url": "https://www.news.com.au/world/anthony-albanese-praised-by-donald-trump-as-quad-leaders-sign-defence-critical-minerals-deals/news-story/e4072704daa69f79e628318b6ddc9d4d",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the COP31 Leaders' Summit in Antalya, where he gave the opening ceremony address, and then travelled to the ASEAN summit in Manila and APEC in China.",
+          "location": "Antalya, Türkiye; Manila, Philippines; Shenzhen/Beijing, China"
+        },
+        "source_url": "https://anthonyalbanese.com.au/media-centre/cop-31-leaders-summit-opening-ceremony-2026-11-11-1794488467713",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Reached an agreement with China to hold talks on artificial intelligence during a meeting with Chinese Premier Li Qiang in Beijing.",
+          "location": "Beijing, China"
+        },
+        "source_url": "https://www.abc.net.au/news/2026-11-21/australia-strikes-deal-on-ai-talks-with-china-after-apec/107411592",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.09.21",
+          "schedule": "Delivered the Climate Week Keynote Address at the United Nations in New York.",
+          "location": "New York, USA"
+        },
+        "source_url": "https://www.pm.gov.au/media/climate-week-keynote-address",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.10",
+          "schedule": "Announced travel to Türkiye for COP31, the Philippines for the ASEAN-Australian Summit, and China for the APEC Economic Leaders' Meeting and Australia-China Annual Leaders' Meeting.",
+          "location": "Türkiye, Philippines, China"
+        },
+        "source_url": "https://www.pm.gov.au/media/advancing-australias-national-interest",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Delivered a speech at the 33rd APEC Leaders' Summit in Shenzhen, China, directly telling President Putin to 'end your war, end it now'.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.pm.gov.au/media/33rd-apec-leaders-summit",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2026.01",
+          "type": "Award",
+          "name": "Grand Collar of the Order of Timor-Leste",
+          "notes": "Received from Timor-Leste."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "type": "Award",
+          "name": "Honorary Companion of the Order of Fiji",
+          "notes": "Fiji's highest national honour, conferred by President Ratu Naiqama Lalabalavu for his contribution to Fiji-Australia relations and Pacific regional security."
+        },
+        "source_url": "https://www.foreignaffairs.gov.fj/australias-prime-minister-conferred-fijis-highest-honour/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "type": "Award",
+          "name": "Atlantic Council 2026 Global Citizen Award",
+          "notes": "Received the award in New York."
+        },
+        "source_url": "https://anthonyalbanese.com.au/media-centre/australias-place-in-the-indo-pacific-2026-atlantic-council-global-citizen-awards-new-york",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Social Democratic / Progressive",
+        "description": "Aligned with the Labor Left faction, described as progressive and a 'progressive patriot', with a shift towards centrism as prime minister. Supports government intervention in the economy, social justice, and strong climate action.",
+        "evidence": [
+          "Aligned with the Labor Left faction within the Labor Party, once described as 'a leading figure of NSW Labor's minority Hard Left faction'.",
+          "In May 2025, he described his ideology as 'progressive patriotism' and his government as occupying the 'radical centre'.",
+          "Supported the introduction of carbon pricing and voted to establish the Clean Energy Act 2011.",
+          "Committed Australia to reducing carbon emissions by 43% by 2030 and supports net zero emissions by 2050.",
+          "Voted consistently for same-sex marriage equality, including the Marriage Amendment Bill 2012 and the 2017 Act that legalised same-sex marriage.",
+          "Supports abortion rights, stating 'women do have a right to choose'.",
+          "Advocated for the Uluru Statement from the Heart and held a referendum for an Indigenous Voice to Parliament."
+        ]
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Anthony_Albanese",
+      "evidence": "Despite being ideologically aligned with the Labor Left faction, Labor has shifted towards the political centre during Albanese's tenure as prime minister."
+    }
+  }
+}

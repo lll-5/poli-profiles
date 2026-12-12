@@ -1,0 +1,951 @@
+{
+  "slug": "fujimori",
+  "official_name": "Keiko Sofía Fujimori Higuchi",
+  "position": "",
+  "document_count": 42,
+  "source_url_count": 34,
+  "profile_created_at": "2026-11-23 13:04:40",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 95,
+    "items_without_source": 2
+  },
+  "fields": {
+    "name": {
+      "value": "Keiko Sofía Fujimori Higuchi",
+      "source_url": "https://www.wikidata.org/wiki/Q235137",
+      "evidence": "Keiko Sofía Fujimori Higuchi"
+    },
+    "aliases": [
+      {
+        "value": "Keiko Fujimori",
+        "source_url": "https://www.wikidata.org/wiki/Q235137",
+        "evidence": "Keiko Fujimori"
+      },
+      {
+        "value": "Keiko Fujimori Higuchi",
+        "source_url": "https://www.wikidata.org/wiki/Q235137",
+        "evidence": "Keiko Fujimori Higuchi"
+      },
+      {
+        "value": "La Chica",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "Señora K",
+        "source_url": "https://www.wikidata.org/wiki/Q235137",
+        "evidence": "Señora K"
+      },
+      {
+        "value": "Ruth",
+        "source_url": "https://www.wikidata.org/wiki/Q235137",
+        "evidence": "Ruth"
+      },
+      {
+        "value": "Keiko S. Fujimori aka Fujimori Higuchi, de Villanella",
+        "source_url": null,
+        "evidence": null
+      }
+    ],
+    "gender": {
+      "value": "Female",
+      "source_url": "https://www.wikidata.org/wiki/Q235137",
+      "evidence": "sex or gender  female"
+    },
+    "birth_date": {
+      "value": "1975.05.25",
+      "source_url": "https://www.wikidata.org/wiki/Q235137",
+      "evidence": "date of birth  25 May 1975"
+    },
+    "native_place": {
+      "value": "Lima, Jesús María",
+      "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+      "evidence": "Jesús María, Lima, Peru"
+    },
+    "birth_place": {
+      "value": "Peru, Lima, Jesús María",
+      "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+      "evidence": "Born | Keiko Sofía Fujimori Higuchi 25 May 1975 (age 51) Jesús María, Lima, Peru"
+    },
+    "nationality": {
+      "value": "Peruvian",
+      "source_url": "https://www.wikidata.org/wiki/Q235137",
+      "evidence": "country of citizenship  Peru"
+    },
+    "ethnicity": {
+      "value": "Japanese (third-generation Peruvian of Japanese descent)",
+      "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+      "evidence": "A third-generation Peruvian of Japanese descent"
+    },
+    "religion": {
+      "value": "Catholicism",
+      "source_url": "https://www.wikidata.org/wiki/Q235137",
+      "evidence": "religion or worldview  Catholicism"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2026.10",
+          "evaluator": "AtlasIntel poll for Bloomberg News",
+          "stance": "Negative",
+          "evaluation": "Two months after taking office, her approval rating fell to 28.3%, a drop of 14.5 percentage points from the previous month, while her disapproval rating rose to 53.6%. The main reasons were concerns over the economy and crime."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "evaluator": "Washington Post",
+          "stance": "Negative",
+          "evaluation": "Many blame the political dysfunction on Keiko Fujimori, the polarizing daughter of former president Alberto Fujimori, the kleptocratic strongman who was convicted of human rights abuses and corruption. Her hard-right Popular Force party has dominated Congress for the last decade."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.06",
+          "evaluator": "The Guardian",
+          "stance": "Negative",
+          "evaluation": "Fujimori's fraud claims criticised as rival's narrow lead widens."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.06",
+          "evaluator": "The Washington Post",
+          "stance": "Negative",
+          "evaluation": "With election fraud claims, Peru's Keiko Fujimori takes a page from the Trump playbook."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2020.09",
+          "evaluator": "El Comercio (José Carlos Yrigoyen)",
+          "stance": "Neutral",
+          "evaluation": "The book 'Señora K' builds a careful portrait of the one who was about to be anointed as president and who caused our most turbulent institutional crisis so far this century."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Se%C3%B1ora_K:_ni_v%C3%ADctima,_ni_hero%C3%ADna",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2011.06",
+          "evaluator": "Mario Vargas Llosa (Nobel Prize in Literature)",
+          "stance": "Negative",
+          "evaluation": "Vargas Llosa warned against the 'catastrophic scenario' that would be the rise to the Presidency of Keiko, heir to a movement that was basically 'authoritarianism and corruption'. He said voting for her would be 'like choosing between AIDS and terminal cancer' and that it would 'legitimize the worst dictatorship we have suffered in our history'."
+        },
+        "source_url": "https://www.cidob.org/lider-politico/keiko-fujimori-higuchi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2016.04",
+          "evaluator": "Associated Press / The New York Times",
+          "stance": "Mixed",
+          "evaluation": "Described as a 'center-right candidate' (AP) and a 'right-wing candidate' (NYT)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.04",
+          "evaluator": "The Guardian",
+          "stance": "Negative",
+          "evaluation": "Described as 'the far-right heiress'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.00",
+          "evaluator": "Mollie J. Cohen (University of Michigan Press)",
+          "stance": "Negative",
+          "evaluation": "Described as 'a far-right congresswoman and the daughter of ousted dictator Alberto Fujimori'."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://www.wikidata.org/wiki/Q235137",
+        "evidence": "occupation  politician"
+      },
+      {
+        "value": "President of Peru",
+        "source_url": "https://www.wikidata.org/wiki/Q235137",
+        "evidence": "President of Peru"
+      },
+      {
+        "value": "Businesswoman",
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": "is a Peruvian businesswoman and politician"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Assumed role of First Lady of Peru",
+          "time_range": "1994.08.23-2000.11.21",
+          "role_in_event": "participant",
+          "organization": "Government of Peru",
+          "notes": "Became First Lady at age 19 after her father removed her mother from the role during the couple's separation. She held the position until the collapse of his government in 2000."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Elected to Congress of Peru",
+          "time_range": "2006.07.27-2011.07.26",
+          "role_in_event": "participant",
+          "organization": "Congress of the Republic of Peru",
+          "notes": "Elected with 602,869 votes, the highest total of any candidate nationwide and a record for a Peruvian legislator at the time. Headed the fujimorista bloc."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Founded Force 2011 party (later Popular Force)",
+          "time_range": "2008.01.13",
+          "role_in_event": "initiator",
+          "organization": "Force 2011 / Popular Force",
+          "notes": "Announced the creation of Fuerza 2011 to unify Fujimorismo behind a 2011 presidential bid. Party later renamed Fuerza Popular in 2013."
+        },
+        "source_url": "https://www.cidob.org/lider-politico/keiko-fujimori-higuchi",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2011 Peruvian general election",
+          "time_range": "2011.04.10-2011.06.05",
+          "role_in_event": "candidate",
+          "organization": "Force 2011",
+          "notes": "Ran for president, placed second in the first round with 23.6% and lost the runoff to Ollanta Humala, 48.66% to 51.34%."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2016 Peruvian general election",
+          "time_range": "2016.04.10-2016.06.05",
+          "role_in_event": "candidate",
+          "organization": "Popular Force",
+          "notes": "Won the first round with about 40%, but lost the runoff to Pedro Pablo Kuczynski by roughly 41,000 votes (49.88% to 50.12%)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Arrested on money-laundering charges (Cocktails Case)",
+          "time_range": "2018.10.10-2020.05.05",
+          "role_in_event": "defendant",
+          "organization": "Peruvian Judiciary",
+          "notes": "Arrested on money-laundering charges over allegedly undeclared Odebrecht contributions to her campaigns. Spent intermittent periods in pretrial detention until May 2020. Case was dismissed in January 2026."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2021 Peruvian general election",
+          "time_range": "2021.04.11-2021.06.06",
+          "role_in_event": "candidate",
+          "organization": "Popular Force",
+          "notes": "Advanced from the first round with 13.4%, her lowest share, and lost the runoff to Pedro Castillo by roughly 44,000 votes (49.87% to 50.13%). Made unsubstantiated claims of electoral fraud."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2026 Peruvian general election",
+          "time_range": "2026.04.12-2026.06.07",
+          "role_in_event": "candidate",
+          "organization": "Popular Force",
+          "notes": "Won the first round with 17.18% and defeated Roberto Sánchez in the runoff by 49,641 votes. Became the first woman elected president of Peru."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Inaugurated as President of Peru",
+          "time_range": "2026.07.28",
+          "role_in_event": "participant",
+          "organization": "Government of Peru",
+          "notes": "Inaugurated on 28 July 2026 in Lima. Became Peru's first female elected president. Swore oath over the Holy Gospels, pledging to recognize the importance of the Catholic Church."
+        },
+        "source_url": "https://comunicaciones.congreso.gob.pe/noticias/keiko-fujimori-juro-como-presidenta-constitucional-de-la-republica/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Peru suspended relations with Iran",
+          "time_range": "2026.09.01",
+          "role_in_event": "initiator",
+          "organization": "Government of Peru",
+          "notes": "Peru suspended relations with Iran citing 'incitement of violence' and 'escalation of conflicts.'"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Peru adopted IHRA definition of antisemitism",
+          "time_range": "2026.10.26",
+          "role_in_event": "initiator",
+          "organization": "Government of Peru",
+          "notes": "Peru adopted the IHRA definition of antisemitism."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Alberto Fujimori",
+          "notes": "Former President of Peru (1990-2000). Convicted of human rights abuses and corruption. Died 11 September 2024. Keiko is his eldest daughter and political heir."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Susana Higuchi",
+          "notes": "Former First Lady and congresswoman. Accused Alberto Fujimori of corruption and torture. Keiko later reconciled with her."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Kenji Fujimori",
+          "notes": "Younger brother, former congressman. Led the hard-line 'albertismo' wing of Fujimorismo. Broke with Keiko over the pardon of their father and the Kenjivideos scandal."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Hiro Alberto Fujimori",
+          "notes": "Younger brother."
+        },
+        "source_url": "https://www.wikidata.org/wiki/Q235137",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Sachi Marcela Fujimori",
+          "notes": "Younger sister. Runs the Fogata publishing house that publishes books by Alberto Fujimori. Filed a habeas corpus on Keiko's behalf in 2019."
+        },
+        "source_url": "https://www.infobae.com/peru/2025/10/30/keiko-fujimori-afirma-que-si-trabaja-expone-cargos-como-docente-universitaria-y-encargada-en-editorial-de-libros/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Mark Vito Villanella",
+          "notes": "Married in 2004, divorced in 2022. Peruvian-American businessman. Father of her two daughters."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Kyara Sofía Villanella",
+          "notes": "Daughter, born 2007."
+        },
+        "source_url": "https://www.catholicnewsworld.com/2026/07/perus-new-president-keiko-fujimori.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Kaori Marcela Villanella",
+          "notes": "Daughter, born 2009."
+        },
+        "source_url": "https://www.catholicnewsworld.com/2026/07/perus-new-president-keiko-fujimori.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "uncle",
+          "full_name": "Santiago Fujimori",
+          "notes": "Uncle, brother of Alberto Fujimori. Was a presidential advisor and candidate for first vice-presidency in 2006."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Ana Herz de la Vega",
+          "notes": "Became a lasting mentor during her years as First Lady."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Ollanta Humala",
+          "notes": "Defeated her in the 2011 presidential runoff."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Pedro Pablo Kuczynski",
+          "notes": "Defeated her in the 2016 presidential runoff. Her party later forced his resignation."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Pedro Castillo",
+          "notes": "Defeated her in the 2021 presidential runoff. Her party was instrumental in his removal from office in December 2022."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Roberto Sánchez",
+          "notes": "Defeated him in the 2026 presidential runoff. He refused to recognize the result."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "adversary",
+          "full_name": "Vladimiro Montesinos",
+          "notes": "Former intelligence chief of her father. Accused her of various crimes. She publicly condemned him as having betrayed her father and Peru."
+        },
+        "source_url": "https://www.cidob.org/lider-politico/keiko-fujimori-higuchi",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Father's legacy and government",
+          "viewpoint": "Has said her father's government was the 'best in Peruvian history.' She has denied knowing about the forced sterilizations when they were happening and has supported reparations for the victims.",
+          "time": "2021.00"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Crime and public order",
+          "viewpoint": "During the 2021 campaign she called for governing with a 'heavy hand,' argued that democracy 'cannot be weak,' and proposed withdrawing Peru from the Inter-American Court of Human Rights.",
+          "time": "2021.00"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Ideological positioning",
+          "viewpoint": "Rejected the far-right characterization, describing her movement as center-right in contrast to her rival Rafael López Aliaga, whom she has called far-right, while labeling her leftist opponents the 'radical left'.",
+          "time": "2021.02"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Father's third term (1998)",
+          "viewpoint": "Publicly opposed her father's bid for a third term, saying: 'As a daughter, I would prefer that my father rest, but as a citizen, I believe he is what the country requires.'",
+          "time": "1998.00"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Father's conviction (2009)",
+          "viewpoint": "Condemned the verdict against her father as an 'injustice' and the product of 'political and judicial persecution', and vowed to pardon her father if she were elected president.",
+          "time": "2009.04"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Death penalty",
+          "viewpoint": "In Congress, she unsuccessfully sought to reinstate the death penalty for terrorism and other grave crimes, and sponsored tougher sentencing for repeat offenders.",
+          "time": "2011.00"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Security and military operations",
+          "viewpoint": "In her first presidential address, she announced that during states of emergency, the Armed Forces will temporarily assume leadership of security operations and internal order control, in close coordination with the National Police.",
+          "time": "2026.07"
+        },
+        "source_url": "https://efe.com/mundo/2026-07-28/primer-discurso-keiko-fujimori-presidenta-peru/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Economic model",
+          "viewpoint": "Her platforms consistently combined hardline security policies with defense of Peru's market-oriented economic model. She supports free-market economics and socially conservative positions.",
+          "time": "2026.00"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Catholic Church and social policy",
+          "viewpoint": "In her inaugural address she pledged to recognize the importance of the Catholic Church and highlighted forthcoming policies aimed at protecting the physical and moral integrity of citizens 'from gestation to senior age.'",
+          "time": "2026.07"
+        },
+        "source_url": "https://www.catholicnewsworld.com/2026/07/perus-new-president-keiko-fujimori.html",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "1994.08-2000.11",
+          "organization_name": "Government of Peru",
+          "position_title": "First Lady of Peru",
+          "concurrent": "Yes",
+          "organization_type": "State",
+          "notes": "Became First Lady at age 19. Also headed the Foundation for the Children of Peru and founded a charity providing heart surgery for children."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2002.00-2005.00",
+          "organization_name": "GM Asset Management",
+          "position_title": "Employee",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "Worked at GM Asset Management, a firm dedicated to managing pension funds in New York, while studying for her MBA at Columbia University."
+        },
+        "source_url": "https://www.infobae.com/peru/2025/10/30/keiko-fujimori-afirma-que-si-trabaja-expone-cargos-como-docente-universitaria-y-encargada-en-editorial-de-libros/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2006.07-2011.07",
+          "organization_name": "Congress of the Republic of Peru",
+          "position_title": "Member of Congress for Lima",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Elected with a record number of votes. Led the fujimorista bloc. Introduced about 20 bills over five years, six of which passed."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2009.07-Present",
+          "organization_name": "Popular Force (Fuerza Popular)",
+          "position_title": "President of Popular Force",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Assumed office 22 July 2009. Party was formerly Force 2011, renamed Fuerza Popular in 2013."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2011.00-2013.00",
+          "organization_name": "Oportunidades-Instituto para el Desarrollo",
+          "position_title": "President",
+          "concurrent": "No",
+          "organization_type": "Third Sector",
+          "notes": "President of the NGO Oportunidades-Instituto para el Desarrollo, dedicated to training for entrepreneurs, youth and teachers."
+        },
+        "source_url": "https://larepublica.pe/elecciones/2021/02/19/keiko-fujimori-perfil-de-la-candidata-presidencial-de-fuerza-popular-pltc",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2025.00-2026.07",
+          "organization_name": "Florida International University (Adam Smith Center)",
+          "position_title": "Global Fellow / Distinguished World Leadership Fellow",
+          "concurrent": "Yes",
+          "organization_type": "Liberal Professions",
+          "notes": "Honorary title, not a formal teaching position. The university confirmed it is honorific and does not imply a paid labor relationship or regular teaching activities."
+        },
+        "source_url": "https://www.infobae.com/peru/2026/04/08/en-que-trabaja-keiko-fujimori-candidata-presidencial-por-fuerza-popular-a-las-elecciones-2026/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2025.00-Present",
+          "organization_name": "Fogata (editorial)",
+          "position_title": "Collaborator (sales strategy)",
+          "concurrent": "Yes",
+          "organization_type": "Private Sector",
+          "notes": "Collaborates with the editorial Fogata, directed by her sister Sachi, in sales strategy and promotion of books written by her father Alberto Fujimori."
+        },
+        "source_url": "https://www.infobae.com/peru/2025/10/30/keiko-fujimori-afirma-que-si-trabaja-expone-cargos-como-docente-universitaria-y-encargada-en-editorial-de-libros/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2026.07.28-Present",
+          "organization_name": "Government of Peru",
+          "position_title": "President of Peru",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Inaugurated 28 July 2026. First woman elected president of Peru. Term runs 2026-2031."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1981.00-1993.00",
+          "organization_name": "Colegio Sagrados Corazones Recoleta",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Catholic school in Lima. Finished secondary school in 1992."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1993.00-1994.00",
+          "organization_name": "Stony Brook University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Business Administration",
+          "concurrent": "No",
+          "notes": "Studied business administration. Studies interrupted in 1994 when she became First Lady. Period appears as not concluded."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1995.00-1997.05",
+          "organization_name": "Boston University",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Business Administration",
+          "concurrent": "Yes",
+          "notes": "Graduated in May 1997 with a Bachelor of Science in Business Administration. Concurrent with her role as First Lady."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2004.09-2008.05",
+          "organization_name": "Columbia University (Columbia Business School)",
+          "education_level": "Master",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Business Administration (MBA)",
+          "concurrent": "No",
+          "notes": "Graduated with an MBA on 21 May 2008. Confirmed by Columbia University."
+        },
+        "source_url": "https://larepublica.pe/verificador/2022/05/14/no-no-es-cierto-que-keiko-fujimori-no-tiene-profesion-alguna-en-estados-unidos",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Official visit to China and Japan. Participated in the 33rd APEC Economic Leaders' Meeting in Shenzhen, China (Nov 18-19). Held bilateral summit with Japanese Prime Minister Sanae Takaichi in Tokyo (Nov 20), reaffirming the strategic bilateral association. Visited Emperor Naruhito at the Imperial Palace.",
+          "location": "Shenzhen, China; Tokyo, Japan"
+        },
+        "source_url": "https://www.infobae.com/peru/2026/11/20/keiko-fujimori-reafirma-con-japon-la-asociacion-estrategica-bilateral-durante-cumbre-celebrada-en-tokio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Received Nobel Peace Prize 2015 laureate Abdessattar Ben Moussa at the Government Palace.",
+          "location": "Lima, Peru"
+        },
+        "source_url": "https://www.gob.pe/institucion/presidencia/noticias/1473905-presidenta-keiko-fujimori-recibio-al-premio-nobel-de-la-paz-2015-abdessattar-ben-moussa",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Approval rating fell to 28.3%, a drop of 14.5 percentage points from the previous month, while disapproval rose to 53.6%, according to an AtlasIntel poll for Bloomberg News.",
+          "location": "Peru"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Peru adopted the IHRA definition of antisemitism.",
+          "location": "Peru"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Peru suspended diplomatic relations with Iran citing 'incitement of violence' and 'escalation of conflicts.'",
+          "location": "Peru"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Inaugurated as President of Peru on 28 July 2026. Swore oath over the Holy Gospels. Announced military-led operations in emergency zones, a 15% minimum wage increase, and plans to double Pensión 65.",
+          "location": "Lima, Peru"
+        },
+        "source_url": "https://efe.com/mundo/2026-07-28/primer-discurso-keiko-fujimori-presidenta-peru/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Recognized as Supreme Chief of the Armed Forces and National Police in a ceremony at the Government Palace.",
+          "location": "Lima, Peru"
+        },
+        "source_url": "http://www.gob.pe/institucion/presidencia/noticias/1423653-presidenta-keiko-fujimori-fue-reconocida-como-jefa-suprema-de-las-fuerzas-armadas-y-policia-nacional",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "activity": "Won the 2026 presidential runoff against Roberto Sánchez by 49,641 votes, becoming the first woman elected president of Peru.",
+          "location": "Peru"
+        },
+        "source_url": "https://www.aa.com.tr/en/americas/keiko-fujimori-elected-peru-s-president-in-historic-razor-thin-election/3981766",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.01",
+          "activity": "The Cocktails Case against her was dismissed by a judge executing the Constitutional Court ruling.",
+          "location": "Lima, Peru"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.10",
+          "activity": "Announced her fourth presidential candidacy for 2026. The Constitutional Court annulled her Cocktails Case trial.",
+          "location": "Peru"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Keiko_Fujimori",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.20",
+          "schedule": "Met with Governor of Tokyo Yuriko Koike (09:30), Senator Muneo Suzuki (09:50), closed the Peru-Japan Business Seminar (11:50), lunch with JCCI representatives, summit with PM Sanae Takaichi (14:00), signing ceremony of cooperation instruments (15:30), meeting with Keidanren chairman Yoshinobu Tsutsui (16:40), meeting with deputy Yasutoshi Nishimura (17:00), meeting with Yohei Sasakawa of Nippon Foundation (17:30), meeting with deputy Yuko Obuchi (18:00). Departed Haneda Airport at 22:55.",
+          "location": "Tokyo, Japan"
+        },
+        "source_url": "https://andina.pe/agencia/noticia-conoce-agenda-oficial-cumplira-presidenta-keiko-fujimori-china-y-japon-1099546.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.19",
+          "schedule": "Participated in APEC official photo (09:30), APEC Economic Leaders' Meeting (09:40), bilateral with PM of Thailand Anutin Charnvirakul (12:10), bilateral with Hong Kong CEO John Lee (14:00), meeting with IMF MD Kristalina Georgieva (14:30), bilateral with President of Philippines Ferdinand Marcos Jr. (15:00). Departed Shenzhen for Tokyo at 17:25.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://andina.pe/agencia/noticia-conoce-agenda-oficial-cumplira-presidenta-keiko-fujimori-china-y-japon-1099546.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.18",
+          "schedule": "Bilateral with President of Vietnam To Lam (09:30), visit to Shenzhen Government Service Command Center (10:30), bilateral with Sultan of Brunei Hassanal Bolkiah (12:00), lunch with President of Chile Antonio Kast (14:00), meeting with Comex Peru and US-APEC Business Coalition (15:30), bilateral with PM of Singapore Lawrence Wong (17:00), meeting with President of Mexico Claudia Sheinbaum (18:30), APEC welcome dinner (19:00).",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://andina.pe/agencia/noticia-conoce-agenda-oficial-cumplira-presidenta-keiko-fujimori-china-y-japon-1099546.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.17",
+          "schedule": "Coordination meeting with Peruvian delegation (10:00), working lunch with Chinese businessmen (13:00), bilateral with President of China Xi Jinping (16:30), visit to Shenzhen Technology Center (17:30).",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://andina.pe/agencia/noticia-conoce-agenda-oficial-cumplira-presidenta-keiko-fujimori-china-y-japon-1099546.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07.28",
+          "schedule": "Attended Misa Solemne and Te Deum at the Basilica Cathedral of Lima (morning), received decorations of the Order 'The Sun of Peru' (Gran Collar) and Order 'Al Mérito por Servicios Distinguidos' (Gran Cruz Especial) at Torre Tagle (09:00), bilateral meetings with heads of state (09:30-11:30), arrival at Congress (12:00), swearing-in ceremony (12:15), imposed presidential band, delivered first Message to the Nation, swore in cabinet ministers, hosted official reception at Government Palace.",
+          "location": "Lima, Peru"
+        },
+        "source_url": "https://lahora.pe/nacional/keiko-fujimori-asume-la-presidencia-del-peru-conoce-la-agenda-oficial-de-la-toma-de-mando-este-28-de-julio/",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2026.07",
+          "type": "Award",
+          "name": "Order 'The Sun of Peru' (Gran Collar)",
+          "notes": "Received at Torre Tagle prior to taking office."
+        },
+        "source_url": "https://lahora.pe/nacional/keiko-fujimori-asume-la-presidencia-del-peru-conoce-la-agenda-oficial-de-la-toma-de-mando-este-28-de-julio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "type": "Award",
+          "name": "Order 'Al Mérito por Servicios Distinguidos' (Gran Cruz Especial)",
+          "notes": "Received at Torre Tagle prior to taking office."
+        },
+        "source_url": "https://lahora.pe/nacional/keiko-fujimori-asume-la-presidencia-del-peru-conoce-la-agenda-oficial-de-la-toma-de-mando-este-28-de-julio/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "type": "Award",
+          "name": "Distinguished Honorary Professor award (Utah Valley University)",
+          "notes": "Awarded in 2015 during her presentation at UVU, presented by Baldomero Lago."
+        },
+        "source_url": "https://www.uvureview.com/peruvian-politician-keiko-fujimori-speaks-uvu/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.12",
+          "type": "Work",
+          "name": "Viva La Paz (book by Alberto Fujimori)",
+          "notes": "Presented the posthumous book written by her father about the path to peace with Ecuador in 1998."
+        },
+        "source_url": "https://gestion.pe/peru/politica/keiko-fujimori-presenta-viva-la-paz-ultimo-libro-escrito-por-alberto-fujimori-expresidente-del-peru-noticia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2021.04",
+          "type": "Work",
+          "name": "La palabra del chino: el intruso (book by Alberto Fujimori)",
+          "notes": "Announced the presentation of the book with her father's memoirs."
+        },
+        "source_url": "https://elcomercio.pe/politica/keiko-fujimori-anuncia-presentacion-del-libro-con-memorias-de-su-padre-la-palabra-del-chino-el-intruso-nndc-noticia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.06",
+          "type": "Work",
+          "name": "Personal memoir book (untitled)",
+          "notes": "Revealed she is writing a personal book about her life, political career, and successes and failures."
+        },
+        "source_url": "https://investiga.pe/keiko-se-lanza-se-lanza-a-escribir-un-libro-sobre-sus-triunfos-y-fracasos-8180/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2020.09",
+          "type": "Work",
+          "name": "Señora K: ni víctima, ni heroína (biography about her)",
+          "notes": "Biography written by four journalists (Valerie Vásquez de Velasco, Ariana Lira, Beatriz Llanos, Mabel Huertas). Published 12 September 2020."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Se%C3%B1ora_K:_ni_v%C3%ADctima,_ni_hero%C3%ADna",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.09",
+          "type": "Work",
+          "name": "Konfesiones con Keiko (podcast)",
+          "notes": "Personal podcast where she shares her version of key moments of her life."
+        },
+        "source_url": "https://open.spotify.com/show/5tPEuSmgCf1UXZVhWdhby7",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Right-wing populist / Fujimorism (center-right to far-right)",
+        "description": "Fujimori is the principal heir to Fujimorism, the movement built around her father's 1990-2000 government. Political scientists characterize that movement as a form of right-wing populism and, in its origins, competitive or electoral authoritarianism. She supports free-market economics, socially conservative positions, and a hardline approach to crime and public order. Descriptions of her ideological position vary from center-right to far-right, authoritarian, and populist. She herself describes her movement as center-right.",
+        "evidence": [
+          "Political scientists characterize Fujimorism as a form of right-wing populism and, in its origins, competitive or electoral authoritarianism.",
+          "During the 2021 campaign she called for governing with a 'heavy hand,' argued that democracy 'cannot be weak,' and proposed withdrawing Peru from the Inter-American Court of Human Rights.",
+          "She supports free-market economics, socially conservative positions, and a hardline approach to crime and public order.",
+          "In her first presidential address she announced that during states of emergency, the Armed Forces will temporarily assume leadership of security operations.",
+          "She has rejected the far-right characterization, describing her movement as center-right in contrast to her rival Rafael López Aliaga, whom she has called far-right.",
+          "Her platforms consistently combined hardline security policies with defense of Peru's market-oriented economic model.",
+          "In Congress, she unsuccessfully sought to reinstate the death penalty for terrorism and other grave crimes."
+        ]
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q235137",
+      "evidence": "political alignment  centre-right  political ideology  right-wing populism"
+    }
+  }
+}

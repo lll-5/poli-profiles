@@ -1,0 +1,800 @@
+{
+  "slug": "marape",
+  "official_name": "James Marape",
+  "position": null,
+  "document_count": null,
+  "source_url_count": null,
+  "profile_created_at": null,
+  "merged_at": "2026-11-23 20:03:14",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 78,
+    "items_without_source": 0
+  },
+  "fields": {
+    "name": {
+      "value": "James Marape",
+      "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+      "evidence": "James Marape (born 24 April 1971) is a Papua New Guinean politician"
+    },
+    "aliases": [
+      {
+        "value": "Hame",
+        "source_url": "https://www.thenational.com.pg/from-tari-to-highest-office-in-the-country/",
+        "evidence": "his parents named him Hame, meaning 'Most Treasured'"
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+      "evidence": "James Marape (born 24 April 1971) is a Papua New Guinean politician"
+    },
+    "birth_date": {
+      "value": "1971.04.24",
+      "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+      "evidence": "Born | 24 April 1971 (age 55)"
+    },
+    "native_place": {
+      "value": "Papua New Guinea, Hela Province, Tari",
+      "source_url": "https://www.thenational.com.pg/from-tari-to-highest-office-in-the-country/",
+      "evidence": "born and growing up in the remotest parts of Papua New Guinea. Tari."
+    },
+    "birth_place": {
+      "value": "Papua New Guinea, Southern Highlands Province (now Hela Province), Tari",
+      "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+      "evidence": "Born | 24 April 1971 (age 55) Tari, Southern Highlands Province, Territory of Papua and New Guinea (now Hela Province, Papua New Guinea)"
+    },
+    "nationality": {
+      "value": "Papua New Guinean",
+      "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+      "evidence": "James Marape (born 24 April 1971) is a Papua New Guinean politician"
+    },
+    "ethnicity": {
+      "value": "Huli",
+      "source_url": "https://www.postcourier.com.pg/qa-with-prime-minister-james-marape/",
+      "evidence": "My dad was amongst the first Huli to be recruited to work as missionary"
+    },
+    "religion": {
+      "value": "Seventh-day Adventist (SDA)",
+      "source_url": "https://www.parliament.gov.pg/index.php/tenth-parliament/bio/view/tari-pori-district",
+      "evidence": "Religion: Christianity- Seventh Day Adventist (SDA)"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2025.11",
+          "evaluator": "Peter O'Neill (political rival, former Prime Minister)",
+          "stance": "Negative",
+          "evaluation": "Accused Marape of being fearful of facing a no-confidence motion, saying he 'does not have the courage to resign' and that the premiership 'was handed to him on a platter' when O'Neill resigned. Claimed under Marape the country has seen 'stagnation and decline' and that 'graft, corruption, pork-barrelling and inefficiency are allowed to flourish'."
+        },
+        "source_url": "https://www.thenational.com.pg/oneill-marape-doesnt-have-the-guts-to-resign/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.10",
+          "evaluator": "Peter O'Neill (political rival, former Prime Minister)",
+          "stance": "Negative",
+          "evaluation": "Said Marape put the country 'in a rut that will take 10 to 20 years to recover from', citing debt rising from ~K25bn (35% debt-to-GDP) in 2019 to K65bn (50% debt-to-GDP) under Marape, and accused him of 'draconian freedom of expression laws'."
+        },
+        "source_url": "https://www.thenational.com.pg/oneill-roasts-marape/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12",
+          "evaluator": "Bryan Kramer (Shadow Treasurer, opposition MP)",
+          "stance": "Negative",
+          "evaluation": "Called the 2026 National Budget 'wishful thinking' and 'selling PNG's hope built on sand', saying the budget is 'strong on promises, weak on realism and dangerously dependent on revenue assumptions that defy economic gravity'. Accused the Marape Government of 'amplifying' the debt pattern."
+        },
+        "source_url": "https://www.thenational.com.pg/wishful-thinking-kramer-says-2026-budget-selling-pngs-hope-built-on-sand/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04",
+          "evaluator": "Sir Puka Temu (Abau MP, opposition)",
+          "stance": "Negative",
+          "evaluation": "In his no-confidence motion speech cited 'broken promises' and 'betrayal after betrayal': failure to deliver on 'Take Back PNG' and 'richest black Christian nation' promises, youth unemployment a 'ticking time bomb', importing over K2 billion of rice yearly, corruption institutionalised with ICAC 'toothless', women raped/children murdered/towns battlegrounds. Said Marape 'did not just fail. He changed the rules to protect himself from the consequences of failure.'"
+        },
+        "source_url": "https://www.nbc.com.pg/post/19523/temu-calls-for-accountability-as-mover-of-no-confidence-motion",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11",
+          "evaluator": "Sir Puka Temu (Abau MP, opposition)",
+          "stance": "Negative",
+          "evaluation": "Cited deteriorating law and order as a reason behind the no-confidence motion: 'Violent crime, tribal fighting, and armed robberies have become normal headlines... This is not leadership - it is neglect.' Said law and order collapsed under Marape's leadership."
+        },
+        "source_url": "https://www.thenational.com.pg/sir-puka-explains-reasons-behind-oppositions-motion-of-no-confidence/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.09",
+          "evaluator": "International media (ABC News)",
+          "stance": "Negative",
+          "evaluation": "Reported corruption costing ~K4bn/yr (3% of GDP), PNG ranked 127th/180 on Corruption Perceptions Index, and likely FATF grey-listing. Transparency International PNG chair Peter Aitsi said anti-corruption institutions (police, Ombudsman, ICAC) had been largely ineffective. Opposition MP Kerenga Kua called corruption the 'single biggest impediment' to the nation."
+        },
+        "source_url": "https://www.abc.net.au/news/2025-09-06/antonio-guterres-dodges-question-on-png-corruption/105741018",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.03",
+          "evaluator": "Michael Kabuni (political scientist, Devpolicy/ANU)",
+          "stance": "Negative",
+          "evaluation": "Critical of the 18-month VONC grace period constitutional amendment, arguing VONCs act as a necessary valve for public dissatisfaction, and that Marape's claim that political stability drives economic growth lacks solid evidence (growth is driven by resource projects/booms)."
+        },
+        "source_url": "https://devpolicy.org/a-new-grace-period-in-png-politics-20250320/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.11",
+          "evaluator": "Andrew Anton Mako (academic, Devpolicy/ANU)",
+          "stance": "Mixed",
+          "evaluation": "Criticised Marape for 'harping on' about doubling GDP to K200 billion by 2030, arguing the nominal GDP target sounds impressive but isn't (implies real growth of only ~2.8% after inflation, roughly population growth rate). Recommended Marape stop talking about nominal GDP."
+        },
+        "source_url": "https://devpolicy.org/png-pm-james-marape-needs-to-get-real-20221104/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12",
+          "evaluator": "PMNEC (Marape's own government, self-defence)",
+          "stance": "Positive",
+          "evaluation": "Marape defended the K30.9bn 2026 Budget citing falling debt-to-GDP (45.5% in 2026), record tax revenues (company tax K3.4bn 2024, mining/petroleum tax K3.707bn), five straight years of non-resource growth, K3bn household relief, and infrastructure/hospital achievements."
+        },
+        "source_url": "https://www.pmnec.gov.pg/prime-minister-marape-strongly-defends-government-record-economic-credibility-following-opposition-response-to-2026-national-budget/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11",
+          "evaluator": "PMNEC (Marape's own government, self-defence)",
+          "stance": "Positive",
+          "evaluation": "Marape's counter-attack accusing Peter O'Neill of 'decades of reckless economic behaviour, cronyism, and the single greatest erosion of Papua New Guinea's economic wealth in modern history', declaring 'For as long as I remain in politics, Peter O'Neill will never return to the office of Prime Minister.'"
+        },
+        "source_url": "https://www.pmnec.gov.pg/pm-marape-accuses-oneill-of-decades-of-economic-mismanagement-and-plunder/",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": "James Marape (born 24 April 1971) is a Papua New Guinean politician"
+      },
+      {
+        "value": "Prime Minister of Papua New Guinea",
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": "9th Prime Minister of Papua New Guinea"
+      },
+      {
+        "value": "Member of Parliament (Tari-Pori District)",
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": "Member of the National Parliament of Papua New Guinea"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Elected 8th Prime Minister of Papua New Guinea",
+          "time_range": "2019.05.30",
+          "role_in_event": "participant",
+          "organization": "National Parliament of Papua New Guinea",
+          "notes": "Elected with 101 votes against Sir Mekere Morauta's 8 votes."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Creation of Hela Province",
+          "time_range": "2012",
+          "role_in_event": "initiator",
+          "organization": "National Parliament of Papua New Guinea",
+          "notes": "Marape banged the table and shouted 'No Hela, no PNG LNG' during a Parliament session, which led directly to the creation of Hela in 2012."
+        },
+        "source_url": "https://www.thenational.com.pg/from-tari-to-highest-office-in-the-country/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Abolition of capital punishment",
+          "time_range": "2022.01",
+          "role_in_event": "initiator",
+          "organization": "Government of Papua New Guinea",
+          "notes": "On 12 January 2022 Marape announced plans to abolish capital punishment; the Capital Punishment Act was repealed on 20 January 2022, with all death sentences commuted to life imprisonment."
+        },
+        "source_url": "https://www.thenational.com.pg/death-penalty-repealed/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "First Pacific Islands leader to address the Australian Parliament",
+          "time_range": "2024.02",
+          "role_in_event": "participant",
+          "organization": "Australian Parliament",
+          "notes": "In February 2024, Marape became the first leader of a Pacific Islands nation to address the Australian Parliament."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Signing of the Pukpuk Treaty (Australia-PNG bilateral security treaty)",
+          "time_range": "2026.07.08",
+          "role_in_event": "signatory",
+          "organization": "Government of Papua New Guinea / Government of Australia",
+          "notes": "Signed in Brisbane to formally bring into force the Pukpuk Treaty, Australia's first alliance since 1951. Marape noted they asked for the treaty and chose to elevate it to the highest level."
+        },
+        "source_url": "https://www.pm.gov.au/media/opening-remarks-brisbane-8-july-26",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Addressed 81st UN General Assembly",
+          "time_range": "2026.09.25",
+          "role_in_event": "participant",
+          "organization": "United Nations",
+          "notes": "Addressed the General Debate of the 81st Session of the UN General Assembly in New York, calling on all states to defend freedom of conscience, thought, religion and belief, protect religious minorities, and act responsibly toward the Earth."
+        },
+        "source_url": "https://speech.ginc.org/speech/james-marape-un-general-debate-2026/",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Rachael Marape",
+          "notes": "Married ~27 years (as of April 2025), originally from East Sepik Province. Couple have six children."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Sabbath Marape",
+          "notes": "One of the six children; named as a son."
+        },
+        "source_url": "https://www.thenational.com.pg/from-tari-to-highest-office-in-the-country/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Roy Marape",
+          "notes": "One of the six children; named as a son."
+        },
+        "source_url": "https://www.thenational.com.pg/from-tari-to-highest-office-in-the-country/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "James Marape Jnr",
+          "notes": "One of the six children; named as a son."
+        },
+        "source_url": "https://www.thenational.com.pg/from-tari-to-highest-office-in-the-country/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Unknown (SDA pastor)",
+          "notes": "A young Seventh-Day Adventist pastor, among the first Huli recruited as a missionary pastor in the early 1960s. Father says Marape was born in 1970."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Unknown (missionary)",
+          "notes": "Missionary mother who tilled the land and baked scones; she lost three babies in the mission."
+        },
+        "source_url": "https://www.postcourier.com.pg/qa-with-prime-minister-james-marape/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Sir Michael Somare",
+          "notes": "Founding father and Prime Minister who campaigned for Marape in 2007 and mentored him; Marape said 'My loyalty lies with Sir Michael.'"
+        },
+        "source_url": "https://www.thenational.com.pg/from-back-blocks-to-top-job-marapes-story/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Peter O'Neill",
+          "notes": "Former Prime Minister and political rival; Marape accused him of 'decades of economic mismanagement and plunder' while O'Neill accused Marape of lacking courage to resign."
+        },
+        "source_url": "https://www.thenational.com.pg/oneill-marape-doesnt-have-the-guts-to-resign/",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "National identity / Christianity",
+          "viewpoint": "Wants Papua New Guinea to become 'the richest black Christian nation' in the world.",
+          "time": "2019.05"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Resource nationalism / Economic sovereignty",
+          "viewpoint": "'Take Back PNG' as a call for social, economic and political self-assessment; resource sector law review to maximise gains for the people; PNG as 'a food basket of the Asia-Pacific region' moving away from over-reliance on mining/petroleum.",
+          "time": "2019.08"
+        },
+        "source_url": "https://devpolicy.org/take-back-png-prime-minister-marape-and-his-audacious-vision-for-png-20190808/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Resource processing / Downstream processing",
+          "viewpoint": "Encouraged investors but insisted PNG must maximise gain from God-given resources; 'your time is now to go into downstream (processing) and not round log exports.'",
+          "time": "2019.05"
+        },
+        "source_url": "https://www.rnz.co.nz/news/pacific/390979/introducing-png-s-new-leader-james-marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Capital punishment",
+          "viewpoint": "Announced plans to abolish capital punishment; the Capital Punishment Act was repealed on 20 January 2022, with all death sentences commuted to life imprisonment.",
+          "time": "2022.01"
+        },
+        "source_url": "https://www.thenational.com.pg/death-penalty-repealed/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Political stability / Votes of no confidence",
+          "viewpoint": "Led the constitutional amendment for an 18-month grace period after a failed VONC; said 'This amendment provides stability. It is halfway between completely doing away with the VONC provision and allowing it to remain.' Acknowledged Section 145 is for check and balance.",
+          "time": "2025.03"
+        },
+        "source_url": "https://www.pmnec.gov.pg/marape-rosso-government-passes-amendment-to-constitution-to-re-introduce-18-month-grace-period-after-an-unsuccessful-vote-of-no-confidence/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Equal wealth sharing / Leadership philosophy",
+          "viewpoint": "The nation's natural wealth must be equally shared; no one should be left behind in education, health, and financial empowerment; every man, woman and child has equal protection under the Constitution.",
+          "time": "2026.04"
+        },
+        "source_url": "https://www.thenational.com.pg/from-tari-to-highest-office-in-the-country/",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "1994.01-1995.12",
+          "organization_name": "PNG Institute of Medical Research, Tari Branch",
+          "position_title": "Officer-in-charge",
+          "concurrent": "No",
+          "organization_type": "Other",
+          "notes": "From 1994 to 1995."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1996.01-1998.12",
+          "organization_name": "GDC at the Hides Gas project",
+          "position_title": "Operations Manager",
+          "concurrent": "No",
+          "organization_type": "Private Sector",
+          "notes": "From 1996 to 1998."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2001.01-2007.06",
+          "organization_name": "Department of Personnel Management (DPM)",
+          "position_title": "Acting Assistant Secretary of Policy",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Appointed Acting Assistant Secretary of Policy (2001-2006 per Parliament bio; 2001-2007 per Forum bio). Resigned in 2007 to contest the election. Also served as principal research officer."
+        },
+        "source_url": "https://www.parliament.gov.pg/index.php/tenth-parliament/bio/view/tari-pori-district",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2007.07-Present",
+          "organization_name": "National Parliament of Papua New Guinea",
+          "position_title": "Member of Parliament for Tari-Pori District",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected in 2007, re-elected 2012, 2017, 2022. Constituency: Tari-Pori Open."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2007.08-2008.12",
+          "organization_name": "Government of Papua New Guinea",
+          "position_title": "Parliamentary Secretary for Works, Transport and Civil Aviation",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Appointed 29 August 2007."
+        },
+        "source_url": "https://forumsec.org/forum-leaders/hon-james-marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008.12-2011.08",
+          "organization_name": "Government of Papua New Guinea",
+          "position_title": "Minister for Education",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "In office 16 December 2008 – 2 August 2011 under Prime Minister Michael Somare."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2012.08-2019.04",
+          "organization_name": "Government of Papua New Guinea",
+          "position_title": "Minister of Finance",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "In office August 2012 – 11 April 2019 under Prime Minister Peter O'Neill. Resigned 11 April 2019."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.05-Present",
+          "organization_name": "Government of Papua New Guinea",
+          "position_title": "Prime Minister",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Elected 8th Prime Minister on 30 May 2019 with 101 votes against Sir Mekere Morauta's 8 votes. Re-elected unopposed after the 2022 elections. Also caretaker of Defence."
+        },
+        "source_url": "https://www.parliament.gov.pg/index.php/tenth-parliament/bio/view/tari-pori-district",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2020.10-Present",
+          "organization_name": "Government of Papua New Guinea",
+          "position_title": "Minister for Bougainville Affairs",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Holds the Ministry of Bougainville Affairs following a cabinet reshuffle on 01/10/20."
+        },
+        "source_url": "https://www.parliament.gov.pg/index.php/tenth-parliament/bio/view/tari-pori-district",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2023.05-2024.01",
+          "organization_name": "Government of Papua New Guinea",
+          "position_title": "Minister of Foreign Affairs",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "In office 12 May 2023 – 18 January 2024. Succeeded by Justin Tkatchenko."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2019.05-Present",
+          "organization_name": "Pangu Party",
+          "position_title": "Member / Leader",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Joined Pangu Pati in mid-May 2019 and announced to lead the Pangu Pati."
+        },
+        "source_url": "https://www.parliament.gov.pg/index.php/tenth-parliament/bio/view/tari-pori-district",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1984.09-1985.12",
+          "organization_name": "Paglum boarding school, Western Highlands",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General (Grades 7-8)",
+          "concurrent": "No",
+          "notes": "Boarding student, grades 7 and 8 (1984-1985)."
+        },
+        "source_url": "https://www.postcourier.com.pg/qa-with-prime-minister-james-marape/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1986.01-1989.12",
+          "organization_name": "Kabiufa Adventist Secondary School, Eastern Highlands",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General (Grades 9-12)",
+          "concurrent": "No",
+          "notes": "Grades 9 to 12 (1986-1989)."
+        },
+        "source_url": "https://www.postcourier.com.pg/qa-with-prime-minister-james-marape/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1990.01-1993.12",
+          "organization_name": "University of Papua New Guinea",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Arts",
+          "concurrent": "No",
+          "notes": "Graduated with a Bachelor of Arts degree in 1993. Started in 1990."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/James_Marape",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1994.01-2000.12",
+          "organization_name": "University of Papua New Guinea",
+          "education_level": "Certificate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Environmental Science",
+          "concurrent": "No",
+          "notes": "Postgraduate Honours Degree in Environmental Science. Year conflict: Marape himself states he graduated in 1994 (Post-Courier Q&A), while the official Parliament bio and Forum bio list 2000. No third-party source arbitrates."
+        },
+        "source_url": "https://www.parliament.gov.pg/index.php/tenth-parliament/bio/view/tari-pori-district",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2013.01-2014.04",
+          "organization_name": "University of Papua New Guinea",
+          "education_level": "Master",
+          "enrollment_status": "Part-time",
+          "major_or_field": "Business Administration (MBA)",
+          "concurrent": "Yes",
+          "notes": "Completed MBA in April 2014 while serving as Finance Minister; studied during 2013 at his own time and out of his own salary."
+        },
+        "source_url": "https://www.thenational.com.pg/marape-wife-graduate/",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2025.09",
+          "activity": "Delivered the 50th Independence Anniversary Flag Raising Ceremony speech at Independence Hill, Port Moresby, apologising to Bougainville and setting economic targets (K200bn by 2030, K300bn by 2035, K500bn by 2045).",
+          "location": "Port Moresby, Papua New Guinea"
+        },
+        "source_url": "https://www.pmnec.gov.pg/speech-for-prime-minister-hon-james-marape-mp-on-the-occasion-of-the-50th-independence-anniversary-flag-raising-ceremony-independence-hill-port-moresby/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.10",
+          "activity": "Private Business Committee rejected the no-confidence motion filed by Sir Puka Temu (nominating O'Neill) citing Constitutional Amendment No 48 (18-month bar).",
+          "location": "Papua New Guinea"
+        },
+        "source_url": "https://www.nbc.com.pg/post/28709/speaker-rejects-motion-of-no-confidence-against-prime-minister",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12",
+          "activity": "Delivered a parliamentary response defending the K30.9bn 2026 National Budget, rebutting Shadow Treasurer Bryan Kramer.",
+          "location": "Port Moresby, Papua New Guinea"
+        },
+        "source_url": "https://www.pmnec.gov.pg/prime-minister-marape-strongly-defends-government-record-economic-credibility-following-opposition-response-to-2026-national-budget/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04",
+          "activity": "Held high-level talks in Guangzhou with Guangdong Rising Holdings Group executives, calling for fast-tracking of the Frieda River copper-gold project; announced a dedicated government taskforce.",
+          "location": "Guangzhou, China"
+        },
+        "source_url": "https://www.pmnec.gov.pg/prime-minister-marape-strengthens-strong-png-china-ties-and-calls-for-fast-tracking-of-frieda-river-project-in-guangzhou/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Opened the K5m Nakanai District Headquarters Office Complex and the 10-km Bamus-Noahu road in Biala, West New Britain Province.",
+          "location": "Biala, West New Britain, Papua New Guinea"
+        },
+        "source_url": "https://www.pmnec.gov.pg/pm-marape-to-launch-nakanai-hq-and-key-connect-png-road-link/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Supreme Court dismissed Opposition Leader James Nomane's recall bid as 'an abuse of process'; Marape welcomed the dismissal as a 'landmark affirmation' of constitutional order.",
+          "location": "Waigani, Papua New Guinea"
+        },
+        "source_url": "https://www.thenational.com.pg/nomane-case-rejected-highest-court-rules-that-motion-issue-had-been-dealt-with-previously/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Held high-level discussions in Paris with AFD, French Government representatives and European partners on Rabaul Port redevelopment, renewable energy, and climate/biodiversity cooperation.",
+          "location": "Paris, France"
+        },
+        "source_url": "https://www.pmnec.gov.pg/prime-minister-marape-welcomes-strengthened-png-france-partnership-on-rabaul-port-green-energy-and-climate-cooperation/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Signed the Pukpuk Treaty with Australia in Brisbane, formally bringing into force the Australia-PNG bilateral security treaty.",
+          "location": "Brisbane, Australia"
+        },
+        "source_url": "https://www.pm.gov.au/media/opening-remarks-brisbane-8-july-26",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Concluded PNG's participation at the 55th Pacific Islands Forum Leaders' Meeting in Koror, Palau; pledged K20 million to the Pacific Resilience Facility, signed a Framework Agreement with Niue, held bilaterals with NZ PM Luxon, US Deputy Secretary Landau, and China's Special Envoy Qian Bo.",
+          "location": "Koror, Palau"
+        },
+        "source_url": "https://www.thenational.com.pg/pm-concludes-55th-pif-leaders-meeting-in-palau/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Addressed the General Debate of the 81st Session of the UN General Assembly, calling on all states to defend freedom of conscience, thought, religion and belief, protect religious minorities, and act responsibly toward the Earth.",
+          "location": "New York, United States"
+        },
+        "source_url": "https://speech.ginc.org/speech/james-marape-un-general-debate-2026/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Defended the Government's reforms to the functions of Treasury, Finance and National Planning, assuring Parliament that efforts to exit the FATF grey list will remain uninterrupted, and reaffirming plans to deliver a balanced National Budget in 2027.",
+          "location": "Papua New Guinea"
+        },
+        "source_url": "https://www.postcourier.com.pg/pm-marape-defends-treasury-reforms-2027-budget-target/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended APEC 2026 (hosted by China); gave an exclusive interview to CGTN saying small economies have a voice in the global economy and PNG looks forward to using APEC to promote cooperation, shared prosperity and collective progress.",
+          "location": "China (APEC 2026 host)"
+        },
+        "source_url": "https://news.cgtn.com/news/2026-11-20/APEC-2026-PNG-PM-Small-economies-have-a-voice-in-global-economy-1SdOalW6m2s/p.html",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.05.08",
+          "schedule": "Traveled to Biala, Nakanai District, West New Britain Province to officially open the Nakanai District Headquarters Office Complex and the Bamus-Noahu road.",
+          "location": "Biala, West New Britain, Papua New Guinea"
+        },
+        "source_url": "https://www.pmnec.gov.pg/pm-marape-to-launch-nakanai-hq-and-key-connect-png-road-link/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07.08",
+          "schedule": "Attended the Pukpuk Treaty signing ceremony in Brisbane with Australian PM Anthony Albanese.",
+          "location": "Brisbane, Australia"
+        },
+        "source_url": "https://www.pm.gov.au/media/opening-remarks-brisbane-8-july-26",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.25",
+          "schedule": "Addressed the General Debate of the 81st Session of the UN General Assembly at UN Headquarters.",
+          "location": "New York, United States"
+        },
+        "source_url": "https://speech.ginc.org/speech/james-marape-un-general-debate-2026/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.20",
+          "schedule": "Gave an exclusive interview to CGTN at the 2026 APEC Economic Leaders' Meeting.",
+          "location": "China (APEC 2026 host)"
+        },
+        "source_url": "https://news.cgtn.com/news/2026-11-20/APEC-2026-PNG-PM-Small-economies-have-a-voice-in-global-economy-1SdOalW6m2s/p.html",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2026.04",
+          "type": "Award",
+          "name": "Grand Chief of Logohu",
+          "notes": "Title held by Marape, alongside Member for Tari-Pori and Prime Minister."
+        },
+        "source_url": "https://www.thenational.com.pg/from-tari-to-highest-office-in-the-country/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.06",
+          "type": "Work",
+          "name": "The Marape Manifesto",
+          "notes": "Exclusively written and published by Christina Kewa-Swarbrick of Quebri Media after exclusive interviews with PM James Marape in 2019. Discloses his 10 Point Plan for PNG; national proclamation to 'MAKE PNG THE RICHEST BLACK CHRISTIAN NATION.'"
+        },
+        "source_url": "https://png.vision4040.com/marape-manifesto/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.08",
+          "type": "Publication",
+          "name": "PNG's progress since independence: 3 out of 10",
+          "notes": "Authored essay by Marape published on the Devpolicy Blog (Development Policy Centre, ANU) on 28 August 2024."
+        },
+        "source_url": "https://devpolicy.org/author/james-marape/",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Christian evangelical nationalism / Economic resource nationalism",
+        "description": "Marape's ideology combines Christian evangelical nationalism with economic/resource nationalism. He formulated a political ideology positioning PNG as the 'Richest Black Christian Nation' and championed 'Take Back PNG' as a call for social, economic and political self-assessment, focusing on resource sector law review to maximise gains for the people.",
+        "evidence": [
+          "When Marape became PM in 2019 he formulated a political ideology to position PNG as the 'Richest Black Christian Nation' over 10 years (The Diplomat, Jan 2024).",
+          "April 2021 quote: 'there is a need to redefine and give absolute prominence to our Christian beliefs... Christianity can bind us together as one nation' (The Diplomat, Jan 2024).",
+          "Marape's strong support for Israel: opened PNG embassy in Jerusalem (5th nation) and PNG voted against the UN humanitarian truce (The Diplomat, Jan 2024).",
+          "'Take Back PNG' as a call for social, economic and political self-assessment, with focus on reviewing laws in the resource sector to maximise gains for the people and transforming PNG into 'a food basket of the Asia-Pacific region' (Devpolicy, Aug 2019).",
+          "Led the repeal of the death penalty in January 2022 (The National, Jan 2022).",
+          "Led the constitutional amendment for an 18-month VONC grace period (March 2025, vote 81-4), citing political stability (PMNEC, Mar 2025).",
+          "Anti-corruption platform passing ICAC, Whistle Blowers Act, and Proceeds of Crime amendment (Pangu, Jun 2022).",
+          "Leadership philosophy of equal wealth sharing, no one left behind (The National, Apr 2026)."
+        ]
+      },
+      "source_url": "https://www.thenational.com.pg/from-tari-to-highest-office-in-the-country/",
+      "evidence": "he introduced \"Take Back PNG\" as his mantra, it was a statement of moral intent"
+    }
+  }
+}

@@ -1,0 +1,1486 @@
+{
+  "slug": "sheinbaum",
+  "official_name": "Claudia Sheinbaum",
+  "position": "",
+  "document_count": 102,
+  "source_url_count": 85,
+  "profile_created_at": "2026-11-23 17:42:40",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 144,
+    "items_without_source": 5
+  },
+  "fields": {
+    "name": {
+      "value": "Claudia Sheinbaum",
+      "source_url": "https://www.cnn.com/world/claudia-sheinbaum-fast-facts",
+      "evidence": "Birth name: Claudia Sheinbaum Pardo"
+    },
+    "aliases": [
+      {
+        "value": "Claudia Sheinbaum Pardo",
+        "source_url": "https://www.cnn.com/world/claudia-sheinbaum-fast-facts",
+        "evidence": "Birth name: Claudia Sheinbaum Pardo"
+      },
+      {
+        "value": "Claudia Sheinbaum",
+        "source_url": "https://www.cnn.com/world/claudia-sheinbaum-fast-facts",
+        "evidence": "life of Claudia Sheinbaum"
+      },
+      {
+        "value": "Dra. Claudia Sheinbaum",
+        "source_url": null,
+        "evidence": null
+      }
+    ],
+    "gender": {
+      "value": "Female",
+      "source_url": "https://www.cnn.com/world/claudia-sheinbaum-fast-facts",
+      "evidence": "first woman and first person of Jewish heritage to be elected president of Mexico"
+    },
+    "birth_date": {
+      "value": "1962.06.24",
+      "source_url": "https://www.cnn.com/world/claudia-sheinbaum-fast-facts",
+      "evidence": "Birth date: June 24, 1962"
+    },
+    "native_place": {
+      "value": "Mexico City, Mexico",
+      "source_url": "https://www.cnn.com/world/claudia-sheinbaum-fast-facts",
+      "evidence": "Birth place: Mexico City, Mexico"
+    },
+    "birth_place": {
+      "value": "Mexico, Mexico City, Mexico City",
+      "source_url": "https://www.cnn.com/world/claudia-sheinbaum-fast-facts",
+      "evidence": "Birth place: Mexico City, Mexico"
+    },
+    "nationality": {
+      "value": "Mexican",
+      "source_url": "https://www.timesofisrael.com/why-mexicos-center-right-jewish-community-didnt-vote-for-its-first-jewish-president/",
+      "evidence": "I am 100% Mexican, proudly the daughter of Mexican parents"
+    },
+    "ethnicity": {
+      "value": "Jewish (Ashkenazi and Sephardi heritage)",
+      "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+      "evidence": "Carlos Sheinbaum was of Ashkenazi Jewish descent."
+    },
+    "religion": {
+      "value": "Secular / Jewish heritage (religiously unobservant)",
+      "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+      "evidence": "within a Mexican Jewish religiously unobservant family"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2024.06",
+          "evaluator": "Mexican Jewish community members (via The Times of Israel)",
+          "stance": "Negative",
+          "evaluation": "Many in Mexico's center-right Jewish community did not vote for Sheinbaum, viewing her as politically aligned with López Obrador and concerned about her distancing from the Jewish community and her pro-Palestinian stance."
+        },
+        "source_url": "https://www.timesofisrael.com/why-mexicos-center-right-jewish-community-didnt-vote-for-its-first-jewish-president/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.09",
+          "evaluator": "Mexican Jewish community members (via NPR)",
+          "stance": "Mixed",
+          "evaluation": "Some Jews in Mexico expressed ambivalence, with congregants criticizing her as 'far left' and pro-Palestine, while others worried her presidency could fuel antisemitism; Rabbi Marcelo Rittner noted mixed emotions and concern."
+        },
+        "source_url": "https://www.npr.org/2024/09/29/nx-s1-5129899/claudia-sheinbaum-will-be-mexicos-first-president-with-jewish-heritage",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04",
+          "evaluator": "International Crisis Group",
+          "stance": "Positive",
+          "evaluation": "Described Sheinbaum as a 'skilful politician' who gained both Trump's praise and wide support from constituents, with approval ratings around 82%, while fiercely protecting Mexico's sovereignty."
+        },
+        "source_url": "https://www.crisisgroup.org/qna/latin-america-caribbean/central-america/mexico-united-states/mexico-struggles-security-under-white-house-duress",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06",
+          "evaluator": "Council on Foreign Relations (Will Freeman)",
+          "stance": "Mixed",
+          "evaluation": "Credited Sheinbaum with taking a harder line on organized crime and increasing seizures and arrests, but noted her caution on addressing corruption within Morena and questioned whether her strategy would durably weaken cartels."
+        },
+        "source_url": "https://www.foreignaffairs.com/mexico/hole-mexicos-security-strategy",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "evaluator": "Al Jazeera feature (interviews with academics and activists)",
+          "stance": "Mixed",
+          "evaluation": "Praised her pragmatic, data-driven leadership and sovereignty defense, but criticized her environmental record, continued fossil fuel support, and lack of progress on women's rights and disappearances."
+        },
+        "source_url": "https://www.aljazeera.com/features/longform/2026/7/11/sheinbaum-takes-on-cartels-trump-and-the-legacy-of-1968",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "evaluator": "PIIE (Alejandro Werner)",
+          "stance": "Neutral",
+          "evaluation": "Assessed her presidency as one of continuity with low growth, redistribution, financial stability, and no structural reform, noting her approval rating hovering around 70%."
+        },
+        "source_url": "https://www.piie.com/blogs/realtime-economics/2026/after-two-years-where-mexico-heading-under-president-sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.06",
+          "evaluator": "Medios internacionales y prensa",
+          "stance": "Positive",
+          "evaluation": "Reconocida como la primera mujer presidenta de México y primera persona de ascendencia judía en el cargo, destacando su victoria electoral con casi 60% de los votos."
+        },
+        "source_url": "https://www.cidob.org/lider-politico/claudia-sheinbaum-pardo",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.12",
+          "evaluator": "Forbes",
+          "stance": "Positive",
+          "evaluation": "Forbes la situó como la cuarta mujer más poderosa del mundo."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04",
+          "evaluator": "Time",
+          "stance": "Positive",
+          "evaluation": "Time la incluyó en su lista de las 100 personas más influyentes del mundo."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11",
+          "evaluator": "Oposición y manifestantes",
+          "stance": "Negative",
+          "evaluation": "Protestas de la generación Z tras el asesinato del alcalde Carlos Manzo, acusando al gobierno de corrupción y de no frenar la violencia de los cárteles."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": "Mexican politician, energy and climate change scientist, and academic"
+      },
+      {
+        "value": "President of Mexico",
+        "source_url": "https://awpc.cattcenter.iastate.edu/directory/claudia-sheinbaum",
+        "evidence": "served as president of Mexico since 2024"
+      },
+      {
+        "value": "Climate scientist",
+        "source_url": "https://www.cnn.com/world/claudia-sheinbaum-fast-facts",
+        "evidence": "climate scientist and the first woman"
+      },
+      {
+        "value": "Energy engineer",
+        "source_url": "https://awpc.cattcenter.iastate.edu/directory/claudia-sheinbaum",
+        "evidence": "Ph.D. in energy engineering in 1995"
+      },
+      {
+        "value": "Academic",
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": "Mexican politician, energy and climate change scientist, and academic"
+      },
+      {
+        "value": "Política",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "Científica",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "Académica",
+        "source_url": null,
+        "evidence": null
+      },
+      {
+        "value": "Presidenta de México",
+        "source_url": null,
+        "evidence": null
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Election as President of Mexico",
+          "time_range": "2024.06.02",
+          "role_in_event": "participant",
+          "organization": "Sigamos Haciendo Historia coalition (Morena, PT, PVEM)",
+          "notes": "Won landslide victory with 59.76% of the vote, the highest percentage since free and fair elections began in Mexico."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Inauguration as President of Mexico",
+          "time_range": "2024.10.01",
+          "role_in_event": "participant",
+          "organization": "Government of Mexico",
+          "notes": "First woman and first person of Jewish heritage to hold the office; presidential sash handed by Ifigenia Martínez."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Mexico City Metro Line 12 collapse",
+          "time_range": "2021.05.03",
+          "role_in_event": "participant",
+          "organization": "Government of Mexico City",
+          "notes": "As Head of Government, faced criticism over maintenance; dismissed Metro director Florencia Serranía Soto in June 2021."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Colegio Enrique Rébsamen collapse (2017 earthquake)",
+          "time_range": "2017.09.19",
+          "role_in_event": "participant",
+          "organization": "Tlalpan borough government",
+          "notes": "As delegational chief of Tlalpan, faced criticism; later exonerated by the Procuraduría General de Justicia in 2018 and offered a public apology in 2023."
+        },
+        "source_url": "https://elpais.com/mexico/2023-02-03/sheinbaum-ofrece-una-disculpa-publica-por-el-desplome-del-colegio-rebsamen-durante-el-terremoto-de-2017.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2024 G20 Rio de Janeiro summit",
+          "time_range": "2024.11.18-2024.11.19",
+          "role_in_event": "participant",
+          "organization": "G20",
+          "notes": "Attended as President of Mexico."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2025 CELAC summit",
+          "time_range": "2025.04.08-2025.04.09",
+          "role_in_event": "participant",
+          "organization": "CELAC",
+          "notes": "Called for greater regional economic integration."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2026 APEC summit",
+          "time_range": "2026.11.17-2026.11.19",
+          "role_in_event": "participant",
+          "organization": "APEC",
+          "notes": "Promoted 'Plan México', held bilateral meetings with Xi Jinping, Donald Trump, Mark Carney, and others; requested a panda for Chapultepec Zoo."
+        },
+        "source_url": "https://www.eleconomista.com.mx/politica/reuniones-bilaterales-sheinbaum-apec-20261119-844795.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Elección presidencial de México 2024",
+          "time_range": "2024.06.02",
+          "role_in_event": "participant",
+          "organization": "Movimiento Regeneración Nacional (MORENA)",
+          "notes": "Ganó la presidencia con 59.75% de los votos, convirtiéndose en la primera mujer presidenta de México."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Toma de protesta como Presidenta de México",
+          "time_range": "2024.10.01",
+          "role_in_event": "participant",
+          "organization": "Gobierno de México",
+          "notes": "Rindió protesta como Presidenta de los Estados Unidos Mexicanos, primera mujer en el cargo."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Cumbre APEC 2026 en Shenzhen",
+          "time_range": "2026.11.18-2026.11.19",
+          "role_in_event": "participant",
+          "organization": "Gobierno de México",
+          "notes": "Participó en la cumbre APEC, sostuvo reunión bilateral con Donald Trump y firmó memorandos con China."
+        },
+        "source_url": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-espera-cerrar-acuerdo-arancelario-con-trump-en-diciembre-mientras-comienza-nueva-era-con-china/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Segundo Informe de Gobierno en el Zócalo",
+          "time_range": "2026.09.27",
+          "role_in_event": "participant",
+          "organization": "Gobierno de México",
+          "notes": "Cerró su gira 'Honestidad y resultados' con un mensaje en el Zócalo, destacando soberanía y programas sociales."
+        },
+        "source_url": "https://www.razon.com.mx/mexico/2026/09/27/mensaje-de-claudia-sheinbaum-en-el-zocalo-por-segundo-informe-de-gobierno-minuto-a-minuto/",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Carlos Sheinbaum Yoselevitz",
+          "notes": "Chemical engineer and businessman; died in 2013."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Annie Pardo Cemo",
+          "notes": "Biologist and professor; first Sephardic woman academic at the Instituto Politécnico Nacional."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Jesús María Tarriba Unger",
+          "notes": "Married in November 2023; financial risk analyst at the Bank of Mexico."
+        },
+        "source_url": "https://www.bbc.com/mundo/articles/ceklpp4ed3ko",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ex-spouse",
+          "full_name": "Carlos Ímaz Gispert",
+          "notes": "Married 1987, divorced 2016; former PRD political figure."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "daughter",
+          "full_name": "Mariana Ímaz Sheinbaum",
+          "notes": "Historian and academic; born 1988."
+        },
+        "source_url": "https://politica.expansion.mx/mexico/2024/10/02/hijos-de-claudia-sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "stepson",
+          "full_name": "Rodrigo Ímaz Alarcón",
+          "notes": "Visual artist and filmmaker; son of Carlos Ímaz Gispert from a previous marriage."
+        },
+        "source_url": "https://mexiconewsdaily.com/politics/sheinbaum-family/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "brother",
+          "full_name": "Julio Sheinbaum Pardo",
+          "notes": "Physicist and oceanography researcher at CICESE."
+        },
+        "source_url": "https://www.elsiglodetorreon.com.mx/noticia/2026/quienes-son-los-hermanos-de-claudia-sheinbaum-y-a-que-se-dedican.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sister",
+          "full_name": "Adriana Sheinbaum Pardo",
+          "notes": "Teacher living in the United States; married to Rodrigo García Barcha."
+        },
+        "source_url": "https://www.elsiglodetorreon.com.mx/noticia/2026/quienes-son-los-hermanos-de-claudia-sheinbaum-y-a-que-se-dedican.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Andrés Manuel López Obrador",
+          "notes": "Predecessor as president; Sheinbaum served under him as Secretary of the Environment and later as his protégée."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "subordinate",
+          "full_name": "Omar García Harfuch",
+          "notes": "Served as her security secretary in Mexico City and later as federal Secretary of Security and Civilian Protection."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Marcelo Ebrard",
+          "notes": "Former presidential rival in Morena's internal selection; later appointed as Secretary of Economy."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Jesús María Tarriba Unger",
+          "notes": "Contrajo matrimonio el 17 de noviembre de 2023; analista financiero en Banxico."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ex-spouse",
+          "full_name": "Carlos Ímaz Gispert",
+          "notes": "Casados en 1987, separados en 2016; fundador del PRD y exjefe delegacional de Tlalpan."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Carlos Sheinbaum Yoselevitz",
+          "notes": "Ingeniero químico, militante del Partido Comunista Mexicano, de ascendencia judía lituana."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Annie Pardo Cemo",
+          "notes": "Bióloga, primera mujer sefardí en la academia mexicana, activista del movimiento estudiantil de 1968."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "daughter",
+          "full_name": "Mariana Imaz Sheinbaum",
+          "notes": "Hija nacida en 1988."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mentor",
+          "full_name": "Andrés Manuel López Obrador",
+          "notes": "Su principal mentor político, fundador de MORENA y expresidente de México."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "subordinate",
+          "full_name": "Omar García Harfuch",
+          "notes": "Secretario de Seguridad y Protección Ciudadana, colaborador cercano desde la jefatura de gobierno de CDMX."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Feminism and women's rights",
+          "viewpoint": "Self-described feminist; advocates for gender equality, abortion legalization, and LGBT rights.",
+          "time": "2020.09"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Economy and neoliberalism",
+          "viewpoint": "Criticized neoliberal economic policies of past presidents, arguing they contributed to inequality; promised to expand welfare.",
+          "time": "2023.03"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Energy and environment",
+          "viewpoint": "Supports clean energy and the energy transition, while also supporting state-owned PEMEX and continued oil production.",
+          "time": "2024.06"
+        },
+        "source_url": "https://insideclimatenews.org/news/07062024/mexico-president-elect-claudia-sheinbaum-climate-policy/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Israeli-Palestinian conflict",
+          "viewpoint": "Supports a two-state solution and called for recognition of a Palestinian state; condemned the Gaza war and described Israel's actions as 'genocide' in September 2025.",
+          "time": "2024.10"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Sovereignty and US relations",
+          "viewpoint": "Rejected Trump's offer to send US troops into Mexico, saying 'sovereignty is not for sale'; emphasized cooperation without subordination.",
+          "time": "2025.05"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Security strategy",
+          "viewpoint": "Adopted a more hard-handed approach toward organized crime, departing from López Obrador's 'hugs, not bullets' strategy.",
+          "time": "2024.10"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Soberanía nacional",
+          "viewpoint": "Ninguna potencia extranjera ni élite económica o política tiene derecho a dictar el presente y futuro de México; solo el pueblo decide su destino.",
+          "time": "2026.09"
+        },
+        "source_url": "https://politica.expansion.mx/mexico/2026/09/27/sheinbaum-zocalo-cierre-gira-segundo-informe-gobierno",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Educación pública",
+          "viewpoint": "La educación es un derecho, no una mercancía ni un privilegio; la educación pública debe ser gratuita y de calidad.",
+          "time": "2026.01"
+        },
+        "source_url": "https://www.jornada.com.mx/noticia/2026/01/02/politica/recuerda-sheinbaum-la-defensa-de-la-educacion-publica-y-gratuita-del-movimiento-del-ceu-hace-40-anos",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Relación con Estados Unidos",
+          "viewpoint": "Busca cerrar un acuerdo arancelario con Trump en diciembre, con reducción de aranceles en vehículos, acero y aluminio, manteniendo el T-MEC.",
+          "time": "2026.11"
+        },
+        "source_url": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-espera-cerrar-acuerdo-arancelario-con-trump-en-diciembre-mientras-comienza-nueva-era-con-china/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Relación con China",
+          "viewpoint": "La visita a China marca una nueva era de cooperación en medio ambiente, energías renovables, ciencia y turismo, sin afectar la relación con Estados Unidos.",
+          "time": "2026.11"
+        },
+        "source_url": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-espera-cerrar-acuerdo-arancelario-con-trump-en-diciembre-mientras-comienza-nueva-era-con-china/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Conflicto Israel-Palestina",
+          "viewpoint": "Apoya la solución de dos Estados, condena la violencia contra civiles y pide un papel más proactivo de la ONU.",
+          "time": "2024.10"
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "2024.10-Present",
+          "organization_name": "Government of Mexico",
+          "position_title": "President of Mexico",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "66th President of Mexico; first woman and first person of Jewish heritage to hold the office."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2018.12-2023.06",
+          "organization_name": "Government of Mexico City",
+          "position_title": "Head of Government of Mexico City",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First elected female head of government; resigned in June 2023 to run for president."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2015.10-2017.12",
+          "organization_name": "Tlalpan borough government",
+          "position_title": "Mayor of Tlalpan (Delegational Chief)",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Resigned in December 2017 to run for Head of Government of Mexico City."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2006.01-2015.12",
+          "organization_name": "National Autonomous University of Mexico (UNAM)",
+          "position_title": "Faculty member and researcher",
+          "concurrent": "No",
+          "organization_type": "Third Sector",
+          "notes": "Researcher at the Institute of Engineering; authored over 100 articles and two books."
+        },
+        "source_url": "https://awpc.cattcenter.iastate.edu/directory/claudia-sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2000.12-2006.05",
+          "organization_name": "Government of the Federal District (Mexico City)",
+          "position_title": "Secretary of the Environment",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Appointed by Andrés Manuel López Obrador; oversaw Metrobús introduction and Periférico second storey."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1995.01-2000.12",
+          "organization_name": "National Autonomous University of Mexico (UNAM)",
+          "position_title": "Faculty member and researcher",
+          "concurrent": "No",
+          "organization_type": "Third Sector",
+          "notes": "Joined the Institute of Engineering faculty in 1995."
+        },
+        "source_url": "https://awpc.cattcenter.iastate.edu/directory/claudia-sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1989.01-2014.12",
+          "organization_name": "Party of the Democratic Revolution (PRD)",
+          "position_title": "Member",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Joined PRD in 1989; left in 2014 to join Morena."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2014.01-Present",
+          "organization_name": "National Regeneration Movement (Morena)",
+          "position_title": "Member",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Joined Morena in 2014 after leaving the PRD."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2024.10-Present",
+          "organization_name": "Gobierno de México",
+          "position_title": "Presidenta de los Estados Unidos Mexicanos",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Primera mujer presidenta de México."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2018.12-2023.06",
+          "organization_name": "Gobierno de la Ciudad de México",
+          "position_title": "Jefa de Gobierno de la Ciudad de México",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Primera mujer electa jefa de Gobierno de la CDMX."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2015.10-2017.12",
+          "organization_name": "Delegación Tlalpan",
+          "position_title": "Jefa Delegacional de Tlalpan",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Primera mujer electa jefa delegacional en Tlalpan."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2000.12-2006.05",
+          "organization_name": "Secretaría de Medio Ambiente del Distrito Federal",
+          "position_title": "Secretaria de Medio Ambiente",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Durante el gobierno de Andrés Manuel López Obrador."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1996.01-1998.12",
+          "organization_name": "Instituto de Ingeniería, UNAM",
+          "position_title": "Investigadora Asociada 'C'",
+          "concurrent": "No",
+          "organization_type": "Third Sector",
+          "notes": "Investigación en energía y medio ambiente."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1995.01-1996.01",
+          "organization_name": "Comisión Nacional para el Ahorro de Energía",
+          "position_title": "Asesora",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Asesoría en la Secretaría de Energía."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1996.01-1997.01",
+          "organization_name": "Comisión Federal de Electricidad",
+          "position_title": "Asesora, Gerencia de Estudios Económicos",
+          "concurrent": "No",
+          "organization_type": "State",
+          "notes": "Asesoría en estudios económicos."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1989-2014",
+          "organization_name": "Partido de la Revolución Democrática (PRD)",
+          "position_title": "Militante",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Militancia de 25 años antes de unirse a MORENA."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2014-Present",
+          "organization_name": "Movimiento Regeneración Nacional (MORENA)",
+          "position_title": "Militante",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Se unió a MORENA en 2014."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1991.01-1995.12",
+          "organization_name": "National Autonomous University of Mexico (UNAM)",
+          "education_level": "Doctorate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Energy Engineering",
+          "concurrent": "No",
+          "notes": "PhD in energy engineering; thesis prepared at Lawrence Berkeley National Laboratory; first woman to graduate in this specialty."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1990.01-1994.12",
+          "organization_name": "National Autonomous University of Mexico (UNAM)",
+          "education_level": "Master",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Energy Engineering",
+          "concurrent": "No",
+          "notes": "Master's degree in energy engineering."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984.01-1989.02",
+          "organization_name": "National Autonomous University of Mexico (UNAM)",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Physics",
+          "concurrent": "No",
+          "notes": "Bachelor's degree in physics from the Faculty of Sciences."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1979.01-1983.12",
+          "organization_name": "Colegio de Ciencias y Humanidades Sur (CCH Sur)",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Bachillerato at CCH Sur; participated in student movements of 1986-1987."
+        },
+        "source_url": "https://generoytiempo.unam.mx/Articulos/202410/BiografiaClaudia.pdf",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984.01-1989.02",
+          "organization_name": "Universidad Nacional Autónoma de México (UNAM)",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Física",
+          "concurrent": "No",
+          "notes": "Licenciatura en Física, tesis: 'Estudio termodinámico de una estufa de leña para uso rural'."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1990.01-1992.01",
+          "organization_name": "Universidad Nacional Autónoma de México (UNAM)",
+          "education_level": "Master",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Ingeniería Energética",
+          "concurrent": "No",
+          "notes": "Maestría en Ingeniería Energética, tesis: 'Economía del uso eficiente de la energía eléctrica en la iluminación'."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1993.01-1995.01",
+          "organization_name": "Universidad Nacional Autónoma de México (UNAM)",
+          "education_level": "Doctorate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Ingeniería Energética",
+          "concurrent": "No",
+          "notes": "Doctorado en Ingeniería Energética, primera mujer en obtenerlo; tesis realizada en Lawrence Berkeley Laboratory."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1991.01-1992.01",
+          "organization_name": "Universidad de Stanford",
+          "education_level": "Certificate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Energy Resources",
+          "concurrent": "Yes",
+          "notes": "Curso 'Energy Resources' en el Departamento de Petroleum Engineering."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1992.01-1993.01",
+          "organization_name": "Universidad de California, Berkeley",
+          "education_level": "Certificate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Latin America and Global Climate Change",
+          "concurrent": "Yes",
+          "notes": "Cursos en Energy and Resources Group y Urban and City Planning."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1997.01-1998.01",
+          "organization_name": "El Colegio de México",
+          "education_level": "Diploma",
+          "enrollment_status": "Part-time",
+          "major_or_field": "Desarrollo Sustentable",
+          "concurrent": "No",
+          "notes": "Programa de Estudios Avanzados en Desarrollo Sustentable (LEAD-México)."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the APEC summit in Shenzhen, China; promoted 'Plan México', held bilateral meetings with Xi Jinping, Donald Trump, Mark Carney, and others; requested a panda for Chapultepec Zoo.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.eleconomista.com.mx/politica/reuniones-bilaterales-sheinbaum-apec-20261119-844795.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Presented her Second Informe de Gobierno and announced a national tour across all 32 states, culminating in a rally at the Zócalo.",
+          "location": "Mexico City, Mexico"
+        },
+        "source_url": "https://politica.expansion.mx/presidencia/2026/09/01/segundo-informe-claudia-sheinbaum-a-que-hora-es-en-vivo",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Attended the 2026 FIFA World Cup final at MetLife Stadium alongside US President Donald Trump and Canadian Prime Minister Mark Carney.",
+          "location": "East Rutherford, New Jersey, USA"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.04",
+          "activity": "Attended the Defense of Democracy summit in Barcelona and met with Spanish Prime Minister Pedro Sánchez.",
+          "location": "Barcelona, Spain"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12",
+          "activity": "Attended the World Cup Draw in Washington, D.C.; held a trilateral meeting with US President Donald Trump and Canadian Prime Minister Mark Carney.",
+          "location": "Washington, D.C., USA"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.06",
+          "activity": "Attended the 51st G7 summit in Kananaskis.",
+          "location": "Kananaskis, Canada"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04",
+          "activity": "Attended the CELAC summit in Tegucigalpa, calling for greater regional economic integration.",
+          "location": "Tegucigalpa, Honduras"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Participó en la cumbre APEC en Shenzhen, China, sostuvo reunión bilateral con Donald Trump y firmó memorandos de entendimiento con China.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-espera-cerrar-acuerdo-arancelario-con-trump-en-diciembre-mientras-comienza-nueva-era-con-china/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Encabezó el Desfile Cívico Militar por el 116 Aniversario de la Revolución Mexicana en el Zócalo.",
+          "location": "Ciudad de México, México"
+        },
+        "source_url": "https://www.eluniversal.com.mx/nacion/sheinbaum-encabeza-desfile-militar-por-el-116-aniversario-de-la-revolucion-mexicana-regresa-de-china-tras-participar-en-la-apec/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Cerró su gira 'Honestidad y resultados' con un mensaje en el Zócalo por su Segundo Informe de Gobierno.",
+          "location": "Ciudad de México, México"
+        },
+        "source_url": "https://www.razon.com.mx/mexico/2026/09/27/mensaje-de-claudia-sheinbaum-en-el-zocalo-por-segundo-informe-de-gobierno-minuto-a-minuto/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Lideró el Grito de Independencia desde el Palacio Nacional en el Zócalo.",
+          "location": "Ciudad de México, México"
+        },
+        "source_url": "https://www.bbc.com/mundo/articles/cm4gk0lqz04do",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03",
+          "activity": "Sostuvo llamada con el presidente de Colombia, Gustavo Petro, y confirmó participación en la Cumbre Celac-África.",
+          "location": "México"
+        },
+        "source_url": "https://www.eluniversal.com.mx/nacion/sheinbaum-sostiene-llamada-con-gustavo-petro-presidente-de-colombia-mexico-confirma-participacion-en-cumbre-celac-africa/",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.16",
+          "schedule": "Presented 'Plan México' to business leaders at the APEC CEO Summit.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.nmas.com.mx/politica/que-es-apec-2026-cumbre-china-reune-sheinbaum-trump-putin-xi-jinping-foro-economia/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.17",
+          "schedule": "Held bilateral meeting with Chinese President Xi Jinping.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.eleconomista.com.mx/politica/reuniones-bilaterales-sheinbaum-apec-20261119-844795.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.18",
+          "schedule": "Held bilateral meeting with US President Donald Trump; discussed trade negotiations.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.eleconomista.com.mx/politica/reuniones-bilaterales-sheinbaum-apec-20261119-844795.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.01",
+          "schedule": "Presented her Second Informe de Gobierno from Palacio Nacional.",
+          "location": "Mexico City, Mexico"
+        },
+        "source_url": "https://politica.expansion.mx/presidencia/2026/09/01/segundo-informe-claudia-sheinbaum-a-que-hora-es-en-vivo",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.20",
+          "schedule": "Encabezó el Desfile Cívico Militar por el 116 Aniversario de la Revolución Mexicana en el Zócalo.",
+          "location": "Ciudad de México, México"
+        },
+        "source_url": "https://www.eluniversal.com.mx/nacion/sheinbaum-encabeza-desfile-militar-por-el-116-aniversario-de-la-revolucion-mexicana-regresa-de-china-tras-participar-en-la-apec/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.27",
+          "schedule": "Mensaje en el Zócalo por su Segundo Informe de Gobierno, cierre de la gira 'Honestidad y resultados'.",
+          "location": "Ciudad de México, México"
+        },
+        "source_url": "https://www.razon.com.mx/mexico/2026/09/27/mensaje-de-claudia-sheinbaum-en-el-zocalo-por-segundo-informe-de-gobierno-minuto-a-minuto/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09.16",
+          "schedule": "Lideró el Grito de Independencia desde el Palacio Nacional.",
+          "location": "Ciudad de México, México"
+        },
+        "source_url": "https://www.bbc.com/mundo/articles/cm4gk0lqz04do",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.18",
+          "schedule": "Conferencia mañanera donde informó sobre su reunión con Trump en China y acordó nueva reunión en Mar-a-Lago.",
+          "location": "Palacio Nacional, Ciudad de México"
+        },
+        "source_url": "https://www.elfinanciero.com.mx/nacional/2026/11/18/claudia-sheinbaum-mananera-temas-hoy-18-de-noviembre-de-2026-en-vivo/",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2024.10",
+          "type": "Award",
+          "name": "Grand Master and Collar of the Order of the Aztec Eagle",
+          "notes": "National honour received upon assuming presidency."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.11",
+          "type": "Award",
+          "name": "Sustainability Medal",
+          "notes": "Awarded by the Nobel Sustainability Trust for global leadership in sustainability and climate change policies."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.11",
+          "type": "Award",
+          "name": "Time 100 Climate",
+          "notes": "Listed by TIME for climate leadership."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.12",
+          "type": "Award",
+          "name": "Forbes World's 100 Most Powerful Women (position 4)",
+          "notes": "Ranked 4th in 2024."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.04",
+          "type": "Award",
+          "name": "Time World's 100 Most Influential People",
+          "notes": "Listed in 2025."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.12",
+          "type": "Award",
+          "name": "Forbes World's 100 Most Powerful Women (position 5)",
+          "notes": "Ranked 5th in 2025."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2018.11",
+          "type": "Award",
+          "name": "BBC 100 Women",
+          "notes": "Named one of BBC's 100 Women in 2018."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2007.10",
+          "type": "Award",
+          "name": "Nobel Peace Prize (as part of IPCC)",
+          "notes": "Co-recipient as member of the Intergovernmental Panel on Climate Change."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2001.01",
+          "type": "Award",
+          "name": "UNAM Prize for Young Academics",
+          "notes": "Awarded for contributions to academia."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1995.01",
+          "type": "Award",
+          "name": "Jesus Silva Herzog Award",
+          "notes": "Awarded by UNAM's Institute for Economic Research."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2016.01",
+          "type": "Publication",
+          "name": "Consumo de energía y emisiones de CO2 del autotransporte en México y Escenarios de Mitigación",
+          "notes": "Co-authored with Ávila-Solís JC."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2016.01",
+          "type": "Publication",
+          "name": "Decomposition analysis from demand services to material production: The case of CO2 emissions from steel produced for automobiles in Mexico",
+          "notes": "Published in Applied Energy."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2016.01",
+          "type": "Publication",
+          "name": "The impact of energy efficiency standards on residential electricity consumption in Mexico",
+          "notes": "Published in Energy for Sustainable Development."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017.01",
+          "type": "Publication",
+          "name": "Science and Technology in the framework of the Sustainable Development Goals",
+          "notes": "Published in World Journal of Science, Technology and Sustainable Development."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017.01",
+          "type": "Publication",
+          "name": "Assessing the Impacts of Final Demand on CO2-eq Emissions in the Mexican Economy: An Input-Output Analysis",
+          "notes": "Published in Energy and Power Engineering."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2010.01",
+          "type": "Publication",
+          "name": "Electricity sector reforms in four Latin-American countries and their impact on carbon dioxide emissions and renewable energy",
+          "notes": "Published in Energy Policy."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2010.01",
+          "type": "Publication",
+          "name": "Energy consumption and related CO2 emissions in five Latin American countries: Changes from 1990 to 2006 and perspectives",
+          "notes": "Published in Energy."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2000.01",
+          "type": "Publication",
+          "name": "Mitigating Carbon Emissions while Advancing National Development Priorities: The Case of Mexico",
+          "notes": "Published in Climatic Change."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1998.01",
+          "type": "Publication",
+          "name": "Energy use and CO2 emissions for Mexico's cement industry",
+          "notes": "Published in Energy."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2002.01",
+          "type": "Publication",
+          "name": "Energy use and CO2 emissions in Mexico's iron and steel industry",
+          "notes": "Published in Energy."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1999.01",
+          "type": "Publication",
+          "name": "New trends in industrial energy efficiency in the Mexico iron and steel industry",
+          "notes": "Published via OSTI."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1998.01",
+          "type": "Publication",
+          "name": "Mexican Electric end-use Efficiency: Experiences to Date",
+          "notes": "Published in Annual Review of Energy and the Environment."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2000.01",
+          "type": "Publication",
+          "name": "Incorporating Sustainable Development Concerns into Climate Change Mitigation: A Case Study",
+          "notes": "Published in Climate Change and Development."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2007.01",
+          "type": "Award",
+          "name": "Premio Nobel de la Paz",
+          "notes": "Otorgado al IPCC como organización por el informe AR4; Sheinbaum fue coautora contribuyente."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1992.01",
+          "type": "Award",
+          "name": "Premio a la Mejor Ponencia Internacional",
+          "notes": "Congreso Nacional de Ahorro de Energía."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1995.01",
+          "type": "Award",
+          "name": "Premio en Economía 'Maestro Jesús Silva Herzog'",
+          "notes": "Instituto de Investigaciones Económicas, UNAM."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1999.01",
+          "type": "Award",
+          "name": "Distinción Joven UNAM",
+          "notes": "Reconocimiento de la UNAM."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2011.01",
+          "type": "Award",
+          "name": "Premio Sor Juana Inés de la Cruz",
+          "notes": "Reconocimiento de la UNAM."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/Investigacion/Academicos/Paginas/CSheinbaumP.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2008.01",
+          "type": "Work",
+          "name": "Problemática ambiental de la Ciudad de México",
+          "notes": "Libro publicado por Limusa-Instituto de Ingeniería, UNAM."
+        },
+        "source_url": "https://www.iingen.unam.mx/es-mx/AlmacenDigital/Libros/Paginas/ProblematicaAmbientalDeLaCiudadDeMexico.aspx",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2016.01",
+          "type": "Work",
+          "name": "Consumo de energía y emisiones de CO2 del autotransporte en México",
+          "notes": "Libro en coautoría con Juan Carlos Solís Ávila."
+        },
+        "source_url": "https://www.informador.mx/mexico/Sheinbaum-anuncia-que-su-libro-Diario-de-una-transicion-historica-esta-casi-listo-para-publicarse-20250227-0124.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.10",
+          "type": "Work",
+          "name": "Diario de una transición histórica",
+          "notes": "Libro publicado por Editorial Planeta, 248 páginas."
+        },
+        "source_url": "https://www.planetadelibros.com.mx/libro-diario-de-una-transicion-historica/429376",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Left-wing / Social Democratic",
+        "description": "Sheinbaum is a left-wing politician aligned with the Fourth Transformation (4T) project of Andrés Manuel López Obrador. She combines progressive social policies, state intervention in energy, and welfare expansion with a pragmatic, technocratic approach. She identifies as a feminist and supports environmental sustainability, though she also supports continued fossil fuel production.",
+        "evidence": [
+          "Self-described feminist advocating for gender equality, abortion legalization, and LGBT rights.",
+          "Criticized neoliberal economic policies of past presidents, arguing they contributed to inequality.",
+          "Supported constitutional reforms to strengthen state control over the energy sector, reclassifying PEMEX and CFE as public institutions.",
+          "Expanded social programs including the Women's Wellbeing Pension and universal scholarships.",
+          "Promoted a constitutional amendment ensuring minimum wage increases above inflation.",
+          "Adopted a more hard-handed security approach against organized crime, departing from 'hugs, not bullets'.",
+          "Militante del PRD desde 1989 y luego de MORENA desde 2014, partidos de izquierda.",
+          "Defendió la gratuidad de la educación pública en el movimiento del CEU en 1986-1987.",
+          "Promovió la elevación a rango constitucional de programas sociales como la pensión universal para adultos mayores.",
+          "Apoyó la reforma energética que restablece a CFE y Pemex como entidades públicas.",
+          "Defendió la soberanía nacional frente a la injerencia extranjera, especialmente en materia de seguridad con Estados Unidos."
+        ]
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+      "evidence": "Sheinbaum has criticized the neoliberal economic policies of past presidents of Mexico"
+    }
+  }
+}

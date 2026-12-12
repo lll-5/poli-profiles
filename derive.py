@@ -13,7 +13,6 @@ KIN_RANK = {
     'uncle': 14, 'aunt': 14,
 }
 
-
 def kin_rank(rel):
     k = re.sub(r'\s*\([^)]*\)', '', str(rel or '').lower()).strip()
     if k in KIN_RANK:
@@ -23,7 +22,6 @@ def kin_rank(rel):
     if re.search(r'nephew|niece|uncle|aunt|cousin|in-law', k):
         return 14
     return 0
-
 
 def stance_of(s):
     t = str(s or '').strip().lower()
@@ -39,16 +37,13 @@ def stance_of(s):
         return 'm'
     return 'u'
 
-
 def stance_stats(eval_rows):
     st = {'p': 0, 'n': 0, 'm': 0, 'u': 0}
     for r in eval_rows:
         st[stance_of(r.get('stance'))] += 1
     return st
 
-
 CITY_SPLIT = re.compile(r'[，,]')
-
 
 def place_stats(activity_rows, schedule_rows):
     bag = {}
@@ -71,7 +66,6 @@ def place_stats(activity_rows, schedule_rows):
                 item['urls'].append(r['url'])
     return sorted(bag.values(), key=lambda x: -x['n'])
 
-
 def timeline(activity_rows, schedule_rows, limit=40):
     out = []
     for r in activity_rows:
@@ -82,7 +76,6 @@ def timeline(activity_rows, schedule_rows, limit=40):
                     'text': r.get('schedule', ''), 'place': r.get('location', ''), 'url': r.get('url')})
     out.sort(key=lambda x: str(x['time']), reverse=True)
     return out[:limit]
-
 
 def gantt_rows(rows, label_keys, note_keys=('notes',), org_keys=(), skip_values=()):
     skip = set(str(x).strip().lower() for x in skip_values)
@@ -113,7 +106,6 @@ def gantt_rows(rows, label_keys, note_keys=('notes',), org_keys=(), skip_values=
                     'span': span, 'url': r.get('url')})
     return out
 
-
 def _norm_label(s):
     t = str(s or '').lower()
     t = re.sub(r'\(.*?\)', ' ', t)
@@ -132,7 +124,6 @@ def _norm_label(s):
     t = re.sub(r'[^a-z0-9\u4e00-\u9fff]+', ' ', t)
     return re.sub(r'\s+', ' ', t).strip()
 
-
 def _norm_school(s):
     t = str(s or '').lower()
     t = re.sub(r'\(.*?\)', ' ', t)
@@ -142,7 +133,6 @@ def _norm_school(s):
     t = re.sub(r'[^a-z0-9\u4e00-\u9fff]+', ' ', t)
     return re.sub(r'\s+', ' ', t).strip()
 
-
 def _same_post(a, b):
     if not a or not b:
         return False
@@ -150,7 +140,6 @@ def _same_post(a, b):
         return True
     short, long = (a, b) if len(a) <= len(b) else (b, a)
     return len(short) >= 12 and long.startswith(short) and (len(long) - len(short)) <= 30
-
 
 def merge_tenure(rows, gap=0.5, norm=None, same_span=False):
     nf = norm or _norm_label
@@ -253,7 +242,6 @@ def merge_tenure(rows, gap=0.5, norm=None, same_span=False):
     out.sort(key=lambda x: (x['span'][0] if x.get('span') else 0))
     return out
 
-
 def _join_range(a, b):
     a = str(a or '')
     b = str(b or '')
@@ -269,7 +257,6 @@ def _join_range(a, b):
         return a
     return '%s-%s' % (head, tail)
 
-
 def gantt_axis(rows):
     spans = [r['span'] for r in rows if r['span']]
     if not spans:
@@ -278,7 +265,6 @@ def gantt_axis(rows):
     hi = max(s[1] for s in spans)
     lo, hi = int(lo), int(hi + 0.999)
     return {'lo': lo, 'hi': hi}
-
 
 def dedupe_family(family_rows):
     index = {}
@@ -302,11 +288,9 @@ def dedupe_family(family_rows):
         out.append(item)
     return out
 
-
 def score_of(kpi):
     keys = ['rel', 'evt', 'eval', 'org', 'occ', 'award']
     return {k: kpi[k] for k in keys}
-
 
 def norm_scores(kpis):
     mx = {k: max((x[k] for x in kpis), default=0) or 1 for k in ['rel', 'evt', 'eval', 'org', 'occ', 'award']}
@@ -316,9 +300,7 @@ def norm_scores(kpis):
         out.append(round(sum(vals) / len(vals)))
     return out
 
-
 ORG_STOP = re.compile(r'^(russian federation|people\'s republic of china|united states|china)$', re.I)
-
 
 def org_names(occ_rows):
     names = {}

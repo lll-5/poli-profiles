@@ -7,7 +7,6 @@ import config
 _PATH = os.path.join(config.BASE_DIR, 'static', 'vendor', 'cities.json')
 _cache = {'mtime': None, 'city': {}, 'country': {}, 'home': {}}
 
-
 def _load():
     try:
         mt = os.path.getmtime(_PATH)
@@ -23,7 +22,6 @@ def _load():
     _cache['mtime'] = mt
     return _cache
 
-
 def city_of(text):
     if not text:
         return None
@@ -33,7 +31,6 @@ def city_of(text):
         if k in low:
             return c['city'][k]
     return None
-
 
 def country_of(text):
     if not text:
@@ -45,7 +42,6 @@ def country_of(text):
             return c['country'][k]
     return None
 
-
 def geo_of(text):
     co = city_of(text)
     if co:
@@ -54,7 +50,6 @@ def geo_of(text):
     if co:
         return (co[0], co[1], 'country')
     return None
-
 
 def home_of(slug):
     return _load()['home'].get(slug)

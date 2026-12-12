@@ -1,0 +1,610 @@
+{
+  "slug": "boric",
+  "official_name": "Gabriel Boric",
+  "position": "",
+  "document_count": 71,
+  "source_url_count": 53,
+  "profile_created_at": "2026-11-23 13:02:57",
+  "merged_at": "2026-11-23 20:03:13",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 61,
+    "items_without_source": 0
+  },
+  "fields": {
+    "name": {
+      "value": "Gabriel Boric",
+      "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+      "evidence": "Gabriel Boric Font (Spanish: [ɡaˈβɾjel ˈβoɾitʃ ˈfont]; [a]; born 11 February 1986) is a Chilean politician"
+    },
+    "aliases": [
+      {
+        "value": "Gabriel Boric Font",
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": "Gabriel Boric Font (Spanish: [ɡaˈβɾjel ˈβoɾitʃ ˈfont]; [a]; born 11 February 1986)"
+      },
+      {
+        "value": "Boric",
+        "source_url": "https://www.wikidata.org/wiki/Q16297876",
+        "evidence": "Gabriel Boric Font - Boric"
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.wikidata.org/wiki/Q16297876",
+      "evidence": "sex or gender  male"
+    },
+    "birth_date": {
+      "value": "1986.02.11",
+      "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+      "evidence": "Born | Gabriel Borić Font 11 February 1986 (age 40) Punta Arenas, Chile"
+    },
+    "native_place": {
+      "value": "Magallanes, Punta Arenas",
+      "source_url": "https://prensa.presidencia.cl/presidencia.aspx?id=1371",
+      "evidence": "Gabriel Boric Font nació en Punta Arenas, Región de Magallanes y la Antártica chilena, el 11 de febrero de 1986."
+    },
+    "birth_place": {
+      "value": "Chile, Magallanes Region, Punta Arenas",
+      "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+      "evidence": "Born | Gabriel Borić Font 11 February 1986 (age 40) Punta Arenas, Chile"
+    },
+    "nationality": {
+      "value": "Chilean",
+      "source_url": "https://www.wikidata.org/wiki/Q16297876",
+      "evidence": "country of citizenship  Chile"
+    },
+    "ethnicity": {
+      "value": "Croatian-Chilean and Catalan descent",
+      "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+      "evidence": "Born in Punta Arenas to a family of Croatian and Catalan descent"
+    },
+    "religion": {
+      "value": "Agnostic",
+      "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+      "evidence": "Boric now identifies as agnostic."
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2026.03",
+          "evaluator": "Horizontal (think tank linked to Evópoli)",
+          "stance": "Negative",
+          "evaluation": "Concluded that Boric's government had mostly negative results in security, economy, and fiscal management, with weak growth (1.9% average), high unemployment (8.3%), and failure to meet structural balance targets."
+        },
+        "source_url": "https://www.latercera.com/nacional/noticia/balance-al-gobierno-de-boric-informe-de-horizontal-concluye-resultados-mayoritariamente-negativos-en-su-gestion/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03",
+          "evaluator": "EFE (news agency) with analysts",
+          "stance": "Mixed",
+          "evaluation": "Described Boric's term as ending with some social advances but many unfulfilled promises, with a constant approval rating around 30% and a sense he did not solve main citizen concerns (crime, economic slowdown)."
+        },
+        "source_url": "https://efe.com/mundo/2026-03-09/boric-chile-balance-presidente/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.11",
+          "evaluator": "DW (Deutsche Welle) with academics",
+          "stance": "Mixed",
+          "evaluation": "Experts highlighted achievements in social rights (pension reform, 40-hour week) and human rights, but criticized failure of tax reform, constitutional process, and inability to address insecurity."
+        },
+        "source_url": "https://www.dw.com/es/gobierno-del-presidente-boric-en-chile-un-balance-mixto/a-74705054",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.08",
+          "evaluator": "Spanish journalist Carlos Herrera (COPE)",
+          "stance": "Negative",
+          "evaluation": "Called Boric a 'merluzo' (a colloquial Spanish insult meaning 'fool'), which became a popular nickname used by his opponents in Chile."
+        },
+        "source_url": "https://www.elconfidencial.com/mundo/2022-08-14/merluzo-insulto-mortadelo-filemon-boric-politica_3474948/",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Politician",
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": "is a Chilean politician who served as President of Chile from 2022 to 2026"
+      },
+      {
+        "value": "Former President of Chile",
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": "served as President of Chile from 2022 to 2026"
+      },
+      {
+        "value": "Former Deputy",
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": "served two consecutive terms as a member of the Chamber of Deputies of Chile from 2014 to 2022"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "2011-2013 Chilean student protests",
+          "time_range": "2011.04-2013",
+          "role_in_event": "participant",
+          "organization": "University of Chile Student Federation (FECh)",
+          "notes": "Rose to national prominence as a student leader; became president of FECh in December 2011."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Agreement for Social Peace and the New Constitution",
+          "time_range": "2019.11.15",
+          "role_in_event": "signatory",
+          "organization": "Chilean Congress",
+          "notes": "Signed the agreement as an individual, which led to the 2020 constitutional referendum; faced accusations of betrayal from his own party."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2021 Chilean presidential election",
+          "time_range": "2021.12.19",
+          "role_in_event": "participant",
+          "organization": "Apruebo Dignidad coalition",
+          "notes": "Won the runoff with 55.87% of the vote, defeating José Antonio Kast, becoming the youngest president in Chilean history."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2022 Chilean constitutional plebiscite",
+          "time_range": "2022.09.04",
+          "role_in_event": "participant",
+          "organization": "Government of Chile",
+          "notes": "The proposed constitution supported by his government was rejected by 62% of voters, a major political setback."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "First head of state to visit the South Pole",
+          "time_range": "2025.01.03",
+          "role_in_event": "participant",
+          "organization": "Government of Chile",
+          "notes": "Boric became the first head of state in history to visit the South Pole, highlighting Chile's Antarctic sovereignty claim."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "2025 Chilean general election and transition",
+          "time_range": "2025.12.14-2026.03.11",
+          "role_in_event": "participant",
+          "organization": "Government of Chile",
+          "notes": "His nemesis José Antonio Kast won the election; Boric received Kast at La Moneda to begin the transition, culminating in the handover on March 11, 2026."
+        },
+        "source_url": "https://www.latercera.com/politica/noticia/la-reservada-cita-de-boric-con-kast-que-sello-el-inicio-del-traspaso-del-mando-presidencial/",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Luis Javier Boric Scarpa",
+          "notes": "Chemical engineer, former government employee at Empresa Nacional del Petróleo, member of the Christian Democratic Party."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "María Soledad Font Aguilera",
+          "notes": "Of Catalan descent, deeply religious, member of the Schoenstatt Apostolic Movement."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Simón Boric",
+          "notes": "Brother, a journalist."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "sibling",
+          "full_name": "Tomás Boric",
+          "notes": "Brother."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "partner",
+          "full_name": "Irina Karamanos",
+          "notes": "Anthropologist and sociologist, partner from 2019 to 2023; served as First Lady and worked to dissolve the role's institutional prerogatives."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "partner",
+          "full_name": "Paula Carrasco",
+          "notes": "Member of the Chilean women's national basketball team, partner since 2024; mother of his daughter Violeta."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Violeta Boric Carrasco",
+          "notes": "Daughter, born 25 June 2025, first child born to a sitting Chilean president in 95 years."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Giorgio Jackson",
+          "notes": "Fellow former student leader, co-founder of the Broad Front, served as Secretary-General of the Presidency in Boric's cabinet."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally",
+          "full_name": "Camila Vallejo",
+          "notes": "Fellow former student leader, served as government spokesperson in Boric's cabinet."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "José Antonio Kast",
+          "notes": "Political rival, defeated by Boric in 2021, later won the 2025 election and succeeded him as president."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Neoliberalism",
+          "viewpoint": "Pledged to dismantle Chile's neoliberal economic model, stating 'if Chile was the cradle of neoliberalism, it will also be its grave.'",
+          "time": "2021.12"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Capitalism",
+          "viewpoint": "In a 2023 interview, said a part of him wants to overthrow capitalism and expressed belief that capitalism 'is not the best way to solve our problems in society,' but acknowledged changes must be progressive and with strong majorities.",
+          "time": "2023.07"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Russia-Ukraine war",
+          "viewpoint": "Condemned the 2022 Russian invasion of Ukraine as an 'unacceptable war of aggression,' supported UN resolutions demanding Russian withdrawal, and offered assistance in clearing landmines, but declined to supply weapons.",
+          "time": "2022.02"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Israel-Palestine conflict",
+          "viewpoint": "Described Israel as a 'genocidal and murderous state,' supported the State of Palestine, and in October 2023 stated Israel's attacks in Gaza 'primarily' affected unarmed civilians and were a potential war crime.",
+          "time": "2023.10"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Venezuela and Nicaragua",
+          "viewpoint": "Stated that Venezuela is a 'failed example' due to the diaspora of six million Venezuelans, and called the Nicaraguan general election fraudulent, urging the Communist Party to retract its support for Ortega.",
+          "time": "2022.01"
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Left-wing politics and self-criticism",
+          "viewpoint": "In January 2026, stated 'The left that only blames its adversary is doomed to fade away,' emphasizing the need for self-criticism, consistency, and results.",
+          "time": "2026.01"
+        },
+        "source_url": "https://english.elpais.com/international/2026-01-13/gabriel-boric-a-moment-of-reflection-the-left-that-only-blames-its-adversary-is-doomed-to-fade-away.html",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "2022.03.11-2026.03.11",
+          "organization_name": "Republic of Chile",
+          "position_title": "President of the Republic",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "38th President of Chile, youngest in the country's history."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2018.03.11-2022.03.11",
+          "organization_name": "Chamber of Deputies of Chile",
+          "position_title": "Member of the Chamber of Deputies (District 28)",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Second term as deputy, re-elected with the second-highest majority nationwide."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2014.03.11-2018.03.11",
+          "organization_name": "Chamber of Deputies of Chile",
+          "position_title": "Member of the Chamber of Deputies (District 60)",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "First term as deputy, elected as an independent with the highest number of votes in the region."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2011.12.19-2012.11.28",
+          "organization_name": "University of Chile Student Federation (FECh)",
+          "position_title": "President",
+          "concurrent": "No",
+          "organization_type": "Third Sector",
+          "notes": "Won election with 30.52% of votes, defeating incumbent Camila Vallejo."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2009-2009",
+          "organization_name": "University of Chile Law Students' Center (CED)",
+          "position_title": "President",
+          "concurrent": "No",
+          "organization_type": "Third Sector",
+          "notes": "Led a 44-day protest against the dean Roberto Nahum."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2008-2008",
+          "organization_name": "University of Chile Student Federation (FECh)",
+          "position_title": "Councillor (Law Faculty representative)",
+          "concurrent": "No",
+          "organization_type": "Third Sector",
+          "notes": "Elected as a councillor representing the Law Faculty."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "2004.03-2009.12",
+          "organization_name": "University of Chile",
+          "education_level": "Bachelor",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Law",
+          "concurrent": "No",
+          "notes": "Completed coursework in 2009 but did not pass the final degree exam in 2011 and never obtained a law degree; described as 'egresado de Derecho' (law graduate without title)."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1991.03-2003.12",
+          "organization_name": "The British School, Punta Arenas",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "NA",
+          "concurrent": "No",
+          "notes": "Completed basic and secondary education; participated in a student exchange to Toul, France at age 15."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.10",
+          "activity": "Participated in a meeting convened by Michelle Bachelet with leaders of six opposition parties to discuss how to face the Kast government.",
+          "location": "Santiago, Chile"
+        },
+        "source_url": "https://eldesconcierto.cl/actualidad/bachelet-reune-boric-y-jefes-seis-partidos-oposicion-discutir-como-enfrentar-al-gobierno-kast-n5463157",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.09",
+          "activity": "Joined the Club de Madrid, a forum of former heads of state and government.",
+          "location": "NA"
+        },
+        "source_url": "https://www.riotimesonline.com/who-is-gabriel-boric-chile-profile-2026/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.06",
+          "activity": "Ended a European tour of Germany, Wales, and England with his partner and daughter; spoke at the British Library in London and at the Hay Festival in Wales.",
+          "location": "Germany, Wales, England"
+        },
+        "source_url": "https://www.riotimesonline.com/who-is-gabriel-boric-chile-profile-2026/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.05",
+          "activity": "Visited the GIGA (German Institute for Global and Area Studies) in Hamburg for an in-depth dialogue with researchers.",
+          "location": "Hamburg, Germany"
+        },
+        "source_url": "https://www.giga-hamburg.de/en/press/former-president-of-chile-gabriel-boric-visits-the-giga",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.03",
+          "activity": "Left office on March 11 and was spotted riding the Santiago Metro as an ordinary passenger, drawing mixed reactions online.",
+          "location": "Santiago, Chile"
+        },
+        "source_url": "https://en.mercopress.com/2026/03/25/ex-president-boric-draws-mixed-reactions-after-being-spotted-riding-santiago-de-chile-s-metro",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2025.12.15",
+          "schedule": "Received President-elect José Antonio Kast at La Moneda Palace for a working meeting to begin the presidential transition.",
+          "location": "La Moneda Palace, Santiago, Chile"
+        },
+        "source_url": "https://www.latercera.com/politica/noticia/la-reservada-cita-de-boric-con-kast-que-sello-el-inicio-del-traspaso-del-mando-presidencial/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2025.10.13",
+          "schedule": "Received in private audience by Pope Leo XIV at the Vatican Apostolic Palace during an official visit to the Holy See.",
+          "location": "Vatican City"
+        },
+        "source_url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/10/13/251013e.html",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "2026.02",
+          "type": "Award",
+          "name": "Alguacil Ilustre (Carabineros de Chile)",
+          "notes": "Highest decoration awarded by the Chilean police, in recognition of his work to strengthen the institution."
+        },
+        "source_url": "https://es.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2024.08",
+          "type": "Award",
+          "name": "Grand Collar of the Order of the Southern Cross",
+          "notes": "Highest civil decoration in Brazil."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2023.01",
+          "type": "Award",
+          "name": "Grand Collar of the Order of Boyacá",
+          "notes": "Highest civil decoration in Colombia."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.12",
+          "type": "Award",
+          "name": "Grand Order of King Tomislav",
+          "notes": "Highest civil decoration in Croatia."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022.05",
+          "type": "Award",
+          "name": "Time 100",
+          "notes": "Recognized as one of the 100 most influential people of 2022 by Time magazine."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Boric",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2022",
+          "type": "Work",
+          "name": "Escritos antes de gobernar",
+          "notes": "Book collecting texts published in Le Monde Diplomatique between 2011 and 2022."
+        },
+        "source_url": "https://www.u-topicas.com/libro/escritos-antes-de-gobernar_27918",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Left-wing / Social Democratic",
+        "description": "Boric is a left-wing politician associated with socialism and social democracy. He describes himself as coming from the 'Chilean libertarian socialist tradition' and has been described by The Economist as part of the 'millennial left' focused on social justice, human rights, the environment, and feminism. After the failure of the 2022 constitutional proposal, he adopted a more moderate, social-democratic position.",
+        "evidence": [
+          "Stated 'I come from the Chilean libertarian socialist tradition, that is my ideological space of reference. I am a democrat, and I believe that democracy has to change and adapt and not petrify.'",
+          "Pledged to dismantle the country's neoliberal economic model, stating 'if Chile was the cradle of neoliberalism, it will also be its grave.'",
+          "In a 2023 interview, expressed belief that capitalism 'is not the best way to solve our problems in society.'",
+          "His government passed a pension reform creating a mixed system with a new 7% employer contribution, a 40-hour working week law, and increased the minimum wage to around CLP$500,000.",
+          "After the 2022 constitutional defeat, he reorganized his cabinet to give more weight to traditional center-left parties, consolidating a social-democratic orientation."
+        ]
+      },
+      "source_url": "https://es.wikipedia.org/wiki/Gabriel_Boric",
+      "evidence": "Su posición política ha sido descrita como de izquierda, con distintos matices, incluido el socialismo y la socialdemocracia."
+    }
+  }
+}

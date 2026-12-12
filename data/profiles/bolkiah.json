@@ -1,0 +1,833 @@
+{
+  "slug": "bolkiah",
+  "official_name": "Hassanal Bolkiah",
+  "position": null,
+  "document_count": null,
+  "source_url_count": null,
+  "profile_created_at": null,
+  "merged_at": "2026-11-23 20:03:14",
+  "field_order": [
+    "name",
+    "aliases",
+    "gender",
+    "birth_date",
+    "native_place",
+    "birth_place",
+    "nationality",
+    "ethnicity",
+    "religion",
+    "public_evaluations",
+    "identity_occupation",
+    "major_events",
+    "social_relations",
+    "main_viewpoints",
+    "occupation_experiences",
+    "education_experiences",
+    "recent_activities",
+    "public_schedules",
+    "awards_works",
+    "ideology"
+  ],
+  "coverage": {
+    "items_with_source": 85,
+    "items_without_source": 1
+  },
+  "fields": {
+    "name": {
+      "value": "Hassanal Bolkiah",
+      "source_url": "https://www.unofficialroyalty.com/hassanal-bolkiah-sultan-and-yang-di-pertuan-of-brunei/",
+      "evidence": "Sultan Hassanal Bolkiah of Brunei (full name: Sultan Haji Hassanal Bolkiah Mu’izzaddin Waddaulah ibni Al-Marhum Sultan Haji Omar Ali Saifuddien Sa’adul Khairi Waddien) was born on July 15, 1946"
+    },
+    "aliases": [
+      {
+        "value": "Sultan Haji Hassanal Bolkiah Mu'izzaddin Waddaulah ibni Al-Marhum Sultan Haji Omar 'Ali Saifuddien Sa'adul Khairi Waddien",
+        "source_url": "https://www.unofficialroyalty.com/hassanal-bolkiah-sultan-and-yang-di-pertuan-of-brunei/",
+        "evidence": "full name: Sultan Haji Hassanal Bolkiah Mu’izzaddin Waddaulah ibni Al-Marhum Sultan Haji Omar Ali Saifuddien Sa’adul Khairi Waddien"
+      },
+      {
+        "value": "Hassanal Bolkiah of Brunei",
+        "source_url": "https://www.wikidata.org/wiki/Q57327",
+        "evidence": "Hassanal Bolkiah of Brunei"
+      },
+      {
+        "value": "Hassanal Bolkiah ibni Omar Ali Saifuddien III",
+        "source_url": "https://www.wikidata.org/wiki/Q57327",
+        "evidence": "Hassanal Bolkiah ibni Omar Ali Saifuddien III"
+      },
+      {
+        "value": "Hm Sultan Haji Hassanal Bolkiah",
+        "source_url": "https://www.wikidata.org/wiki/Q57327",
+        "evidence": "subject named as  Hm Sultan Haji Hassanal Bolkiah"
+      },
+      {
+        "value": "حسن البلقية",
+        "source_url": "https://www.islam.museum/en/person/hassanal-bolkiah/",
+        "evidence": "حسن البلقية"
+      },
+      {
+        "value": "حسن البلقیہ",
+        "source_url": null,
+        "evidence": null
+      }
+    ],
+    "gender": {
+      "value": "Male",
+      "source_url": "https://www.wikidata.org/wiki/Q57327",
+      "evidence": "sex or gender  male"
+    },
+    "birth_date": {
+      "value": "1946.07.15",
+      "source_url": "https://www.wikidata.org/wiki/Q57327",
+      "evidence": "date of birth  15 July 1946"
+    },
+    "native_place": {
+      "value": "Brunei Darussalam",
+      "source_url": "https://www.pmo.gov.bn/prime-minister/",
+      "evidence": "His Majesty was born on 15th July 1946 in Brunei Town (now Bandar Seri Begawan)."
+    },
+    "birth_place": {
+      "value": "British Protectorate of Brunei, Brunei Town (now Bandar Seri Begawan)",
+      "source_url": "https://ethnicelebs.com/hassanal-bolkiah",
+      "evidence": "Place of Birth: Istana Darussalam, Brunei Town, British Protectorate of Brunei (now Brunei)"
+    },
+    "nationality": {
+      "value": "Bruneian",
+      "source_url": "https://www.wikidata.org/wiki/Q57327",
+      "evidence": "country of citizenship  Brunei"
+    },
+    "ethnicity": {
+      "value": "Malay",
+      "source_url": "https://ethnicelebs.com/hassanal-bolkiah",
+      "evidence": "Ethnicity: Malay"
+    },
+    "religion": {
+      "value": "Sunni Islam",
+      "source_url": "https://en.wikipedia.org/wiki/Hassanal_Bolkiah",
+      "evidence": "Religion | Sunni Islam"
+    },
+    "public_evaluations": [
+      {
+        "value": {
+          "time": "2014.05",
+          "evaluator": "Hollywood figures (Rob Reiner, Ellen DeGeneres, Jay Leno, etc.)",
+          "stance": "Negative",
+          "evaluation": "Led a boycott of the Beverly Hills Hotel and Hotel Bel-Air over the Sultan's plans to impose Sharia-style laws, with Rob Reiner calling his views 'unconscionable'."
+        },
+        "source_url": "https://variety.com/2014/film/news/hollywood-boycotts-famed-hot-spots-over-islamic-law-1201173285/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.04",
+          "evaluator": "George Clooney",
+          "stance": "Negative",
+          "evaluation": "Called for a boycott of the Sultan's hotels (Beverly Hills Hotel, Bel-Air, and seven European hotels) over Brunei's anti-gay laws."
+        },
+        "source_url": "https://www.latimes.com/local/lanow/la-me-ln-clooney-boycott-sultan-brunei-20190402-story.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.04",
+          "evaluator": "Royal College of General Practitioners (Prof Helen Stokes-Lampard)",
+          "stance": "Negative",
+          "evaluation": "Unanimously revoked the honorary 'companion of the college' title awarded to the Sultan, calling the anti-LGBTQ laws 'abhorrent' and 'completely unacceptable'."
+        },
+        "source_url": "https://www.gponline.com/rcgp-revokes-sultan-bruneis-honorary-title-anti-lgbtq-laws/article/1582411",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.04",
+          "evaluator": "University of Aberdeen (Principal George Boyne)",
+          "stance": "Negative",
+          "evaluation": "Revoked the Sultan's honorary degree (awarded 1995) over anti-LGBT laws, describing the move as 'unprecedented' and contrary to the university's commitment to diversity and inclusion."
+        },
+        "source_url": "https://www.bbc.com/news/uk-scotland-north-east-orkney-shetland-47963014",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.04",
+          "evaluator": "Human Rights Watch (John Sifton)",
+          "stance": "Negative",
+          "evaluation": "Called for Global Magnitsky-style sanctions, travel bans, and asset seizure against the Sultan for imposing the Syariah Penal Code, describing the punishments as contrary to international human rights norms."
+        },
+        "source_url": "https://www.hrw.org/news/2019/04/17/if-bruneis-new-stoning-law-enforced-sanction-sultan",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2019.04",
+          "evaluator": "UN Human Rights Commissioner Michelle Bachelet",
+          "stance": "Negative",
+          "evaluation": "Called Brunei's new penal code 'draconian'."
+        },
+        "source_url": "https://www.abc.net.au/news/2019-05-09/brunei-moratorium-death-penalty-gay-sex-remains-illegal/11087848",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2020.07",
+          "evaluator": "Australian Institute of International Affairs (Moez Hayat)",
+          "stance": "Positive",
+          "evaluation": "Praised the Sultan's decisive and transparent COVID-19 response, effective bureaucracy, and steadfast public moral leadership as an Islamic authority, calling Brunei an 'unexpected COVID-19 success story'."
+        },
+        "source_url": "https://www.internationalaffairs.org.au/australianoutlook/brunei-darussalam-an-unexpected-covid-19-success-story/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2017.02",
+          "evaluator": "Daily Brunei Resources (Brunei government-aligned media)",
+          "stance": "Positive",
+          "evaluation": "Highlighted the Sultan's Vision 2035 titah urging full commitment, his launch of the new police HQ, engagement with the Chinese community at CNY, and charity polo victory, framing his leadership positively."
+        },
+        "source_url": "https://bruneiresources.blogspot.com/2017/02",
+        "evidence": null
+      }
+    ],
+    "identity_occupation": [
+      {
+        "value": "Sultan and Yang Di-Pertuan of Brunei Darussalam",
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": "SULTAN AND YANG DI-PERTUAN OF BRUNEI DARUSSALAM"
+      },
+      {
+        "value": "Prime Minister",
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": "His Majesty is the Prime Minister, Minister of Defence, Minister of Finance."
+      },
+      {
+        "value": "Minister of Defence",
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": "His Majesty is the Prime Minister, Minister of Defence, Minister of Finance."
+      },
+      {
+        "value": "Minister of Finance",
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": "His Majesty is the Prime Minister, Minister of Defence, Minister of Finance."
+      },
+      {
+        "value": "Minister of Foreign Affairs",
+        "source_url": "https://www.wikidata.org/wiki/Q57327",
+        "evidence": "Minister of Foreign Affairs of Brunei"
+      },
+      {
+        "value": "Head of State",
+        "source_url": "https://www.unofficialroyalty.com/hassanal-bolkiah-sultan-and-yang-di-pertuan-of-brunei/",
+        "evidence": "became the 29th Sultan and Yang Di-Pertuan (Head of State) of Brunei"
+      }
+    ],
+    "major_events": [
+      {
+        "value": {
+          "event_name": "Brunei Revolt",
+          "time_range": "1962.12",
+          "role_in_event": "participant",
+          "organization": "Brunei Sultanate",
+          "notes": "As Crown Prince, he and his father were rescued by Gurkha soldiers during the revolt by PRB/TNKU."
+        },
+        "source_url": "https://www.islam.museum/en/person/hassanal-bolkiah/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Accession to the throne",
+          "time_range": "1967.10.05",
+          "role_in_event": "successor",
+          "organization": "Brunei Sultanate",
+          "notes": "Proclaimed 29th Sultan following his father's voluntary abdication."
+        },
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Coronation as 29th Sultan",
+          "time_range": "1968.08.01",
+          "role_in_event": "participant",
+          "organization": "Brunei Sultanate",
+          "notes": "Crowned Sultan and Yang Di-Pertuan."
+        },
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Independence negotiations with Britain",
+          "time_range": "1978",
+          "role_in_event": "negotiator",
+          "organization": "Government of Brunei",
+          "notes": "Led a mission to London for discussions on Brunei's change of status to a sovereign, independent state."
+        },
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Brunei's full independence",
+          "time_range": "1984.01.01",
+          "role_in_event": "initiator",
+          "organization": "Brunei Darussalam",
+          "notes": "Proclaimed independence at midnight and assumed offices of Prime Minister, Minister of Finance, and Minister of Home Affairs, declaring Melayu Islam Beraja the national philosophy."
+        },
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Brunei's membership in the United Nations",
+          "time_range": "1984.09",
+          "role_in_event": "signatory",
+          "organization": "United Nations",
+          "notes": "Signed the UN General Assembly for Brunei's admission as a member state."
+        },
+        "source_url": "https://ms.wikipedia.org/wiki/Hassanal_Bolkiah",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Reconvening of the Legislative Council",
+          "time_range": "2004",
+          "role_in_event": "initiator",
+          "organization": "Government of Brunei",
+          "notes": "Reconvened the Legislative Council, dissolved since 1962, in amended form."
+        },
+        "source_url": "https://www.islam.museum/en/person/hassanal-bolkiah/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Implementation of the Syariah Penal Code final phase",
+          "time_range": "2019.04.03",
+          "role_in_event": "initiator",
+          "organization": "Government of Brunei",
+          "notes": "Brought into force the final phase prescribing stoning for adultery and same-sex acts, later extended a de facto death penalty moratorium to these offences."
+        },
+        "source_url": "https://www.npr.org/2019/05/06/720598000/brunei-wont-enforce-death-by-stoning-law-for-gay-sex-sultan-says",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Golden Jubilee celebrations",
+          "time_range": "2017.10",
+          "role_in_event": "participant",
+          "organization": "Brunei Sultanate",
+          "notes": "Celebrated 50 years on the throne with a chariot procession and tens of thousands in the capital."
+        },
+        "source_url": "https://www.islam.museum/en/person/hassanal-bolkiah/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "COVID-19 response",
+          "time_range": "2020.02-2021.04",
+          "role_in_event": "leader",
+          "organization": "Government of Brunei",
+          "notes": "Imposed early travel restrictions, led a decisive and transparent response, and received Brunei's first COVID-19 vaccination publicly in April 2021."
+        },
+        "source_url": "https://www.internationalaffairs.org.au/australianoutlook/brunei-darussalam-an-unexpected-covid-19-success-story/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "event_name": "Chairing APEC 2000, ASEAN 2013 and 2021",
+          "time_range": "2000, 2013, 2021",
+          "role_in_event": "chair",
+          "organization": "APEC / ASEAN",
+          "notes": "Chaired the APEC summit of 2000 and the ASEAN summits of 2013 and 2021."
+        },
+        "source_url": "https://www.islam.museum/en/person/hassanal-bolkiah/",
+        "evidence": null
+      }
+    ],
+    "social_relations": [
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Pengiran Anak Saleha",
+          "notes": "First wife, married 1965, current Raja Isteri (Queen)."
+        },
+        "source_url": "https://www.unofficialroyalty.com/hassanal-bolkiah-sultan-and-yang-di-pertuan-of-brunei/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Mariam Abdul Aziz",
+          "notes": "Second wife, married 1981, divorced 2003."
+        },
+        "source_url": "https://www.unofficialroyalty.com/hassanal-bolkiah-sultan-and-yang-di-pertuan-of-brunei/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "spouse",
+          "full_name": "Azrinaz Mazhar Hakim",
+          "notes": "Third wife, married 2005, divorced 2010."
+        },
+        "source_url": "https://www.unofficialroyalty.com/hassanal-bolkiah-sultan-and-yang-di-pertuan-of-brunei/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "father",
+          "full_name": "Omar Ali Saifuddien III",
+          "notes": "Father and primary mentor, abdicated 1967 and continued guiding behind the scenes."
+        },
+        "source_url": "https://www.islam.museum/en/person/hassanal-bolkiah/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "mother",
+          "full_name": "Pengiran Anak Damit",
+          "notes": "Mother."
+        },
+        "source_url": "https://www.islam.museum/en/person/hassanal-bolkiah/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "child",
+          "full_name": "Al-Muhtadee Billah",
+          "notes": "Crown Prince and Senior Minister at the Prime Minister's Office."
+        },
+        "source_url": "https://www.unofficialroyalty.com/hassanal-bolkiah-sultan-and-yang-di-pertuan-of-brunei/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "brother/rival",
+          "full_name": "Jefri Bolkiah",
+          "notes": "Younger brother, sued for embezzlement of ~$40bn in special transfers; stripped of finance post in 1998."
+        },
+        "source_url": "https://www.theguardian.com/world/2000/mar/07/johnaglionby",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "ally/mentor",
+          "full_name": "Lee Kuan Yew",
+          "notes": "Singapore Minister Mentor, close friend and ally since 1960, attended 1968 coronation."
+        },
+        "source_url": "https://www.sultanate.com/news_server/2009/26_feb_5.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Sheikh Azahari",
+          "notes": "Leader of PRB/TNKU, staged the 1962 revolt."
+        },
+        "source_url": "https://www.sultanate.com/news_server/2009/26_feb_5.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Zaini Ahmad",
+          "notes": "Leader of Parti Rakyat Brunei, jailed 11 years after 1962 election dispute, released July 1996."
+        },
+        "source_url": "https://www.independent.co.uk/news/world/dissident-s-release-stirs-hope-for-change-in-brunei-1330028.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "rival",
+          "full_name": "Abdul Latif Hamid",
+          "notes": "President of the National Democratic Party, dissolved 1988 after calling for the Sultan's resignation."
+        },
+        "source_url": "https://www.latimes.com/archives/la-xpm-1988-02-16-mn-42989-story.html",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "associate",
+          "full_name": "Adnan Khashoggi",
+          "notes": "Arms dealer and international jet-setter from whom the Sultan acquired the world's largest yacht."
+        },
+        "source_url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/hassanal-bolkiah-sultan-brunei",
+        "evidence": null
+      },
+      {
+        "value": {
+          "relation": "foreign advisor",
+          "full_name": "Khoo Teck Puat",
+          "notes": "Foreign advisor who may have provided capital for fraudulent deals."
+        },
+        "source_url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/hassanal-bolkiah-sultan-brunei",
+        "evidence": null
+      }
+    ],
+    "main_viewpoints": [
+      {
+        "value": {
+          "topic": "Syariah law and LGBT rights",
+          "viewpoint": "Defended the implementation of the Syariah Penal Code, stating that once misperceptions are cleared, 'the merit of the law will be evident', while extending a moratorium on the death penalty.",
+          "time": "2019.05"
+        },
+        "source_url": "https://www.npr.org/2019/05/06/720598000/brunei-wont-enforce-death-by-stoning-law-for-gay-sex-sultan-says",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Christmas celebrations for Muslims",
+          "viewpoint": "Banned Christmas celebrations for Muslims, warning that using religious symbols like crosses, lighting candles, and sending Christmas greetings are 'against Islamic faith'.",
+          "time": "2015.12"
+        },
+        "source_url": "https://www.mirror.co.uk/news/world-news/sultan-brunei-bans-christmas-warning-7066385",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "COVID-19 vaccination",
+          "viewpoint": "Led by example by receiving Brunei's first COVID-19 vaccination publicly and consenting to the national rollout, demonstrating confidence in the vaccines.",
+          "time": "2021.04"
+        },
+        "source_url": "https://www.ucanews.com/news/sultan-gets-bruneis-first-covid-19-vaccination-jab/91977",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Brunei Vision 2035",
+          "viewpoint": "Urged Bruneians not to let Vision 2035 be 'just an intellectual rhetoric' but to implement it 'with full commitment and determination'.",
+          "time": "2017.02"
+        },
+        "source_url": "https://bruneiresources.blogspot.com/2017/02",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "International trade and WTO",
+          "viewpoint": "Emphasised the importance of an open and predictable trading environment, a rules-based multilateral trading system with the WTO at its core, and APEC's work towards FTAAP.",
+          "time": "2026.11"
+        },
+        "source_url": "https://www.pmo.gov.bn/his-majesty-attends-the-33rd-apec-economic-leaders-meeting-aelm/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Maritime law and UNCLOS",
+          "viewpoint": "Stressed that the rights of all nations, regardless of size, must be respected under international law, particularly the 1982 UNCLOS, to preserve peace and freedom of navigation.",
+          "time": "2026.11"
+        },
+        "source_url": "https://www.pmo.gov.bn/category/news/prime-minister/page/2/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "topic": "Gaza ceasefire and two-State solution",
+          "viewpoint": "Urged the UN to sustain efforts toward full respect for the ceasefire in Gaza, unhindered humanitarian access, and a just and lasting two-State solution.",
+          "time": "2026.11"
+        },
+        "source_url": "https://www.pmo.gov.bn/category/news/prime-minister/page/2/",
+        "evidence": null
+      }
+    ],
+    "occupation_experiences": [
+      {
+        "value": {
+          "time_range": "1961.07-1967.10",
+          "organization_name": "Brunei Sultanate",
+          "position_title": "Crown Prince",
+          "concurrent": "No",
+          "organization_type": "Political",
+          "notes": "Installed as Crown Prince at age 15."
+        },
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1967.10-Present",
+          "organization_name": "Brunei Darussalam",
+          "position_title": "Sultan and Yang Di-Pertuan",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Head of State, Supreme Executive Authority."
+        },
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984.01-Present",
+          "organization_name": "Government of Brunei",
+          "position_title": "Prime Minister",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Assumed office upon independence."
+        },
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984.01-1986.10",
+          "organization_name": "Government of Brunei",
+          "position_title": "Minister of Home Affairs",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "First Minister of Home Affairs after independence."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Home_Affairs_(Brunei)",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1984.01-1986.10",
+          "organization_name": "Government of Brunei",
+          "position_title": "Minister of Finance",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Initial term as Finance Minister."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/First_Hassanal_Bolkiah_Cabinet",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1986.09-Present",
+          "organization_name": "Government of Brunei",
+          "position_title": "Minister of Defence",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Also Commander-in-Chief of the Royal Brunei Armed Forces."
+        },
+        "source_url": "https://www.mindef.gov.bn/his-majesty/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1997.02-Present",
+          "organization_name": "Government of Brunei",
+          "position_title": "Minister of Finance",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Reassumed the finance portfolio in 1997."
+        },
+        "source_url": "https://ethnicelebs.com/hassanal-bolkiah",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "2015.10-Present",
+          "organization_name": "Government of Brunei",
+          "position_title": "Minister of Foreign Affairs",
+          "concurrent": "Yes",
+          "organization_type": "Political",
+          "notes": "Assumed the foreign affairs portfolio in the 2015 cabinet reshuffle."
+        },
+        "source_url": "https://www.mindef.gov.bn/swearing-in-ceremony-for-cabinet-ministers-and-deputy-ministers/",
+        "evidence": null
+      }
+    ],
+    "education_experiences": [
+      {
+        "value": {
+          "time_range": "1961-1963",
+          "organization_name": "Victoria Institution",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Studied in Kuala Lumpur; named best recruit in the cadet corps."
+        },
+        "source_url": "https://www.islam.museum/en/person/hassanal-bolkiah/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1963-1966",
+          "organization_name": "Sultan Omar Ali Saifuddien College",
+          "education_level": "High school",
+          "enrollment_status": "Full-time",
+          "major_or_field": "General",
+          "concurrent": "No",
+          "notes": "Attended after returning from Kuala Lumpur; exact end date unconfirmed."
+        },
+        "source_url": "https://www.islam.museum/en/person/hassanal-bolkiah/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time_range": "1966-1967",
+          "organization_name": "Royal Military Academy Sandhurst",
+          "education_level": "Certificate",
+          "enrollment_status": "Full-time",
+          "major_or_field": "Military",
+          "concurrent": "No",
+          "notes": "Trained as an Officer; commissioned honorary captain in the Coldstream Guards in 1968."
+        },
+        "source_url": "https://www.pmo.gov.bn/prime-minister/",
+        "evidence": null
+      }
+    ],
+    "recent_activities": [
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Hosted the first-ever state visit by an Omani Sultan, Sultan Haitham bin Tarik, with official talks on energy, manufacturing, mining, petrochemicals, food security, and aquaculture.",
+          "location": "Bandar Seri Begawan, Brunei"
+        },
+        "source_url": "https://www.fm.gov.om/en/63583/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the 49th ASEAN Summit and Related Summits, including the ASEAN-US Special Summit, Gala Dinner, and handover ceremony to Singapore.",
+          "location": "Manila, Philippines"
+        },
+        "source_url": "https://www.pmo.gov.bn/category/news/prime-minister/page/2/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11",
+          "activity": "Attended the 33rd APEC Economic Leaders' Meeting, delivered a titah on trade, digital transformation, and Brunei Vision 2035, and held bilateral meetings with Peru's President and Hong Kong's Chief Executive.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.pmo.gov.bn/his-majesty-attends-the-33rd-apec-economic-leaders-meeting-aelm/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07",
+          "activity": "Celebrated his 80th birthday with a grand parade and investiture ceremony, attended by Singapore Senior Minister Lee Hsien Loong and Sarawak Governor Wan Junaidi.",
+          "location": "Bandar Seri Begawan, Brunei"
+        },
+        "source_url": "https://berita.rtm.gov.my/global/senarai-berita-global/senarai-artikel/brunei-rai-hari-keputeraan-sultan-dengan-upacara-perarakan-besar-besaran/",
+        "evidence": null
+      }
+    ],
+    "public_schedules": [
+      {
+        "value": {
+          "time": "2026.11.03",
+          "schedule": "Formal reception and official talks with Oman's Sultan Haitham bin Tarik at Istana Nurul Iman, including a 21-gun salute and guard of honour inspection.",
+          "location": "Bandar Seri Begawan, Brunei"
+        },
+        "source_url": "https://www.fm.gov.om/en/63544/",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.11.18",
+          "schedule": "Held bilateral meetings with Peru's President Keiko Fujimori and Hong Kong Chief Executive John Lee at the Grand Hyatt Shenzhen.",
+          "location": "Shenzhen, China"
+        },
+        "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/18/brunei-sultan-holds-bilateral-talks-with-peru-president-hong-kong-leader",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2026.07.15",
+          "schedule": "Led the royal guard of honour parade and investiture ceremony for his 80th birthday, inspecting the Royal Brunei Armed Forces and Police.",
+          "location": "Bandar Seri Begawan, Brunei"
+        },
+        "source_url": "https://berita.rtm.gov.my/global/senarai-berita-global/senarai-artikel/brunei-rai-hari-keputeraan-sultan-dengan-upacara-perarakan-besar-besaran/",
+        "evidence": null
+      }
+    ],
+    "awards_works": [
+      {
+        "value": {
+          "time": "1968.08",
+          "type": "Award",
+          "name": "Honorary Companion of the Order of St Michael and St George (CMG)",
+          "notes": "UK honour."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_titles_and_honours_of_Hassanal_Bolkiah",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1972.02",
+          "type": "Award",
+          "name": "Honorary Knight Grand Cross of the Order of St Michael and St George (GCMG)",
+          "notes": "UK honour."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_titles_and_honours_of_Hassanal_Bolkiah",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1992.11",
+          "type": "Award",
+          "name": "Honorary Knight Grand Cross of the Order of the Bath (GCB)",
+          "notes": "UK honour."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_titles_and_honours_of_Hassanal_Bolkiah",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1984.12",
+          "type": "Award",
+          "name": "Collar of the Order of the Nile",
+          "notes": "Egyptian honour."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_titles_and_honours_of_Hassanal_Bolkiah",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "1996.12",
+          "type": "Award",
+          "name": "Grand Cross of the Legion of Honour",
+          "notes": "French honour."
+        },
+        "source_url": "https://en.wikipedia.org/wiki/List_of_titles_and_honours_of_Hassanal_Bolkiah",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2008",
+          "type": "Work",
+          "name": "Qarar",
+          "notes": "Collection of royal speeches on politics and government 1967-2008, compiled by Hashim bin Haji Abd. Hamid, ISBN 9789991706160."
+        },
+        "source_url": "https://catalog.hathitrust.org/Record/102372150",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2014",
+          "type": "Work",
+          "name": "The Future of Asean",
+          "notes": "Published lecture/book in the Singapore lecture series, Institute of Southeast Asian Studies."
+        },
+        "source_url": "http://webopac.mbpjlibrary.gov.my/webopac/Record/0000195642",
+        "evidence": null
+      },
+      {
+        "value": {
+          "time": "2013-2022",
+          "type": "Work",
+          "name": "Kumpulan Titah (UTB Convocation edition)",
+          "notes": "Compilation of speeches delivered during Universiti Teknologi Brunei Convocation ceremonies."
+        },
+        "source_url": "https://www.utb.edu.bn/library-publication/kumpulan-titah/",
+        "evidence": null
+      }
+    ],
+    "ideology": {
+      "value": {
+        "label": "Islamic Conservatism / Malay Nationalism",
+        "description": "Absolute monarchy with an Islamic-conservative and Malay-nationalist character, anchored in the Melayu Islam Beraja (Malay Islamic Monarchy) national philosophy. He promotes conservative Islamic governance, supports the Syariah Penal Code, and emphasises economic diversification under Brunei Vision 2035 while engaging in multilateral diplomacy.",
+        "evidence": [
+          "Implemented the Syariah Penal Code with punishments including death by stoning for same-sex acts and adultery (effective 3 April 2019).",
+          "Banned Christmas celebrations for Muslims in 2015, warning that religious symbols and greetings are 'against Islamic faith'.",
+          "Declared Melayu Islam Beraja (Malay Islamic Monarchy) as the national philosophy upon independence in 1984 and reinforced it in 1991.",
+          "Advocated for an open and predictable trading environment, a rules-based WTO system, and FTAAP at the 2026 APEC Summit.",
+          "Stressed respect for UNCLOS and maritime cooperation to preserve peace and freedom of navigation at the 2026 ASEAN-India Summit."
+        ]
+      },
+      "source_url": "https://nzasia.org.nz/wp-content/uploads/2025/10/talib-2002-December.pdf",
+      "evidence": "Melayu Islam Beraja (MIB, Malay Islamic Monarchy) in an attempt to promote loyalty to the new nation."
+    }
+  }
+}
