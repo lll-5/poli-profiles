@@ -1,0 +1,76 @@
+{
+ "video_id": "3FdfWsm0d7o",
+ "title": "Malaysia pushes inclusive growth, responsible AI at APEC",
+ "url": "https://www.youtube.com/watch?v=3FdfWsm0d7o",
+ "elapsed_sec": 145.2,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:01:07",
+   "end": "00:01:47",
+   "mid_clock": "00:01:27",
+   "topic": "贸易体系与经济整合",
+   "viewpoint": "强调加强基于规则的多边贸易体系，促进区域经济整合。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 2,
+   "start": "00:02:07",
+   "end": "00:02:27",
+   "mid_clock": "00:02:17",
+   "topic": "集体繁荣与网络安全",
+   "viewpoint": "倡导集体繁荣并加强网络安全。",
+   "category": "安全",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 3,
+   "start": "00:02:27",
+   "end": "00:02:47",
+   "mid_clock": "00:02:37",
+   "topic": "人工智能与数字治理",
+   "viewpoint": "主张以道德驱动的数字治理，确保技术惠及所有经济体。",
+   "category": "经济",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  },
+  {
+   "id": 4,
+   "start": "00:02:47",
+   "end": "00:04:07",
+   "mid_clock": "00:03:27",
+   "topic": "区域合作与全球伙伴关系",
+   "viewpoint": "推动亚太地区成为更广泛的全球合作伙伴，促进经济韧性。",
+   "category": "外交",
+   "frame": "",
+   "ok": false,
+   "vlm_sec": 0.0,
+   "desc": {},
+   "text": {
+    "backdrop": [],
+    "caption": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "video_id": "3J1JA1fElJw",
+ "title": "DISCURSO DE KEIKO ante el PAPA LEÓN XIV: “Ningún país puede vivir prisionero de sus heridas”",
+ "url": "https://www.youtube.com/watch?v=3J1JA1fElJw",
+ "elapsed_sec": 12.6,
+ "items": [
+  {
+   "id": 1,
+   "start": "00:07:12",
+   "end": "00:09:32",
+   "mid_clock": "00:08:22",
+   "topic": "国家和解",
+   "viewpoint": "强调通过民主机制解决分歧，推动国家和解。",
+   "category": "国内政治",
+   "frame": "vlm/frames/3J1JA1fElJw/01.jpg",
+   "ok": true,
+   "vlm_sec": 2.4,
+   "desc": {
+    "scene": "1. The image depicts a podium, and there are two people visible in the image.",
+    "person": "The main person in the image is Pope Francis, the Pope of the Catholic Church. He is the Pope of the Catholic Church. He is now giving a speech at the 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 2026 202",
+    "others": "Other than the main speaker, there are no other people visible in the image. The main focus of the image is the main speaker at the podium."
+   },
+   "text": {
+    "backdrop": [
+     "aApostolica al Peru",
+     "VIDEO:EVWTN",
+     "PALEONXIV"
+    ],
+    "caption": []
+   }
+  }
+ ]
+}
